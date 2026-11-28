@@ -1,0 +1,380 @@
+{
+  "report_date": "2026-11-29",
+  "poster": "radar/posters/2026-11-29.png",
+  "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
+  "news_count": 5,
+  "news_urls": [
+    "https://www.qbitai.com/2026/11/513535.html",
+    "https://www.ithome.com/1/034/016.htm",
+    "https://www.ithome.com/1/034/015.htm",
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5"
+  ],
+  "news_titles": [
+    "报道称8192张昇腾芯片训练出285B大模型并开源权重",
+    "上汽奥迪称E7X将成奥迪全球首个L3车型，搭载Momenta R7",
+    "联想来酷外骨骼机器人行者ONE开售，6999元",
+    "OpenAI反诉苹果，指控其“非法施压供应商”",
+    "V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试"
+  ],
+  "news_image_evidence": [
+    {
+      "story_url": "https://www.qbitai.com/2026/11/513535.html",
+      "image_source": "Unsplash topic illustration",
+      "image_match_status": "thematic_fallback",
+      "image_sha256": "eb3a02157b69b61c570de0f0cc02a0606ab28ced05e94d81918e7b36d3c007d8",
+      "rendered_image_sha256": "c35cc05e5215f9cf09c59344d1283356ace8fb4c9933eb2f54d69d2be62c0eb5",
+      "rendered_visual_type": "info_card",
+      "label_required": true,
+      "label_applied": true,
+      "label": "主题配图 · 非新闻现场"
+    },
+    {
+      "story_url": "https://www.ithome.com/1/034/016.htm",
+      "image_source": "IT之家",
+      "image_match_status": "feed_image",
+      "image_sha256": "44295b18c23ecfeb553e4c4d0791236c7bc0d162aa0e36573b33830a2fe035c0",
+      "rendered_image_sha256": "44295b18c23ecfeb553e4c4d0791236c7bc0d162aa0e36573b33830a2fe035c0",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.ithome.com/1/034/015.htm",
+      "image_source": "IT之家",
+      "image_match_status": "feed_image",
+      "image_sha256": "80716005a44c9be2a9c98a1208d1a506259632e099a849e693c2d085e927ff39",
+      "rendered_image_sha256": "80716005a44c9be2a9c98a1208d1a506259632e099a849e693c2d085e927ff39",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "image_source": "TechCrunch AI",
+      "image_match_status": "article_image",
+      "image_sha256": "9dbdd66884286bbc48c1ff2004bb7eeb6a82bb822a5dea2807da6fdc5e121d94",
+      "rendered_image_sha256": "9dbdd66884286bbc48c1ff2004bb7eeb6a82bb822a5dea2807da6fdc5e121d94",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5",
+      "image_source": "Unsplash topic illustration",
+      "image_match_status": "thematic_fallback",
+      "image_sha256": "cf0c913148812ecd4096770bdeb971475b25b99a3330739bc9b9bc16446e23c5",
+      "rendered_image_sha256": "979ef838e203b794a2f314bbf1b3f114a7efb9e9fd8dcb1e93c869cef78e191c",
+      "rendered_visual_type": "info_card",
+      "label_required": true,
+      "label_applied": true,
+      "label": "主题配图 · 非新闻现场"
+    }
+  ],
+  "skill": "obra/superpowers",
+  "design": "mountain-editorial",
+  "format": "PNG",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "layout_regions": {
+    "masthead": [
+      48,
+      24,
+      1152,
+      104
+    ],
+    "hero-title-date": [
+      48,
+      145,
+      1152,
+      520
+    ],
+    "five-column-news-grid": [
+      48,
+      750,
+      1152,
+      1278
+    ],
+    "today-insight-banner": [
+      48,
+      1290,
+      868,
+      1425
+    ],
+    "skill-recommendation": [
+      48,
+      1440,
+      868,
+      1688
+    ],
+    "right-qr-panel": [
+      900,
+      1290,
+      1164,
+      1664
+    ],
+    "brand-footer": [
+      48,
+      1720,
+      1152,
+      1800
+    ]
+  },
+  "text_bounds": [
+    {
+      "block": "hero_headline",
+      "x": 48,
+      "y": 557,
+      "width": 1100,
+      "height": 92,
+      "actual_width": 1064.0,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 50,
+      "y": 651,
+      "width": 1090,
+      "height": 22,
+      "actual_width": 702.0,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_1_title",
+      "x": 48,
+      "y": 817,
+      "width": 206,
+      "height": 66,
+      "actual_width": 203.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_1_summary",
+      "x": 48,
+      "y": 889,
+      "width": 206,
+      "height": 54,
+      "actual_width": 199.9,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_1_why",
+      "x": 48,
+      "y": 968,
+      "width": 206,
+      "height": 51,
+      "actual_width": 195.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_2_title",
+      "x": 271,
+      "y": 817,
+      "width": 206,
+      "height": 66,
+      "actual_width": 196.4,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_2_summary",
+      "x": 271,
+      "y": 889,
+      "width": 206,
+      "height": 18,
+      "actual_width": 54.8,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_2_why",
+      "x": 271,
+      "y": 968,
+      "width": 206,
+      "height": 51,
+      "actual_width": 195.5,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_3_title",
+      "x": 494,
+      "y": 817,
+      "width": 206,
+      "height": 44,
+      "actual_width": 198.0,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_3_summary",
+      "x": 494,
+      "y": 889,
+      "width": 206,
+      "height": 18,
+      "actual_width": 154.0,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_3_why",
+      "x": 494,
+      "y": 968,
+      "width": 206,
+      "height": 51,
+      "actual_width": 195.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_4_title",
+      "x": 717,
+      "y": 817,
+      "width": 206,
+      "height": 44,
+      "actual_width": 205.0,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_4_summary",
+      "x": 717,
+      "y": 889,
+      "width": 206,
+      "height": 54,
+      "actual_width": 199.9,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_4_why",
+      "x": 717,
+      "y": 968,
+      "width": 206,
+      "height": 34,
+      "actual_width": 202.9,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_5_title",
+      "x": 940,
+      "y": 817,
+      "width": 206,
+      "height": 66,
+      "actual_width": 204.1,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_5_summary",
+      "x": 940,
+      "y": 889,
+      "width": 206,
+      "height": 18,
+      "actual_width": 120.2,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_5_why",
+      "x": 940,
+      "y": 968,
+      "width": 206,
+      "height": 51,
+      "actual_width": 200.5,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 190,
+      "y": 1305,
+      "width": 650,
+      "height": 46,
+      "actual_width": 646.0,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 66,
+      "y": 1362,
+      "width": 780,
+      "height": 17,
+      "actual_width": 406.6,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "skill_name",
+      "x": 80,
+      "y": 1490,
+      "width": 555,
+      "height": 30,
+      "actual_width": 208.0,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 80,
+      "y": 1554,
+      "width": 565,
+      "height": 19,
+      "actual_width": 558.8,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 80,
+      "y": 1628,
+      "width": 565,
+      "height": 14,
+      "actual_width": 235.6,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    }
+  ],
+  "design_variant": "mountain-editorial",
+  "iso_year": 2026,
+  "iso_week": 48,
+  "iso_weekday": 7,
+  "style_cycle_index": 47,
+  "style_cycle": "ISO-WEEK-ALTERNATING-V1",
+  "template_version": "2.4.0",
+  "generated_at": "2026-11-29T04:23:25.953402+08:00"
+}

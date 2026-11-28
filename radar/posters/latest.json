@@ -1,80 +1,80 @@
 {
-  "report_date": "2026-11-28",
-  "poster": "radar/posters/2026-11-28.png",
+  "report_date": "2026-11-29",
+  "poster": "radar/posters/2026-11-29.png",
   "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
   "news_count": 5,
   "news_urls": [
-    "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
-    "https://www.ithome.com/1/033/980.htm",
-    "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
-    "https://www.oschina.net/news/503871",
-    "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/"
+    "https://www.qbitai.com/2026/11/513535.html",
+    "https://www.ithome.com/1/034/016.htm",
+    "https://www.ithome.com/1/034/015.htm",
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5"
   ],
   "news_titles": [
-    "蚂蚁集团开源 LingSante-3.1-flash：560B 总参数、每 token 激活 25B 的医疗 MoE 模型",
-    "开源鸿蒙社区发布具身智能操作系统 RoboOH 2.0 Release",
-    "Sakana AI 发布 Namazu Small：基于 Nemotron 3 Nano 的 30B-A3B 推理模型",
-    "微信开源 WeMM-Ecom：面向真实电商需求的多模态基础模型家族",
-    "nexos.ai 推出 AI 采用平台：单一网关接入 200+ 模型，内置预算限制与治理"
+    "报道称8192张昇腾芯片训练出285B大模型并开源权重",
+    "上汽奥迪称E7X将成奥迪全球首个L3车型，搭载Momenta R7",
+    "联想来酷外骨骼机器人行者ONE开售，6999元",
+    "OpenAI反诉苹果，指控其“非法施压供应商”",
+    "V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试"
   ],
   "news_image_evidence": [
     {
-      "story_url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
-      "image_source": "MarkTechPost",
-      "image_match_status": "feed_image",
-      "image_sha256": "1502e8daa8359ca6f47594e94f67098a2cb35e24714f4d73be9da04a97844fc3",
-      "rendered_image_sha256": "979ef838e203b794a2f314bbf1b3f114a7efb9e9fd8dcb1e93c869cef78e191c",
-      "rendered_visual_type": "info_card",
-      "label_required": false,
-      "label_applied": true,
-      "label": null
-    },
-    {
-      "story_url": "https://www.ithome.com/1/033/980.htm",
-      "image_source": "IT之家",
-      "image_match_status": "feed_image",
-      "image_sha256": "e7c4d8c6f0dbbdf25a686df7ec237c2d7f233fe915465e45b6c5e8fac4b32e6a",
-      "rendered_image_sha256": "e7c4d8c6f0dbbdf25a686df7ec237c2d7f233fe915465e45b6c5e8fac4b32e6a",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
-      "image_source": "MarkTechPost",
-      "image_match_status": "article_image",
-      "image_sha256": "b4cd66ad7d7ae5f724a525050c529230de357d46e7517d212689d087dc05d401",
-      "rendered_image_sha256": "b4cd66ad7d7ae5f724a525050c529230de357d46e7517d212689d087dc05d401",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://www.oschina.net/news/503871",
+      "story_url": "https://www.qbitai.com/2026/11/513535.html",
       "image_source": "Unsplash topic illustration",
       "image_match_status": "thematic_fallback",
-      "image_sha256": "0991ce5fc9ed8d40947e4b4b6c9f32c1bc2619da79c2956ccce56c805d166a1c",
-      "rendered_image_sha256": "979ef838e203b794a2f314bbf1b3f114a7efb9e9fd8dcb1e93c869cef78e191c",
+      "image_sha256": "eb3a02157b69b61c570de0f0cc02a0606ab28ced05e94d81918e7b36d3c007d8",
+      "rendered_image_sha256": "c35cc05e5215f9cf09c59344d1283356ace8fb4c9933eb2f54d69d2be62c0eb5",
       "rendered_visual_type": "info_card",
       "label_required": true,
       "label_applied": true,
       "label": "主题配图 · 非新闻现场"
     },
     {
-      "story_url": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
-      "image_source": "MarkTechPost",
-      "image_match_status": "article_image",
-      "image_sha256": "cf29352b1204c4ab12e63b1e4974aad3b6bd194193fabf2ddc4f27f429800aca",
-      "rendered_image_sha256": "cf29352b1204c4ab12e63b1e4974aad3b6bd194193fabf2ddc4f27f429800aca",
+      "story_url": "https://www.ithome.com/1/034/016.htm",
+      "image_source": "IT之家",
+      "image_match_status": "feed_image",
+      "image_sha256": "44295b18c23ecfeb553e4c4d0791236c7bc0d162aa0e36573b33830a2fe035c0",
+      "rendered_image_sha256": "44295b18c23ecfeb553e4c4d0791236c7bc0d162aa0e36573b33830a2fe035c0",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
+    },
+    {
+      "story_url": "https://www.ithome.com/1/034/015.htm",
+      "image_source": "IT之家",
+      "image_match_status": "feed_image",
+      "image_sha256": "80716005a44c9be2a9c98a1208d1a506259632e099a849e693c2d085e927ff39",
+      "rendered_image_sha256": "80716005a44c9be2a9c98a1208d1a506259632e099a849e693c2d085e927ff39",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "image_source": "TechCrunch AI",
+      "image_match_status": "article_image",
+      "image_sha256": "9dbdd66884286bbc48c1ff2004bb7eeb6a82bb822a5dea2807da6fdc5e121d94",
+      "rendered_image_sha256": "9dbdd66884286bbc48c1ff2004bb7eeb6a82bb822a5dea2807da6fdc5e121d94",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5",
+      "image_source": "Unsplash topic illustration",
+      "image_match_status": "thematic_fallback",
+      "image_sha256": "cf0c913148812ecd4096770bdeb971475b25b99a3330739bc9b9bc16446e23c5",
+      "rendered_image_sha256": "979ef838e203b794a2f314bbf1b3f114a7efb9e9fd8dcb1e93c869cef78e191c",
+      "rendered_visual_type": "info_card",
+      "label_required": true,
+      "label_applied": true,
+      "label": "主题配图 · 非新闻现场"
     }
   ],
-  "skill": "NVIDIA/SkillSpector",
+  "skill": "obra/superpowers",
   "design": "mountain-editorial",
   "format": "PNG",
   "canvas": [
@@ -132,7 +132,7 @@
       "y": 557,
       "width": 1100,
       "height": 92,
-      "actual_width": 1080.0,
+      "actual_width": 1064.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -143,7 +143,7 @@
       "y": 651,
       "width": 1090,
       "height": 22,
-      "actual_width": 738.0,
+      "actual_width": 702.0,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -154,7 +154,7 @@
       "y": 817,
       "width": 206,
       "height": 66,
-      "actual_width": 202.2,
+      "actual_width": 203.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -165,7 +165,7 @@
       "y": 889,
       "width": 206,
       "height": 54,
-      "actual_width": 200.8,
+      "actual_width": 199.9,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -176,7 +176,7 @@
       "y": 968,
       "width": 206,
       "height": 51,
-      "actual_width": 200.9,
+      "actual_width": 195.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -187,7 +187,7 @@
       "y": 817,
       "width": 206,
       "height": 66,
-      "actual_width": 198.0,
+      "actual_width": 196.4,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -197,9 +197,9 @@
       "x": 271,
       "y": 889,
       "width": 206,
-      "height": 54,
-      "actual_width": 205.4,
-      "line_count": 3,
+      "height": 18,
+      "actual_width": 54.8,
+      "line_count": 1,
       "truncated": false,
       "overflow": false
     },
@@ -209,7 +209,7 @@
       "y": 968,
       "width": 206,
       "height": 51,
-      "actual_width": 195.0,
+      "actual_width": 195.5,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -219,9 +219,9 @@
       "x": 494,
       "y": 817,
       "width": 206,
-      "height": 66,
-      "actual_width": 205.5,
-      "line_count": 3,
+      "height": 44,
+      "actual_width": 198.0,
+      "line_count": 2,
       "truncated": false,
       "overflow": false
     },
@@ -231,7 +231,7 @@
       "y": 889,
       "width": 206,
       "height": 18,
-      "actual_width": 180.4,
+      "actual_width": 154.0,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -252,9 +252,9 @@
       "x": 717,
       "y": 817,
       "width": 206,
-      "height": 66,
-      "actual_width": 201.3,
-      "line_count": 3,
+      "height": 44,
+      "actual_width": 205.0,
+      "line_count": 2,
       "truncated": false,
       "overflow": false
     },
@@ -263,9 +263,9 @@
       "x": 717,
       "y": 889,
       "width": 206,
-      "height": 72,
-      "actual_width": 198.6,
-      "line_count": 4,
+      "height": 54,
+      "actual_width": 199.9,
+      "line_count": 3,
       "truncated": false,
       "overflow": false
     },
@@ -274,9 +274,9 @@
       "x": 717,
       "y": 968,
       "width": 206,
-      "height": 51,
-      "actual_width": 195.0,
-      "line_count": 3,
+      "height": 34,
+      "actual_width": 202.9,
+      "line_count": 2,
       "truncated": false,
       "overflow": false
     },
@@ -286,7 +286,7 @@
       "y": 817,
       "width": 206,
       "height": 66,
-      "actual_width": 205.7,
+      "actual_width": 204.1,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -296,9 +296,9 @@
       "x": 940,
       "y": 889,
       "width": 206,
-      "height": 72,
-      "actual_width": 203.2,
-      "line_count": 4,
+      "height": 18,
+      "actual_width": 120.2,
+      "line_count": 1,
       "truncated": false,
       "overflow": false
     },
@@ -308,7 +308,7 @@
       "y": 968,
       "width": 206,
       "height": 51,
-      "actual_width": 204.0,
+      "actual_width": 200.5,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -330,7 +330,7 @@
       "y": 1362,
       "width": 780,
       "height": 17,
-      "actual_width": 532.0,
+      "actual_width": 406.6,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -341,7 +341,7 @@
       "y": 1490,
       "width": 555,
       "height": 30,
-      "actual_width": 220.7,
+      "actual_width": 208.0,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -351,9 +351,9 @@
       "x": 80,
       "y": 1554,
       "width": 565,
-      "height": 57,
-      "actual_width": 555.1,
-      "line_count": 3,
+      "height": 19,
+      "actual_width": 558.8,
+      "line_count": 1,
       "truncated": false,
       "overflow": false
     },
@@ -363,7 +363,7 @@
       "y": 1628,
       "width": 565,
       "height": 14,
-      "actual_width": 332.4,
+      "actual_width": 235.6,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -372,9 +372,9 @@
   "design_variant": "mountain-editorial",
   "iso_year": 2026,
   "iso_week": 48,
-  "iso_weekday": 6,
+  "iso_weekday": 7,
   "style_cycle_index": 47,
   "style_cycle": "ISO-WEEK-ALTERNATING-V1",
   "template_version": "2.4.0",
-  "generated_at": "2026-11-28T18:56:58.830881+08:00"
+  "generated_at": "2026-11-29T04:23:25.953402+08:00"
 }
