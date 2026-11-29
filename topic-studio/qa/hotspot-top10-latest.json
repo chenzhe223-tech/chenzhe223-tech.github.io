@@ -1,8 +1,8 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-11-28T09:29:28+00:00",
-  "generated_at": "2026-11-28T09:29:33.142Z",
+  "source_synced_at": "2026-11-29T09:29:43+00:00",
+  "generated_at": "2026-11-29T09:29:49.768Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
   "available_sources": 201,
   "recommendations": [
@@ -18,7 +18,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 10,
+      "evidenceCount": 16,
       "channels": [
         "AI Radar",
         "GitHub Search",
@@ -26,32 +26,32 @@
       ],
       "exampleSources": [
         {
-          "title": "greensock/gsap-skills",
-          "url": "https://github.com/greensock/gsap-skills",
+          "title": "rdandrow/agent-skills-kit",
+          "url": "https://github.com/rdandrow/agent-skills-kit",
           "source": "GitHub Skills",
-          "published": "2026-11-26T21:30:33.000Z"
+          "published": "2026-11-28T18:41:45.000Z"
         },
         {
-          "title": "virgiliojr94/book-to-skill",
-          "url": "https://github.com/virgiliojr94/book-to-skill",
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
           "source": "GitHub Skills",
-          "published": "2026-11-26T22:13:56.000Z"
+          "published": "2026-11-28T20:17:03.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 92,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 93,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 13,
+        "observableDiscussion": 14,
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 14,
+      "evidenceCount": 10,
       "channels": [
         "AI Radar",
         "XNews",
@@ -59,10 +59,10 @@
       ],
       "exampleSources": [
         {
-          "title": "英伟达暂停向东南亚出货芯片",
-          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-          "source": "TechCrunch AI",
-          "published": "2026-11-26T20:03:54.000Z"
+          "title": "代码驱动的AI插图比专用图像模型的产出更有用",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "source": "Simon Willison",
+          "published": "2026-11-28T17:45:40.000Z"
         },
         {
           "title": "在已优化多年的旗舰GPU IP上，OpenAI的模型又找出最多14%的PPA改进",
@@ -74,113 +74,17 @@
     },
     {
       "rank": 3,
-      "id": "memory",
-      "name": "Agent 记忆、检索和知识管理",
-      "score": 91,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 17,
-        "observableDiscussion": 15,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 6,
-      "channels": [
-        "Hacker News",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: WikiVectors – makes any LLM smarter",
-          "url": "https://wikivectors.com",
-          "source": "Hacker News",
-          "published": "2026-11-28T05:06:05.000Z"
-        },
-        {
-          "title": "Show HN: I gave my AI Agents Production backed Memory",
-          "url": "https://usecodela.com",
-          "source": "Hacker News",
-          "published": "2026-11-27T19:58:45.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 89,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 13,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 10,
-      "channels": [
-        "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "在已优化多年的旗舰GPU IP上，OpenAI的模型又找出最多14%的PPA改进",
-          "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-          "source": "XNews",
-          "published": "2026-11-18T00:00:00.000Z"
-        },
-        {
-          "title": "322个小蛋白里有35个在实验室显示出结合，五个靶点都有命中",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "source": "XNews",
-          "published": "2026-11-24T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "research",
-      "name": "AI 科研与可验证发现",
-      "score": 88,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 15,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 13,
-      "channels": [
-        "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "受访科学家估计，同样质量的工作，没有AI要花1.9倍时间",
-          "url": "https://openai.com/index/science-at-the-frontier",
-          "source": "XNews",
-          "published": "2026-11-16T00:00:00.000Z"
-        },
-        {
-          "title": "REE: A Scientific Research Entrance Exam for AI Agents",
-          "url": "https://arxiv.org/abs/2611.34646",
-          "source": "Hacker News",
-          "published": "2026-11-27T19:13:20.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "id": "coding",
       "name": "AI 编程与真实应用交付",
-      "score": 87,
+      "score": 85,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 7,
+        "observableDiscussion": 5,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 45,
+      "evidenceCount": 38,
       "channels": [
         "Hacker News",
         "AI Radar",
@@ -188,23 +92,23 @@
       ],
       "exampleSources": [
         {
-          "title": "Show HN: CoDesignFlo – Keep Figma in sync with the code your AI agents ship",
-          "url": "https://github.com/orkestralai/codesignflo",
+          "title": "Show HN: Wakeshift – Open-Source MCP Events for Claude Code, Codex and More",
+          "url": "https://github.com/wakeshift/server",
           "source": "Hacker News",
-          "published": "2026-11-27T14:48:13.000Z"
+          "published": "2026-11-24T20:27:48.000Z"
         },
         {
-          "title": "Show HN: See AI written Code in Git PRs and trace what your coding agents did",
-          "url": "https://viewtower.ai",
-          "source": "Hacker News",
-          "published": "2026-11-25T13:46:41.000Z"
+          "title": "CloudNinjaDev/claude-code-production-skills",
+          "url": "https://github.com/CloudNinjaDev/claude-code-production-skills",
+          "source": "GitHub Skills",
+          "published": "2026-11-28T18:17:24.000Z"
         }
       ]
     },
     {
-      "rank": 7,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
+      "rank": 4,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
       "score": 84,
       "editorial_breakdown": {
         "freshness": 30,
@@ -213,40 +117,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 72,
-      "channels": [
-        "Hacker News",
-        "AI Radar",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "Muxlio: Durable workflow orchestration for AI agents and tools",
-          "url": "https://muxlio.github.io/muxlio",
-          "source": "Hacker News",
-          "published": "2026-11-27T09:31:53.000Z"
-        },
-        {
-          "title": "Cowork – Self-hosted task queue and orchestration server for AI coding agents",
-          "url": "https://github.com/slashman413/cowork",
-          "source": "Hacker News",
-          "published": "2026-11-28T08:00:47.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 2,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 11,
+      "evidenceCount": 10,
       "channels": [
         "XNews",
         "Hacker News",
@@ -268,7 +139,106 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 5,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 83,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 4,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 13,
+      "channels": [
+        "XNews",
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "提取受保护推理的成功率，从54.0%降到了0.2%",
+          "url": "https://openai.com/index/combatting-adversarial-distillation",
+          "source": "XNews",
+          "published": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "title": "四家独立机构将进入OpenAI内部，查看检查点、代码、训练数据和监控系统",
+          "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+          "source": "XNews",
+          "published": "2026-11-16T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 2,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 78,
+      "channels": [
+        "Hacker News",
+        "XNews",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "GitHub – SeanFDZ/Agentbridge: Let AI Agents Control Classic Mac OS",
+          "url": "https://github.com/SeanFDZ/agentbridge",
+          "source": "Hacker News",
+          "published": "2026-11-28T14:36:57.000Z"
+        },
+        {
+          "title": "Show HN: Agentic Signal – build AI agents from nodes, run them on local models",
+          "url": "https://github.com/code-forge-temple/agentic-signal",
+          "source": "Hacker News",
+          "published": "2026-11-28T12:24:19.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "memory",
+      "name": "Agent 记忆、检索和知识管理",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 5,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 4,
+      "channels": [
+        "Hacker News",
+        "AI Radar",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: I gave my AI Agents Production backed Memory",
+          "url": "https://usecodela.com",
+          "source": "Hacker News",
+          "published": "2026-11-27T19:58:45.000Z"
+        },
+        {
+          "title": "Show HN: A local-first AI memory for your video footage",
+          "url": "https://news.ycombinator.com/item?id=50670468",
+          "source": "Hacker News",
+          "published": "2026-11-27T19:02:01.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "id": "open-source",
       "name": "开源 AI 项目深度实测",
       "score": 80,
@@ -279,7 +249,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 30,
+      "evidenceCount": 36,
       "channels": [
         "Hacker News",
         "GitHub Search"
@@ -300,34 +270,66 @@
       ]
     },
     {
-      "rank": 10,
-      "id": "models",
-      "name": "大模型新能力与评测真相",
-      "score": 74,
+      "rank": 9,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 80,
       "editorial_breakdown": {
-        "freshness": 26,
+        "freshness": 28,
         "channelCoverage": 18,
-        "observableDiscussion": 5,
-        "readerFit": 15,
+        "observableDiscussion": 6,
+        "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 78,
+      "evidenceCount": 8,
       "channels": [
-        "Hacker News",
-        "XNews"
+        "XNews",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Llm.asm – Pure x86-64 Assembly for LLM Inference and Training",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "source": "Hacker News",
-          "published": "2026-11-28T03:39:41.000Z"
+          "title": "在已优化多年的旗舰GPU IP上，OpenAI的模型又找出最多14%的PPA改进",
+          "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+          "source": "XNews",
+          "published": "2026-11-18T00:00:00.000Z"
         },
         {
-          "title": "322个小蛋白里有35个在实验室显示出结合，五个靶点都有命中",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "title": "Show HN: Lanes, computer-use agents that find your first users",
+          "url": "https://trylanes.com",
+          "source": "Hacker News",
+          "published": "2026-11-28T22:42:53.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "research",
+      "name": "AI 科研与可验证发现",
+      "score": 77,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 4,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 14,
+      "channels": [
+        "XNews",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "受访科学家估计，同样质量的工作，没有AI要花1.9倍时间",
+          "url": "https://openai.com/index/science-at-the-frontier",
           "source": "XNews",
-          "published": "2026-11-24T00:00:00.000Z"
+          "published": "2026-11-16T00:00:00.000Z"
+        },
+        {
+          "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+          "url": "https://arxiv.org/abs/2611.34646",
+          "source": "Hacker News",
+          "published": "2026-11-27T19:13:20.000Z"
         }
       ]
     }
