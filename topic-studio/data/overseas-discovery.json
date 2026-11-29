@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-11-28T08:57:45+00:00",
-  "count": 96,
+  "checked_at": "2026-11-29T08:51:54+00:00",
+  "count": 98,
   "articles": [
+    {
+      "id": "ext-dd05f6b63cb654859a",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output mode",
+      "date": "2026-11-28",
+      "original_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-01fcebd386af17fb37",
+      "title": "datasette-charts-pie 0.1a0",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and he",
+      "date": "2026-11-28",
+      "original_url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-bedee2e9acb0a56aa2",
       "title": "datasette-charts 0.4a0",
@@ -1267,7 +1293,7 @@
     {
       "source": "Hugging Face 博客",
       "status": "ok",
-      "count": 29
+      "count": 28
     }
   ],
   "note": "Original public metadata only; NOT XNews translated articles."
