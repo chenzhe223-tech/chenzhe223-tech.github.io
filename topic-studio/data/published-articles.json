@@ -4,9 +4,64 @@
   "account_ghid": "",
   "sync_method": "workbuddy-browser",
   "sync_status": "synced_via_browser",
-  "last_synced_at": "2026-11-27T01:00:59.000+08:00",
+  "last_synced_at": "2026-11-30T09:44:44.000+08:00",
   "notes": "Auto-synced from DAVYLAB WeChat Official Account backend 发表记录 via logged-in browser session. Drafts and previews excluded.",
   "articles": [
+    {
+      "id": "y21sLz3vdA6q9FMCRaVk1w",
+      "title": "凡人修AI传（第5期）：身外化身，配置能自己跑通 Loop 的个人 Agent",
+      "url": "https://mp.weixin.qq.com/s/y21sLz3vdA6q9FMCRaVk1w",
+      "publishedAt": "2026-11-29",
+      "column": "DAVYLAB 的 AI 实验室",
+      "format": "文章",
+      "summary": "打通 MCP 灵脉、装上 Harness 护栏后，为何固定工作流一遇意外还是卡死？因为流水线不会自己拐弯。本文借《凡人修仙传》“碎丹成婴”心法，大白话拆解 Agent 与 Loop 闭环，手把手教你配置能自主纠错的个人分身。",
+      "coverUrl": "https://mmbiz.qpic.cn/mmbiz_jpg/jDeq7J8kb5Jqv6duaNFGgbHEpvBvK4Wj3caTxXSSMuCbYnLKtRnXhfKowibFzynA0znrStH6OrdIYo5Zy571Eu3qVZlf1pRHDGlWlibPxbc8Y/0?wx_fmt=jpeg",
+      "source": "WeChat Official Account backend"
+    },
+    {
+      "id": "yF_jd65xAZXE8bAtj6AH-w",
+      "title": "孙燕姿问了句“对不对”，我用15张漫画回她",
+      "url": "https://mp.weixin.qq.com/s/yF_jd65xAZXE8bAtj6AH-w",
+      "publishedAt": "2026-11-29",
+      "column": "用漫画观察这个世界",
+      "format": "贴图",
+      "summary": "这两天刷到孙燕姿广州场，有歌迷惦记着，尾场还能不能再听到一句“明年见”。我却把她另一句话看了好几遍：“好好的照顾自己，对不对？”\n\n喜欢她二十几年，以前总盼着她发新专辑、开演唱会。这次看她拿着话筒，说自己也会有一点点迷失，我忽然很想跟她说一句：燕姿，你也要好好照顾自己。\n\n于是我做了这15张漫画。从《天黑黑》开头的琴声，到《克卜勒》里抬头望的那颗星，13张专辑，一张画一页。画着画着才发现，每次想起一首歌，跟着想起来的，还有当年戴着耳机听它的自己。\n\n哪首孙燕姿的歌一响，你就知道，自己又回到了哪一年？\nWORLD/TOON · By DAVYLAB",
+      "coverUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/jDeq7J8kb5J9foDA4OgQibJWa2j0I42ewiaa6M6JqwyZ44rY6S8aongONTDKW8bPQM1HBez1IqOqRMApAXLeKprfhLYR9iaGYHjwB9LseXct8A/0?wx_fmt=jpeg",
+      "source": "WeChat Official Account backend"
+    },
+    {
+      "id": "3hqiMaDmNr-AdUAkDGLIiw",
+      "title": "钱去了香港，税也跟着走？",
+      "url": "https://mp.weixin.qq.com/s/3hqiMaDmNr-AdUAkDGLIiw",
+      "publishedAt": "2026-11-28",
+      "column": "用漫画观察这个世界",
+      "format": "贴图",
+      "summary": "一条新闻，1600亿元。有人看见的是税收数字，有人想到的是香港保险和家族信托。\n\n但最值得弄清楚的，其实不是“资产放哪里”，而是“谁是税收居民、拿到了什么性质的收益、又该按哪条规则申报”。\n\n香港保险不等于离岸信托，合法传承也不等于天然免税。 用9张漫画，拆开保险、信托与跨境税务的关系。钱可以跨境配置，责任不能隐身。\n\n<a class=\"wx_topic_link\" topic-id=\"mwebcqjb-2nhrvz\" style=\"color: var(--weui-LINK) !important;\" data-topic=\"1\" data-recommend=\"\">#DAVYLAB</a> #财经漫画 #香港保险 #家族信托 #离岸信托 #跨境税务\n\n※ 内容仅为公共政策科普，不构成个别税务、法律、保险或投资建议。",
+      "coverUrl": "https://mmbiz.qpic.cn/mmbiz_jpg/jDeq7J8kb5K2aghOjjWPOwL1icJo6OuGSUC38KLbY76h6Hlg5ticctqPMdOHHpmasGswia2WqNERK52zUsMnEGV86VbI63J7rU17o6Y5m1UBfI/0?wx_fmt=jpeg",
+      "source": "WeChat Official Account backend"
+    },
+    {
+      "id": "ALRBfNoFw31F0fC0m5QfAg",
+      "title": "凡人修AI传第4期：看懂 MCP 与 Harness，让 AI 安全接管工具箱",
+      "url": "https://mp.weixin.qq.com/s/ALRBfNoFw31F0fC0m5QfAg",
+      "publishedAt": "2026-11-28",
+      "column": "DAVYLAB 的 AI 实验室",
+      "format": "文章",
+      "summary": "搭好 Web 工作台后，为什么 AI 还是够不着你的本地文件夹、日历和数据库？如果直接放权让它自动改文件，又怕它走火入魔删错数据。本文借《凡人修仙传》灵脉贯通与阵法禁制心法，用大白话讲透 MCP 协议与 Harness 工程护栏。",
+      "coverUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/jDeq7J8kb5KXVlYPDcuyQ8PT8MpsEKkSzaWMldYia8TdsjCTK2zYNhVUxt3vM3Pd2p1Iej8dyl5jCMibrqSuOXHCV3zWBgxhTfq1h8Z1iaeAia8/0?wx_fmt=jpeg",
+      "source": "WeChat Official Account backend"
+    },
+    {
+      "id": "ru03tO46CoUWa5pMV3dR-Q",
+      "title": "这个方法价值百万：普通人用 WorkBuddy 做产品的 4 条实战心法",
+      "url": "https://mp.weixin.qq.com/s/ru03tO46CoUWa5pMV3dR-Q",
+      "publishedAt": "2026-11-27",
+      "column": "造物札记",
+      "format": "文章",
+      "summary": "不懂代码怎么用 AI 做出能用的工具？首次公开我的 WorkBuddy 实战心法：用 Ask+Agent 模式严控积分成本、避开高消耗模型“开盲盒”、对接国内地图资源，并用 MCP 打通飞书实现办公提效。",
+      "coverUrl": "https://mmbiz.qpic.cn/mmbiz_jpg/jDeq7J8kb5IVqn1ybGZNnpVeBE5PEuicianUibgUDmJ7HZMmonsictNhqkB1GvUkmPiboGLYPNOAU8DmLrDEeUcSqB9MicdibMOiaJbMoJ3CWVnn9Qs/0?wx_fmt=jpeg",
+      "source": "WeChat Official Account backend"
+    },
     {
       "id": "_jqILA3p_wE1Sg4yQn5Hrw",
       "title": "2026 新版车次编排规定，看字母，认列车，",
@@ -676,6 +731,28 @@
       "format": "文章",
       "summary": "学会结构化 Prompt 后为什么还累？因为你每次都在重复输入规则，如同赤手空拳对敌。本文借用《凡人修仙传》筑基期温养本命法宝的心法，拆解如何把高频提示词、参考规范与工具能力固化为专属 AI Skill，实现\"专器专用、一键御剑\"。",
       "coverUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/jDeq7J8kb5KzYzciad5lklKutjUdsuUOvo2gmvv5ydMt9bW4dlcXY3bHdmibWRYhrr0iciaxkicJBg2vgHuBWGogLuBTOc27NWChrM68ibbeqLxuo/0?wx_fmt=jpeg",
+      "source": "WeChat Official Account backend"
+    },
+    {
+      "id": "f-tLAkvuKGvzxrgOcmIA_A",
+      "title": "日落之后，各自过好日子",
+      "url": "https://mp.weixin.qq.com/s/f-tLAkvuKGvzxrgOcmIA_A",
+      "publishedAt": "",
+      "column": "我的热爱",
+      "format": "文章",
+      "summary": "听孙燕姿的歌，已经二十几年了。\n\n《就在日落以后》巡回在广州走到终章，听到她说：“就算我没有在你们面前出现，我们还是要过的，好好的照顾自己。”\n\n于是用水彩写实把她从 2000 年至今的十三张专辑画成了一本画册。巡演有终章，日落之后，我们也要稳住重心，好好过日子。\n<a class=\"wx_topic_link\" topic-id=\"mx17jd34-c925vw\" style=\"color: var(--weui-LINK) !important;\" data-topic=\"1\" data-recommend=\"\">#孙燕姿</a> <a class=\"wx_topic_link\" topic-id=\"mx17jd35-x22hop\" style=\"color: var(--weui-LINK) !important;\" data-topic=\"1\" data-recommend=\"\">#就在日落以后</a> <a class=\"wx_topic_link\" topic-id=\"mx17jd35-y7b0yx\" style=\"color: var(--weui-LINK) !important;\" data-topic=\"1\" data-recommend=\"\">#孙燕姿广州演唱会</a> <a class=\"wx_topic_link\" topic-id=\"mx17jd35-fcyftk\" style=\"color: var(--weui-LINK) !important;\" data-topic=\"1\" data-recommend=\"\">#水彩写实</a> <a class=\"wx_topic_link\" topic-id=\"mx17jd35-vuo1z5\" style=\"color: var(--weui-LINK) !important;\" data-topic=\"1\" data-recommend=\"\">#二十年的青春</a><a class=\"wx_topic_link\" topic-id=\"mx17jotq-puscaq\" style=\"color: var(--weui-LINK) !important;\" data-topic=\"1\" data-recommend=\"\">#最伟大的尾奏</a>",
+      "coverUrl": "http://mmbiz.qpic.cn/sz_mmbiz_jpg/jDeq7J8kb5Lx3wic0F3micfJ7SPtD0ZRt4lTS40PhLCOZdtJaglhaic6icBHyhoOkXic61MIp1XTQoAp8FjEkUdkha0IGicC1V2HsBW0kS7K4zyXM/0?wx_fmt=jpeg",
+      "source": "WeChat Official Account backend"
+    },
+    {
+      "id": "tU4zCKMfVYG1PmZg8TaCtQ",
+      "title": "凡人修AI传（第3期）：洞府阵法，告别“人形复制粘贴机”，用 Web 界面串联你的法宝库",
+      "url": "https://mp.weixin.qq.com/s/tU4zCKMfVYG1PmZg8TaCtQ",
+      "publishedAt": "",
+      "column": "DAVYLAB 的 AI 实验室",
+      "format": "文章",
+      "summary": "筑基期炼出顺手的 AI Skill 后，为何仍每天忙得焦头烂额？因为你在十几个网页间来回复制粘贴，活成了“人形复制粘贴机”。本文借《凡人修仙传》结丹期布阵心法，拆解如何用工作流与轻量 Web 界面，把分散技能串联成一键工具。",
+      "coverUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/jDeq7J8kb5IQLqlpPuqS3wIWONaoYCIVHGr6XknuwGAls9VHsCibubfBgT9cF1iaYMZKFEzsFTH9pf6ZVesI4iaG3oT8ZhibH6DRPuTgQrArIPk/0?wx_fmt=jpeg",
       "source": "WeChat Official Account backend"
     }
   ]
