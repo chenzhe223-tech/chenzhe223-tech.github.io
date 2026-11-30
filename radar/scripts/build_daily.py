@@ -45,6 +45,11 @@ FEEDS = [
     ("MIT Technology Review AI", "https://www.technologyreview.com/topic/artificial-intelligence/feed/"),
     ("The Verge AI", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
     ("MarkTechPost", "https://www.marktechpost.com/feed/"),
+    # Independent backup publishers and primary announcements for low-volume days.
+    ("Ars Technica AI", "https://arstechnica.com/ai/feed/"),
+    ("NVIDIA Blog", "https://blogs.nvidia.com/feed/"),
+    ("NVIDIA Developer", "https://developer.nvidia.com/blog/feed/"),
+    ("Google DeepMind", "https://deepmind.google/blog/rss.xml"),
 ]
 # Chinese-language sources for a separately curated China AI development stream.
 CHINA_FEEDS = [
@@ -968,7 +973,7 @@ def main() -> None:
             unique[key] = item
     cutoff = now.astimezone(dt.timezone.utc) - dt.timedelta(days=7)
     items = list(unique.values())
-    recent = [x for x in items if not x["published"] or dt.datetime.fromisoformat(x["published"].replace("Z", "+00:00")) >= cutoff]
+    recent = [x for x in items if x["published"] and cutoff <= dt.datetime.fromisoformat(x["published"].replace("Z", "+00:00")) <= now.astimezone(dt.timezone.utc)]
     recent.sort(key=lambda x: x.get("published") or "", reverse=True)
     recent = filter_historical_duplicates(recent, "global_news", now.astimezone(TZ).date().isoformat())
     # Supplementary long-form reading: do not replace or dilute the verified
