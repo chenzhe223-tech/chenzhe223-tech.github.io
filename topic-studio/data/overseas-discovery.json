@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-11-29T08:51:54+00:00",
-  "count": 98,
+  "checked_at": "2026-11-30T09:57:29+00:00",
+  "count": 100,
   "articles": [
+    {
+      "id": "ext-e7e8cb3d14ff0aaf1f",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation ba",
+      "date": "2026-11-29",
+      "original_url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-17b57b272351bf3be6",
+      "title": "sqlite-utils 4.2.2",
+      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan ",
+      "date": "2026-11-29",
+      "original_url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-dd05f6b63cb654859a",
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -23,6 +49,19 @@
       "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and he",
       "date": "2026-11-28",
       "original_url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-4daaf12faf959d5353",
+      "title": "datasette-charts 0.5a0",
+      "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. ",
+      "date": "2026-11-28",
+      "original_url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
       "source": "Simon Willison 技术观点",
       "source_kind": "independent_original",
       "tags": [
@@ -525,19 +564,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-d6b88907cbdaa3084d",
-      "title": "The PSF end-of-year fundraiser",
-      "summary": "The PSF end-of-year fundraiser With my Python Software Foundation board director hat on: we've launched our end-of-year fundraiser for the non-profit that supports Python development and the Python community. I",
-      "date": "2026-11-18",
-      "original_url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-f0b81ce3c146128806",
       "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
       "summary": "",
@@ -586,6 +612,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-d6b88907cbdaa3084d",
+      "title": "The PSF end-of-year fundraiser",
+      "summary": "The PSF end-of-year fundraiser With my Python Software Foundation board director hat on: we've launched our end-of-year fundraiser for the non-profit that supports Python development and the Python community. I",
+      "date": "2026-11-18",
+      "original_url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1258,19 +1297,6 @@
       "summary": "",
       "date": "2026-10-21",
       "original_url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-5b4e08461387ba3b44",
-      "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
-      "summary": "",
-      "date": "2026-10-21",
-      "original_url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
