@@ -18,6 +18,28 @@ class _FakeHttpResponse:
         return payload[:size] if size and size > 0 else payload
 
 
+class FeedRecoveryTests(unittest.TestCase):
+    def test_parallel_feed_collection_retries_empty_source_once_and_preserves_order(self):
+        from collections import Counter
+        from threading import Lock
+        counts = Counter()
+        lock = Lock()
+        def fake_parse(source, url, timeout=12):
+            with lock:
+                counts[source] += 1
+                attempt = counts[source]
+            self.assertEqual(timeout, 12)
+            if source == "unavailable" or (source == "recoverable" and attempt == 1):
+                return []
+            return [{"title": source, "url": url}]
+        feeds = [(name, "https://example.com/" + name) for name in ("healthy", "recoverable", "unavailable")]
+        with patch.object(build_daily, "parse_feed", side_effect=fake_parse):
+            result = build_daily.collect_feed_batch(feeds, timeout=12)
+        self.assertEqual([source for source, _ in result], ["healthy", "recoverable", "unavailable"])
+        self.assertEqual([len(items) for _, items in result], [1, 1, 0])
+        self.assertEqual(dict(counts), {"healthy": 1, "recoverable": 2, "unavailable": 2})
+
+
 class DailyBriefContractTests(unittest.TestCase):
 
     def test_daily_report_xnews_fields_keep_live_collector_output(self):
