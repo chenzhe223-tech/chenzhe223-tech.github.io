@@ -378,6 +378,26 @@ def parse_feed(source: str, url: str, timeout: int = 18) -> list[dict]:
                 entries.append(entry)
     return entries
 
+def collect_feed_batch(feeds, timeout: int = 12) -> list[tuple[str, list[dict]]]:
+    """Bounded parallel feed collection, retaining source order and retrying empty feeds once."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def fetch_one(feed):
+        source, url = feed
+        try:
+            items = parse_feed(source, url, timeout=timeout)
+            if not items:
+                print(f"[feed-retry] {source}: empty or unavailable; retrying once")
+                items = parse_feed(source, url, timeout=timeout)
+            return source, items
+        except Exception as exc:
+            print(f"[feed-warning] {source}: {type(exc).__name__}")
+            return source, []
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        return list(pool.map(fetch_one, feeds))
+
+
 def classify_china_topic(text: str) -> str:
     value = text.lower()
     if re.search(r"(芯片|算力|昇腾|寒武纪|摩尔线程|沐曦|昆仑芯|数据中心|GPU|光模块)", value, re.I):
@@ -457,8 +477,7 @@ def collect_china_ai_news(now: dt.datetime) -> tuple[list[dict], int]:
     candidates: list[dict] = []
     sources_ok = 0
     cutoff = now.astimezone(dt.timezone.utc) - dt.timedelta(days=CHINA_NEWS_WINDOW_DAYS)
-    for source, url in CHINA_FEEDS:
-        items = parse_feed(source, url, timeout=12)
+    for source, items in collect_feed_batch(CHINA_FEEDS, timeout=12):
         if items:
             sources_ok += 1
         for item in items:
@@ -958,8 +977,7 @@ def main() -> None:
     now = dt.datetime.now(TZ)
     news: list[dict] = []
     source_success = 0
-    for source, url in FEEDS:
-        items = parse_feed(source, url)
+    for source, items in collect_feed_batch(FEEDS, timeout=12):
         if items:
             source_success += 1
         for item in items:
