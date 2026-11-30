@@ -215,6 +215,18 @@ jobs:
         run: timeout --kill-after=10s 900s python -u radar/scripts/run_horizon.py --provenance-only
         if: steps.preflight.outputs.skip != 'true'
 
+      - name: Fail fast on insufficient post-editorial news candidates
+        if: steps.preflight.outputs.skip != 'true'
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          report = json.loads(Path('radar/data/latest.json').read_text(encoding='utf-8'))
+          counts = {key: len(report.get(key) or []) for key in ('news', 'top5', 'china_ai_news')}
+          print('Early production inventory:', counts)
+          if counts['news'] < 5 or counts['top5'] < 5 or counts['china_ai_news'] < 6:
+              raise SystemExit('Insufficient verified candidates after editorial selection; scheduled recovery must expand/retry sources, not bypass P0')
+          PY
       - name: Audit original publication dates and 90-day duplicates (diagnostic only)
         if: steps.preflight.outputs.skip != 'true'
         continue-on-error: true
