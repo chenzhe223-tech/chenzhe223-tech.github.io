@@ -1,72 +1,72 @@
 {
-  "report_date": "2026-12-01",
-  "poster": "radar/posters/2026-12-01.png",
+  "report_date": "2026-12-02",
+  "poster": "radar/posters/2026-12-02.png",
   "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
   "news_count": 5,
   "news_urls": [
-    "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-    "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-    "https://chenqiyuan.cn/article/intel-bb71edb196586596fe3e3ba3"
+    "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+    "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+    "https://www.ithome.com/1/035/371.htm",
+    "https://chenqiyuan.cn/article/intel-2f8b57b31bc19176e4673c35"
   ],
   "news_titles": [
-    "Anthropic推迟模型训练以应对安全与“自我改进”担忧",
-    "OpenAI呼应Anthropic放缓AI的呼吁但缺乏细节",
-    "亚马逊再战生产力软件，这次主打AI智能体",
-    "更多智能体、更少盲区：GitHub Copilot代码审查内幕",
-    "Hugging Face发布2026年秋季开源生态报告"
+    "Mistral AI 发布 12 亿参数开放多模态嵌入模型",
+    "英伟达公布为 SpaceX 卫星设计的太空 AI 服务器",
+    "Valve 因内容激增取消 2027 年 2 月 Steam Next Fest",
+    "黄仁勋向美国国会提交声明，否认芯片转运中国",
+    "阶跃星辰 Step 5 正式版上线 OpenRouter"
   ],
   "news_image_evidence": [
     {
-      "story_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "image_source": "Ars Technica AI",
-      "image_match_status": "feed_image",
-      "image_sha256": "4c6fe611192d59f5d0b5c94da06e99c5410f2b2d40df1289a3c90b922135c393",
-      "rendered_image_sha256": "4c6fe611192d59f5d0b5c94da06e99c5410f2b2d40df1289a3c90b922135c393",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "image_source": "TechCrunch AI",
+      "story_url": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+      "image_source": "MarkTechPost",
       "image_match_status": "article_image",
-      "image_sha256": "935697c4325b69991ce4f5cdb9b7e9ef422972a74d6ca1d971b681842ccdd34b",
-      "rendered_image_sha256": "935697c4325b69991ce4f5cdb9b7e9ef422972a74d6ca1d971b681842ccdd34b",
+      "image_sha256": "eed4f4a97317d9d97b942f50bd4d7028f40b30da507f07ce8f9c0827b1a086e8",
+      "rendered_image_sha256": "eed4f4a97317d9d97b942f50bd4d7028f40b30da507f07ce8f9c0827b1a086e8",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "story_url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "239bf3ba4ac631ff3bd2807d403e2cf217a0f982965a0fb037256aecfc596c54",
+      "rendered_image_sha256": "239bf3ba4ac631ff3bd2807d403e2cf217a0f982965a0fb037256aecfc596c54",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "4152d58c3441b4b4fbf027e4121d4155a32311132170d6c7db4701ab5ea1332e",
+      "rendered_image_sha256": "4152d58c3441b4b4fbf027e4121d4155a32311132170d6c7db4701ab5ea1332e",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.ithome.com/1/035/371.htm",
       "image_source": "Unsplash topic illustration",
       "image_match_status": "thematic_fallback",
-      "image_sha256": "d8e5373ce4c33d794fe8e04a27fa7aea805f5b574e9c2c7cd1d15b127fadb1da",
-      "rendered_image_sha256": "bee6e5f4a7c956beba95bd30ef26b3ef6be7e799cff8753ea34d0821de3ae921",
+      "image_sha256": "341f22733aa67c8abcc492f0aa139e24d37f7eebf9f682d541073319d996b802",
+      "rendered_image_sha256": "afaeef6abc69aa526de7f5fd252b1dffb6eefa30f628c43e34c0d3ebca334ae1",
       "rendered_visual_type": "info_card",
       "label_required": true,
       "label_applied": true,
       "label": "主题配图 · 非新闻现场"
     },
     {
-      "story_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "image_source": "GitHub Blog",
-      "image_match_status": "article_image",
-      "image_sha256": "495912a7608bbf37e5fcfc11845bc2a476518e99c1a81c5728bb42235676ee8c",
-      "rendered_image_sha256": "495912a7608bbf37e5fcfc11845bc2a476518e99c1a81c5728bb42235676ee8c",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://chenqiyuan.cn/article/intel-bb71edb196586596fe3e3ba3",
+      "story_url": "https://chenqiyuan.cn/article/intel-2f8b57b31bc19176e4673c35",
       "image_source": "Unsplash topic illustration",
       "image_match_status": "thematic_fallback",
-      "image_sha256": "5beb2247c5b485abfb0fb17d98e902619654afb2a5002a927377d58e4da45f81",
+      "image_sha256": "f0862dd50ddb64f11505f7446e172713c7e5dee94829ae6a49c465473a5607ec",
       "rendered_image_sha256": "db596b88cf62f920befdc969c253acb969dbbd46ada8339099f855ca58f311c2",
       "rendered_visual_type": "info_card",
       "label_required": true,
@@ -74,7 +74,7 @@
       "label": "主题配图 · 非新闻现场"
     }
   ],
-  "skill": "affaan-m/ECC",
+  "skill": "Leonxlnx/taste-skill",
   "design": "geometric-navy",
   "format": "PNG",
   "canvas": [
@@ -138,7 +138,7 @@
       "y": 329,
       "width": 1070,
       "height": 25,
-      "actual_width": 792.0,
+      "actual_width": 884.3,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -149,7 +149,7 @@
       "y": 469,
       "width": 850,
       "height": 56,
-      "actual_width": 838.7,
+      "actual_width": 840.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -160,7 +160,7 @@
       "y": 823,
       "width": 318,
       "height": 50,
-      "actual_width": 302.6,
+      "actual_width": 297.8,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -170,9 +170,9 @@
       "x": 66,
       "y": 881,
       "width": 318,
-      "height": 63,
-      "actual_width": 307.4,
-      "line_count": 3,
+      "height": 84,
+      "actual_width": 314.1,
+      "line_count": 4,
       "truncated": false,
       "overflow": false
     },
@@ -182,7 +182,7 @@
       "y": 823,
       "width": 318,
       "height": 50,
-      "actual_width": 309.4,
+      "actual_width": 308.7,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -192,9 +192,9 @@
       "x": 441,
       "y": 881,
       "width": 318,
-      "height": 105,
-      "actual_width": 316.7,
-      "line_count": 5,
+      "height": 147,
+      "actual_width": 314.4,
+      "line_count": 7,
       "truncated": false,
       "overflow": false
     },
@@ -204,7 +204,7 @@
       "y": 823,
       "width": 318,
       "height": 50,
-      "actual_width": 315.0,
+      "actual_width": 302.9,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -215,7 +215,7 @@
       "y": 881,
       "width": 318,
       "height": 63,
-      "actual_width": 315.9,
+      "actual_width": 313.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -226,7 +226,7 @@
       "y": 1176,
       "width": 372,
       "height": 42,
-      "actual_width": 371.2,
+      "actual_width": 360.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -236,9 +236,9 @@
       "x": 195,
       "y": 1222,
       "width": 372,
-      "height": 34,
-      "actual_width": 368.2,
-      "line_count": 2,
+      "height": 17,
+      "actual_width": 182.0,
+      "line_count": 1,
       "truncated": false,
       "overflow": false
     },
@@ -248,7 +248,7 @@
       "y": 1176,
       "width": 372,
       "height": 21,
-      "actual_width": 345.3,
+      "actual_width": 324.9,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -259,7 +259,7 @@
       "y": 1201,
       "width": 372,
       "height": 17,
-      "actual_width": 357.3,
+      "actual_width": 330.9,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -270,7 +270,7 @@
       "y": 1380,
       "width": 550,
       "height": 27,
-      "actual_width": 147.9,
+      "actual_width": 207.8,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -281,7 +281,7 @@
       "y": 1434,
       "width": 565,
       "height": 30,
-      "actual_width": 560.3,
+      "actual_width": 559.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -292,7 +292,7 @@
       "y": 1500,
       "width": 550,
       "height": 14,
-      "actual_width": 293.3,
+      "actual_width": 312.9,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -301,9 +301,9 @@
   "design_variant": "geometric-navy",
   "iso_year": 2026,
   "iso_week": 49,
-  "iso_weekday": 2,
+  "iso_weekday": 3,
   "style_cycle_index": 48,
   "style_cycle": "ISO-WEEK-ALTERNATING-V1",
   "template_version": "2.4.0",
-  "generated_at": "2026-12-01T09:35:45.258226+08:00"
+  "generated_at": "2026-12-02T00:25:46.668601+08:00"
 }
