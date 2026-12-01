@@ -15,9 +15,9 @@ class HubContractsTest(unittest.TestCase):
         cls.source = next(s for s in cls.sources if s["id"] == "openai-news")
 
     def test_registry_is_not_unbounded_source_search(self):
-        self.assertEqual(len(self.sources), 7)
+        self.assertEqual(len(self.sources), 10)
         self.assertTrue(all(x["url"].startswith("https://") for x in self.sources))
-        self.assertEqual(sum(x["enabled"] for x in self.sources), 6)
+        self.assertEqual(sum(x["enabled"] for x in self.sources), 9)
         self.assertEqual({x["id"] for x in self.sources if not x["enabled"]}, {"arxiv-cs-ai"})
 
     def test_only_unverified_provenance_metadata(self):

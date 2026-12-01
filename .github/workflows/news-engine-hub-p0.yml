@@ -49,6 +49,19 @@ jobs:
                      x['verification_status']=='not_independently_verified' for x in d['data'])
           print(json.dumps({'real_accepted':d['accepted_count'], 'sources':d['sources']},ensure_ascii=False))
           PY
+      - name: Query real collected snapshot using read-only downstream contract
+        run: |
+          PYTHONPATH=news-engine python -m hub.query --input /tmp/davylab-hub/shadow.json --topic technology --limit 10 > /tmp/davylab-hub/technology.json
+          PYTHONPATH=news-engine python - <<'PY'
+          import json
+          from pathlib import Path
+          d=json.loads(Path('/tmp/davylab-hub/technology.json').read_text())
+          assert d['schema_version']=='1.0.0' and d['publishable'] is False
+          assert d['verification_status']=='not_independently_verified'
+          assert d['coverage_complete'] is True
+          assert all(x['topic']=='technology' and x['publishable'] is False for x in d['data'])
+          print(json.dumps({'query_result_total':d['total'],'source_health':d['source_health']}))
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -75,7 +88,7 @@ jobs:
           from hub.contracts import load_registry
           now=datetime.now(timezone.utc)
           candidates=[s for s in load_registry()['sources'] if not s['enabled']]
-          assert len(candidates)==1 and candidates[0]['id']=='arxiv-cs-ai', 'Candidate admission inventory changed without review'
+          assert {s['id'] for s in candidates}=={'arxiv-cs-ai'}, 'Candidate admission inventory changed without review'
           for source in candidates:
               print('CANDIDATE',source['id'],source['url'],'ENABLED',source['enabled'],flush=True)
               try:
