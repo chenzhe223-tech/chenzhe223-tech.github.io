@@ -89,8 +89,9 @@ def normalize_record(raw, source, observed_at):
     domain = urlsplit(original).hostname
     if domain != source.get("domain") and not domain.endswith("." + source.get("domain", "")):
         raise ValueError("source domain mismatch (manual provenance review required)")
-    if source.get("enabled") is not True:
-        raise ValueError("source not enabled")
+    approved = {entry["id"]: entry for entry in load_registry()["sources"]}
+    if source.get("enabled") is not True or approved.get(source.get("id")) != source:
+        raise ValueError("source not enabled or registry entry altered")
     digest = hashlib.sha256(original.encode("utf-8")).hexdigest()[:24]
     return {
         "schema_version": 1, "record_id": digest, "title": title.strip(),
