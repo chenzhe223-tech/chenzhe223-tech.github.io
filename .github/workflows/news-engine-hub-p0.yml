@@ -22,3 +22,70 @@ jobs:
         run: PYTHONPATH=news-engine python -m unittest discover -s news-engine/hub -t news-engine -p 'test_*.py' -v
       - name: Existing independent News Engine Python regressions
         run: python -m unittest discover -s news-engine -p 'test_*.py' -v
+
+  real-source-shadow:
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Real allowlisted feed collection, independently audited metadata only
+        run: |
+          mkdir -p /tmp/davylab-hub
+          PYTHONPATH=news-engine python -m hub.collect --out /tmp/davylab-hub/shadow.json
+      - name: Check source quality and prove zero publishable claims
+        run: |
+          PYTHONPATH=news-engine python - <<'PY'
+          import json
+          from pathlib import Path
+          d=json.loads(Path('/tmp/davylab-hub/shadow.json').read_text())
+          assert d['source_error_count']==0
+          assert d['coverage_complete'], 'At least one source returned no eligible recent records'
+          assert d['accepted_count']>0, 'No eligible real source records'
+          assert all(x['publishable'] is False and x['external_copy_allowed'] is False and
+                     x['verification_status']=='not_independently_verified' for x in d['data'])
+          print(json.dumps({'real_accepted':d['accepted_count'], 'sources':d['sources']},ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: information-hub-real-shadow-not-fact-checked
+          path: /tmp/davylab-hub/shadow.json
+          retention-days: 3
+          if-no-files-found: ignore
+
+  candidate-admission-probe:
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Probe disabled candidate URLs without authorizing them
+        run: |
+          PYTHONPATH=news-engine python - <<'PY'
+          import json
+          from datetime import datetime,timezone
+          from collector import fetch,parse
+          from hub.contracts import load_registry
+          now=datetime.now(timezone.utc)
+          for source in load_registry()['sources']:
+              if source['enabled']:
+                  continue
+              print('CANDIDATE',source['id'],source['url'],'ENABLED',source['enabled'],flush=True)
+              try:
+                  parsed=parse(fetch(source['url']),source['id'],now)
+                  print('RESULT',json.dumps({'source':source['id'],'parseable_recent':len(parsed),
+                       'sample_domains':sorted({__import__('urllib.parse',fromlist=['urlsplit']).urlsplit(r['url']).hostname for r in parsed})[:10],
+                       'status':'unverified_requires_rights_and_domain_review'}),flush=True)
+                  if len(parsed)<1:
+                      raise RuntimeError('No parseable fresh source records')
+              except Exception as exc:
+                  print('REJECTED_CANDIDATE',source['id'],type(exc).__name__,str(exc)[:180],flush=True)
+                  raise
+          PY
