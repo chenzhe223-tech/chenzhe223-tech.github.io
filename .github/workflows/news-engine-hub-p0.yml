@@ -62,11 +62,35 @@ jobs:
           assert all(x['topic']=='technology' and x['publishable'] is False for x in d['data'])
           print(json.dumps({'query_result_total':d['total'],'source_health':d['source_health']}))
           PY
+      - name: Second independent live read and provenance-only P2 snapshot audit
+        run: |
+          sleep 1
+          PYTHONPATH=news-engine python -m hub.collect --out /tmp/davylab-hub/shadow-second.json
+          PYTHONPATH=news-engine python -m hub.audit --previous /tmp/davylab-hub/shadow.json --current /tmp/davylab-hub/shadow-second.json --out /tmp/davylab-hub/audit.json
+          PYTHONPATH=news-engine python - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path('/tmp/davylab-hub/audit.json').read_text())
+          assert data['kind']=='hub_shadow_diff_audit'
+          assert data['publishable'] is False
+          assert data['verification_status']=='not_independently_verified'
+          assert data['current_coverage_complete'] is True
+          assert data['previous_coverage_complete'] is True
+          assert data['current_sha256'].startswith('sha256:')
+          assert data['previous_sha256'].startswith('sha256:')
+          print(json.dumps({'new_records':data['new_record_count'],
+                            'retained_records':data['retained_record_count'],
+                            'metadata_revisions':data['metadata_revision_count'],
+                            'quality_warnings':data['quality_warnings']},ensure_ascii=False))
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: information-hub-real-shadow-not-fact-checked
-          path: /tmp/davylab-hub/shadow.json
+          path: |
+            /tmp/davylab-hub/shadow.json
+            /tmp/davylab-hub/shadow-second.json
+            /tmp/davylab-hub/audit.json
           retention-days: 3
           if-no-files-found: ignore
 
