@@ -109,7 +109,7 @@ def fetch_remote(token, *, transport=None):
         or result.get("type") not in (None, "file")):
         raise UnsafeRemoteResponse("invalid GitHub content envelope")
     try:
-        raw = base64.b64decode(result["content"], validate=True)
+        raw = base64.b64decode(result["content"].replace("\n", "").replace("\r", ""), validate=True)
     except (ValueError, base64.binascii.Error) as exc:
         raise UnsafeRemoteResponse("invalid base64 remote state") from exc
     if len(raw) > MAX_FILE_BYTES:
