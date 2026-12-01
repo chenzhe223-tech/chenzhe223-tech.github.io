@@ -73,6 +73,8 @@ def query_shadow(snapshot, *, topic="all", source_id="all", q="", limit=20,
         if not source:
             raise ValueError("record references unknown or disabled source")
         observed = _utc(record.get("observed_at"))
+        if observed > generated + timedelta(minutes=5) or generated - observed > timedelta(hours=MAX_SNAPSHOT_AGE_HOURS):
+            raise ValueError("record observed_at does not belong to this snapshot window")
         expected = normalize_record({
             "title": record.get("title"), "url": record.get("source_url"),
             "published_at": record.get("published_at"),
