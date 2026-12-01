@@ -1,50 +1,50 @@
 {
-  "report_date": "2026-11-30",
-  "poster": "radar/posters/2026-11-30.png",
+  "report_date": "2026-12-01",
+  "poster": "radar/posters/2026-12-01.png",
   "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
   "news_count": 5,
   "news_urls": [
-    "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
-    "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-    "https://chenqiyuan.cn/article/intel-0d65065266353e0bf3c9e6af",
-    "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMHdVRVhBQm1sdFFjZWhOX3VxUXhvOFZ5bG1uZlNBMjlQZE9YYUpTWU9YRDlheTNIVUJIOW1ja1M5VmxmRXBQRnRPVGNNZk5uQldQZGVsRXplYXVfdWpsUUlCc2oycnM1NGlzNDhFOTRrVDdZTExnY2g0VEMtTktveHRsUlRiN3ZUdnlfXw?oc=5"
+    "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "https://chenqiyuan.cn/article/intel-bb71edb196586596fe3e3ba3"
   ],
   "news_titles": [
-    "LlamaIndex 发布 OCRia-nano-1：面向 CPU 的 810 万参数 OCR 模型",
-    "亚马逊称黑客的 AI 智能体在极少人工输入下发现并利用了 0-day 漏洞",
-    "Meta 论文：上下文中陈述正确理论使 Qwen3-14B 数学准确率翻倍，示例无效",
-    "Tidal 宣布禁止 AI 生成音乐，将删除 2700 万首曲目",
-    "Kimi 向科学家提供最高 2 万美元 API 免费额度，约合 70 亿 Tokens"
+    "Anthropic推迟模型训练以应对安全与“自我改进”担忧",
+    "OpenAI呼应Anthropic放缓AI的呼吁但缺乏细节",
+    "亚马逊再战生产力软件，这次主打AI智能体",
+    "更多智能体、更少盲区：GitHub Copilot代码审查内幕",
+    "Hugging Face发布2026年秋季开源生态报告"
   ],
   "news_image_evidence": [
     {
-      "story_url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
-      "image_source": "MarkTechPost",
-      "image_match_status": "article_image",
-      "image_sha256": "d7d5de61f0e3d56b88ee508e2b7e4c05c403ad9559af8368431ac1893099ee07",
-      "rendered_image_sha256": "d7d5de61f0e3d56b88ee508e2b7e4c05c403ad9559af8368431ac1893099ee07",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+      "story_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
       "image_source": "Ars Technica AI",
       "image_match_status": "feed_image",
-      "image_sha256": "f763c84060a0a482b8277204eff7c126d08a34df88d143611c4f5961d2da1a5b",
-      "rendered_image_sha256": "f763c84060a0a482b8277204eff7c126d08a34df88d143611c4f5961d2da1a5b",
+      "image_sha256": "4c6fe611192d59f5d0b5c94da06e99c5410f2b2d40df1289a3c90b922135c393",
+      "rendered_image_sha256": "4c6fe611192d59f5d0b5c94da06e99c5410f2b2d40df1289a3c90b922135c393",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://chenqiyuan.cn/article/intel-0d65065266353e0bf3c9e6af",
+      "story_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "image_source": "TechCrunch AI",
+      "image_match_status": "article_image",
+      "image_sha256": "935697c4325b69991ce4f5cdb9b7e9ef422972a74d6ca1d971b681842ccdd34b",
+      "rendered_image_sha256": "935697c4325b69991ce4f5cdb9b7e9ef422972a74d6ca1d971b681842ccdd34b",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
       "image_source": "Unsplash topic illustration",
       "image_match_status": "thematic_fallback",
-      "image_sha256": "de67a16715d2d68b37e7b62a5c54baef08ea6b556fa154237cc4b75ff29142bf",
+      "image_sha256": "d8e5373ce4c33d794fe8e04a27fa7aea805f5b574e9c2c7cd1d15b127fadb1da",
       "rendered_image_sha256": "bee6e5f4a7c956beba95bd30ef26b3ef6be7e799cff8753ea34d0821de3ae921",
       "rendered_visual_type": "info_card",
       "label_required": true,
@@ -52,21 +52,21 @@
       "label": "主题配图 · 非新闻现场"
     },
     {
-      "story_url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-      "image_source": "Ars Technica AI",
-      "image_match_status": "feed_image",
-      "image_sha256": "5e6d65a8c884053e0ef8fc1dee0214a99c6d0feac8250e3aaf0d78198bd59b69",
-      "rendered_image_sha256": "5e6d65a8c884053e0ef8fc1dee0214a99c6d0feac8250e3aaf0d78198bd59b69",
+      "story_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "image_source": "GitHub Blog",
+      "image_match_status": "article_image",
+      "image_sha256": "495912a7608bbf37e5fcfc11845bc2a476518e99c1a81c5728bb42235676ee8c",
+      "rendered_image_sha256": "495912a7608bbf37e5fcfc11845bc2a476518e99c1a81c5728bb42235676ee8c",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMHdVRVhBQm1sdFFjZWhOX3VxUXhvOFZ5bG1uZlNBMjlQZE9YYUpTWU9YRDlheTNIVUJIOW1ja1M5VmxmRXBQRnRPVGNNZk5uQldQZGVsRXplYXVfdWpsUUlCc2oycnM1NGlzNDhFOTRrVDdZTExnY2g0VEMtTktveHRsUlRiN3ZUdnlfXw?oc=5",
+      "story_url": "https://chenqiyuan.cn/article/intel-bb71edb196586596fe3e3ba3",
       "image_source": "Unsplash topic illustration",
       "image_match_status": "thematic_fallback",
-      "image_sha256": "219ef825debce2fc57b5c8e841680796514453bd0b4b8d342287fb7266e3fed7",
+      "image_sha256": "5beb2247c5b485abfb0fb17d98e902619654afb2a5002a927377d58e4da45f81",
       "rendered_image_sha256": "db596b88cf62f920befdc969c253acb969dbbd46ada8339099f855ca58f311c2",
       "rendered_visual_type": "info_card",
       "label_required": true,
@@ -74,7 +74,7 @@
       "label": "主题配图 · 非新闻现场"
     }
   ],
-  "skill": "mvanhorn/last30days-skill",
+  "skill": "affaan-m/ECC",
   "design": "geometric-navy",
   "format": "PNG",
   "canvas": [
@@ -138,7 +138,7 @@
       "y": 329,
       "width": 1070,
       "height": 25,
-      "actual_width": 924.0,
+      "actual_width": 792.0,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -149,7 +149,7 @@
       "y": 469,
       "width": 850,
       "height": 56,
-      "actual_width": 844.0,
+      "actual_width": 838.7,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -160,7 +160,7 @@
       "y": 823,
       "width": 318,
       "height": 50,
-      "actual_width": 315.2,
+      "actual_width": 302.6,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -170,9 +170,9 @@
       "x": 66,
       "y": 881,
       "width": 318,
-      "height": 105,
-      "actual_width": 314.9,
-      "line_count": 5,
+      "height": 63,
+      "actual_width": 307.4,
+      "line_count": 3,
       "truncated": false,
       "overflow": false
     },
@@ -181,19 +181,19 @@
       "x": 441,
       "y": 823,
       "width": 318,
-      "height": 75,
-      "actual_width": 314.9,
-      "line_count": 3,
+      "height": 50,
+      "actual_width": 309.4,
+      "line_count": 2,
       "truncated": false,
       "overflow": false
     },
     {
       "block": "paragraph",
       "x": 441,
-      "y": 906,
+      "y": 881,
       "width": 318,
       "height": 105,
-      "actual_width": 315.8,
+      "actual_width": 316.7,
       "line_count": 5,
       "truncated": false,
       "overflow": false
@@ -203,52 +203,41 @@
       "x": 816,
       "y": 823,
       "width": 318,
-      "height": 75,
-      "actual_width": 309.2,
-      "line_count": 3,
+      "height": 50,
+      "actual_width": 315.0,
+      "line_count": 2,
       "truncated": false,
       "overflow": false
     },
     {
       "block": "paragraph",
       "x": 816,
-      "y": 906,
+      "y": 881,
       "width": 318,
-      "height": 147,
-      "actual_width": 316.5,
-      "line_count": 7,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "paragraph",
-      "x": 195,
-      "y": 1176,
-      "width": 372,
-      "height": 42,
-      "actual_width": 369.8,
-      "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "paragraph",
-      "x": 195,
-      "y": 1222,
-      "width": 372,
-      "height": 51,
-      "actual_width": 363.3,
+      "height": 63,
+      "actual_width": 315.9,
       "line_count": 3,
       "truncated": false,
       "overflow": false
     },
     {
       "block": "paragraph",
-      "x": 758,
+      "x": 195,
       "y": 1176,
       "width": 372,
       "height": 42,
-      "actual_width": 366.5,
+      "actual_width": 371.2,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 195,
+      "y": 1222,
+      "width": 372,
+      "height": 34,
+      "actual_width": 368.2,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -256,10 +245,21 @@
     {
       "block": "paragraph",
       "x": 758,
-      "y": 1222,
+      "y": 1176,
+      "width": 372,
+      "height": 21,
+      "actual_width": 345.3,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 758,
+      "y": 1201,
       "width": 372,
       "height": 17,
-      "actual_width": 120.2,
+      "actual_width": 357.3,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -270,7 +270,7 @@
       "y": 1380,
       "width": 550,
       "height": 27,
-      "actual_width": 283.4,
+      "actual_width": 147.9,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -281,7 +281,7 @@
       "y": 1434,
       "width": 565,
       "height": 30,
-      "actual_width": 556.1,
+      "actual_width": 560.3,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -292,7 +292,7 @@
       "y": 1500,
       "width": 550,
       "height": 14,
-      "actual_width": 341.5,
+      "actual_width": 293.3,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -301,9 +301,9 @@
   "design_variant": "geometric-navy",
   "iso_year": 2026,
   "iso_week": 49,
-  "iso_weekday": 1,
+  "iso_weekday": 2,
   "style_cycle_index": 48,
   "style_cycle": "ISO-WEEK-ALTERNATING-V1",
   "template_version": "2.4.0",
-  "generated_at": "2026-11-30T09:52:06.700472+08:00"
+  "generated_at": "2026-12-01T09:35:45.258226+08:00"
 }
