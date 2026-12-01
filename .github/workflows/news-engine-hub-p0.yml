@@ -5,6 +5,11 @@ on:
       - 'news-engine/hub/**'
       - '.github/workflows/news-engine-hub-p0.yml'
   workflow_dispatch:
+    inputs:
+      confirm_state_write:
+        description: 'Explicit opt-in: type WRITE_HUB_STATE_ONLY to authorize only isolated metadata state writes'
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -153,3 +158,37 @@ jobs:
               assert source['enabled'] is False, 'Candidate probe must never activate a source'
           print('CANDIDATE_PROBE_COMPLETE: diagnostic only; no candidate approved',flush=True)
           PY
+
+  durable-hub-state-manual:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.confirm_state_write == 'WRITE_HUB_STATE_ONLY'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: davylab-information-hub-isolated-state-cas
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Enforce strict history, source and GitHub CAS tests before credentials
+        run: |
+          PYTHONPATH=news-engine python -m unittest discover -s news-engine/hub -t news-engine -p 'test_*.py' -v
+          python -m unittest discover -s news-engine -p 'test_*.py' -v
+      - name: Independent real read into disposable unverified snapshot
+        run: |
+          mkdir -p /tmp/davylab-hub
+          PYTHONPATH=news-engine python -m hub.collect --out /tmp/davylab-hub/manual-shadow.json
+      - name: Commit ONLY metadata index to existing news-engine-state branch with GitHub SHA CAS
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: PYTHONPATH=news-engine python -m hub.github_state --snapshot /tmp/davylab-hub/manual-shadow.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: information-hub-manual-state-provenance
+          path: /tmp/davylab-hub/manual-shadow.json
+          retention-days: 3
+          if-no-files-found: ignore
