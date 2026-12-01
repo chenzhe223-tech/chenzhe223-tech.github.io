@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+import hashlib
 import json
 import os
 import re
@@ -114,6 +115,8 @@ def fetch_remote(token, *, transport=None):
         raise UnsafeRemoteResponse("invalid base64 remote state") from exc
     if len(raw) > MAX_FILE_BYTES:
         raise UnsafeRemoteResponse("remote state exceeds capacity")
+    if hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest() != result["sha"]:
+        raise UnsafeRemoteResponse("Git blob digest mismatch; refusing state")
     try:
         data = json.loads(raw)
     except (UnicodeDecodeError, json.JSONDecodeError) as exc:
@@ -145,7 +148,10 @@ def put_remote(token, state, sha, *, transport=None):
     result = _request("PUT", _contents_url(), token, body=body, transport=transport)
     if not isinstance(result, dict) or not isinstance(result.get("commit"), dict):
         raise UnsafeRemoteResponse("GitHub PUT response missing commit; inspect state before any retry")
-    return result["commit"].get("sha")
+    commit_sha = result["commit"].get("sha")
+    if not isinstance(commit_sha, str) or not re.fullmatch(r"[0-9a-f]{40}", commit_sha):
+        raise UnsafeRemoteResponse("invalid commit receipt; inspect remote before retry")
+    return commit_sha
 
 
 def commit_remote(snapshot, *, token, now=None, transport=None, max_retries=MAX_CONFLICT_RETRIES):
