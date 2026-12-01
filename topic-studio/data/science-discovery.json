@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T08:26:18+00:00",
+  "checked_at": "2026-12-01T16:08:38+00:00",
   "sources": [
     {
       "name": "nature",
       "status": "ok",
-      "count": 20
+      "count": 8
     },
     {
       "name": "science",
@@ -14,6 +14,19 @@
     }
   ],
   "articles": [
+    {
+      "doi": "10.1038/s41586-026-11486-4",
+      "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
+      "source": "nature",
+      "journal": "Nature",
+      "published_at": "2026-12-01",
+      "authors": "Fengzhe Wang、Yueying Li、Heng Wang",
+      "summary": "",
+      "research_candidate": true,
+      "domain": "other",
+      "url": "https://doi.org/10.1038/s41586-026-11486-4",
+      "verification": "crossref_metadata_only"
+    },
     {
       "doi": "10.1126/science.aeo0595",
       "title": "Rebuilding science’s social contract with the public",
