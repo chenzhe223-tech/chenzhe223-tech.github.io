@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "policy": "registry does not attest to feed liveness; new connectors disabled until independently tested",
+  "policy": "5 legacy sources enabled; 2 candidate domains disabled until successful real feed and rights review, registration is not liveness or fact verification",
   "sources": [
     {
       "id": "openai-news",
@@ -46,6 +46,24 @@
       "topic": "ai",
       "priority": "secondary",
       "enabled": true
+    },
+    {
+      "id": "github-blog",
+      "domain": "github.blog",
+      "url": "https://github.blog/feed/",
+      "kind": "rss",
+      "topic": "technology",
+      "priority": "primary",
+      "enabled": false
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "domain": "export.arxiv.org",
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "kind": "rss",
+      "topic": "scientific_research",
+      "priority": "primary",
+      "enabled": false
     }
   ],
   "domains": [
