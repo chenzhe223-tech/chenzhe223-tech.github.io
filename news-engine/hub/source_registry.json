@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "policy": "Six enabled read-only discovery feeds: five existing plus GitHub Blog after live RSS/domain verification on 2026-12-01. arXiv remains disabled after zero eligible records. All items remain unverified and unpublishable; feed availability != factual truth or reuse rights.",
+  "policy": "Existing six metadata sources stay enabled. New policy/finance feeds are only candidates (enabled:false) pending observed live parsing, provenance and rights admission. Read-only discovery never constitutes factual verification or permission to republish.",
   "sources": [
     {
       "id": "openai-news",
@@ -62,6 +62,33 @@
       "url": "https://export.arxiv.org/rss/cs.AI",
       "kind": "rss",
       "topic": "scientific_research",
+      "priority": "primary",
+      "enabled": false
+    },
+    {
+      "id": "federal-register",
+      "domain": "www.federalregister.gov",
+      "url": "https://www.federalregister.gov/api/v1/documents.rss",
+      "kind": "rss",
+      "topic": "policy",
+      "priority": "primary",
+      "enabled": false
+    },
+    {
+      "id": "eu-commission-news",
+      "domain": "commission.europa.eu",
+      "url": "https://commission.europa.eu/node/2/rss_en",
+      "kind": "rss",
+      "topic": "policy",
+      "priority": "primary",
+      "enabled": false
+    },
+    {
+      "id": "sec-press",
+      "domain": "www.sec.gov",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "kind": "rss",
+      "topic": "finance",
       "priority": "primary",
       "enabled": false
     }
