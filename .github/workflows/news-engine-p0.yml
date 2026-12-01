@@ -199,6 +199,22 @@ jobs:
                   "wrangler deploy", "cloudflare.request", "git push",
                   "secrets.GITHUB_TOKEN"
               )), "P3 integration CI must be read-only"
+          if ".github/workflows/news-engine-hub-p0.yml" in changed:
+              from pathlib import Path
+              hub = Path(".github/workflows/news-engine-hub-p0.yml").read_text()
+              state = Path("news-engine/hub/github_state.py").read_text()
+              assert "contents: read" in hub and "contents: write" in hub
+              assert "github.ref == 'refs/heads/main'" in hub
+              assert "github.event_name == 'schedule'" in hub
+              assert "confirm_state_write == 'WRITE_HUB_STATE_ONLY'" in hub
+              assert "cancel-in-progress: false" in hub
+              assert "readback_verified" in hub
+              assert "news-engine-state" in state
+              assert 'STATE_PATH = "news-engine/state/hub/index.json"' in state
+              assert "radar/data/" not in hub and "wrangler deploy" not in hub
+              assert "git push" not in hub and "id-token: write" not in hub
+              assert "PYTHONPATH=news-engine python -m hub.github_state" in hub
+          
           p3=Path("news-engine/p3-widget.js")
           if any(p in changed for p in ("comic-studio/news-history-p3.js","topic-studio/news-history-p3.js")):
               assert p3.exists(), "Canonical P3 widget missing"

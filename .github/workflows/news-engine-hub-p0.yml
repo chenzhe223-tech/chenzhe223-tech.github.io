@@ -4,6 +4,10 @@ on:
     paths:
       - 'news-engine/hub/**'
       - '.github/workflows/news-engine-hub-p0.yml'
+  # Explicitly approved Hub-only daily metadata durability, with no Radar writes.
+  # Github schedules execute from main; irregular availability is audited.
+  schedule:
+    - cron: '17 2 * * *'
   workflow_dispatch:
     inputs:
       confirm_state_write:
@@ -160,7 +164,7 @@ jobs:
           PY
 
   durable-hub-state-manual:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.confirm_state_write == 'WRITE_HUB_STATE_ONLY'
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.confirm_state_write == 'WRITE_HUB_STATE_ONLY'))
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
@@ -181,10 +185,23 @@ jobs:
         run: |
           mkdir -p /tmp/davylab-hub
           PYTHONPATH=news-engine python -m hub.collect --out /tmp/davylab-hub/manual-shadow.json
-      - name: Commit ONLY metadata index to existing news-engine-state branch with GitHub SHA CAS
+      - name: Commit ONLY metadata index with GitHub SHA CAS and authenticated readback
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: PYTHONPATH=news-engine python -m hub.github_state --snapshot /tmp/davylab-hub/manual-shadow.json
+        run: |
+          PYTHONPATH=news-engine python -m hub.github_state --snapshot /tmp/davylab-hub/manual-shadow.json | tee /tmp/davylab-hub/durable-write.json
+          PYTHONPATH=news-engine python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path('/tmp/davylab-hub/durable-write.json').read_text())
+          assert r['readback_verified'] is True
+          assert r['publishable'] is False
+          assert r['backend']=='github_state_branch_cas'
+          assert r['state_branch']=='news-engine-state'
+          assert r['state_path']=='news-engine/state/hub/index.json'
+          assert r['confirmed_blob_sha']
+          print('HUB_ONLY_DURABLE_WRITE_READBACK_PASS',r['state_revision'])
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:

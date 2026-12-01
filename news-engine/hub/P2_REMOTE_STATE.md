@@ -27,3 +27,11 @@ The dedicated CI also performs two independent live collections, a SHA provenanc
 After merge, manually dispatch `.github/workflows/news-engine-hub-p0.yml` on `main` with input `confirm_state_write=WRITE_HUB_STATE_ONLY` **only after verifying the trusted repository state branch and write permission**. Inspect the real returned commit SHA and independently read back `news-engine-state:news-engine/state/hub/index.json`. A failed manual dispatch is not a successful cloud persistence deployment.
 
 No Cloudflare Worker deployment or change to daily AI Radar is included.
+
+## P2.3 scheduled progression (opt-in 2026-12-01)
+
+The repository now defines a main-branch-only daily scheduled durability job at **02:17 UTC / 10:17 Singapore**. The task first runs all Hub + News Engine Python tests, then a fresh real-source collection; the nine enabled sources must all be healthy, or **no persistent write** takes place. The only permitted state update is the existing `news-engine-state:news-engine/state/hub/index.json` blob via GitHub SHA compare-and-swap.
+
+After a remote PUT, the adapter MUST read the state branch back and verify the exact content digest before returning `readback_verified:true`. Incorrect/missing readback fails CI; it is not silently retried as a new observation. The main workflow has only `contents:read` globally; `contents:write` is scoped to this job. No deployment step, Radar change, story auto-publish, new secrets, or paid API is added. A manual run remains available on main with the explicit confirmation input.
+
+**Evidence standard:** a passing PR run proves the code and simulation tests only. Scheduled durability is considered *operational* only after a scheduled Actions run succeeds and the independent GitHub state file is read back with nonzero real records and runs. GitHub schedules may be delayed; failure must be recorded, not disguised as zero news. The state branch was independently verified to exist on 2026-12-01 with an intentionally empty index; that initialization is not a successful news collection.

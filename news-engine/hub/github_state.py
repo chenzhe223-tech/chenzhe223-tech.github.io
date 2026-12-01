@@ -2,7 +2,7 @@
 
 Uses *only* news-engine-state:news-engine/state/hub/index.json.
 Never touches Radar data, shared News Engine weekly dedup, or a production API.
-Runs with a write token only in an explicitly dispatched trusted workflow.
+Runs with a write token only in an explicitly approved main-branch scheduled or manual trusted workflow.
 A SHA conflict requires fresh GET + full P2 provenance revalidation.
 """
 from __future__ import annotations
@@ -162,7 +162,15 @@ def commit_remote(snapshot, *, token, now=None, transport=None, max_retries=MAX_
         updated, metrics = advance_history(previous, snapshot, now=now)
         try:
             commit_sha = put_remote(token, updated, sha, transport=transport)
+            # A successful PUT response alone is not durable proof. Read back
+            # the exact isolated branch record; never silently claim success
+            # when the remote state does not equal the version we committed.
+            confirmed, confirmed_blob_sha = fetch_remote(token, transport=transport)
+            if canonical_digest(confirmed) != canonical_digest(updated):
+                raise UnsafeRemoteResponse("post-commit readback mismatch; inspect remote before retry")
             return {**metrics, "backend": "github_state_branch_cas",
+                    "readback_verified": True,
+                    "confirmed_blob_sha": confirmed_blob_sha,
                     "state_branch": STATE_BRANCH, "state_path": STATE_PATH,
                     "previous_blob_sha": sha, "state_revision": canonical_digest(updated),
                     "commit_sha": commit_sha, "attempts": attempt,
