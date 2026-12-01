@@ -55,7 +55,7 @@ class GitHubFake:
         if method=="GET":
             if self.state is None:
                 raise urllib.error.HTTPError(url,404,"file not found",{},None)
-            raw=self._bytes()
+            raw=(json.dumps(empty_state(), sort_keys=True, separators=(",", ":"))+"\n").encode() if self.stale_blob and self.writes else self._bytes()
             # GitHub REST base64 is usually split over multiple lines.
             encoded=base64.b64encode(raw).decode()
             encoded="\n".join(encoded[n:n+65] for n in range(0,len(encoded),65))
@@ -85,7 +85,7 @@ class RemoteHistoryTests(unittest.TestCase):
         result=commit_remote(self.snapshot,token="fake-test-token",now=NOW,transport=remote)
         self.assertEqual(result["new"],9)
         self.assertEqual(result["repeated"],0)
-        self.assertEqual(result["attempts"],1)
+        self.assertEqual(result["attempts"],1)\n        self.assertTrue(result["readback_verified"])
         self.assertEqual(remote.writes,1)
         self.assertEqual(result["state_branch"],"news-engine-state")
         self.assertEqual(result["state_path"],STATE_PATH)
@@ -130,6 +130,13 @@ class RemoteHistoryTests(unittest.TestCase):
         with self.assertRaises(UnsafeRemoteResponse):
             commit_remote(self.snapshot,token="fake-test-token",now=NOW,transport=remote)
         self.assertEqual(remote.writes,0)
+
+    def test_successful_put_without_matching_readback_cannot_claim_success(self):
+        remote=GitHubFake(stale_blob=True)
+        with self.assertRaises(UnsafeRemoteResponse):
+            commit_remote(self.snapshot,token="fake-test-token",now=NOW,transport=remote)
+        self.assertEqual(remote.writes,1)
+        self.assertEqual(len(remote.state["runs"]),1)
 
     def test_duplicate_capture_not_recommitted(self):
         remote=GitHubFake()
