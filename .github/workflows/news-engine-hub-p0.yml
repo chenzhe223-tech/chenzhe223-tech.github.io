@@ -88,7 +88,7 @@ jobs:
           from hub.contracts import load_registry
           now=datetime.now(timezone.utc)
           candidates=[s for s in load_registry()['sources'] if not s['enabled']]
-          assert {s['id'] for s in candidates}=={'arxiv-cs-ai','federal-register','eu-commission-news','sec-press'}, 'Candidate admission inventory changed without review'
+          assert {s['id'] for s in candidates}=={'arxiv-cs-ai'}, 'Candidate admission inventory changed without review'
           for source in candidates:
               print('CANDIDATE',source['id'],source['url'],'ENABLED',source['enabled'],flush=True)
               try:
