@@ -83,6 +83,33 @@ jobs:
                             'metadata_revisions':data['metadata_revision_count'],
                             'quality_warnings':data['quality_warnings']},ensure_ascii=False))
           PY
+      - name: Independently persist two real captures with compare-and-swap and replay rejection
+        run: |
+          mkdir -p /tmp/davylab-hub/private-history
+          PYTHONPATH=news-engine python - <<'PY'
+          import json
+          from pathlib import Path
+          from hub.history_store import load_state,commit_snapshot,HistoryConflict
+          root=Path('/tmp/davylab-hub')
+          dest=root/'private-history'/'index.json'
+          before=json.loads((root/'shadow.json').read_text())
+          after=json.loads((root/'shadow-second.json').read_text())
+          result1=commit_snapshot(dest,before,expected_revision=None)
+          state,rev=load_state(dest)
+          assert result1['new'] > 0 and rev==result1['revision']
+          result2=commit_snapshot(dest,after,expected_revision=rev)
+          assert result2['repeated'] > 0
+          assert result2['publishable'] is False
+          try:
+              commit_snapshot(dest,after,expected_revision=rev)
+          except HistoryConflict:
+              pass
+          else:
+              raise AssertionError('CAS conflict was silently overwritten')
+          assert len(load_state(dest)[0]['runs'])==2
+          print(json.dumps({'first':result1['new'],'retained':result2['retained_history'],
+                             'repeated':result2['repeated'],'state_revision':result2['revision']}))
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
