@@ -53,6 +53,13 @@ class HubContractsTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             normalize_record(FAKE,{**self.source,"enabled":False},NOW)
 
+    def test_forged_registry_entry_rejected(self):
+        with self.assertRaises(ValueError):
+            normalize_record({**FAKE, "url": "https://unapproved.example/story"},
+                             {**self.source, "id": "unapproved", "domain": "unapproved.example"}, NOW)
+        with self.assertRaises(ValueError):
+            normalize_record(FAKE, {**self.source, "priority": "primary", "url": "https://openai.com/changed"}, NOW)
+
     def test_public_metadata_rejects_publisher_verified_flag(self):
         item = normalize_record(FAKE,self.source,NOW)
         with self.assertRaises(ValueError):
