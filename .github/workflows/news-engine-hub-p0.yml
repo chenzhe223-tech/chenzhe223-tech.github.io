@@ -1,0 +1,24 @@
+name: DAVYLAB Information Hub P0 Contract CI
+on:
+  pull_request:
+    paths:
+      - 'news-engine/hub/**'
+      - '.github/workflows/news-engine-hub-p0.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  provenance-contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fail-closed provenance, time, source and publication contract
+        run: PYTHONPATH=news-engine python -m unittest discover -s news-engine/hub -t news-engine -p 'test_*.py' -v
+      - name: Existing independent News Engine Python regressions
+        run: python -m unittest discover -s news-engine -p 'test_*.py' -v
