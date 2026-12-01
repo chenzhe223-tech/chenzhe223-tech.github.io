@@ -1,10 +1,10 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-11-30T10:39:52+00:00",
-  "generated_at": "2026-11-30T10:39:57.330Z",
+  "source_synced_at": "2026-12-01T18:08:20+00:00",
+  "generated_at": "2026-12-01T18:08:25.509Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 201,
+  "available_sources": 193,
   "recommendations": [
     {
       "rank": 1,
@@ -18,7 +18,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 10,
+      "evidenceCount": 17,
       "channels": [
         "AI Radar",
         "GitHub Search",
@@ -26,10 +26,109 @@
       ],
       "exampleSources": [
         {
-          "title": "mvanhorn/last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
+          "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+          "url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway",
+          "source": "MarkTechPost",
+          "published": "2026-12-01T07:23:55.000Z"
+        },
+        {
+          "title": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
           "source": "GitHub Skills",
-          "published": "2026-11-30T01:47:27.000Z"
+          "published": "2026-12-01T16:20:24.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "research",
+      "name": "AI 科研与可验证发现",
+      "score": 91,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 24,
+        "observableDiscussion": 12,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 12,
+      "channels": [
+        "AI Radar",
+        "XNews",
+        "GitHub Search",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
+          "source": "NVIDIA Blog",
+          "published": "2026-12-01T10:00:26.000Z"
+        },
+        {
+          "title": "322个小蛋白里有35个在实验室显示出结合，五个靶点都有命中",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "source": "XNews",
+          "published": "2026-11-24T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 86,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 6,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 11,
+      "channels": [
+        "XNews",
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "175,187 个模块通过核验，Lean 社区认证了这段黎曼猜想证明",
+          "url": "https://alpo.ge/remark.pdf",
+          "source": "XNews",
+          "published": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "title": "聚变模拟的计算成本降了11.8倍，纠错量子比特从5650个降到4338个",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+          "source": "XNews",
+          "published": "2026-11-23T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "robotics",
+      "name": "具身智能与机器人走向现实",
+      "score": 85,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 16,
+        "observableDiscussion": 14,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 5,
+      "channels": [
+        "AI Radar",
+        "GitHub Search"
+      ],
+      "exampleSources": [
+        {
+          "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+          "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
+          "source": "NVIDIA Blog",
+          "published": "2026-12-01T10:00:08.000Z"
         },
         {
           "title": "google-deepmind/robotics-antigravity-plugin",
@@ -40,55 +139,88 @@
       ]
     },
     {
-      "rank": 2,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 89,
+      "rank": 5,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 82,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 10,
-        "readerFit": 18,
+        "observableDiscussion": 2,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 16,
+      "evidenceCount": 70,
       "channels": [
-        "XNews",
         "AI Radar",
-        "Hacker News"
+        "Hacker News",
+        "XNews"
       ],
       "exampleSources": [
         {
-          "title": "在已优化多年的旗舰GPU IP上，OpenAI的模型又找出最多14%的PPA改进",
-          "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-          "source": "XNews",
-          "published": "2026-11-18T00:00:00.000Z"
+          "title": "智能体框架拆解：OpenClaw 对比 Hermes Agent、Pi 与 DeepSeek Harness",
+          "url": "https://chenqiyuan.cn/article/intel-5481d36b9311def441b98afe",
+          "source": "AI圈报",
+          "published": "2026-12-01T13:27:14.000Z"
         },
         {
-          "title": "如何用 Hugging Face Diffusers 在本地 AI 设备上运行 NVIDIA Cosmos 3",
-          "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers",
-          "source": "NVIDIA Developer",
-          "published": "2026-11-24T18:44:05.000Z"
+          "title": "We let an AI agent attack our guardrail for AI agent writes on Databricks",
+          "url": "https://bricksentry.org/blog/ai-agent-red-team",
+          "source": "Hacker News",
+          "published": "2026-12-01T13:46:25.000Z"
         }
       ]
     },
     {
-      "rank": 3,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 88,
+      "rank": 6,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 82,
       "editorial_breakdown": {
-        "freshness": 25,
+        "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 14,
+        "observableDiscussion": 3,
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 7,
+      "evidenceCount": 15,
+      "channels": [
+        "AI Radar",
+        "XNews",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+          "source": "NVIDIA Blog",
+          "published": "2026-12-01T10:00:04.000Z"
+        },
+        {
+          "title": "提取受保护推理的成功率，从54.0%降到了0.2%",
+          "url": "https://openai.com/index/combatting-adversarial-distillation",
+          "source": "XNews",
+          "published": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 3,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 13,
       "channels": [
         "XNews",
-        "Hacker News",
-        "AI Radar"
+        "AI Radar",
+        "Hacker News"
       ],
       "exampleSources": [
         {
@@ -98,59 +230,58 @@
           "published": "2026-11-28T00:00:00.000Z"
         },
         {
-          "title": "在已优化多年的旗舰GPU IP上，OpenAI的模型又找出最多14%的PPA改进",
-          "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-          "source": "XNews",
-          "published": "2026-11-18T00:00:00.000Z"
+          "title": "英伟达推出为 SpaceX 卫星设计的 AI 服务器，将于明年发射",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "source": "The Verge AI",
+          "published": "2026-12-01T14:55:32.000Z"
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 8,
       "id": "memory",
       "name": "Agent 记忆、检索和知识管理",
-      "score": 87,
+      "score": 82,
       "editorial_breakdown": {
-        "freshness": 28,
+        "freshness": 30,
         "channelCoverage": 18,
-        "observableDiscussion": 12,
+        "observableDiscussion": 5,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 4,
+      "evidenceCount": 9,
       "channels": [
         "Hacker News",
-        "GitHub Search",
-        "XNews"
+        "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: I gave my AI Agents Production backed Memory",
-          "url": "https://usecodela.com",
+          "title": "Experiments in adding spatiotemporal memory to agents",
+          "url": "https://mcinerney.ai/writings/i-gave-a-robot-a-memory",
           "source": "Hacker News",
-          "published": "2026-11-27T19:58:45.000Z"
+          "published": "2026-12-01T17:54:38.000Z"
         },
         {
-          "title": "Show HN: A local-first AI memory for your video footage",
-          "url": "https://news.ycombinator.com/item?id=50670468",
+          "title": "Veltra APEX – decoding past the memory-bandwidth limit of a desktop CPU",
+          "url": "https://github.com/MrRetslav/veltra-public",
           "source": "Hacker News",
-          "published": "2026-11-27T19:02:01.000Z"
+          "published": "2026-12-01T14:44:37.000Z"
         }
       ]
     },
     {
-      "rank": 5,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 84,
+      "rank": 9,
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
+      "score": 81,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 4,
+        "observableDiscussion": 1,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 65,
+      "evidenceCount": 48,
       "channels": [
         "Hacker News",
         "XNews",
@@ -158,178 +289,48 @@
       ],
       "exampleSources": [
         {
-          "title": "Agentic AI Native OS Veda Comes with Full Agentic Mode",
-          "url": "https://github.com/vahmoh/Veda/commit/8a9e46a6a7743a11752c0270f3af1a05fa513417",
+          "title": "Show HN: Howdunnit – Live meeting answers from code, Git and Claude Code history",
+          "url": "https://howdunnit.com",
           "source": "Hacker News",
-          "published": "2026-11-29T16:26:59.000Z"
+          "published": "2026-12-01T16:21:26.000Z"
         },
         {
-          "title": "Cowork – Self-hosted task queue and orchestration server for AI coding agents",
-          "url": "https://github.com/slashman413/cowork",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
           "source": "Hacker News",
-          "published": "2026-11-28T08:00:47.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 84,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 15,
-        "observableDiscussion": 10,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 25,
-      "channels": [
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "56% of top GitHub open-source AI agents from March are now unranked",
-          "url": "https://www.theagenticleaderboard.com",
-          "source": "Hacker News",
-          "published": "2026-11-25T16:25:29.000Z"
-        },
-        {
-          "title": "Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)",
-          "url": "https://keen.cloud",
-          "source": "Hacker News",
-          "published": "2026-11-30T05:17:44.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 2,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 41,
-      "channels": [
-        "AI Radar",
-        "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "Lenny's Podcast：编程问题已解决，接下来我们该做什么？——Simon Willison",
-          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
-          "source": "Simon Willison",
-          "published": "2026-11-29T23:58:09.000Z"
-        },
-        {
-          "title": "Kimi Code 接入 Ace Data Cloud：终端 AI Agent 的模型入口统一与可观测性实践",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYVFVNVWJIYTMtWlFyWFF1UW8yZHY2cFZKQUZPUVNqcnZNRGo0V2IwY3k2SmE1M3NiaTNqa01IeU85OGsxVW0xbUowV1MzLVRqUC1oeHZSR1NhWjFiWlZN?oc=5",
-          "source": "Google News China AI",
-          "published": "2026-11-29T19:38:42.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 2,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 12,
-      "channels": [
-        "XNews",
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "175,187 个模块通过核验，Lean 社区认证了这段黎曼猜想证明",
-          "url": "https://alpo.ge/remark.pdf",
-          "source": "XNews",
-          "published": "2026-11-20T00:00:00.000Z"
-        },
-        {
-          "title": "用智能体与形式化验证寻找更快的量子算法",
-          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-          "source": "Google DeepMind",
-          "published": "2026-11-23T16:59:40.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 80,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 4,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 11,
-      "channels": [
-        "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "提取受保护推理的成功率，从54.0%降到了0.2%",
-          "url": "https://openai.com/index/combatting-adversarial-distillation",
-          "source": "XNews",
-          "published": "2026-11-20T00:00:00.000Z"
-        },
-        {
-          "title": "四家独立机构将进入OpenAI内部，查看检查点、代码、训练数据和监控系统",
-          "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-          "source": "XNews",
-          "published": "2026-11-16T00:00:00.000Z"
+          "published": "2026-12-01T14:39:55.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "research",
-      "name": "AI 科研与可验证发现",
-      "score": 80,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 79,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 4,
-        "readerFit": 15,
+        "channelCoverage": 18,
+        "observableDiscussion": 2,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 11,
+      "evidenceCount": 34,
       "channels": [
-        "XNews",
         "AI Radar",
         "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "受访科学家估计，同样质量的工作，没有AI要花1.9倍时间",
-          "url": "https://openai.com/index/science-at-the-frontier",
-          "source": "XNews",
-          "published": "2026-11-16T00:00:00.000Z"
+          "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc",
+          "source": "NVIDIA Blog",
+          "published": "2026-12-01T10:00:02.000Z"
         },
         {
-          "title": "322个小蛋白里有35个在实验室显示出结合，五个靶点都有命中",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "source": "XNews",
-          "published": "2026-11-24T00:00:00.000Z"
+          "title": "DeepSeek 开源生产级昇腾推理代码，国产 AI 算力迎来重要突破 - 搜狐",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmlveEhoT1NtUFd2X0QyQUp5c2tOZWNUdFg3am5EemlpNnNDOEEyZW9XXzFtWHU3WnFsZ2kwWnQyM1dUNGVaTkJPY2xrN2FZMTRreXU4TFZLQlM4R0NwTDRKdGIyMVR0Nm9vNk5oSy1XVW5NODhXTEZlaWl5MVkyWUFMRWUxaEJL?oc=5",
+          "source": "Google News China AI",
+          "published": "2026-12-01T15:05:03.000Z"
         }
       ]
     }
