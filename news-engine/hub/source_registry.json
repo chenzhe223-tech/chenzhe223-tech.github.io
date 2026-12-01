@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "policy": "Existing six metadata sources stay enabled. New policy/finance feeds are only candidates (enabled:false) pending observed live parsing, provenance and rights admission. Read-only discovery never constitutes factual verification or permission to republish.",
+  "policy": "Nine read-only official/allowlisted metadata feeds; Federal Register, EU Commission and SEC added after 2026-12-01 real RSS date/domain checks. arXiv remains disabled. All content is unverified leads; source authenticity is not fact-checking or copyright authorization.",
   "sources": [
     {
       "id": "openai-news",
@@ -72,7 +72,7 @@
       "kind": "rss",
       "topic": "policy",
       "priority": "primary",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "eu-commission-news",
@@ -81,7 +81,7 @@
       "kind": "rss",
       "topic": "policy",
       "priority": "primary",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "sec-press",
@@ -90,7 +90,7 @@
       "kind": "rss",
       "topic": "finance",
       "priority": "primary",
-      "enabled": false
+      "enabled": true
     }
   ],
   "domains": [
