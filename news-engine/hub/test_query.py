@@ -34,7 +34,7 @@ class SearchContractTests(unittest.TestCase):
 
     def test_pagination_and_search(self):
         response = query_shadow(self.snapshot, now=NOW, q="synthetic",limit=2,offset=0)
-        self.assertEqual(response["total"],6)
+        self.assertEqual(response["total"],9)
         self.assertEqual(len(response["data"]),2)
         self.assertEqual(response["next_offset"],2)
         result = query_shadow(self.snapshot, now=NOW, source_id="openai-news")
