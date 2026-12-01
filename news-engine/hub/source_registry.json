@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "policy": "5 legacy sources enabled; 2 candidate domains disabled until successful real feed and rights review, registration is not liveness or fact verification",
+  "policy": "Six enabled read-only discovery feeds: five existing plus GitHub Blog after live RSS/domain verification on 2026-12-01. arXiv remains disabled after zero eligible records. All items remain unverified and unpublishable; feed availability != factual truth or reuse rights.",
   "sources": [
     {
       "id": "openai-news",
@@ -54,7 +54,7 @@
       "kind": "rss",
       "topic": "technology",
       "priority": "primary",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "arxiv-cs-ai",
