@@ -3,9 +3,26 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-11-30T09:57:29+00:00",
-  "count": 65,
+  "synced_at": "2026-12-01T17:30:14+00:00",
+  "count": 66,
   "articles": [
+    {
+      "id": "anthropic-server-firmware-vulnerability",
+      "date": "2026-11-30",
+      "title": "漏洞在EDK II里待了18年，TianoCore把远程代码执行标到了9.5分",
+      "summary": "Anthropic用未公开的内部研究模型，在服务器固件项目EDK II的网络启动代码里发现了CVE-2026-97631。问题出在操作系统和Secure Boot生效之前。参考代码已在10月15日合入补丁，作者根据以往披露估计，更新到设备可能还要6到12个月以上。",
+      "original_url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-server-firmware-vulnerability",
+      "tags": [
+        "Anthropic",
+        "security",
+        "firmware",
+        "CVE",
+        "AI research"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "simonw-code-driven-illustrations",
       "date": "2026-11-28",
