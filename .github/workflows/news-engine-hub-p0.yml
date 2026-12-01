@@ -1,0 +1,91 @@
+name: DAVYLAB Information Hub P0 Contract CI
+on:
+  pull_request:
+    paths:
+      - 'news-engine/hub/**'
+      - '.github/workflows/news-engine-hub-p0.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  provenance-contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fail-closed provenance, time, source and publication contract
+        run: PYTHONPATH=news-engine python -m unittest discover -s news-engine/hub -t news-engine -p 'test_*.py' -v
+      - name: Existing independent News Engine Python regressions
+        run: python -m unittest discover -s news-engine -p 'test_*.py' -v
+
+  real-source-shadow:
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Real allowlisted feed collection, independently audited metadata only
+        run: |
+          mkdir -p /tmp/davylab-hub
+          PYTHONPATH=news-engine python -m hub.collect --out /tmp/davylab-hub/shadow.json
+      - name: Check source quality and prove zero publishable claims
+        run: |
+          PYTHONPATH=news-engine python - <<'PY'
+          import json
+          from pathlib import Path
+          d=json.loads(Path('/tmp/davylab-hub/shadow.json').read_text())
+          assert d['source_error_count']==0
+          assert d['coverage_complete'], 'At least one source returned no eligible recent records'
+          assert d['accepted_count']>0, 'No eligible real source records'
+          assert all(x['publishable'] is False and x['external_copy_allowed'] is False and
+                     x['verification_status']=='not_independently_verified' for x in d['data'])
+          print(json.dumps({'real_accepted':d['accepted_count'], 'sources':d['sources']},ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: information-hub-real-shadow-not-fact-checked
+          path: /tmp/davylab-hub/shadow.json
+          retention-days: 3
+          if-no-files-found: ignore
+
+  candidate-admission-probe:
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Probe disabled candidate URLs without authorizing them
+        run: |
+          PYTHONPATH=news-engine python - <<'PY'
+          import json
+          from datetime import datetime,timezone
+          from collector import fetch,parse
+          from hub.contracts import load_registry
+          now=datetime.now(timezone.utc)
+          candidates=[s for s in load_registry()['sources'] if not s['enabled']]
+          assert len(candidates)==1 and candidates[0]['id']=='arxiv-cs-ai', 'Candidate admission inventory changed without review'
+          for source in candidates:
+              print('CANDIDATE',source['id'],source['url'],'ENABLED',source['enabled'],flush=True)
+              try:
+                  parsed=parse(fetch(source['url']),source['id'],now)
+                  domains=sorted({__import__('urllib.parse',fromlist=['urlsplit']).urlsplit(r['url']).hostname for r in parsed})
+                  status='pending_manual_rights_and_domain_review' if len(parsed) else 'not_admitted_no_recent_parsed_records'
+                  print('RESULT',json.dumps({'source':source['id'],'parseable_recent':len(parsed),
+                       'sample_domains':domains[:10],'admission':status,'enabled':False}),flush=True)
+              except Exception as exc:
+                  print('REJECTED_CANDIDATE',source['id'],type(exc).__name__,str(exc)[:180],flush=True)
+              assert source['enabled'] is False, 'Candidate probe must never activate a source'
+          print('CANDIDATE_PROBE_COMPLETE: diagnostic only; no candidate approved',flush=True)
+          PY

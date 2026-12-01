@@ -4,7 +4,10 @@ const {pathToFileURL}=require("node:url");
 (async()=>{
  const root=path.resolve("news-engine/public-api-worker.mjs");
  const worker=(await import(pathToFileURL(root).href)).default;
- const latest=JSON.parse(fs.readFileSync("radar/data/latest.json","utf8"));
+ // Pin the official PASS issue fixture; the mutable latest.json advances daily and
+ // must not silently change this two-day regression window or its assertions.
+ const latest=JSON.parse(fs.readFileSync("radar/data/archive/2026-11-23.json","utf8"));
+ assert.equal(latest.report_date,"2026-11-23","Pinned P2 fixture date changed");
  const prior=JSON.parse(fs.readFileSync("radar/data/archive/2026-11-22.json","utf8"));
  const legacy=JSON.parse(fs.readFileSync("radar/data/archive/2026-11-12.json","utf8"));
  const index=JSON.parse(fs.readFileSync("radar/data/history.json","utf8"));
