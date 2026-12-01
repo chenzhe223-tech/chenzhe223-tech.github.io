@@ -23,12 +23,14 @@ class _Response(BytesIO):
 
 class GitHubFake:
     def __init__(self, *, state=None, branch_exists=True, conflict_once=False,
-                 corrupt=False, stale_blob=False):
+                 corrupt=False, stale_blob=False, bad_sha=False, bad_receipt=False):
         self.state = state
         self.branch_exists = branch_exists
         self.conflict_once = conflict_once
         self.corrupt = corrupt
         self.stale_blob = stale_blob
+        self.bad_sha = bad_sha
+        self.bad_receipt = bad_receipt
         self.calls = []
         self.writes = 0
 
@@ -59,7 +61,7 @@ class GitHubFake:
             # GitHub REST base64 is usually split over multiple lines.
             encoded=base64.b64encode(raw).decode()
             encoded="\n".join(encoded[n:n+65] for n in range(0,len(encoded),65))
-            return _Response(json.dumps({"sha":self._sha(), "encoding":"base64",
+            return _Response(json.dumps({"sha":"0"*40 if self.bad_sha else self._sha(), "encoding":"base64",
                                          "type":"file","content":encoded}).encode())
         assert method=="PUT"
         payload=json.loads(request.data)
@@ -73,7 +75,7 @@ class GitHubFake:
             raise urllib.error.HTTPError(url,409,"stale SHA",{},None)
         self.state=json.loads(base64.b64decode(payload["content"]))
         self.writes+=1
-        return _Response(json.dumps({"commit":{"sha":"b"*40}}).encode())
+        return _Response(json.dumps({"commit":{"sha":None if self.bad_receipt else "b"*40}}).encode())
 
 
 class RemoteHistoryTests(unittest.TestCase):
@@ -138,6 +140,18 @@ class RemoteHistoryTests(unittest.TestCase):
             commit_remote(self.snapshot,token="fake-test-token",now=NOW,transport=remote)
         self.assertEqual(remote.writes,1)
         self.assertEqual(len(remote.state["runs"]),1)
+
+    def test_valid_json_with_wrong_blob_sha_is_rejected_before_write(self):
+        remote=GitHubFake(state=empty_state(),bad_sha=True)
+        with self.assertRaisesRegex(UnsafeRemoteResponse,"Git blob digest mismatch"):
+            commit_remote(self.snapshot,token="fake-test-token",now=NOW,transport=remote)
+        self.assertEqual(remote.writes,0)
+
+    def test_invalid_commit_receipt_is_not_retried_or_acknowledged(self):
+        remote=GitHubFake(bad_receipt=True)
+        with self.assertRaisesRegex(UnsafeRemoteResponse,"invalid commit receipt"):
+            commit_remote(self.snapshot,token="fake-test-token",now=NOW,transport=remote)
+        self.assertEqual(remote.writes,1)
 
     def test_duplicate_capture_not_recommitted(self):
         remote=GitHubFake()
