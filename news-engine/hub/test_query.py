@@ -62,6 +62,12 @@ class SearchContractTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     query_shadow(data,now=NOW)
 
+    def test_replayed_old_observation_is_not_recent_evidence(self):
+        data=deepcopy(self.snapshot)
+        data["data"][0]["observed_at"]=(NOW-timedelta(days=6)).isoformat()
+        with self.assertRaises(ValueError):
+            query_shadow(data,now=NOW)
+
     def test_no_unreviewed_candidate_source_or_invalid_pagination(self):
         for opts in [
             {"source_id":"arxiv-cs-ai"}, {"topic":"untrusted"},
