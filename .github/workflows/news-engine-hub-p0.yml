@@ -74,18 +74,18 @@ jobs:
           from collector import fetch,parse
           from hub.contracts import load_registry
           now=datetime.now(timezone.utc)
-          for source in load_registry()['sources']:
-              if source['enabled']:
-                  continue
+          candidates=[s for s in load_registry()['sources'] if not s['enabled']]
+          assert len(candidates)==2, 'Candidate admission inventory changed without review'
+          for source in candidates:
               print('CANDIDATE',source['id'],source['url'],'ENABLED',source['enabled'],flush=True)
               try:
                   parsed=parse(fetch(source['url']),source['id'],now)
+                  domains=sorted({__import__('urllib.parse',fromlist=['urlsplit']).urlsplit(r['url']).hostname for r in parsed})
+                  status='pending_manual_rights_and_domain_review' if len(parsed) else 'not_admitted_no_recent_parsed_records'
                   print('RESULT',json.dumps({'source':source['id'],'parseable_recent':len(parsed),
-                       'sample_domains':sorted({__import__('urllib.parse',fromlist=['urlsplit']).urlsplit(r['url']).hostname for r in parsed})[:10],
-                       'status':'unverified_requires_rights_and_domain_review'}),flush=True)
-                  if len(parsed)<1:
-                      raise RuntimeError('No parseable fresh source records')
+                       'sample_domains':domains[:10],'admission':status,'enabled':False}),flush=True)
               except Exception as exc:
                   print('REJECTED_CANDIDATE',source['id'],type(exc).__name__,str(exc)[:180],flush=True)
-                  raise
+              assert source['enabled'] is False, 'Candidate probe must never activate a source'
+          print('CANDIDATE_PROBE_COMPLETE: diagnostic only; no candidate approved',flush=True)
           PY
