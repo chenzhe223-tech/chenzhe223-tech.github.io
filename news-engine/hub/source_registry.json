@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "policy": "registry does not attest to feed liveness; new connectors disabled until independently tested",
+  "sources": [
+    {
+      "id": "openai-news",
+      "domain": "openai.com",
+      "url": "https://openai.com/news/rss.xml",
+      "kind": "rss",
+      "topic": "ai",
+      "priority": "primary",
+      "enabled": true
+    },
+    {
+      "id": "google-ai",
+      "domain": "blog.google",
+      "url": "https://blog.google/technology/ai/rss/",
+      "kind": "rss",
+      "topic": "ai",
+      "priority": "primary",
+      "enabled": true
+    },
+    {
+      "id": "huggingface-blog",
+      "domain": "huggingface.co",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "kind": "rss",
+      "topic": "ai",
+      "priority": "primary",
+      "enabled": true
+    },
+    {
+      "id": "simon-willison",
+      "domain": "simonwillison.net",
+      "url": "https://simonwillison.net/atom/everything/",
+      "kind": "atom",
+      "topic": "engineering",
+      "priority": "specialist",
+      "enabled": true
+    },
+    {
+      "id": "techcrunch-ai",
+      "domain": "techcrunch.com",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "kind": "rss",
+      "topic": "ai",
+      "priority": "secondary",
+      "enabled": true
+    }
+  ],
+  "domains": [
+    "ai",
+    "engineering",
+    "finance",
+    "macro",
+    "policy",
+    "scientific_research",
+    "technology",
+    "travel",
+    "consumer",
+    "procurement",
+    "education"
+  ]
+}
