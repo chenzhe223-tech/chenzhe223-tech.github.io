@@ -66,7 +66,7 @@ def collect_hub(*, registry=None, http_get=fetch, now=None):
             "source_count": len(sources),
             "source_error_count": sum(x["status"] == "error" for x in diagnostics),
             "accepted_count": len(items),
-            "coverage_complete": all(x["status"] == "ok" for x in diagnostics)}
+            "coverage_complete": all(x["status"] in ("ok", "disabled") for x in diagnostics)}
 
 
 def main():
