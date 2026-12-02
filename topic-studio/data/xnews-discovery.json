@@ -3,9 +3,26 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-01T17:30:14+00:00",
-  "count": 66,
+  "synced_at": "2026-12-02T01:43:44+00:00",
+  "count": 68,
   "articles": [
+    {
+      "id": "deepmind-cellgemma",
+      "date": "2026-12-01",
+      "title": "单独用CAR T清不掉这些肿瘤细胞，按模型挑出的药预处理后就被清除了",
+      "summary": "Google DeepMind发布开源模型CellGemma，在甲状腺癌细胞系里做了概念验证：先提高GPNMB表达，人源CAR T随后清除了这些细胞。作者没有把它写成临床试验。",
+      "original_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "xnews_url": "https://xnews.qiaomu.ai/a/deepmind-cellgemma",
+      "tags": [
+        "DeepMind",
+        "biology",
+        "CellGemma",
+        "CAR T",
+        "open model"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "anthropic-server-firmware-vulnerability",
       "date": "2026-11-30",
@@ -18,6 +35,23 @@
         "security",
         "firmware",
         "CVE",
+        "AI research"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-lattice-cryptography",
+      "date": "2026-11-30",
+      "title": "对ML-KEM-512，有些采样实例的格秩超过2的10400次方",
+      "summary": "Anthropic发布四篇格密码学理论论文。量子算法在渐近意义上更快，但对现行后量子标准并不实用。作者仍把ML-KEM和ML-DSA视为目前最强的公钥算法之列，同时降低了对结构格的长期信心。",
+      "original_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-lattice-cryptography",
+      "tags": [
+        "Anthropic",
+        "cryptography",
+        "post-quantum",
+        "lattices",
         "AI research"
       ],
       "source": "XNews · 向阳乔木",
