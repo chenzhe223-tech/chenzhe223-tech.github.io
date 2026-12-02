@@ -1,9 +1,61 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-02T02:41:39+00:00",
+  "checked_at": "2026-12-02T22:52:40+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-a631707a165c217812",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing ",
+      "date": "2026-12-02",
+      "original_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub AI 官方博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-b63be8ae138dbd99f7",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "",
+      "date": "2026-12-02",
+      "original_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-8d911eb36001a8ea18",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "summary": "",
+      "date": "2026-12-02",
+      "original_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-8fe571ad384ef01f08",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "summary": "",
+      "date": "2026-12-02",
+      "original_url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-8fdf28f61edc302e53",
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
@@ -83,11 +135,11 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-4429878c784dc5cc2c",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "id": "ext-167cc122864d48b1c7",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
       "summary": "",
       "date": "2026-12-01",
-      "original_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "original_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
@@ -96,11 +148,11 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-167cc122864d48b1c7",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "id": "ext-4429878c784dc5cc2c",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
       "summary": "",
       "date": "2026-12-01",
-      "original_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "original_url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
@@ -1201,19 +1253,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-c3441c4662617c1734",
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any ag",
-      "date": "2026-11-12",
-      "original_url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-      "source": "GitHub AI 官方博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-84ec87286cb35a64f4",
       "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
       "summary": "",
@@ -1240,6 +1279,19 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
+      "id": "ext-c3441c4662617c1734",
+      "title": "Build once, run on any agent: A practical guide to agent skills",
+      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any ag",
+      "date": "2026-11-12",
+      "original_url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "source": "GitHub AI 官方博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
       "id": "ext-8bc9138e516754eb54",
       "title": "Build once, run on any agent: A practical guide to agent skills",
       "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any ag",
@@ -1249,58 +1301,6 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-5b86eed0286e0e3b83",
-      "title": "llm-gemini 0.37",
-      "summary": "Release: llm-gemini 0.37 Google launched Gemini 4 Hydrogen today - the lowest cost member of the Gemini 4 family. It's actually not too far off the price of its much bigger siblings, Carbon and Argon. I'm findi",
-      "date": "2026-11-12",
-      "original_url": "https://simonwillison.net/2026/Nov/12/llm-gemini/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-19b4fcb1faac9c9bdb",
-      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-      "summary": "",
-      "date": "2026-11-11",
-      "original_url": "https://huggingface.co/blog/qvac/botpsy",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-11568aa8dfcf9a3c07",
-      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-      "summary": "",
-      "date": "2026-11-11",
-      "original_url": "https://huggingface.co/blog/token-pooling",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-485ec329c8b74027b3",
-      "title": "Gemini Decisions API",
-      "summary": "Gemini Decisions API Google join Jev and OpenAI in the decision model category with \"Gemini Decision 1\". This new model API is almost identical to Jev: it supports the same three types of questions (yes/no, cho",
-      "date": "2026-11-11",
-      "original_url": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     }
@@ -1319,7 +1319,7 @@
     {
       "source": "Hugging Face 博客",
       "status": "ok",
-      "count": 31
+      "count": 33
     }
   ],
   "note": "Original public metadata only; NOT XNews translated articles."
