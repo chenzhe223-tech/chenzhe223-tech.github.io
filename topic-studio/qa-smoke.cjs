@@ -137,6 +137,26 @@ async function main() {
     // Editorial research: prompt generation, benchmark local persistence, series parsing and topic-pool integration.
     await page.locator('[data-section="research"]').evaluate(el => el.click());
     await page.locator("#section-research.active").waitFor();
+
+    // Research lab uses synthetic AI output, never claims a live research result.
+    const rlSnapshot=await page.evaluate(()=>({topics:JSON.stringify(topics),briefs:localStorage.getItem("davylab-topic-research-briefs-v1")}));
+    await page.locator("#rlExample").click();
+    await page.locator("#rlSave").click();
+    assert.ok((await page.locator("#rlPrompt").inputValue()).includes("第一次工业革命"));
+    const labFixture={schema:"inkora.research.v1",seriesTitle:"QA 技术革命",thesis:"待验证论点",sources:[{title:"合成测试来源",url:"https://example.org/research-qa",note:"仅用于测试"}],chapters:Array.from({length:6},(_,i)=>({title:"QA 课题篇章 "+(i+1),question:"测试问题",argument:"待验证解释",outline:["背景","证据","启示"],evidenceNeeds:["原始资料"],sourceUrls:["https://example.org/research-qa"],bridge:"承接前篇",newValue:"独立价值 "+(i+1),avoid:"避免重复",visuals:["时间轴"]}))};
+    await page.locator("#rlImport").fill(JSON.stringify(labFixture));
+    await page.locator("#rlImportPlan").click();
+    assert.equal(await page.locator("#rlChapters details").count(),6);
+    assert.equal(await page.locator("#rlApply").isDisabled(),true);
+    await page.locator("#rlReview").check();
+    page.once("dialog",d=>d.accept());
+    await page.locator("#rlApply").click();
+    await page.locator("#section-library.active").waitFor();
+    assert.equal(await page.evaluate(()=>topics.filter(t=>t.researchPlan?.seriesTitle==="QA 技术革命").length),6);
+    assert.ok(await page.evaluate(()=>{const t=topics.find(t=>t.researchPlan?.seriesTitle==="QA 技术革命");return DAVYLABProductionPrompt.build(t,{mode:"production"}).text.includes("https://example.org/research-qa")}));
+    await page.evaluate(s=>{topics=JSON.parse(s.topics);saveTopics();if(s.briefs===null)localStorage.removeItem("davylab-topic-research-briefs-v1");else localStorage.setItem("davylab-topic-research-briefs-v1",s.briefs);window.INKORAResearchLabUI.refresh()},rlSnapshot);
+    await page.locator('[data-section="research"]').evaluate(el=>el.click());
+    await page.locator("#rlLegacy").evaluate(el=>el.open=true);
     await page.locator("#researchNiche").fill("普通人用 AI 做产品");
     await page.locator("#researchAudience").fill("不会编程的普通人");
     await page.locator("#researchGenerate").click();
