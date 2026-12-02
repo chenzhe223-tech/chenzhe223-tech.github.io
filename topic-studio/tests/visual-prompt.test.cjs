@@ -207,3 +207,16 @@ assert(html.includes('promptQaStatus").textContent="素材验收未通过"'),"Ge
  const draft=lab.parsePlan(JSON.stringify({...sample,chapters:sample.chapters.slice(0,1)}),single);assert.throws(()=>lab.buildTopics({...draft,reviewed:true},[{id:"existing",status:"published"}],()=>"x"),/不得自动改写/);
  console.log("PASS Research Lab: six-part series, strict JSON/source gate, manual review, no duplicate, prompt inheritance in A/B/C, archive and sync mapping, published protection");
 }
+
+
+{
+ const lab=require("../research-lab.js"),project=lab.create(lab.example);
+ const ids=["chatgpt","gemini","claude","deepseek","other"];
+ const prompts=ids.map(id=>lab.researchPrompt(project,id));
+ assert.equal(new Set(prompts).size,5);
+ for(const [i,id] of ids.entries()){assert.ok(prompts[i].includes("【目标 AI 平台】"+lab.PLATFORMS[id].label));assert.ok(prompts[i].includes("inkora.research.v1"));assert.ok(prompts[i].includes("第一次工业革命"));assert.ok(prompts[i].includes("sources/sourceUrls 留空"));assert.ok(prompts[i].includes("统一跨平台输出契约"))}
+ assert.equal(lab.PLATFORMS.deepseek.url,"https://chat.deepseek.com/");
+ assert.equal(lab.platform("invalid").label,"ChatGPT");
+ assert.equal(lab.researchPrompt(project),prompts[0]);
+ console.log("PASS Research Lab multi-platform: ChatGPT, Gemini, Claude, DeepSeek, other; distinct adapters and shared research JSON schema");
+}
