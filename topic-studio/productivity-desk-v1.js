@@ -196,7 +196,7 @@ function createExperiment(){
  if(typeof toast==="function")toast("选题已连接到本机增长实验池");
 }
 function storedBriefs(){
- try{const raw=JSON.parse(localStorage.getItem(BRIEF_STORE)||"[]");return Array.isArray(raw)?raw:[]}catch{return[]}
+ try{const raw=JSON.parse(localStorage.getItem(BRIEF_STORE)||"[]");return Array.isArray(raw)?raw.filter(x=>x.kind!=="inkora-research-project-v1"):[]}catch{return[]}
 }
 function renderSavedBriefs(){
  const box=el("pdBriefArchive");if(!box)return;
@@ -215,7 +215,7 @@ function renderSavedBriefs(){
   const id=button.dataset.pdRemove;
   if(!confirm("确认删除这份研究简报？已同步记录会在其他设备同步移除。")||!recordSyncDeletion("research","brief:"+id))return;
   const next=storedBriefs().filter(x=>x.id!==id);
-  try{localStorage.setItem(BRIEF_STORE,JSON.stringify(next))}catch{el("pdBriefStatus").textContent="删除失败：本机存储不可写";return}
+  try{localStorage.setItem(BRIEF_STORE,JSON.stringify([...JSON.parse(localStorage.getItem(BRIEF_STORE)||"[]").filter(x=>x.kind==="inkora-research-project-v1"),...next]))}catch{el("pdBriefStatus").textContent="删除失败：本机存储不可写";return}
   if(el("pdResearchBrief").dataset.briefId===id)delete el("pdResearchBrief").dataset.briefId;
   renderSavedBriefs();
   el("pdBriefStatus").textContent="已删除该本地研究档案；编辑框内容暂时保留。";
@@ -247,7 +247,7 @@ function initResearch(){
    const existing=editing?data.find(x=>x.id===editing):null;
    const saved={id:existing?.id||"r_"+Date.now(),topic:plain(el("pdResearchQuery").value||el("researchNiche")?.value,120),body:value,updatedAt:new Date().toISOString(),status:"draft"};
    data=data.filter(x=>x.id!==saved.id);data.unshift(saved);
-   localStorage.setItem(BRIEF_STORE,JSON.stringify(data.slice(0,40)));
+   localStorage.setItem(BRIEF_STORE,JSON.stringify([...JSON.parse(localStorage.getItem(BRIEF_STORE)||"[]").filter(x=>x.kind==="inkora-research-project-v1"),...data.slice(0,40)]));
    el("pdResearchBrief").dataset.briefId=saved.id;
    renderSavedBriefs();
    el("pdBriefStatus").textContent="已保存本机档案（最多40篇）；可以从下方继续编辑。";
