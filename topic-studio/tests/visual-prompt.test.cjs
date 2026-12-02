@@ -186,3 +186,24 @@ assert(html.includes('promptQaStatus").textContent="素材验收未通过"'),"Ge
  assert.equal(count,3);
  console.log("INKORA v3 inline handoff and ZIP byte-level regression passed");
 }
+
+
+{
+ const lab=require("../research-lab.js"),prod=require("../ai-production-prompt.js"),core=require("../cloudbase/sync-core.js");
+ const p=lab.create(lab.example);
+ const sample={schema:"inkora.research.v1",seriesTitle:"技术革命与社会变迁",thesis:"待验证：技术扩散与制度互动",questions:["如何比较不同时期？"],counterarguments:["技术进步未必带来公平"],gaps:["核对生产率数据"],sources:[{title:"合成测试来源",url:"https://example.org/qa",publisher:"QA",note:"合成证据，不是研究事实"}],chapters:lab.example.milestones.map(m=>({title:m,question:"这个阶段为何发生变化？",argument:"待核实论点",outline:["时代背景","技术与制度","人的生活"],evidenceNeeds:["原始统计与历史文献"],sourceUrls:["https://example.org/qa"],bridge:"承接前篇",newValue:"解释"+m,avoid:"避免重复",visuals:["时间轴"]}))};
+ const q=lab.parsePlan(JSON.stringify(sample),p);
+ assert.throws(()=>lab.buildTopics(q,[],()=>"x"),/确认篇章/);
+ assert.throws(()=>lab.parsePlan(JSON.stringify({...sample,chapters:sample.chapters.slice(1)}),p),/篇章数/);
+ assert.throws(()=>lab.parsePlan(JSON.stringify({...sample,sources:[{title:"invalid",url:"javascript:alert(1)"}]}),p),/有效 HTTP/);
+ const reviewed={...q,reviewed:true};let j=0;const rows=lab.buildTopics(reviewed,[],()=>"qa_lab_"+(++j));
+ assert.equal(rows.length,6);assert.equal(rows[5].continuity.order,6);assert.ok(rows.every(t=>t.status==="inbox"&&t.factCheckStatus==="待核实"));
+ assert.throws(()=>lab.buildTopics(reviewed,rows,()=>"duplicate"),/已入池/);
+ for(const t of rows)for(const mode of ["production","planning","finance"]){const prompt=prod.build(t,{mode}).text;assert.ok(prompt.includes("【课题研究室｜已保存的篇章策划】"));assert.ok(prompt.includes(t.researchPlan.chapter.question));assert.ok(prompt.includes("https://example.org/qa"))}
+ const map=new Map([[lab.KEY,JSON.stringify([{id:"legacy",topic:"old",body:"retained"}])]]);const storage={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v)};
+ lab.save(storage,reviewed);assert.equal(lab.read(storage).length,2);assert.equal(lab.projects(storage).length,1);
+ const docs=core.toDocuments(core.read(storage)).documents;assert.ok(docs.some(d=>d.doc_type==="research"&&d.payload.project?.id===reviewed.id));
+ const single=lab.create({idea:"单篇",mode:"single",originTopicId:"existing"});
+ const draft=lab.parsePlan(JSON.stringify({...sample,chapters:sample.chapters.slice(0,1)}),single);assert.throws(()=>lab.buildTopics({...draft,reviewed:true},[{id:"existing",status:"published"}],()=>"x"),/不得自动改写/);
+ console.log("PASS Research Lab: six-part series, strict JSON/source gate, manual review, no duplicate, prompt inheritance in A/B/C, archive and sync mapping, published protection");
+}
