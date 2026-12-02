@@ -1,6 +1,6 @@
 {
   "status": "fail",
-  "tested_at": "2026-12-02T02:08:14+00:00",
+  "tested_at": "2026-12-02T02:15:36+00:00",
   "scope": "Local Chromium QA only; not a production verification",
-  "error": "AssertionError: mobile: expected six XNews cards, got 0"
+  "error": "AssertionError: small_tablet: expected six XNews cards, got 0"
 }
