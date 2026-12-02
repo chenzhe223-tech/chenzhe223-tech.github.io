@@ -145,6 +145,17 @@ async function main() {
     assert.ok((await page.locator("#rlPrompt").inputValue()).includes("第一次工业革命"));
     const labFixture={schema:"inkora.research.v1",seriesTitle:"QA 技术革命",thesis:"待验证论点",sources:[{title:"合成测试来源",url:"https://example.org/research-qa",note:"仅用于测试"}],chapters:Array.from({length:6},(_,i)=>({title:"QA 课题篇章 "+(i+1),question:"测试问题",argument:"待验证解释",outline:["背景","证据","启示"],evidenceNeeds:["原始资料"],sourceUrls:["https://example.org/research-qa"],bridge:"承接前篇",newValue:"独立价值 "+(i+1),avoid:"避免重复",visuals:["时间轴"]}))};
     await page.locator("#rlImport").fill(JSON.stringify(labFixture));
+    for(const [platform,label,link] of [["gemini","Gemini","https://gemini.google.com/"],["claude","Claude","https://claude.ai/"],["deepseek","DeepSeek","https://chat.deepseek.com/"],["chatgpt","ChatGPT","https://chatgpt.com/"]]){
+      await page.locator("#rlPlatform").selectOption(platform);
+      assert.ok((await page.locator("#rlPrompt").inputValue()).includes("【目标 AI 平台】"+label));
+      assert.equal(await page.locator("#rlOpenPlatform").getAttribute("href"),link);
+      assert.equal(await page.locator("#rlImport").inputValue(),JSON.stringify(labFixture));
+    }
+    await page.locator("#rlPlatform").selectOption("other");
+    assert.equal(await page.locator("#rlOpenPlatform").isVisible(),false);
+    await page.locator("#rlPlatform").selectOption("deepseek");
+    assert.equal(await page.evaluate(()=>localStorage.getItem("inkora-research-platform-v1")),"deepseek");
+
     await page.locator("#rlImportPlan").click();
     assert.equal(await page.locator("#rlChapters details").count(),6);
     assert.equal(await page.locator("#rlApply").isDisabled(),true);
