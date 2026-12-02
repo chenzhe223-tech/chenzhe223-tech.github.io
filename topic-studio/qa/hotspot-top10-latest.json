@@ -1,53 +1,20 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-01T18:08:20+00:00",
-  "generated_at": "2026-12-01T18:08:25.509Z",
+  "source_synced_at": "2026-12-02T23:24:30+00:00",
+  "generated_at": "2026-12-02T23:24:36.630Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 193,
+  "available_sources": 190,
   "recommendations": [
     {
       "rank": 1,
-      "id": "skills",
-      "name": "Skill 与 AI 工具技能化",
-      "score": 94,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 14,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 17,
-      "channels": [
-        "AI Radar",
-        "GitHub Search",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
-          "url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway",
-          "source": "MarkTechPost",
-          "published": "2026-12-01T07:23:55.000Z"
-        },
-        {
-          "title": "Leonxlnx/taste-skill",
-          "url": "https://github.com/Leonxlnx/taste-skill",
-          "source": "GitHub Skills",
-          "published": "2026-12-01T16:20:24.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "id": "research",
       "name": "AI 科研与可验证发现",
-      "score": 91,
+      "score": 92,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 24,
-        "observableDiscussion": 12,
+        "observableDiscussion": 13,
         "readerFit": 15,
         "sourceTrace": 10
       },
@@ -74,14 +41,113 @@
       ]
     },
     {
+      "rank": 2,
+      "id": "memory",
+      "name": "Agent 记忆、检索和知识管理",
+      "score": 90,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 20,
+        "observableDiscussion": 11,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 6,
+      "channels": [
+        "Hacker News",
+        "AI Radar",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "Plato's Key: One Rotation Lets One LLM Use Another's Memory",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "Hacker News",
+          "published": "2026-12-02T20:05:02.000Z"
+        },
+        {
+          "title": "SubQSavant: 4M Context Window LLM",
+          "url": "https://subq.ai",
+          "source": "Hacker News",
+          "published": "2026-12-02T16:21:27.000Z"
+        }
+      ]
+    },
+    {
       "rank": 3,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 89,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 9,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 72,
+      "channels": [
+        "AI Radar",
+        "Hacker News",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "智能体框架拆解：OpenClaw 对比 Hermes Agent、Pi 与 DeepSeek Harness",
+          "url": "https://chenqiyuan.cn/article/intel-5481d36b9311def441b98afe",
+          "source": "AI圈报",
+          "published": "2026-12-01T13:27:14.000Z"
+        },
+        {
+          "title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces",
+          "url": "https://github.com/Zivora-Logic-Ventures/agentkit-cli",
+          "source": "Hacker News",
+          "published": "2026-12-02T22:22:50.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
       "score": 86,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 6,
+        "observableDiscussion": 7,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 16,
+      "channels": [
+        "AI Radar",
+        "XNews",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+          "source": "NVIDIA Blog",
+          "published": "2026-12-01T10:00:04.000Z"
+        },
+        {
+          "title": "提取受保护推理的成功率，从54.0%降到了0.2%",
+          "url": "https://openai.com/index/combatting-adversarial-distillation",
+          "source": "XNews",
+          "published": "2026-11-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 84,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 4,
         "readerFit": 19,
         "sourceTrace": 10
       },
@@ -107,120 +173,22 @@
       ]
     },
     {
-      "rank": 4,
-      "id": "robotics",
-      "name": "具身智能与机器人走向现实",
-      "score": 85,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 16,
-        "observableDiscussion": 14,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 5,
-      "channels": [
-        "AI Radar",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-          "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
-          "source": "NVIDIA Blog",
-          "published": "2026-12-01T10:00:08.000Z"
-        },
-        {
-          "title": "google-deepmind/robotics-antigravity-plugin",
-          "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
-          "source": "GitHub public repositories",
-          "published": "2026-11-16T18:50:28.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 2,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 70,
-      "channels": [
-        "AI Radar",
-        "Hacker News",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "智能体框架拆解：OpenClaw 对比 Hermes Agent、Pi 与 DeepSeek Harness",
-          "url": "https://chenqiyuan.cn/article/intel-5481d36b9311def441b98afe",
-          "source": "AI圈报",
-          "published": "2026-12-01T13:27:14.000Z"
-        },
-        {
-          "title": "We let an AI agent attack our guardrail for AI agent writes on Databricks",
-          "url": "https://bricksentry.org/blog/ai-agent-red-team",
-          "source": "Hacker News",
-          "published": "2026-12-01T13:46:25.000Z"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 82,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 83,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 3,
+        "observableDiscussion": 4,
         "readerFit": 18,
         "sourceTrace": 10
       },
       "evidenceCount": 15,
       "channels": [
-        "AI Radar",
         "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
-          "source": "NVIDIA Blog",
-          "published": "2026-12-01T10:00:04.000Z"
-        },
-        {
-          "title": "提取受保护推理的成功率，从54.0%降到了0.2%",
-          "url": "https://openai.com/index/combatting-adversarial-distillation",
-          "source": "XNews",
-          "published": "2026-11-20T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 3,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 13,
-      "channels": [
-        "XNews",
-        "AI Radar",
-        "Hacker News"
+        "Hacker News",
+        "AI Radar"
       ],
       "exampleSources": [
         {
@@ -230,17 +198,50 @@
           "published": "2026-11-28T00:00:00.000Z"
         },
         {
-          "title": "英伟达推出为 SpaceX 卫星设计的 AI 服务器，将于明年发射",
-          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-          "source": "The Verge AI",
-          "published": "2026-12-01T14:55:32.000Z"
+          "title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
+          "url": "https://visualci.com",
+          "source": "Hacker News",
+          "published": "2026-12-02T06:59:19.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 2,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 46,
+      "channels": [
+        "Hacker News",
+        "XNews",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: Orange Code Space – Learn Coding in a Real IDE with a Socratic AI Tutor",
+          "url": "https://orangestudiocn.top/en/code-space",
+          "source": "Hacker News",
+          "published": "2026-12-02T12:56:46.000Z"
+        },
+        {
+          "title": "Show HN: AlgebrixIdentity – Give Every AI Agent Identity, Governance and Mandate",
+          "url": "https://identity.algebrix.co/signup/free",
+          "source": "Hacker News",
+          "published": "2026-12-02T11:48:30.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "id": "memory",
-      "name": "Agent 记忆、检索和知识管理",
+      "id": "skills",
+      "name": "Skill 与 AI 工具技能化",
       "score": 82,
       "editorial_breakdown": {
         "freshness": 30,
@@ -249,72 +250,39 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 9,
+      "evidenceCount": 13,
       "channels": [
-        "Hacker News",
-        "AI Radar"
+        "AI Radar",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Experiments in adding spatiotemporal memory to agents",
-          "url": "https://mcinerney.ai/writings/i-gave-a-robot-a-memory",
-          "source": "Hacker News",
-          "published": "2026-12-01T17:54:38.000Z"
+          "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+          "url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway",
+          "source": "MarkTechPost",
+          "published": "2026-12-01T07:23:55.000Z"
         },
         {
-          "title": "Veltra APEX – decoding past the memory-bandwidth limit of a desktop CPU",
-          "url": "https://github.com/MrRetslav/veltra-public",
-          "source": "Hacker News",
-          "published": "2026-12-01T14:44:37.000Z"
+          "title": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "source": "GitHub Skills",
+          "published": "2026-12-01T16:20:24.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
       "score": 81,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 1,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 48,
-      "channels": [
-        "Hacker News",
-        "XNews",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: Howdunnit – Live meeting answers from code, Git and Claude Code history",
-          "url": "https://howdunnit.com",
-          "source": "Hacker News",
-          "published": "2026-12-01T16:21:26.000Z"
-        },
-        {
-          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-          "source": "Hacker News",
-          "published": "2026-12-01T14:39:55.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 79,
-      "editorial_breakdown": {
-        "freshness": 30,
         "channelCoverage": 18,
-        "observableDiscussion": 2,
+        "observableDiscussion": 4,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 34,
+      "evidenceCount": 27,
       "channels": [
         "AI Radar",
         "Hacker News"
@@ -331,6 +299,39 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmlveEhoT1NtUFd2X0QyQUp5c2tOZWNUdFg3am5EemlpNnNDOEEyZW9XXzFtWHU3WnFsZ2kwWnQyM1dUNGVaTkJPY2xrN2FZMTRreXU4TFZLQlM4R0NwTDRKdGIyMVR0Nm9vNk5oSy1XVW5NODhXTEZlaWl5MVkyWUFMRWUxaEJL?oc=5",
           "source": "Google News China AI",
           "published": "2026-12-01T15:05:03.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 81,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 2,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 21,
+      "channels": [
+        "AI Radar",
+        "Hacker News",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "英伟达推出为 SpaceX 卫星设计的 AI 服务器，将于明年发射",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "source": "The Verge AI",
+          "published": "2026-12-01T14:55:32.000Z"
+        },
+        {
+          "title": "Meta's Muse Charm will cost $299 as company tests if consumers want AI hardware",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "source": "Hacker News",
+          "published": "2026-12-02T19:08:54.000Z"
         }
       ]
     }
