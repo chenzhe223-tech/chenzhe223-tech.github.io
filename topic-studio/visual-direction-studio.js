@@ -3,6 +3,7 @@
 "use strict";
 if(typeof topics==="undefined"||typeof $!=="function")return;
 const STORAGE="davylab-visual-direction-v1";
+const atlas=window.INKORAUrbanAtlas;
 const PRESETS=[
 {id:"doodle",name:"涂鸦贴纸风",bg:"#FFF8E8",primary:"#FFD640",accent:"#6E96FF",ink:"#141414",texture:"纯色奶油底、6px 粗黑描边、右下 10px 纯黑硬阴影",type:"粗黑无衬线；1080px 宽正文图文字不低于30px",layout:"左上标题胶囊＋中央单一概念＋粗黑箭头",details:"方头机器人、火柴人、四角星；彩色不超过五种",avoid:"渐变、模糊阴影、写实照片、emoji、文字过密"},
 {id:"editorial",name:"科技杂志风",bg:"#F7F5EE",primary:"#19314B",accent:"#3C82EC",ink:"#14253A",texture:"暖白纸感、克制照片/概念拼贴、低对比纹理",type:"高对比衬线大标题＋清爽中文无衬线",layout:"杂志网格；左侧标题，右侧主视觉，适度留白",details:"科技概念物、真实来源图像和精准图注",avoid:"霓虹紫蓝、无意义机器人、未经授权的现实人物照片"},
@@ -11,6 +12,8 @@ const PRESETS=[
 {id:"comic",name:"纪实漫画风",bg:"#F4EDE1",primary:"#32485C",accent:"#D47E59",ink:"#201C1A",texture:"手绘版画颗粒、故事分镜线条",type:"短旁白，中文文字后期可控排版",layout:"单一戏剧场景＋视线方向清晰的分镜",details:"统一人物设定；事实与改编明确区分",avoid:"伪造新闻现场、侵犯肖像、文字溢出"},
 {id:"minimal",name:"极简产品风",bg:"#F6F8FB",primary:"#264769",accent:"#55A7C4",ink:"#17212C",texture:"苹果式极简几何、轻材质、柔和自然光",type:"精炼产品标题、克制信息层级",layout:"一个产品核心界面为主，四周留白",details:"只使用真实已验证的产品界面和功能",avoid:"假截图、伪造按钮、虚构已经上线的能力"}
 ];
+if(atlas)PRESETS.push(atlas.preset);
+let redrawPoster;
 let activeId="",choices=[],index=0,loading=false;
 const el=id=>document.getElementById(id);
 const esc=v=>typeof safe==="function"?safe(v):String(v).replace(/</g,"&lt;");
@@ -23,13 +26,14 @@ function isLab(){return /AI 实验室合集|DAVYLAB.*AI 实验室|涂鸦贴纸/.
 function chooseIds(s){
  if(isLab())return["doodle","diagram","minimal"];
  const x=String(s||"").toLowerCase();
+ if(atlas&&/城市更新|古城|街区|天际线|城市历史|建筑遗产|老街|城市专题/.test(x))return[atlas.preset.id,"editorial","comic"];
  if(/漫画|小说|故事|历史|人物|worldtoon/.test(x))return["comic","editorial","doodle"];
  if(/采购|成本|财报|市场|投资|经济|结算|金融|商业|数据/.test(x))return["business","editorial","diagram"];
  if(/supabase|skill|agent|智能体|原理|教程|学习|科普|rag|数据库|知识|模型/.test(x))return["diagram","doodle","editorial"];
  if(/应用|设计|界面|产品|开发|工具|部署|logo|ui/.test(x))return["minimal","editorial","diagram"];
  return["editorial","doodle","diagram"];
 }
-function fromPreset(id){const p=PRESETS.find(x=>x.id===id)||PRESETS[0];return{preset:p.id,name:p.name,background:p.bg,primary:p.primary,accent:p.accent,text:p.ink,texture:p.texture,typography:p.type,composition:p.layout,details:p.details,avoid:p.avoid,mood:"清晰、克制、富有辨识度",extra:"",artDirection:"",source:"rule"}}
+function fromPreset(id,variant){const p=PRESETS.find(x=>x.id===id)||PRESETS[0];const key=p.id===atlas?.preset.id?atlas.variantFor(variant):undefined;return{preset:p.id,name:p.name,...(key?{posterVariant:key,posterVariantName:atlas.variants[key].name}:{}),background:p.bg,primary:p.primary,accent:p.accent,text:p.ink,texture:p.texture,typography:p.type,composition:key?atlas.variants[key].layout:p.layout,details:p.details,avoid:p.avoid,mood:"清晰、克制、富有辨识度",extra:"",artDirection:"",source:"rule"}}
 function picks(){return chooseIds(context()).map(fromPreset)}
 function updateSelect(){
  const s=el("vdSelectTopic");if(!s)return;
@@ -43,7 +47,9 @@ function capture(){
 }
 function populate(c){
  for(const [id,key] of Object.entries(FIELDS))if(el(id))el(id).value=c[key]||"";
- el("vdPreset").value=c.preset||"custom";renderPreview();
+ el("vdPreset").value=c.preset||"custom";
+ if(atlas){const active=c.preset===atlas.preset.id;el("vdUrbanVariantField").hidden=!active;el("vdUrbanPoster").hidden=!active;el("vdUrbanVariant").value=atlas.variantFor(c.posterVariant);}
+ renderPreview();
 }
 function renderCards(){
  const root=el("vdChoiceCards");if(!root)return;
@@ -57,6 +63,7 @@ function renderPreview(){
  if(el("vdPreviewTitle"))el("vdPreviewTitle").textContent=theme()||"一篇文章的专属视觉";
  if(el("vdInnerSubtitle"))el("vdInnerSubtitle").textContent=(c.composition||"一图一个概念").slice(0,42);
  el("vdSwatches")?.querySelectorAll("i").forEach((node,i)=>node.style.background=parts[i][1]);
+ if(c.preset===atlas?.preset.id)redrawPoster?.();
 }
 function notice(text,kind="info"){const e=el("vdFeedback");if(e){e.textContent=text;e.dataset.kind=kind}}
 function rules(){
@@ -65,7 +72,9 @@ function rules(){
  notice("已按文章主题与品牌规范推荐三套方案（规则匹配，非模型调用）。","success");
 }
 function normalize(raw){
- const base=fromPreset(raw.preset),c={...base,...raw};
+ const base=fromPreset(raw.preset,raw.posterVariant),c={...base,...raw};
+ if(c.preset===atlas?.preset.id){c.posterVariant=base.posterVariant;c.posterVariantName=base.posterVariantName;}
+ else{delete c.posterVariant;delete c.posterVariantName;}
  for(const k of ["background","primary","accent","text"])c[k]=hex(raw[k],base[k]);
  for(const k of ["texture","typography","composition","details","avoid","mood","extra","artDirection"])c[k]=short(raw[k]||base[k],1000);
  return c;
@@ -91,6 +100,7 @@ function spec(){
  "","## 整体视觉","风格："+c.name,"背景："+hex(c.background,"#FFF8E8"),"主色："+hex(c.primary,"#FFD640"),"点缀色："+hex(c.accent,"#6E96FF"),"文字色："+hex(c.text,"#141414"),
  "情绪："+c.mood,"材质："+c.texture,"排版："+c.typography,"构图："+c.composition,"核心元素："+c.details,"避免："+c.avoid,
  "AI 艺术指导："+(c.artDirection||"无"),"自定义要求："+(c.extra||"无"),"",
+ ...(c.preset===atlas?.preset.id?["## 城市图鉴 · 海报","构图："+atlas.variants[atlas.variantFor(c.posterVariant)].name,atlas.outputLine,""] : []),
  "## 图片交付清单",
  "1. 文章封面 900×383：标题“"+theme()+"”；左上角标题区域，单一核心视觉，署名 DAVYLAB。",
  "2. 正文图 1080px 宽：根据正文段落选择一个最重要的概念，不凭空生成事实、数据与截图。",
@@ -139,6 +149,15 @@ async function ai(){
 }
 function setup(){
  if(!el("section-visual"))return;
+ if(atlas){
+  redrawPoster=atlas.init(()=>choices[index]?.posterVariant,theme);
+  el("vdUrbanVariant").addEventListener("change",e=>{
+   capture();const c=choices[index];if(c?.preset!==atlas.preset.id)return;
+   const key=atlas.variantFor(e.target.value);
+   Object.assign(c,{posterVariant:key,posterVariantName:atlas.variants[key].name,composition:atlas.variants[key].layout});
+   populate(c);notice("已切换城市图鉴构图；标题、配色和其他手动设置已保留。");
+  });
+ }
  el("vdPreset").innerHTML=PRESETS.map(p=>'<option value="'+p.id+'">'+esc(p.name)+'</option>').join("")+'<option value="custom">自定义混合</option>';
  updateSelect();
  el("vdSelectTopic").addEventListener("change",e=>load(e.target.value));
@@ -146,7 +165,7 @@ function setup(){
  el("vdAiMatch").addEventListener("click",ai);
  el("vdConnect").addEventListener("click",()=>{const d=el("importDialog");if(d?.showModal&&!d.open)d.showModal();notice("在弹窗连接念头盒账号后，返回这里点击 AI 深度匹配。")});
  el("vdPreset").addEventListener("change",e=>{
-  capture();const prev=choices[index],id=e.target.value;if(id==="custom"){prev.preset="custom";renderCards();renderPreview();return}
+  capture();const prev=choices[index],id=e.target.value;if(id==="custom"){prev.preset="custom";renderCards();populate(prev);return}
   choices[index]={...fromPreset(id),mood:prev.mood,extra:prev.extra,artDirection:prev.artDirection,source:prev.source};
   renderCards();populate(choices[index]);notice("已切换模板，保留了用户自定义补充。")
  });

@@ -775,7 +775,7 @@ body[data-layout-preset="editorial"] #section-discover>.ai-studio,body[data-layo
 .workflow-skill-link{display:inline-flex;align-items:center;margin-top:10px;font-size:12px;font-weight:700;color:var(--blue);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;line-height:1.5}
 .workflow-skill-link:hover{color:#204eaa}
 .workflow-skill-link:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
-</style><link rel="stylesheet" href="./visual-direction-studio.css?v=1"><link rel="stylesheet" href="./xnews-discovery.css?v=1"><link rel="stylesheet" href="./finance-discovery.css?v=20261120-rank-cn"><link rel="stylesheet" href="./discover-layout-v3.css?v=20261113-a"><link rel="stylesheet" href="./editorial-workspace-v4.css?v=20261120-finance-nav"><link rel="stylesheet" href="./workspace-layout-guard-v5.css?v=20261113-v5a"><link rel="stylesheet" href="./productivity-desk-v1.css?v=20261113-p1b"><link rel="stylesheet" href="./hotspot-recommender.css?v=20261113-h1"><link rel="stylesheet" href="./brand/brand-studio.css?v=20261114-b1"><link rel="stylesheet" href="./mobile-growth-form-fix.css?v=20261115-m2"><link rel="stylesheet" href="./cloudbase/auto-sync-ui.css?v=20261115-p2a">
+</style><link rel="stylesheet" href="./visual-direction-studio.css?v=urban-atlas-1"><link rel="stylesheet" href="./xnews-discovery.css?v=1"><link rel="stylesheet" href="./finance-discovery.css?v=20261120-rank-cn"><link rel="stylesheet" href="./discover-layout-v3.css?v=20261113-a"><link rel="stylesheet" href="./editorial-workspace-v4.css?v=20261120-finance-nav"><link rel="stylesheet" href="./workspace-layout-guard-v5.css?v=20261113-v5a"><link rel="stylesheet" href="./productivity-desk-v1.css?v=20261113-p1b"><link rel="stylesheet" href="./hotspot-recommender.css?v=20261113-h1"><link rel="stylesheet" href="./brand/brand-studio.css?v=20261114-b1"><link rel="stylesheet" href="./mobile-growth-form-fix.css?v=20261115-m2"><link rel="stylesheet" href="./cloudbase/auto-sync-ui.css?v=20261115-p2a">
 <style id="topic-workspace-v6">
 /* Scoped to topic pool only. No changes to global navigation, data or production modes. */
 #section-library .library-workspace{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch!important;gap:16px!important}
@@ -1136,6 +1136,7 @@ body[data-layout-preset="editorial"] #section-discover>.ai-studio,body[data-layo
    <div class="panel vd-panel">
     <div class="vd-panel-title"><h2>03 / 自定义视觉参数</h2><span>修改后即时预览</span></div>
     <div class="vd-field"><label for="vdPreset">整体风格模板</label><select id="vdPreset"></select></div>
+    <div class="vd-field" id="vdUrbanVariantField" hidden><label for="vdUrbanVariant">城市图鉴构图</label><select id="vdUrbanVariant"><option value="skyline">天际线全景</option><option value="street_dialogue">古今街区</option></select></div>
     <div class="vd-color-grid">
      <div class="vd-color-field"><label for="vdBackground">背景色</label><input type="color" id="vdBackground" value="#FFF8E8"></div>
      <div class="vd-color-field"><label for="vdPrimary">主色</label><input type="color" id="vdPrimary" value="#FFD640"></div>
@@ -1173,6 +1174,17 @@ body[data-layout-preset="editorial"] #section-discover>.ai-studio,body[data-layo
      <div class="vd-inner-preview" id="vdInnerPreview" data-preset="doodle">
       <strong>DAVYLAB / KNOWLEDGE</strong><span class="vd-inner-icon" aria-hidden="true"></span><small id="vdInnerSubtitle">一个概念，一张图讲清楚</small>
      </div>
+    </div>
+    <div id="vdUrbanPoster" hidden>
+      <div class="vd-panel-title"><h2>城市图鉴 · 海报排版</h2><span>本地导出 PNG</span></div>
+      <p class="vd-help">上传已有的无字底图后合成海报；这里不调用生图模型，也不上传图片。</p>
+      <div class="vd-field"><label for="urbanPosterImage">本地无字底图</label><input id="urbanPosterImage" type="file" accept="image/png,image/jpeg,image/webp"></div>
+      <div class="vd-field"><label for="urbanPosterTitle">海报标题（留空沿用选题）</label><input id="urbanPosterTitle" type="text" maxlength="180"></div>
+      <div class="vd-field"><label for="urbanPosterSource">来源短名（可选）</label><input id="urbanPosterSource" type="text" maxlength="64"></div>
+      <label class="vd-form-check"><input id="urbanPosterIllustrative" type="checkbox" checked> 标注「示意插画」（地标位置与空间关系未核实或重组时保留）</label>
+      <p id="urbanPosterStatus" class="vd-help" role="status"></p>
+      <canvas id="urbanPosterCanvas" aria-label="城市图鉴海报预览" hidden></canvas>
+      <button class="btn primary" id="urbanPosterDownload" type="button" disabled>下载海报 PNG</button>
     </div>
     <p class="vd-preview-caption">正文参考尺寸：1080px 宽。实际插图需按文章内容逐张创作，并检查高清导出、文字与事实。</p>
    </div>
@@ -2104,7 +2116,7 @@ root.querySelectorAll('[data-go]').forEach(btn=>btn.addEventListener('click',()=
 document.getElementById('mobileVisualSettings')?.addEventListener('click',()=>{close();document.getElementById('openVisualSettings')?.click()});
 document.addEventListener('click',e=>{if(!root.contains(e.target))close()});
 const title=document.getElementById('crumbTitle');if(title){const observer=new MutationObserver(()=>{const key=Array.from(document.querySelectorAll('#appNavigation .nav.active[data-section]'))[0]?.dataset.section;root.querySelectorAll('[data-go]').forEach(x=>x.classList.toggle('active',x.dataset.go===key))});observer.observe(title,{childList:true,characterData:true,subtree:true})}
-})();</script><script src="./opportunity-engine.js?v=20261113-collection-fix"></script><script src="./smart-schedule.js?v=20261127-inkora-sync-v2"></script><script src="./visual-direction-studio.js?v=1"></script><script src="./xnews-discovery.js?v=20261123-news-engine-p1"></script><script src="./news-history-p3.js?v=20261123-p3"></script><script src="./discover-layout-v3.js?v=20261113-a"></script><script src="./editorial-workspace-v4.js?v=20261123-science-fuzzy-online-v2"></script><script src="./topic-pool-reliability.js?v=20261113-fix1"></script><script src="./productivity-desk-v1.js?v=20261202-research-lab"></script><script src="./hotspot-ranker.js?v=20261113-h1"></script><script src="./hotspot-recommender.js?v=20261113-h1"></script><script src="./mobile-growth-date-ui.js?v=20261115-m2"></script><script src="./cloudbase/sync-core.js?v=20261127-inkora-sync-v2"></script><script src="./cloudbase/auto-sync-model.js?v=20261127-inkora-sync-v2"></script><script src="./cloudbase/pg-sync-adapter.js?v=20261127-inkora-sync-v2"></script><script src="./cloudbase/auto-sync-engine.js?v=20261127-inkora-sync-v2"></script><script src="./cloudbase/auto-sync-ui.js?v=20261202-research-lab"></script><script src="./ai-production-prompt.js?v=20261202-longform-v5"></script><script src="./finance-discovery.js?v=20261120-rank-cn"></script><script id="knowa-annual-report-import-v1">(()=>{
+})();</script><script src="./opportunity-engine.js?v=20261113-collection-fix"></script><script src="./smart-schedule.js?v=20261127-inkora-sync-v2"></script><script src="./urban-atlas-poster.js?v=1"></script><script src="./visual-direction-studio.js?v=urban-atlas-1"></script><script src="./xnews-discovery.js?v=20261123-news-engine-p1"></script><script src="./news-history-p3.js?v=20261123-p3"></script><script src="./discover-layout-v3.js?v=20261113-a"></script><script src="./editorial-workspace-v4.js?v=20261123-science-fuzzy-online-v2"></script><script src="./topic-pool-reliability.js?v=20261113-fix1"></script><script src="./productivity-desk-v1.js?v=20261202-research-lab"></script><script src="./hotspot-ranker.js?v=20261113-h1"></script><script src="./hotspot-recommender.js?v=20261113-h1"></script><script src="./mobile-growth-date-ui.js?v=20261115-m2"></script><script src="./cloudbase/sync-core.js?v=20261127-inkora-sync-v2"></script><script src="./cloudbase/auto-sync-model.js?v=20261127-inkora-sync-v2"></script><script src="./cloudbase/pg-sync-adapter.js?v=20261127-inkora-sync-v2"></script><script src="./cloudbase/auto-sync-engine.js?v=20261127-inkora-sync-v2"></script><script src="./cloudbase/auto-sync-ui.js?v=20261202-research-lab"></script><script src="./ai-production-prompt.js?v=urban-atlas-1"></script><script src="./finance-discovery.js?v=20261120-rank-cn"></script><script id="knowa-annual-report-import-v1">(()=>{
 "use strict";
 const origin="https://davylab-knowa-p0.chenzhe223.workers.dev";
 const m=location.hash.match(/^#knowa-import=([a-f0-9]{32})$/);
