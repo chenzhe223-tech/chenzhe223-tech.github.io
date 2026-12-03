@@ -1,0 +1,309 @@
+{
+  "report_date": "2026-12-04",
+  "poster": "radar/posters/2026-12-04.png",
+  "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
+  "news_count": 5,
+  "news_urls": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "https://chenqiyuan.cn/article/intel-0496b6fc428648848ad98aa5",
+    "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+  ],
+  "news_titles": [
+    "Gemini API推出对话中途指令功能",
+    "谷歌推出面向AI“共创”的实验性游戏制作工具Pillowfort",
+    "Arena安全榜单预览：Kimi K3.1 Pro有害服从率8.4%居15个开源模型第二",
+    "亚马逊要求AI玩具上架前预先获批",
+    "OpenAI因气候污染面临联合国人权投诉"
+  ],
+  "news_image_evidence": [
+    {
+      "story_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "image_source": "Google AI Blog",
+      "image_match_status": "article_image",
+      "image_sha256": "4ba183a356729a5e7f4f420725717e2279886024416815b8edd7dd1d07ddb0a1",
+      "rendered_image_sha256": "4ba183a356729a5e7f4f420725717e2279886024416815b8edd7dd1d07ddb0a1",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "fa4a3d2a073c60b2e2b9a23665c8e1796c9d6e78be20c4cce7a2d6e060814e6f",
+      "rendered_image_sha256": "fa4a3d2a073c60b2e2b9a23665c8e1796c9d6e78be20c4cce7a2d6e060814e6f",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://chenqiyuan.cn/article/intel-0496b6fc428648848ad98aa5",
+      "image_source": "Unsplash topic illustration",
+      "image_match_status": "thematic_fallback",
+      "image_sha256": "48cfc1dde4860d28520a90d2b836cc08c1607a95eddc3e9f063f67467e5af675",
+      "rendered_image_sha256": "bee6e5f4a7c956beba95bd30ef26b3ef6be7e799cff8753ea34d0821de3ae921",
+      "rendered_visual_type": "info_card",
+      "label_required": true,
+      "label_applied": true,
+      "label": "主题配图 · 非新闻现场"
+    },
+    {
+      "story_url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "e0c4e2fbf2f043ccf0938bb59c127c9cf7477e2050116da67b1ab71457a434f2",
+      "rendered_image_sha256": "e0c4e2fbf2f043ccf0938bb59c127c9cf7477e2050116da67b1ab71457a434f2",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "dfd976b2b7bfebc5d2b0a9fe141e2c9220da9421a35a391905226ba81a92cf88",
+      "rendered_image_sha256": "dfd976b2b7bfebc5d2b0a9fe141e2c9220da9421a35a391905226ba81a92cf88",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    }
+  ],
+  "skill": "OpenMontageInc/OpenMontage",
+  "design": "geometric-navy",
+  "format": "PNG",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "layout_regions": {
+    "masthead": [
+      58,
+      42,
+      1152,
+      110
+    ],
+    "geometric-hero": [
+      0,
+      0,
+      1200,
+      425
+    ],
+    "editorial-observation": [
+      48,
+      450,
+      1152,
+      575
+    ],
+    "three-column-news-grid": [
+      50,
+      608,
+      1150,
+      1122
+    ],
+    "two-news-summary-row": [
+      50,
+      1136,
+      1150,
+      1280
+    ],
+    "skill-recommendation": [
+      48,
+      1324,
+      868,
+      1538
+    ],
+    "right-qr-panel": [
+      900,
+      1290,
+      1164,
+      1664
+    ],
+    "brand-footer": [
+      0,
+      1700,
+      1200,
+      1800
+    ]
+  },
+  "text_bounds": [
+    {
+      "block": "paragraph",
+      "x": 64,
+      "y": 329,
+      "width": 1070,
+      "height": 25,
+      "actual_width": 614.6,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 250,
+      "y": 469,
+      "width": 850,
+      "height": 56,
+      "actual_width": 837.3,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 66,
+      "y": 823,
+      "width": 318,
+      "height": 25,
+      "actual_width": 315.2,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 66,
+      "y": 856,
+      "width": 318,
+      "height": 42,
+      "actual_width": 304.2,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
+      "y": 823,
+      "width": 318,
+      "height": 50,
+      "actual_width": 313.5,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
+      "y": 881,
+      "width": 318,
+      "height": 84,
+      "actual_width": 308.5,
+      "line_count": 4,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 816,
+      "y": 823,
+      "width": 318,
+      "height": 75,
+      "actual_width": 317.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 816,
+      "y": 906,
+      "width": 318,
+      "height": 144,
+      "actual_width": 317.4,
+      "line_count": 8,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 195,
+      "y": 1176,
+      "width": 372,
+      "height": 21,
+      "actual_width": 268.9,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 195,
+      "y": 1201,
+      "width": 372,
+      "height": 51,
+      "actual_width": 365.9,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 758,
+      "y": 1176,
+      "width": 372,
+      "height": 21,
+      "actual_width": 313.0,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 758,
+      "y": 1201,
+      "width": 372,
+      "height": 34,
+      "actual_width": 369.5,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1380,
+      "width": 550,
+      "height": 27,
+      "actual_width": 350.2,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1434,
+      "width": 565,
+      "height": 45,
+      "actual_width": 564.2,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1500,
+      "width": 550,
+      "height": 14,
+      "actual_width": 218.9,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    }
+  ],
+  "design_variant": "geometric-navy",
+  "iso_year": 2026,
+  "iso_week": 49,
+  "iso_weekday": 5,
+  "style_cycle_index": 48,
+  "style_cycle": "ISO-WEEK-ALTERNATING-V1",
+  "template_version": "2.4.0",
+  "generated_at": "2026-12-04T05:47:28.018962+08:00"
+}
