@@ -3,9 +3,26 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-02T22:49:48+00:00",
-  "count": 68,
+  "synced_at": "2026-12-03T15:24:02+00:00",
+  "count": 69,
   "articles": [
+    {
+      "id": "anthropic-wellbeing-ai-use",
+      "date": "2026-12-02",
+      "title": "能力感从4.21降到4.12，Anthropic没在用量里找到解释",
+      "summary": "这项观察性研究跟踪了约2000名Claude用户，其中624人半年后再次作答。和幸福感一起变动的，主要是用得是否有意。用了多久，几乎看不出差别。作者明确说，这还推不出因果关系。",
+      "original_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-wellbeing-ai-use",
+      "tags": [
+        "Anthropic",
+        "wellbeing",
+        "Claude",
+        "research",
+        "survey"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "deepmind-cellgemma",
       "date": "2026-12-01",
