@@ -582,6 +582,8 @@ async function main() {
       saveTopics();
       showPrompt(t);
     });
+    assert.ok(!(await page.locator("#promptBox").inputValue()).includes("#264769"),"previous prompt is preserved until explicit regeneration");
+    await page.locator("#generatePrompt").click();
     const vibePrompt=await page.locator("#promptBox").inputValue();
     assert.ok(vibePrompt.includes("Vibe Coding 爆火")&&vibePrompt.includes("极简产品风")&&vibePrompt.includes("#264769"),"real Vibe Coding test topic inherits saved style");
     assert.ok(vibePrompt.includes("02_公众号排版预览.html")&&vibePrompt.includes("images/03_正文配图.jpg"),"full material package contract survives topic/style switching");
