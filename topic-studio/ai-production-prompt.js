@@ -53,7 +53,7 @@ function visual(t){
  const a=t?.visualPlan;
  if(!a||a.version!==1)return ["【图片风格】当前选题未保存专属配图方案；按所属栏目规范提出视觉风格，不得自行声称作者已确认。"];
  const props=[["指定风格","name"],["预设 ID","preset"],["背景色","background"],["主色","primary"],["点缀色","accent"],["文字色","text"],["情绪气质","mood"],["材质纹理","texture"],["字体排版","typography"],["画面构图","composition"],["标志性元素","details"],["明确禁忌","avoid"],["AI 艺术指导","artDirection"],["作者补充要求","extra"]];
- return ["【已保存的配图视觉方案｜必须遵守】","以下配置来源于该选题已保存的 visualPlan，禁止默默替换风格、色值或特殊限制。",...props.flatMap(([name,key])=>linesOf(a[key],name)), "视觉方案状态："+v(a.reviewStatus||"draft")+"；图片状态："+v(a.assetStatus||"not_generated")+"（此为输入状态，不能视为图片交付）。"];
+ return ["【已保存的配图视觉方案｜必须遵守】","以下配置来源于该选题已保存的 visualPlan，禁止默默替换风格、色值或特殊限制。",...props.flatMap(([name,key])=>linesOf(a[key],name)), ...(a.preset==="urban-atlas"?["城市图鉴构图："+(a.posterVariant==="street_dialogue"?"古今街区":"天际线全景"),"如另制作独立贴图海报，导出 3:4（1080×1440）PNG；生成无字底图后叠加标题、来源与 By DAVYLAB。未核实或重组的地标关系标「示意插画」；不替换原公众号封面规格。"]:[]), "视觉方案状态："+v(a.reviewStatus||"draft")+"；图片状态："+v(a.assetStatus||"not_generated")+"（此为输入状态，不能视为图片交付）。"];
 }
 
 const layoutThemes=Object.freeze({alabaster:"白瓷黑金",vermilion:"冷墨赤朱",sage:"松石青岩",technology:"科技杂志",science:"科学杂志",finance:"财经杂志",literature:"文学杂志",culture:"人文杂志",minimal:"极简杂志"});
