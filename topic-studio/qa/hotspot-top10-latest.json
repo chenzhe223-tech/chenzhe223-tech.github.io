@@ -1,146 +1,79 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-02T23:24:30+00:00",
-  "generated_at": "2026-12-02T23:24:36.630Z",
+  "source_synced_at": "2026-12-04T02:34:10+00:00",
+  "generated_at": "2026-12-04T02:34:15.120Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 190,
+  "available_sources": 183,
   "recommendations": [
     {
       "rank": 1,
       "id": "research",
       "name": "AI 科研与可验证发现",
-      "score": 92,
+      "score": 87,
       "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 24,
+        "freshness": 28,
+        "channelCoverage": 21,
         "observableDiscussion": 13,
         "readerFit": 15,
         "sourceTrace": 10
       },
-      "evidenceCount": 12,
+      "evidenceCount": 11,
       "channels": [
-        "AI Radar",
         "XNews",
         "GitHub Search",
         "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
-          "source": "NVIDIA Blog",
-          "published": "2026-12-01T10:00:26.000Z"
-        },
-        {
           "title": "322个小蛋白里有35个在实验室显示出结合，五个靶点都有命中",
           "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
           "source": "XNews",
           "published": "2026-11-24T00:00:00.000Z"
+        },
+        {
+          "title": "blanka-alt/-ai-thesis-writing-platform",
+          "url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
+          "source": "GitHub public repositories",
+          "published": "2026-11-25T13:43:01.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "memory",
-      "name": "Agent 记忆、检索和知识管理",
-      "score": 90,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 20,
-        "observableDiscussion": 11,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 6,
-      "channels": [
-        "Hacker News",
-        "AI Radar",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "Plato's Key: One Rotation Lets One LLM Use Another's Memory",
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-          "source": "Hacker News",
-          "published": "2026-12-02T20:05:02.000Z"
-        },
-        {
-          "title": "SubQSavant: 4M Context Window LLM",
-          "url": "https://subq.ai",
-          "source": "Hacker News",
-          "published": "2026-12-02T16:21:27.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 89,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 9,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 72,
-      "channels": [
-        "AI Radar",
-        "Hacker News",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "智能体框架拆解：OpenClaw 对比 Hermes Agent、Pi 与 DeepSeek Harness",
-          "url": "https://chenqiyuan.cn/article/intel-5481d36b9311def441b98afe",
-          "source": "AI圈报",
-          "published": "2026-12-01T13:27:14.000Z"
-        },
-        {
-          "title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces",
-          "url": "https://github.com/Zivora-Logic-Ventures/agentkit-cli",
-          "source": "Hacker News",
-          "published": "2026-12-02T22:22:50.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "id": "safety",
       "name": "AI 安全、隐私与可靠性",
-      "score": 86,
+      "score": 85,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 7,
+        "observableDiscussion": 6,
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 16,
+      "evidenceCount": 20,
       "channels": [
-        "AI Radar",
         "XNews",
+        "AI Radar",
         "Hacker News"
       ],
       "exampleSources": [
-        {
-          "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
-          "source": "NVIDIA Blog",
-          "published": "2026-12-01T10:00:04.000Z"
-        },
         {
           "title": "提取受保护推理的成功率，从54.0%降到了0.2%",
           "url": "https://openai.com/index/combatting-adversarial-distillation",
           "source": "XNews",
           "published": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+          "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+          "source": "The Verge AI",
+          "published": "2026-12-03T15:16:24.000Z"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "id": "verification",
       "name": "AI 可验证工程与质量验收",
       "score": 84,
@@ -151,7 +84,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 11,
+      "evidenceCount": 10,
       "channels": [
         "XNews",
         "Hacker News",
@@ -173,7 +106,39 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 83,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 6,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 28,
+      "channels": [
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: Linedesk – Open-source AI phone receptionist you can self-host",
+          "url": "https://github.com/linedesk/linedesk",
+          "source": "Hacker News",
+          "published": "2026-12-04T02:29:01.000Z"
+        },
+        {
+          "title": "英伟达发布CodonFM 5B开源密码子级RNA基础模型",
+          "url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model",
+          "source": "MarkTechPost",
+          "published": "2026-12-03T16:11:33.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "id": "content",
       "name": "AI 创作、内容和视觉表达",
       "score": 83,
@@ -184,7 +149,7 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 15,
+      "evidenceCount": 16,
       "channels": [
         "XNews",
         "Hacker News",
@@ -206,9 +171,9 @@
       ]
     },
     {
-      "rank": 7,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
+      "rank": 6,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
       "score": 82,
       "editorial_breakdown": {
         "freshness": 30,
@@ -217,24 +182,56 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 46,
+      "evidenceCount": 70,
       "channels": [
         "Hacker News",
-        "XNews",
-        "AI Radar"
+        "AI Radar",
+        "XNews"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: Orange Code Space – Learn Coding in a Real IDE with a Socratic AI Tutor",
-          "url": "https://orangestudiocn.top/en/code-space",
+          "title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
+          "url": "https://github.com/maxkxd/extremely-autonomous-agents",
           "source": "Hacker News",
-          "published": "2026-12-02T12:56:46.000Z"
+          "published": "2026-12-03T12:29:03.000Z"
         },
         {
-          "title": "Show HN: AlgebrixIdentity – Give Every AI Agent Identity, Governance and Mandate",
-          "url": "https://identity.algebrix.co/signup/free",
+          "title": "Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT",
+          "url": "https://github.com/aws-samples/sample-incident-response-agent",
           "source": "Hacker News",
-          "published": "2026-12-02T11:48:30.000Z"
+          "published": "2026-12-02T20:12:24.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 6,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 13,
+      "channels": [
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "黄仁勋解释英伟达为何在2025年6月封禁Megaspeed",
+          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+          "source": "TechCrunch AI",
+          "published": "2026-12-03T16:40:08.000Z"
+        },
+        {
+          "title": "Kioxia, Nvidia Begin 1.1 PB SSD-Based GPU Memory Expansion to Fix HBM Capacity",
+          "url": "https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits",
+          "source": "Hacker News",
+          "published": "2026-12-03T19:47:26.000Z"
         }
       ]
     },
@@ -257,23 +254,23 @@
       ],
       "exampleSources": [
         {
-          "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
-          "url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway",
-          "source": "MarkTechPost",
-          "published": "2026-12-01T07:23:55.000Z"
+          "title": "richfrem/agent-plugins-skills",
+          "url": "https://github.com/richfrem/agent-plugins-skills",
+          "source": "GitHub Skills",
+          "published": "2026-11-20T01:32:19.000Z"
         },
         {
-          "title": "Leonxlnx/taste-skill",
-          "url": "https://github.com/Leonxlnx/taste-skill",
+          "title": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
           "source": "GitHub Skills",
-          "published": "2026-12-01T16:20:24.000Z"
+          "published": "2026-12-03T21:42:15.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
       "score": 81,
       "editorial_breakdown": {
         "freshness": 30,
@@ -282,56 +279,55 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 27,
+      "evidenceCount": 48,
       "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc",
-          "source": "NVIDIA Blog",
-          "published": "2026-12-01T10:00:02.000Z"
-        },
-        {
-          "title": "DeepSeek 开源生产级昇腾推理代码，国产 AI 算力迎来重要突破 - 搜狐",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmlveEhoT1NtUFd2X0QyQUp5c2tOZWNUdFg3am5EemlpNnNDOEEyZW9XXzFtWHU3WnFsZ2kwWnQyM1dUNGVaTkJPY2xrN2FZMTRreXU4TFZLQlM4R0NwTDRKdGIyMVR0Nm9vNk5oSy1XVW5NODhXTEZlaWl5MVkyWUFMRWUxaEJL?oc=5",
-          "source": "Google News China AI",
-          "published": "2026-12-01T15:05:03.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 81,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 2,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 21,
-      "channels": [
-        "AI Radar",
         "Hacker News",
         "XNews"
       ],
       "exampleSources": [
         {
-          "title": "英伟达推出为 SpaceX 卫星设计的 AI 服务器，将于明年发射",
-          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-          "source": "The Verge AI",
-          "published": "2026-12-01T14:55:32.000Z"
+          "title": "Show HN: Orange Code Space – Learn Coding in a Real IDE with a Socratic AI Tutor",
+          "url": "https://orangestudiocn.top/en/code-space",
+          "source": "Hacker News",
+          "published": "2026-12-02T12:56:46.000Z"
         },
         {
-          "title": "Meta's Muse Charm will cost $299 as company tests if consumers want AI hardware",
-          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "title": "Show HN: CodeYam, a free software factory for the coding agent you use",
+          "url": "https://github.com/codeyam-ai/codespaces-starter",
           "source": "Hacker News",
-          "published": "2026-12-02T19:08:54.000Z"
+          "published": "2026-12-03T17:08:12.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "memory",
+      "name": "Agent 记忆、检索和知识管理",
+      "score": 79,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 16,
+        "observableDiscussion": 4,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 5,
+      "channels": [
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Agents from 4 AI lab work together to slain ender dragon",
+          "url": "https://www.kipiiler.me/blog/seven-agents-one-dragon",
+          "source": "Hacker News",
+          "published": "2026-12-03T23:41:09.000Z"
+        },
+        {
+          "title": "Kioxia, Nvidia Begin 1.1 PB SSD-Based GPU Memory Expansion to Fix HBM Capacity",
+          "url": "https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits",
+          "source": "Hacker News",
+          "published": "2026-12-03T19:47:26.000Z"
         }
       ]
     }
