@@ -157,10 +157,11 @@ async function main() {
     assert.equal(await page.evaluate(()=>localStorage.getItem("inkora-research-platform-v1")),"deepseek");
 
     await page.locator("#rlImportPlan").click();
-    assert.equal(await page.locator("#rlChapters details").count(),6);
-    assert.equal(await page.locator("#rlApply").isDisabled(),true);
-    await page.locator("#rlReview").check();
-    page.once("dialog",d=>d.accept());
+    assert.equal(await page.locator("#rlChapters .rl-chapter-body").count(),6);
+    assert.equal(await page.getByText("查看 AI 原始研究结果",{exact:true}).count(),1);
+    assert.equal(await page.locator("#rlReview").isChecked(),false);
+    assert.equal(await page.evaluate(()=>topics.filter(t=>t.researchPlan?.seriesTitle==="QA 技术革命").length),0,"preview cannot write drafts");
+    assert.equal(await page.locator("#rlApply").isDisabled(),false,"the explicit apply button is the confirmation");
     await page.locator("#rlApply").click();
     await page.locator("#section-library.active").waitFor();
     assert.equal(await page.evaluate(()=>topics.filter(t=>t.researchPlan?.seriesTitle==="QA 技术革命").length),6);
@@ -581,6 +582,8 @@ async function main() {
       saveTopics();
       showPrompt(t);
     });
+    assert.ok(!(await page.locator("#promptBox").inputValue()).includes("#264769"),"previous prompt is preserved until explicit regeneration");
+    await page.locator("#generatePrompt").click();
     const vibePrompt=await page.locator("#promptBox").inputValue();
     assert.ok(vibePrompt.includes("Vibe Coding 爆火")&&vibePrompt.includes("极简产品风")&&vibePrompt.includes("#264769"),"real Vibe Coding test topic inherits saved style");
     assert.ok(vibePrompt.includes("02_公众号排版预览.html")&&vibePrompt.includes("images/03_正文配图.jpg"),"full material package contract survives topic/style switching");

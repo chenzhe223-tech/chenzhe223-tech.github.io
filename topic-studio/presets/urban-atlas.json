@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "davylab_urban_atlas",
+  "name": "城市图鉴 · 斜俯视微缩建筑",
+  "version": "1.0.0",
+  "status": "integration_candidate",
+  "description": "一套编辑插画风格，两个镜头距离。以轴测感的建筑体块、旧城与新城的冷暖对照、可读的街道组织画面。",
+  "output": {"width":1080,"height":1440,"aspectRatio":"3:4","format":"png","credit":"By DAVYLAB"},
+  "defaultVariant": "skyline",
+  "inputs": {
+    "required": ["title","subject"],
+    "optional": ["subtitle","place","era","landmarks","sourceLabel","factualMode"],
+    "factualMode": {"default":"illustrative","values":["illustrative","documentary"]},
+    "factRule": "真实地点可依照已核实资料描绘地标；地标关系未经核实、重组或想象时，标注「示意插画」；不当作地图、航拍或现状证据。"
+  },
+  "palette": {
+    "ink":"#10283D",
+    "towerNavy":"#193951",
+    "glassBlue":"#3D7397",
+    "skyBlue":"#B6D3DC",
+    "tileAmber":"#CB783B",
+    "brickRed":"#AC4937",
+    "stone":"#E1D9C8",
+    "streetGray":"#717E82",
+    "textLight":"#FFFFFF",
+    "vegetationOptional":"#6D7B6F"
+  },
+  "type": {
+    "fontFamilies":["Source Han Sans SC","Noto Sans SC","Microsoft YaHei","sans-serif"],
+    "title":{"sizePx":[72,108],"weight":700,"maxLines":2},
+    "subtitle":{"sizePx":[32,44],"weight":500,"maxLines":2},
+    "credit":{"sizePx":28,"weight":500},
+    "safeMarginPx":64,
+    "minContrastRatio":4.5,
+    "overflowPolicy":"先降字号但不低于下限；仍溢出则切换独立标题带或提示改短，不截断、不改写原标题。"
+  },
+  "art": {
+    "prompt":"原创建筑编辑插画。高视角斜俯看，可同时看到建筑屋顶与两侧立面，有轴测和微缩城市模型的观感，不要求严格等距投影。统一斜向光和阴影，楼体用硬边色块和细密但规整的窗格、瓦片、路面标线表现；建筑密而不乱，先出现可读的建筑轮廓，再出现少量微型车辆和行人作为尺度。玻璃楼用冷蓝，传统屋顶和砖墙用暖橙赭红，街面取中性灰；绿色仅当少量环境点色。根据变体处理留白和主景。输出独立无字底图，原创构图。",
+    "negativePrompt":"不要任何可读或伪造文字、字母、品牌标志、水印和二维码；避免鱼眼、夸张近大远小、楼体歪斜、道路中断、人车尺度异常、连续重复街区、霓虹赛博、过量纹理、塑料高光；不照搬参考的原始地标布局或素材。",
+    "productionRule":"应用只把原图当风格参考。底图生成与文字排版分两步，真实标题、署名和来源由排版层合成。底图有可读字样或伪字时，交付前必须清除或重生成。"
+  },
+  "variants": [
+    {
+      "id":"skyline",
+      "name":"天际线全景",
+      "references":[1,2],
+      "idealFor":["城市专题封面","区域发展","产业与地标报道"],
+      "composition":"前景老城和低层街区、中段高楼主群、远景淡色山线或天空；主路、水体或街区轴线把三层串联；主景可偏左或右，给标题留空间。",
+      "artDelta":"保留分明的天际线；在画面上方约20%预留浅天空或低细节区域，高塔不穿过标题。靠大体块组织远景，不用同样密度画满全幅。",
+      "layout":{"headerMode":"reserved_in_art","headerHeightRatio":0.20,"titleColor":"#10283D","fallback":"separate_solid_panel"}
+    },
+    {
+      "id":"street_dialogue",
+      "name":"古今街区",
+      "references":[3,4],
+      "idealFor":["城市历史","旅行文化","商业街区更新"],
+      "composition":"暖色屋顶或院落是第一焦点；冷色摩天楼作为体量和时代对照。沿连续斜向街道安排人车；允许楼体和屋檐在边缘裁切，避免失去方向。",
+      "artDelta":"镜头拉近，主体是一组传统街区或公共建筑，现代楼体形成侧框；让街面、院落和屋檐都能看清，保持一个主焦点。图片画满，不在高密屋顶上预留文字。",
+      "layout":{"headerMode":"separate_solid_panel","headerHeightRatio":0.20,"headerBackground":"#193951","titleColor":"#FFFFFF","fit":"保留主体与街道；按内容区比例生成或裁切，不把 3:4 底图强行拉伸。"}
+    }
+  ],
+  "qualityGates":[
+    {"id":"format","check":"验证实际 PNG 尺寸与当前输出目标一致，无拉伸；署名可见。"},
+    {"id":"typography","check":"标题和署名按输入逐字核对，正文至少 4.5:1 对比；缩到 360px 宽时标题清楚、不遮主体、不裁切。"},
+    {"id":"structure","check":"目视逐图检查第一眼有单一主景；街道连得上、建筑不扭曲、车辆和人比例可信、没有明显复制噪点或伪字。"},
+    {"id":"factuality","check":"真实城市的关键地标与来源逐项对照；若布局重组或资料不足，标为示意插画。"},
+    {"id":"series","check":"同主题不同篇章沿用同色板、字体和署名；每一篇仍输出独立图片。"}
+  ],
+  "example": {
+    "variant":"street_dialogue",
+    "title":"一条老街，读懂城市更新",
+    "subtitle":"传统街区与现代商业如何共存",
+    "subject":"原创示意：传统沿街商铺与现代商业综合体同框，沿街步行空间作为主线",
+    "factualMode":"illustrative"
+  }
+}

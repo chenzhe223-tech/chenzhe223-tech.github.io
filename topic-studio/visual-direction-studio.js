@@ -3,6 +3,113 @@
 "use strict";
 if(typeof topics==="undefined"||typeof $!=="function")return;
 const STORAGE="davylab-visual-direction-v1";
+/* INKORA · local poster composition; images never leave the browser. */
+const atlas=(() => {
+"use strict";
+const id="urban-atlas";
+const variants=Object.freeze({
+  skyline:{name:"天际线全景",layout:"前景低层老城、中景高楼主群、远处淡化；道路或河岸连接三层。顶部避开高塔，给标题留出低细节区。",panel:"#B6D3DC",ink:"#10283D",brand:"#193951"},
+  street_dialogue:{name:"古今街区",layout:"暖色屋顶或院落为主景，冷蓝高楼作对照，连续斜向街道安排人车。标题用独立深蓝色带，不盖住屋檐。",panel:"#193951",ink:"#FFFFFF",brand:"#E1D9C8"}
+});
+const variantFor=x=>Object.hasOwn(variants,x)?x:"skyline";
+const outputLine="独立 3:4 海报 PNG（1080×1440）：先生成无字原创底图，再在 INKORA 或排版工具叠加标题、来源与 By DAVYLAB。真实地标及位置关系未核实或经过重组时标「示意插画」。公众号封面原有尺寸不变。";
+const preset={id,name:"城市图鉴 · 斜俯视微缩建筑",bg:"#B6D3DC",primary:"#193951",accent:"#CB783B",ink:"#10283D",texture:"斜俯视看到屋顶和立面；建筑采用硬边色块、统一斜光、规律窗格与瓦片，不强制严格等距投影。",type:"标题粗体无衬线，字号 72–108px，最多两行，安全边距 64px；不截断或改写标题。",layout:variants.skyline.layout,details:"蓝灰玻璃楼衬暖橙瓦顶，街道连贯，少量人车作比例。仅借鉴风格，不照搬原参考布局。",avoid:"不要模型生成文字、标志、水印或二维码；不要鱼眼、霓虹、主景遮挡、扭曲街道或夸张人车尺度。"};
+const width=1080,height=1440,margin=64,usable=width-2*margin,band=288,footer=108;
+const font='"Source Han Sans SC","Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif';
+const $=id=>document.getElementById(id);
+function lines(ctx,text,maxWidth,limit){
+ const words=typeof Intl.Segmenter==="function"?[...new Intl.Segmenter("zh",{granularity:"grapheme"}).segment(text)].map(x=>x.segment):Array.from(text);
+ const out=[];let row="";
+ for (const word of words){
+  if(ctx.measureText(row+word).width>maxWidth){
+   if(!row||out.length===limit-1)return null;
+   out.push(row);row="";
+   if(ctx.measureText(word).width>maxWidth)return null;
+  }
+  row+=word;
+ }
+ return [...out,row];
+}
+function crop(ctx,bitmap,y,h){
+ const scale=Math.max(width/bitmap.width,h/bitmap.height);
+ const w=bitmap.width*scale,drawH=bitmap.height*scale;
+ ctx.save();ctx.beginPath();ctx.rect(0,y,width,h);ctx.clip();
+ ctx.drawImage(bitmap,(width-w)/2,y+(h-drawH)/2,w,drawH);ctx.restore();
+}
+function draw(canvas,bitmap,kind,{title,source,illustrative}){
+ const v=variants[variantFor(kind)];
+ canvas.width=width;canvas.height=height;
+ const ctx=canvas.getContext("2d");ctx.textBaseline="alphabetic";
+ let fitted=null;
+ for(const maxLines of [1,2]){
+ for(let size=108;size>=72;size-=4){
+  ctx.font="700 "+size+"px "+font;
+  const result=lines(ctx,title,usable,maxLines);
+  if(result){fitted={size,result};break}
+ }
+ if(fitted)break;
+ }
+ if(!fitted)throw Error("标题在最小字号下仍超过两行，请缩短标题。原文未修改。");
+ const {size,result}=fitted,lh=Math.round(size*1.17);
+ ctx.fillStyle=v.panel;ctx.fillRect(0,0,width,height);
+ crop(ctx,bitmap,band,height-band-footer);
+ ctx.fillStyle="#CB783B";ctx.fillRect(margin,37,46,5);
+ ctx.font="700 "+size+"px "+font;ctx.fillStyle=v.ink;
+ const y=result.length===1?166:Math.round(56+size*0.83);
+ result.forEach((row,i)=>ctx.fillText(row,margin,y+i*lh));
+ ctx.fillStyle=v.ink;ctx.font="500 28px "+font;
+ if(illustrative)ctx.fillText("示意插画",margin,height-63);
+ if(source){
+  const footerLines=lines(ctx,"来源："+source,illustrative?usable-250:usable,1);
+  if(!footerLines)throw Error("来源标注过长，请用短名称。原文未修改。");
+  ctx.fillText(footerLines[0],illustrative?margin+150:margin,height-63);
+ }
+ ctx.fillStyle=v.brand;ctx.fillText("By DAVYLAB",margin,height-23);
+}
+function init(getVariant,getTitle){
+ const file=$("urbanPosterImage"),canvas=$("urbanPosterCanvas"),download=$("urbanPosterDownload"),status=$("urbanPosterStatus");
+ if(!file||!canvas||!download||!status)return;
+ const title=$("urbanPosterTitle"),source=$("urbanPosterSource"),illustrative=$("urbanPosterIllustrative");
+ let bitmap=null,sequence=0,titleEdited=false;
+ function redraw(){
+  const value=(title.value||getTitle()).trim();
+  if(!titleEdited)title.placeholder=getTitle()||"使用选题标题，也可单独填写";
+  download.disabled=true;canvas.hidden=true;
+  if(!bitmap){status.textContent="先上传自己的无字底图，或用制作规范到生图工具生成底图。";return}
+  if(!value){status.textContent="请输入海报标题，或填写文章主题。";return}
+  try{
+   draw(canvas,bitmap,getVariant(),{title:value,source:source.value.trim(),illustrative:illustrative.checked});
+   canvas.hidden=false;download.disabled=false;status.textContent="已排版。请检查画面和文字后下载 1080×1440 PNG。";
+  }catch(err){status.textContent=err.message}
+ }
+ file.addEventListener("change",async()=>{
+  const run=++sequence;bitmap?.close();bitmap=null;redraw();
+  const selected=file.files?.[0];if(!selected)return;
+  if(!/^image\/(png|jpeg|webp)$/.test(selected.type)||selected.size>20*1024*1024){status.textContent="请选择不超过 20 MB 的 PNG、JPEG 或 WebP。";return}
+  status.textContent="正在读取底图…";
+  try{
+   const decoded=await createImageBitmap(selected);
+   if(run!==sequence){decoded.close();return}
+   if(Math.min(decoded.width,decoded.height)<360||decoded.width*decoded.height>32e6){decoded.close();status.textContent="底图短边至少 360px，总像素不超过 3200 万。";return}
+   bitmap=decoded;redraw();
+  }catch{if(run===sequence)status.textContent="无法读取这张底图，请重新选择。"}
+ });
+ title.addEventListener("input",()=>{titleEdited=Boolean(title.value);redraw()});
+ source.addEventListener("input",redraw);illustrative.addEventListener("change",redraw);
+ download.addEventListener("click",()=>{
+ const name=variants[variantFor(getVariant())].name;
+ canvas.toBlob(blob=>{
+  if(!blob){status.textContent="PNG 导出失败，请重试。";return}
+  const url=URL.createObjectURL(blob),link=document.createElement("a");
+  link.href=url;link.download="DAVYLAB-城市图鉴-"+name+".png";link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+ },"image/png");
+ });
+ return redraw;
+}
+return Object.freeze({preset,variants,variantFor,outputLine,init});
+})();
+
 const PRESETS=[
 {id:"doodle",name:"涂鸦贴纸风",bg:"#FFF8E8",primary:"#FFD640",accent:"#6E96FF",ink:"#141414",texture:"纯色奶油底、6px 粗黑描边、右下 10px 纯黑硬阴影",type:"粗黑无衬线；1080px 宽正文图文字不低于30px",layout:"左上标题胶囊＋中央单一概念＋粗黑箭头",details:"方头机器人、火柴人、四角星；彩色不超过五种",avoid:"渐变、模糊阴影、写实照片、emoji、文字过密"},
 {id:"editorial",name:"科技杂志风",bg:"#F7F5EE",primary:"#19314B",accent:"#3C82EC",ink:"#14253A",texture:"暖白纸感、克制照片/概念拼贴、低对比纹理",type:"高对比衬线大标题＋清爽中文无衬线",layout:"杂志网格；左侧标题，右侧主视觉，适度留白",details:"科技概念物、真实来源图像和精准图注",avoid:"霓虹紫蓝、无意义机器人、未经授权的现实人物照片"},
@@ -11,6 +118,8 @@ const PRESETS=[
 {id:"comic",name:"纪实漫画风",bg:"#F4EDE1",primary:"#32485C",accent:"#D47E59",ink:"#201C1A",texture:"手绘版画颗粒、故事分镜线条",type:"短旁白，中文文字后期可控排版",layout:"单一戏剧场景＋视线方向清晰的分镜",details:"统一人物设定；事实与改编明确区分",avoid:"伪造新闻现场、侵犯肖像、文字溢出"},
 {id:"minimal",name:"极简产品风",bg:"#F6F8FB",primary:"#264769",accent:"#55A7C4",ink:"#17212C",texture:"苹果式极简几何、轻材质、柔和自然光",type:"精炼产品标题、克制信息层级",layout:"一个产品核心界面为主，四周留白",details:"只使用真实已验证的产品界面和功能",avoid:"假截图、伪造按钮、虚构已经上线的能力"}
 ];
+if(atlas)PRESETS.push(atlas.preset);
+let redrawPoster;
 let activeId="",choices=[],index=0,loading=false;
 const el=id=>document.getElementById(id);
 const esc=v=>typeof safe==="function"?safe(v):String(v).replace(/</g,"&lt;");
@@ -23,13 +132,14 @@ function isLab(){return /AI 实验室合集|DAVYLAB.*AI 实验室|涂鸦贴纸/.
 function chooseIds(s){
  if(isLab())return["doodle","diagram","minimal"];
  const x=String(s||"").toLowerCase();
+ if(atlas&&/城市更新|古城|街区|天际线|城市历史|建筑遗产|老街|城市专题/.test(x))return[atlas.preset.id,"editorial","comic"];
  if(/漫画|小说|故事|历史|人物|worldtoon/.test(x))return["comic","editorial","doodle"];
  if(/采购|成本|财报|市场|投资|经济|结算|金融|商业|数据/.test(x))return["business","editorial","diagram"];
  if(/supabase|skill|agent|智能体|原理|教程|学习|科普|rag|数据库|知识|模型/.test(x))return["diagram","doodle","editorial"];
  if(/应用|设计|界面|产品|开发|工具|部署|logo|ui/.test(x))return["minimal","editorial","diagram"];
  return["editorial","doodle","diagram"];
 }
-function fromPreset(id){const p=PRESETS.find(x=>x.id===id)||PRESETS[0];return{preset:p.id,name:p.name,background:p.bg,primary:p.primary,accent:p.accent,text:p.ink,texture:p.texture,typography:p.type,composition:p.layout,details:p.details,avoid:p.avoid,mood:"清晰、克制、富有辨识度",extra:"",artDirection:"",source:"rule"}}
+function fromPreset(id,variant){const p=PRESETS.find(x=>x.id===id)||PRESETS[0];const key=p.id===atlas?.preset.id?atlas.variantFor(variant):undefined;return{preset:p.id,name:p.name,...(key?{posterVariant:key,posterVariantName:atlas.variants[key].name}:{}),background:p.bg,primary:p.primary,accent:p.accent,text:p.ink,texture:p.texture,typography:p.type,composition:key?atlas.variants[key].layout:p.layout,details:p.details,avoid:p.avoid,mood:"清晰、克制、富有辨识度",extra:"",artDirection:"",source:"rule"}}
 function picks(){return chooseIds(context()).map(fromPreset)}
 function updateSelect(){
  const s=el("vdSelectTopic");if(!s)return;
@@ -43,7 +153,9 @@ function capture(){
 }
 function populate(c){
  for(const [id,key] of Object.entries(FIELDS))if(el(id))el(id).value=c[key]||"";
- el("vdPreset").value=c.preset||"custom";renderPreview();
+ el("vdPreset").value=c.preset||"custom";
+ if(el("vdUrbanVariantField")){const active=c.preset===atlas.preset.id;el("vdUrbanVariantField").hidden=!active;el("vdUrbanPoster").hidden=!active;el("vdUrbanVariant").value=atlas.variantFor(c.posterVariant);}
+ renderPreview();
 }
 function renderCards(){
  const root=el("vdChoiceCards");if(!root)return;
@@ -57,6 +169,7 @@ function renderPreview(){
  if(el("vdPreviewTitle"))el("vdPreviewTitle").textContent=theme()||"一篇文章的专属视觉";
  if(el("vdInnerSubtitle"))el("vdInnerSubtitle").textContent=(c.composition||"一图一个概念").slice(0,42);
  el("vdSwatches")?.querySelectorAll("i").forEach((node,i)=>node.style.background=parts[i][1]);
+ if(c.preset===atlas?.preset.id)redrawPoster?.();
 }
 function notice(text,kind="info"){const e=el("vdFeedback");if(e){e.textContent=text;e.dataset.kind=kind}}
 function rules(){
@@ -65,7 +178,9 @@ function rules(){
  notice("已按文章主题与品牌规范推荐三套方案（规则匹配，非模型调用）。","success");
 }
 function normalize(raw){
- const base=fromPreset(raw.preset),c={...base,...raw};
+ const base=fromPreset(raw.preset,raw.posterVariant),c={...base,...raw};
+ if(c.preset===atlas?.preset.id){c.posterVariant=base.posterVariant;c.posterVariantName=base.posterVariantName;}
+ else{delete c.posterVariant;delete c.posterVariantName;}
  for(const k of ["background","primary","accent","text"])c[k]=hex(raw[k],base[k]);
  for(const k of ["texture","typography","composition","details","avoid","mood","extra","artDirection"])c[k]=short(raw[k]||base[k],1000);
  return c;
@@ -91,6 +206,7 @@ function spec(){
  "","## 整体视觉","风格："+c.name,"背景："+hex(c.background,"#FFF8E8"),"主色："+hex(c.primary,"#FFD640"),"点缀色："+hex(c.accent,"#6E96FF"),"文字色："+hex(c.text,"#141414"),
  "情绪："+c.mood,"材质："+c.texture,"排版："+c.typography,"构图："+c.composition,"核心元素："+c.details,"避免："+c.avoid,
  "AI 艺术指导："+(c.artDirection||"无"),"自定义要求："+(c.extra||"无"),"",
+ ...(c.preset===atlas?.preset.id?["## 城市图鉴 · 海报","构图："+atlas.variants[atlas.variantFor(c.posterVariant)].name,atlas.outputLine,""] : []),
  "## 图片交付清单",
  "1. 文章封面 900×383：标题“"+theme()+"”；左上角标题区域，单一核心视觉，署名 DAVYLAB。",
  "2. 正文图 1080px 宽：根据正文段落选择一个最重要的概念，不凭空生成事实、数据与截图。",
@@ -137,8 +253,26 @@ async function ai(){
  }catch(err){notice("AI 分析未完成："+(err.name==="AbortError"?"请求超时":String(err.message||err))+"。当前规则方案保留。","error")}
  finally{clearTimeout(timer);btn.disabled=false;btn.textContent="AI 深度匹配";loading=false}
 }
+// The existing visual module owns this markup. No change to the discovery HTML or data jobs.
+function mountUrbanPoster(){
+ const palette=el("vdPreset")?.closest(".vd-panel")?.querySelector(".vd-color-grid");
+ const caption=el("vdInnerPreview")?.parentElement?.parentElement;
+ if(!palette||!caption)return false;
+ palette.insertAdjacentHTML("beforebegin","<div class=\"vd-field\" id=\"vdUrbanVariantField\" hidden><label for=\"vdUrbanVariant\">城市图鉴构图</label><select id=\"vdUrbanVariant\"><option value=\"skyline\">天际线全景</option><option value=\"street_dialogue\">古今街区</option></select></div>");
+ caption.insertAdjacentHTML("afterend","<div id=\"vdUrbanPoster\" hidden>\n      <div class=\"vd-panel-title\"><h2>城市图鉴 · 海报排版</h2><span>本地导出 PNG</span></div>\n      <p class=\"vd-help\">上传已有的无字底图后合成海报；这里不调用生图模型，也不上传图片。</p>\n      <div class=\"vd-field\"><label for=\"urbanPosterImage\">本地无字底图</label><input id=\"urbanPosterImage\" type=\"file\" accept=\"image/png,image/jpeg,image/webp\"></div>\n      <div class=\"vd-field\"><label for=\"urbanPosterTitle\">海报标题（留空沿用选题）</label><input id=\"urbanPosterTitle\" type=\"text\" maxlength=\"180\"></div>\n      <div class=\"vd-field\"><label for=\"urbanPosterSource\">来源短名（可选）</label><input id=\"urbanPosterSource\" type=\"text\" maxlength=\"64\"></div>\n      <label class=\"vd-form-check\"><input id=\"urbanPosterIllustrative\" type=\"checkbox\" checked> 标注「示意插画」（地标位置与空间关系未核实或重组时保留）</label>\n      <p id=\"urbanPosterStatus\" class=\"vd-help\" role=\"status\"></p>\n      <canvas id=\"urbanPosterCanvas\" aria-label=\"城市图鉴海报预览\" hidden></canvas>\n      <button class=\"btn primary\" id=\"urbanPosterDownload\" type=\"button\" disabled>下载海报 PNG</button>\n    </div>");
+ return true;
+}
 function setup(){
  if(!el("section-visual"))return;
+ if(mountUrbanPoster()){
+  redrawPoster=atlas.init(()=>choices[index]?.posterVariant,theme);
+  el("vdUrbanVariant").addEventListener("change",e=>{
+   capture();const c=choices[index];if(c?.preset!==atlas.preset.id)return;
+   const key=atlas.variantFor(e.target.value);
+   Object.assign(c,{posterVariant:key,posterVariantName:atlas.variants[key].name,composition:atlas.variants[key].layout});
+   populate(c);notice("已切换城市图鉴构图；标题、配色和其他手动设置已保留。");
+  });
+ }
  el("vdPreset").innerHTML=PRESETS.map(p=>'<option value="'+p.id+'">'+esc(p.name)+'</option>').join("")+'<option value="custom">自定义混合</option>';
  updateSelect();
  el("vdSelectTopic").addEventListener("change",e=>load(e.target.value));
@@ -146,7 +280,7 @@ function setup(){
  el("vdAiMatch").addEventListener("click",ai);
  el("vdConnect").addEventListener("click",()=>{const d=el("importDialog");if(d?.showModal&&!d.open)d.showModal();notice("在弹窗连接念头盒账号后，返回这里点击 AI 深度匹配。")});
  el("vdPreset").addEventListener("change",e=>{
-  capture();const prev=choices[index],id=e.target.value;if(id==="custom"){prev.preset="custom";renderCards();renderPreview();return}
+  capture();const prev=choices[index],id=e.target.value;if(id==="custom"){prev.preset="custom";renderCards();populate(prev);return}
   choices[index]={...fromPreset(id),mood:prev.mood,extra:prev.extra,artDirection:prev.artDirection,source:prev.source};
   renderCards();populate(choices[index]);notice("已切换模板，保留了用户自定义补充。")
  });

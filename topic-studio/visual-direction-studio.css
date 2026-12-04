@@ -73,3 +73,11 @@
 @media(max-width:700px){.vd-heading{padding:1px 0 13px}.vd-heading h1{font-size:23px}.vd-heading p{font-size:12px}.vd-head-tag{display:none}.vd-shell{gap:11px}.vd-column{gap:11px}#section-visual .vd-panel{padding:14px}.vd-choice-list{gap:6px}.vd-choice{padding:6px}.vd-choice.selected{padding:5px}.vd-mini{height:65px}.vd-preview-stage strong{font-size:clamp(12px,3.2vw,25px)}.vd-preview-stage .vd-preview-kicker{font-size:8px}.vd-preview-stage small{font-size:8px}.vd-color-grid{gap:6px}.vd-preview-inline{grid-template-columns:1fr auto}.vd-inner-preview{min-width:130px}}
 @media(max-width:360px){.vd-row{grid-template-columns:1fr}.vd-choice-copy strong{font-size:10px}.vd-choice-copy small{font-size:8px}.vd-inner-preview{min-width:112px}.vd-color-field label{font-size:9px}.vd-preview-stage strong{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.vd-choice{transition:none}.vd-choice:hover{transform:none}}
+
+/* Urban Atlas preview uses the finished canvas; its scale never affects download. */
+#vdUrbanPoster{margin-top:20px;padding-top:16px;border-top:1px solid var(--line,#e5e3df)}
+#vdUrbanPoster[hidden],#vdUrbanVariantField[hidden],#urbanPosterCanvas[hidden]{display:none}
+#urbanPosterImage{max-width:100%;min-width:0}
+#urbanPosterCanvas{display:block;width:min(100%,420px);height:auto;margin:12px auto;border-radius:8px}
+#urbanPosterDownload{min-height:44px;margin-top:8px}
+.vd-form-check{display:flex;align-items:flex-start;gap:8px;line-height:1.5}
