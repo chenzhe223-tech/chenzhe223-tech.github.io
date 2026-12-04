@@ -1,16 +1,55 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-02T22:49:48+00:00",
+  "checked_at": "2026-12-04T02:04:10+00:00",
   "count": 100,
   "articles": [
     {
-      "id": "ext-a631707a165c217812",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing ",
-      "date": "2026-12-02",
-      "original_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "source": "GitHub AI 官方博客",
+      "id": "ext-be1b86c481c302c682",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many ",
+      "date": "2026-12-03",
+      "original_url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-6244588b32d4dc9c3d",
+      "title": "datasette-graphql 3.1a0",
+      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables tha",
+      "date": "2026-12-03",
+      "original_url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-992686e9c7cda3b9c9",
+      "title": "Quoting Matthew Prince",
+      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe",
+      "date": "2026-12-03",
+      "original_url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-c86dc9c84cf7f4909b",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "",
+      "date": "2026-12-03",
+      "original_url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
@@ -18,12 +57,51 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-b63be8ae138dbd99f7",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "id": "ext-cbe7fe7c43bf2c4248",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "summary": "",
-      "date": "2026-12-02",
-      "original_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "date": "2026-12-03",
+      "original_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-70f15eaf69d2d8ffd9",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNatu",
+      "date": "2026-12-02",
+      "original_url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-e08fbd48b04ee7ac04",
+      "title": "datasette 1.0a47",
+      "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can ",
+      "date": "2026-12-02",
+      "original_url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-a631707a165c217812",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing ",
+      "date": "2026-12-02",
+      "original_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub AI 官方博客",
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
@@ -49,6 +127,19 @@
       "summary": "",
       "date": "2026-12-02",
       "original_url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-b63be8ae138dbd99f7",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "",
+      "date": "2026-12-02",
+      "original_url": "https://huggingface.co/blog/allenai/molmoweb2",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
@@ -326,6 +417,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-edaed740a369273314",
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "",
+      "date": "2026-11-28",
+      "original_url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -655,6 +759,19 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
+      "id": "ext-00d52199bef25f9eda",
+      "title": "How to build and maintain an agentic evaluation",
+      "summary": "",
+      "date": "2026-11-23",
+      "original_url": "https://huggingface.co/blog/agentic-evals",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
       "id": "ext-e59fe8be067f4ab68f",
       "title": "Ladybird's first alpha release",
       "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses ",
@@ -703,19 +820,6 @@
       "source_kind": "independent_original",
       "tags": [
         "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-00d52199bef25f9eda",
-      "title": "How to build and maintain an agentic evaluation",
-      "summary": "",
-      "date": "2026-11-23",
-      "original_url": "https://huggingface.co/blog/agentic-evals",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1199,110 +1303,6 @@
         "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-4cb58a6ed2a63999ae",
-      "title": "datasette-cluster-map 0.19",
-      "summary": "Release: datasette-cluster-map 0.19 One of the oldest Datasette plugins, and still one of my favorites. It now works with Datasette 1.0a42, and depends on the new datasette-leaflet to ensure OpenStreetMap tiles",
-      "date": "2026-11-13",
-      "original_url": "https://simonwillison.net/2026/Nov/13/datasette-cluster-map/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-e1058067669e2b5f7f",
-      "title": "datasette-leaflet 0.3",
-      "summary": "Release: datasette-leaflet 0.3 OpenStreetMap have a very reasonable policy that hits to their hosted tile server should send a referrer header . Datasette table pages used the Referrer-Policy: no-referrer HTTP ",
-      "date": "2026-11-13",
-      "original_url": "https://simonwillison.net/2026/Nov/13/datasette-leaflet/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-cdc8eef67bc55a0d0f",
-      "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-      "summary": "",
-      "date": "2026-11-13",
-      "original_url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-96c7f67bef86f83160",
-      "title": "XYBench: Helping with the problem behind the question",
-      "summary": "",
-      "date": "2026-11-13",
-      "original_url": "https://huggingface.co/blog/allenai/xybench",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-84ec87286cb35a64f4",
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "summary": "",
-      "date": "2026-11-12",
-      "original_url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-cbda9238a3684b28e4",
-      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-      "summary": "",
-      "date": "2026-11-12",
-      "original_url": "https://huggingface.co/blog/3d-lora-finetuning",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-c3441c4662617c1734",
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any ag",
-      "date": "2026-11-12",
-      "original_url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-      "source": "GitHub AI 官方博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-8bc9138e516754eb54",
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any ag",
-      "date": "2026-11-12",
-      "original_url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-      "source": "GitHub AI 官方博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
     }
   ],
   "sources": [
@@ -1319,7 +1319,7 @@
     {
       "source": "Hugging Face 博客",
       "status": "ok",
-      "count": 33
+      "count": 32
     }
   ],
   "note": "Original public metadata only; NOT XNews translated articles."

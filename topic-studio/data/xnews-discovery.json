@@ -3,9 +3,77 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-02T22:49:48+00:00",
-  "count": 68,
+  "synced_at": "2026-12-04T02:04:10+00:00",
+  "count": 72,
   "articles": [
+    {
+      "id": "anthropic-honeytokens",
+      "date": "2026-12-03",
+      "title": "回放1753次Siren会话后，蜜罐令牌能拦住大约93%的逃逸",
+      "summary": "Anthropic Frontier Red Team把蜜罐令牌写成拒绝字符串，模型一读到就中止生成。令牌检查是事后回放，不是当时在评测里现场运行。他们还开源了一个接入推理钩子的Rust实现。",
+      "original_url": "https://www.anthropic.com/research/honeytokens",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-honeytokens",
+      "tags": [
+        "Anthropic",
+        "Frontier Red Team",
+        "security",
+        "agents",
+        "honeytokens"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-2026-midterms",
+      "date": "2026-12-03",
+      "title": "司法竞选里，73%的选举对话会请Claude帮忙权衡，参议院只有11%",
+      "summary": "Anthropic分析了2026年美国中期选举前后的抽样对话。选举日当天，约9.6%的美国Claude.ai对话碰到政治，约5.3%直接谈选举或投票。作者写明，对话样本不能直接换算成人数。",
+      "original_url": "https://www.anthropic.com/research/2026-midterms",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-2026-midterms",
+      "tags": [
+        "Anthropic",
+        "elections",
+        "Claude",
+        "usage study",
+        "research"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-wellbeing-ai-use",
+      "date": "2026-12-02",
+      "title": "能力感从4.21降到4.12，Anthropic没在用量里找到解释",
+      "summary": "这项观察性研究跟踪了约2000名Claude用户，其中624人半年后再次作答。和幸福感一起变动的，主要是用得是否有意。用了多久，几乎看不出差别。作者明确说，这还推不出因果关系。",
+      "original_url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-wellbeing-ai-use",
+      "tags": [
+        "Anthropic",
+        "wellbeing",
+        "Claude",
+        "research",
+        "survey"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-finding-logic-bugs",
+      "date": "2026-12-02",
+      "title": "不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个",
+      "summary": "Anthropic Frontier Red Team比较了四种用大模型找逻辑漏洞的方法。更简单的智能体代码审查和非正式正确性证明，明显强过给模糊测试或符号执行配大模型预言机。他们还用同样方法，在Caliptra、macOS、Rust编译器和Linux eBPF里找到了此前未公开的问题。",
+      "original_url": "https://www.anthropic.com/research/finding-logic-bugs",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-finding-logic-bugs",
+      "tags": [
+        "Anthropic",
+        "Frontier Red Team",
+        "security",
+        "logic bugs",
+        "Claude"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "deepmind-cellgemma",
       "date": "2026-12-01",
