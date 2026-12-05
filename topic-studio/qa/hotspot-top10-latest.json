@@ -1,13 +1,46 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-04T02:34:10+00:00",
-  "generated_at": "2026-12-04T02:34:15.120Z",
+  "source_synced_at": "2026-12-05T09:50:49+00:00",
+  "generated_at": "2026-12-05T09:50:52.845Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 183,
+  "available_sources": 186,
   "recommendations": [
     {
       "rank": 1,
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
+      "score": 98,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 18,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 53,
+      "channels": [
+        "Hacker News",
+        "XNews",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: Orange Code Space – Learn Coding in a Real IDE with a Socratic AI Tutor",
+          "url": "https://orangestudiocn.top/en/code-space",
+          "source": "Hacker News",
+          "published": "2026-12-02T12:56:46.000Z"
+        },
+        {
+          "title": "Port your codebase to Rust with AI coding agents",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "source": "Hacker News",
+          "published": "2026-12-04T22:30:07.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "id": "research",
       "name": "AI 科研与可验证发现",
       "score": 87,
@@ -18,11 +51,11 @@
         "readerFit": 15,
         "sourceTrace": 10
       },
-      "evidenceCount": 11,
+      "evidenceCount": 8,
       "channels": [
         "XNews",
         "GitHub Search",
-        "Hacker News"
+        "AI Radar"
       ],
       "exampleSources": [
         {
@@ -40,9 +73,42 @@
       ]
     },
     {
-      "rank": 2,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
+      "rank": 3,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 85,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 5,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 12,
+      "channels": [
+        "XNews",
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "聚变模拟的计算成本降了11.8倍，纠错量子比特从5650个降到4338个",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+          "source": "XNews",
+          "published": "2026-11-23T00:00:00.000Z"
+        },
+        {
+          "title": "Claude Code with Agent OS: 1.7× verified fixes per dollar on SWE-bench Verified",
+          "url": "https://ekamyth.ai/blog/claude-code-on-swe-bench-with-agent-os",
+          "source": "Hacker News",
+          "published": "2026-12-04T19:26:21.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
       "score": 85,
       "editorial_breakdown": {
         "freshness": 30,
@@ -51,105 +117,7 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 20,
-      "channels": [
-        "XNews",
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "提取受保护推理的成功率，从54.0%降到了0.2%",
-          "url": "https://openai.com/index/combatting-adversarial-distillation",
-          "source": "XNews",
-          "published": "2026-11-20T00:00:00.000Z"
-        },
-        {
-          "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-          "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-          "source": "The Verge AI",
-          "published": "2026-12-03T15:16:24.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 84,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 4,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 10,
-      "channels": [
-        "XNews",
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "175,187 个模块通过核验，Lean 社区认证了这段黎曼猜想证明",
-          "url": "https://alpo.ge/remark.pdf",
-          "source": "XNews",
-          "published": "2026-11-20T00:00:00.000Z"
-        },
-        {
-          "title": "聚变模拟的计算成本降了11.8倍，纠错量子比特从5650个降到4338个",
-          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-          "source": "XNews",
-          "published": "2026-11-23T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 83,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 6,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 28,
-      "channels": [
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: Linedesk – Open-source AI phone receptionist you can self-host",
-          "url": "https://github.com/linedesk/linedesk",
-          "source": "Hacker News",
-          "published": "2026-12-04T02:29:01.000Z"
-        },
-        {
-          "title": "英伟达发布CodonFM 5B开源密码子级RNA基础模型",
-          "url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model",
-          "source": "MarkTechPost",
-          "published": "2026-12-03T16:11:33.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 83,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 4,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 16,
+      "evidenceCount": 9,
       "channels": [
         "XNews",
         "Hacker News",
@@ -171,106 +139,75 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "agent-workflows",
       "name": "智能体进入真实工作流",
-      "score": 82,
+      "score": 83,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 2,
+        "observableDiscussion": 3,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 70,
+      "evidenceCount": 71,
       "channels": [
-        "Hacker News",
         "AI Radar",
+        "Hacker News",
         "XNews"
       ],
       "exampleSources": [
+        {
+          "title": "kevinap29/antigravity-custom-agents",
+          "url": "https://github.com/kevinap29/antigravity-custom-agents",
+          "source": "GitHub Skills",
+          "published": "2026-12-04T17:43:21.000Z"
+        },
         {
           "title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
           "url": "https://github.com/maxkxd/extremely-autonomous-agents",
           "source": "Hacker News",
           "published": "2026-12-03T12:29:03.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 3,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 17,
+      "channels": [
+        "Hacker News",
+        "XNews",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Claude Code with Agent OS: 1.7× verified fixes per dollar on SWE-bench Verified",
+          "url": "https://ekamyth.ai/blog/claude-code-on-swe-bench-with-agent-os",
+          "source": "Hacker News",
+          "published": "2026-12-04T19:26:21.000Z"
         },
         {
-          "title": "Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT",
-          "url": "https://github.com/aws-samples/sample-incident-response-agent",
+          "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
+          "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
           "source": "Hacker News",
-          "published": "2026-12-02T20:12:24.000Z"
+          "published": "2026-12-04T10:28:05.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 6,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 13,
-      "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "黄仁勋解释英伟达为何在2025年6月封禁Megaspeed",
-          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
-          "source": "TechCrunch AI",
-          "published": "2026-12-03T16:40:08.000Z"
-        },
-        {
-          "title": "Kioxia, Nvidia Begin 1.1 PB SSD-Based GPU Memory Expansion to Fix HBM Capacity",
-          "url": "https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits",
-          "source": "Hacker News",
-          "published": "2026-12-03T19:47:26.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "id": "skills",
       "name": "Skill 与 AI 工具技能化",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 5,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 13,
-      "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "richfrem/agent-plugins-skills",
-          "url": "https://github.com/richfrem/agent-plugins-skills",
-          "source": "GitHub Skills",
-          "published": "2026-11-20T01:32:19.000Z"
-        },
-        {
-          "title": "cloudflare/security-audit-skill",
-          "url": "https://github.com/cloudflare/security-audit-skill",
-          "source": "GitHub Skills",
-          "published": "2026-12-03T21:42:15.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
       "score": 81,
       "editorial_breakdown": {
         "freshness": 30,
@@ -279,55 +216,119 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 48,
+      "evidenceCount": 16,
       "channels": [
-        "Hacker News",
-        "XNews"
+        "AI Radar",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: Orange Code Space – Learn Coding in a Real IDE with a Socratic AI Tutor",
-          "url": "https://orangestudiocn.top/en/code-space",
-          "source": "Hacker News",
-          "published": "2026-12-02T12:56:46.000Z"
+          "title": "EWillemin/logisim-mcp-skill",
+          "url": "https://github.com/EWillemin/logisim-mcp-skill",
+          "source": "GitHub Skills",
+          "published": "2026-12-04T22:03:31.000Z"
         },
         {
-          "title": "Show HN: CodeYam, a free software factory for the coding agent you use",
-          "url": "https://github.com/codeyam-ai/codespaces-starter",
+          "title": "virgiliojr94/book-to-skill",
+          "url": "https://github.com/virgiliojr94/book-to-skill",
+          "source": "GitHub Skills",
+          "published": "2026-12-04T22:01:50.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 79,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 3,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 16,
+      "channels": [
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "用NVIDIA Tensor Flop Utilization大规模衡量GPU算力效率",
+          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+          "source": "NVIDIA Developer",
+          "published": "2026-12-04T16:00:00.000Z"
+        },
+        {
+          "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+          "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model",
+          "source": "MarkTechPost",
+          "published": "2026-12-04T05:28:03.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 78,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 15,
+        "observableDiscussion": 4,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 27,
+      "channels": [
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: Linedesk – Open-source AI phone receptionist you can self-host",
+          "url": "https://github.com/linedesk/linedesk",
           "source": "Hacker News",
-          "published": "2026-12-03T17:08:12.000Z"
+          "published": "2026-12-04T02:29:01.000Z"
+        },
+        {
+          "title": "Quantization topic on GitHub – The Key to run larger LLM's on lesser hardware",
+          "url": "https://github.com/topics/quantization",
+          "source": "Hacker News",
+          "published": "2026-12-05T06:58:09.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "memory",
-      "name": "Agent 记忆、检索和知识管理",
-      "score": 79,
+      "id": "models",
+      "name": "大模型新能力与评测真相",
+      "score": 77,
       "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 16,
-        "observableDiscussion": 4,
-        "readerFit": 19,
+        "freshness": 28,
+        "channelCoverage": 21,
+        "observableDiscussion": 3,
+        "readerFit": 15,
         "sourceTrace": 10
       },
-      "evidenceCount": 5,
+      "evidenceCount": 59,
       "channels": [
-        "Hacker News",
-        "AI Radar"
+        "AI Radar",
+        "XNews",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Agents from 4 AI lab work together to slain ender dragon",
-          "url": "https://www.kipiiler.me/blog/seven-agents-one-dragon",
-          "source": "Hacker News",
-          "published": "2026-12-03T23:41:09.000Z"
+          "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+          "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr",
+          "source": "InfoQ 中文",
+          "published": "2026-12-04T18:11:03.000Z"
         },
         {
-          "title": "Kioxia, Nvidia Begin 1.1 PB SSD-Based GPU Memory Expansion to Fix HBM Capacity",
-          "url": "https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits",
-          "source": "Hacker News",
-          "published": "2026-12-03T19:47:26.000Z"
+          "title": "司法竞选里，73%的选举对话会请Claude帮忙权衡，参议院只有11%",
+          "url": "https://www.anthropic.com/research/2026-midterms",
+          "source": "XNews",
+          "published": "2026-12-03T00:00:00.000Z"
         }
       ]
     }
