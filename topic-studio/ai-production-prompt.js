@@ -56,7 +56,7 @@ function visual(t){
  return ["【已保存的配图视觉方案｜必须遵守】","以下配置来源于该选题已保存的 visualPlan，禁止默默替换风格、色值或特殊限制。",...props.flatMap(([name,key])=>linesOf(a[key],name)), ...(a.preset==="urban-atlas"?["城市图鉴构图："+(a.posterVariant==="street_dialogue"?"古今街区":"天际线全景"),"如另制作独立贴图海报，导出 3:4（1080×1440）PNG；生成无字底图后叠加标题、来源与 By DAVYLAB。未核实或重组的地标关系标「示意插画」；不替换原公众号封面规格。"]:[]), "视觉方案状态："+v(a.reviewStatus||"draft")+"；图片状态："+v(a.assetStatus||"not_generated")+"（此为输入状态，不能视为图片交付）。"];
 }
 
-const layoutThemes=Object.freeze({alabaster:"白瓷黑金",vermilion:"冷墨赤朱",sage:"松石青岩",technology:"科技杂志",science:"科学杂志",finance:"财经杂志",literature:"文学杂志",culture:"人文杂志",minimal:"极简杂志"});
+const layoutThemes=Object.freeze({alabaster:"白瓷黑金",vermilion:"冷墨赤朱",sage:"松石青岩",technology:"科技杂志",science:"科学杂志",finance:"财经杂志",literature:"文学杂志",culture:"人文杂志",minimal:"极简杂志",editorial:"叙事画刊"});
 const layoutRoles=Object.freeze({intro:"开头导语",heading:"各级小标题",quote:"引用与重点引文",conclusion:"结尾总结"});
 function articleLayout(t){
  const a=t?.articleLayoutPlan;
@@ -64,11 +64,12 @@ function articleLayout(t){
  const color=x=>/^#[0-9a-f]{6}$/i.test(String(x||""))?String(x).toUpperCase():"";
  const colors=[["全文背景色",a.background],["正文文字色",a.text],["标题与强调色",a.accent],["标题主结构色",a.headingColor],["默认引用背景色",a.quoteBackground],["代码块背景色",a.codeBackground]].filter(x=>color(x[1])).map(([k,x])=>k+"："+color(x));
  const roles=Object.entries(layoutRoles).filter(([k])=>color(a.roles?.[k])).map(([k,label])=>label+"："+color(a.roles[k]));
- const heading={bar:"左侧细竖线",rule:"底部细分隔线",center:"居中小标题",plain:"无装饰标题"}[a.heading]||"清晰分级标题";
+ const heading={bar:"左侧细竖线",rule:"底部细分隔线",center:"居中小标题",plain:"无装饰标题",episode:"EPISODE 编号与居中短章名"}[a.heading]||"清晰分级标题";
  const blocks=(Array.isArray(a.blocks)?a.blocks:[]).slice(0,40).filter(b=>b&&color(b.background)&&typeof b.text==="string"&&b.text.trim()).map(b=>"原文定位「"+v(b.text,500)+"」（第"+Math.max(1,Math.floor(Number(b.occurrence)||1))+"次出现）→ "+color(b.background)+"；仅匹配实际存在的对应内容，不强行新增原文。");
  return ["【已保存的文章主题与排版方案｜必须遵守】",
  "以下是该选题作者保存的正文排版配置 articleLayoutPlan，与图片视觉方案独立；不得用配图风格覆盖正文版式。生产模式必须在实际 HTML 中落实，而非仅输出设计描述。",
  "杂志主题："+layoutThemes[a.theme]+"；"+colors.join("；")+"。",
+ ...(a.theme==="editorial"?["叙事画刊：外标题点题，内封用两句错落短语搭配可用实图；无图用文字内封。保留原文章节顺序。照片铺满，正文两侧留白24px，每章留白40px。文旅交替细节与场景；科技区分原理示意、厂商声明和独立测试并列明基线；财经图注明报告期、单位、币种和来源，区别实绩与预测。没有可靠数据就省略图表。"]:[]),
  "正文字体："+v(a.font||"系统无衬线字体",160)+"；正文字号："+(Number(a.fontSize)||16)+"px；正文行高："+(Number(a.lineHeight)||1.85)+"；文章标题约25px，小标题17–20px；小标题形式："+heading+"。",
  "手机优先：内容宽度100%，合理留白，图片宽度自适应，按段落、标题、引用、列表与图注组织，禁止横向溢出；优先采用 section/p/h1/h2/strong 等常规标签及行内 CSS，不依赖外部样式表、脚本、Web 字体或复杂布局。",
  ...(roles.length?["局部背景（按文章语义匹配）："+roles.join("；")+"。只对真实存在的对应区域应用。"]:[]),
