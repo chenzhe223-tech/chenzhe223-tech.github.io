@@ -1,9 +1,87 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-04T02:04:10+00:00",
+  "checked_at": "2026-12-05T09:13:10+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-a3f9a00ccdccfb7d7f",
+      "title": "Quoting Lawrence Lessig",
+      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring",
+      "date": "2026-12-05",
+      "original_url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-c973dd454d97bfb1bc",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasett",
+      "date": "2026-12-04",
+      "original_url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-bd25c335c971292adb",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly",
+      "date": "2026-12-04",
+      "original_url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-3b30c8abc8c2eb383a",
+      "title": "November sponsors-only newsletter",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineer",
+      "date": "2026-12-04",
+      "original_url": "https://simonwillison.net/2026/Dec/4/november/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-4d233fcb8e8623e42c",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "",
+      "date": "2026-12-04",
+      "original_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-5eca8860eaebf67e99",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "",
+      "date": "2026-12-04",
+      "original_url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-be1b86c481c302c682",
       "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
@@ -681,6 +759,19 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
+      "id": "ext-40ac33f40767aef997",
+      "title": "These are the gifts developers will actually want",
+      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually w",
+      "date": "2026-11-24",
+      "original_url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "source": "GitHub AI 官方博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
       "id": "ext-4915fa3466d2d3bdc6",
       "title": "datasette-charts 0.2a1",
       "summary": "Release: datasette-charts 0.2a1 Minor UI improvements: Collapsing the suggested charts section now leaves the chart visible. Following a link to a chart opens it with the suggestions collapsed for that visit. O",
@@ -720,12 +811,12 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-40ac33f40767aef997",
-      "title": "These are the gifts developers will actually want",
-      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually w",
+      "id": "ext-6a28e842b3bf4bfd84",
+      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
+      "summary": "",
       "date": "2026-11-24",
-      "original_url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-      "source": "GitHub AI 官方博客",
+      "original_url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+      "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
@@ -733,11 +824,11 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-6a28e842b3bf4bfd84",
-      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
+      "id": "ext-00d52199bef25f9eda",
+      "title": "How to build and maintain an agentic evaluation",
       "summary": "",
-      "date": "2026-11-24",
-      "original_url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+      "date": "2026-11-23",
+      "original_url": "https://huggingface.co/blog/agentic-evals",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
@@ -755,19 +846,6 @@
       "source_kind": "independent_original",
       "tags": [
         "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-00d52199bef25f9eda",
-      "title": "How to build and maintain an agentic evaluation",
-      "summary": "",
-      "date": "2026-11-23",
-      "original_url": "https://huggingface.co/blog/agentic-evals",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1223,84 +1301,6 @@
       "source_kind": "independent_original",
       "tags": [
         "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-81dba6fe40f7c0eb3a",
-      "title": "datasette-apps 0.4a0",
-      "summary": "Release: datasette-apps 0.4a0 Datasette Apps are sandboxed HTML and JavaScript applications that live inside Datasette - think Claude Artifacts, but these ones can run SQL queries against your data. 0.4a0 adds ",
-      "date": "2026-11-15",
-      "original_url": "https://simonwillison.net/2026/Nov/15/datasette-apps/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-d47427f5a2b9c3b358",
-      "title": "datasette-agent 0.6a0",
-      "summary": "Release: datasette-agent 0.6a0 Accumulated small fixes for Datasette Agent, my agent plugin for Datasette that lets you ask questions about your data. Most notably, it now adds an agent prompt directly to the D",
-      "date": "2026-11-15",
-      "original_url": "https://simonwillison.net/2026/Nov/15/datasette-agent/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-e9477865501b021526",
-      "title": "datasette-llm 0.1a11",
-      "summary": "Release: datasette-llm 0.1a11 datasette-llm is the intermediate plugin for Datasette that supports configuring LLMs for use with other Datasette plugins. This release adds support for OpenAI-compatible endpoint",
-      "date": "2026-11-14",
-      "original_url": "https://simonwillison.net/2026/Nov/14/datasette-llm/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-4f7f1f7fcbbee0ff75",
-      "title": "datasette-vega 0.7",
-      "summary": "Release: datasette-vega 0.7 A new release of Datasette's longest untouched plugin, for rendering charts (using Vega-Lite ) against data in a table or custom query. The last release was in July 2018! I finally b",
-      "date": "2026-11-14",
-      "original_url": "https://simonwillison.net/2026/Nov/14/datasette-vega/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-fdd50ca4a450e8ee56",
-      "title": "GitHub availability report: October 2026",
-      "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog .",
-      "date": "2026-11-13",
-      "original_url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
-      "source": "GitHub AI 官方博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-6841e619fcd7e8d937",
-      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "summary": "",
-      "date": "2026-11-13",
-      "original_url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     }
