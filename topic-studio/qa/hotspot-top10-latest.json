@@ -1,61 +1,96 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-05T09:50:49+00:00",
-  "generated_at": "2026-12-05T09:50:52.845Z",
+  "source_synced_at": "2026-12-06T09:29:59+00:00",
+  "generated_at": "2026-12-06T09:30:09.724Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 186,
+  "available_sources": 191,
   "recommendations": [
     {
       "rank": 1,
       "id": "coding",
       "name": "AI 编程与真实应用交付",
-      "score": 98,
+      "score": 99,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 18,
+        "observableDiscussion": 19,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 53,
+      "evidenceCount": 63,
       "channels": [
         "Hacker News",
-        "XNews",
-        "AI Radar"
+        "AI Radar",
+        "XNews"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: Orange Code Space – Learn Coding in a Real IDE with a Socratic AI Tutor",
-          "url": "https://orangestudiocn.top/en/code-space",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe",
           "source": "Hacker News",
-          "published": "2026-12-02T12:56:46.000Z"
+          "published": "2026-12-05T15:38:36.000Z"
         },
         {
-          "title": "Port your codebase to Rust with AI coding agents",
-          "url": "https://github.com/erkamyaman/rust-anything",
+          "title": "When did we decide coding agents could have our whole computers?",
+          "url": "https://sgnt.ai/p/agents-whole-computer",
           "source": "Hacker News",
-          "published": "2026-12-04T22:30:07.000Z"
+          "published": "2026-12-05T13:09:06.000Z"
         }
       ]
     },
     {
       "rank": 2,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 94,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 24,
+        "observableDiscussion": 12,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 12,
+      "channels": [
+        "XNews",
+        "Hacker News",
+        "GitHub Search",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "专门生图模型改的是整张位图，他用代码把鸮鹦鹉海报做成了可直接改字的SVG",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "source": "XNews",
+          "published": "2026-11-28T00:00:00.000Z"
+        },
+        {
+          "title": "Show HN: VisualCI – Open-source visual review for screenshots and PDFs",
+          "url": "https://visualci.com",
+          "source": "Hacker News",
+          "published": "2026-12-06T05:53:03.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "id": "research",
       "name": "AI 科研与可验证发现",
-      "score": 87,
+      "score": 92,
       "editorial_breakdown": {
-        "freshness": 28,
-        "channelCoverage": 21,
+        "freshness": 30,
+        "channelCoverage": 24,
         "observableDiscussion": 13,
         "readerFit": 15,
         "sourceTrace": 10
       },
-      "evidenceCount": 8,
+      "evidenceCount": 11,
       "channels": [
         "XNews",
         "GitHub Search",
-        "AI Radar"
+        "AI Radar",
+        "Hacker News"
       ],
       "exampleSources": [
         {
@@ -73,42 +108,41 @@
       ]
     },
     {
-      "rank": 3,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 85,
+      "rank": 4,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 88,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 5,
-        "readerFit": 19,
+        "channelCoverage": 18,
+        "observableDiscussion": 12,
+        "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 12,
+      "evidenceCount": 14,
       "channels": [
-        "XNews",
         "Hacker News",
         "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "聚变模拟的计算成本降了11.8倍，纠错量子比特从5650个降到4338个",
-          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-          "source": "XNews",
-          "published": "2026-11-23T00:00:00.000Z"
+          "title": "Ask HN: Retro computers had BASIC. Should modern computers boot into AI?",
+          "url": "https://news.ycombinator.com/item?id=50779744",
+          "source": "Hacker News",
+          "published": "2026-12-06T00:57:40.000Z"
         },
         {
-          "title": "Claude Code with Agent OS: 1.7× verified fixes per dollar on SWE-bench Verified",
-          "url": "https://ekamyth.ai/blog/claude-code-on-swe-bench-with-agent-os",
-          "source": "Hacker News",
-          "published": "2026-12-04T19:26:21.000Z"
+          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+          "source": "NVIDIA Blog",
+          "published": "2026-12-02T01:19:00.000Z"
         }
       ]
     },
     {
-      "rank": 4,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
+      "rank": 5,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
       "score": 85,
       "editorial_breakdown": {
         "freshness": 30,
@@ -117,172 +151,43 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 9,
-      "channels": [
-        "XNews",
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "专门生图模型改的是整张位图，他用代码把鸮鹦鹉海报做成了可直接改字的SVG",
-          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-          "source": "XNews",
-          "published": "2026-11-28T00:00:00.000Z"
-        },
-        {
-          "title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
-          "url": "https://visualci.com",
-          "source": "Hacker News",
-          "published": "2026-12-02T06:59:19.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 83,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 3,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 71,
+      "evidenceCount": 17,
       "channels": [
         "AI Radar",
-        "Hacker News",
-        "XNews"
+        "XNews",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "kevinap29/antigravity-custom-agents",
-          "url": "https://github.com/kevinap29/antigravity-custom-agents",
-          "source": "GitHub Skills",
-          "published": "2026-12-04T17:43:21.000Z"
+          "title": "DeepSeek 发布开源 AI 风险管控文件",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IaXp3bzdWUzZJLTVERWFaVkphOHM1RVRYM2V0c3MyYzYwTmlLRF83WV9oci04VDUxZFhoNmpBdE1FS0loeE96YXJJWQ?oc=5",
+          "source": "Google News China AI",
+          "published": "2026-12-05T11:02:11.000Z"
         },
         {
-          "title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
-          "url": "https://github.com/maxkxd/extremely-autonomous-agents",
-          "source": "Hacker News",
-          "published": "2026-12-03T12:29:03.000Z"
+          "title": "wpmcp/wordpress-safety-skills",
+          "url": "https://github.com/wpmcp/wordpress-safety-skills",
+          "source": "GitHub Skills",
+          "published": "2026-12-05T19:50:58.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 3,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 17,
-      "channels": [
-        "Hacker News",
-        "XNews",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "Claude Code with Agent OS: 1.7× verified fixes per dollar on SWE-bench Verified",
-          "url": "https://ekamyth.ai/blog/claude-code-on-swe-bench-with-agent-os",
-          "source": "Hacker News",
-          "published": "2026-12-04T19:26:21.000Z"
-        },
-        {
-          "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
-          "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-          "source": "Hacker News",
-          "published": "2026-12-04T10:28:05.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "skills",
-      "name": "Skill 与 AI 工具技能化",
-      "score": 81,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 4,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 16,
-      "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "EWillemin/logisim-mcp-skill",
-          "url": "https://github.com/EWillemin/logisim-mcp-skill",
-          "source": "GitHub Skills",
-          "published": "2026-12-04T22:03:31.000Z"
-        },
-        {
-          "title": "virgiliojr94/book-to-skill",
-          "url": "https://github.com/virgiliojr94/book-to-skill",
-          "source": "GitHub Skills",
-          "published": "2026-12-04T22:01:50.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 79,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 3,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 16,
-      "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "用NVIDIA Tensor Flop Utilization大规模衡量GPU算力效率",
-          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
-          "source": "NVIDIA Developer",
-          "published": "2026-12-04T16:00:00.000Z"
-        },
-        {
-          "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-          "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model",
-          "source": "MarkTechPost",
-          "published": "2026-12-04T05:28:03.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "id": "open-source",
       "name": "开源 AI 项目深度实测",
-      "score": 78,
+      "score": 83,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 15,
-        "observableDiscussion": 4,
+        "channelCoverage": 18,
+        "observableDiscussion": 6,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 27,
+      "evidenceCount": 25,
       "channels": [
-        "Hacker News"
+        "Hacker News",
+        "AI Radar"
       ],
       "exampleSources": [
         {
@@ -292,43 +197,139 @@
           "published": "2026-12-04T02:29:01.000Z"
         },
         {
-          "title": "Quantization topic on GitHub – The Key to run larger LLM's on lesser hardware",
-          "url": "https://github.com/topics/quantization",
+          "title": "DeepSeek 发布开源 AI 风险管控文件",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IaXp3bzdWUzZJLTVERWFaVkphOHM1RVRYM2V0c3MyYzYwTmlLRF83WV9oci04VDUxZFhoNmpBdE1FS0loeE96YXJJWQ?oc=5",
+          "source": "Google News China AI",
+          "published": "2026-12-05T11:02:11.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 83,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 3,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 13,
+      "channels": [
+        "XNews",
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "聚变模拟的计算成本降了11.8倍，纠错量子比特从5650个降到4338个",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+          "source": "XNews",
+          "published": "2026-11-23T00:00:00.000Z"
+        },
+        {
+          "title": "不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个",
+          "url": "https://www.anthropic.com/research/finding-logic-bugs",
+          "source": "XNews",
+          "published": "2026-12-02T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 79,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 2,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 71,
+      "channels": [
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
+          "url": "https://github.com/maxkxd/extremely-autonomous-agents",
           "source": "Hacker News",
-          "published": "2026-12-05T06:58:09.000Z"
+          "published": "2026-12-03T12:29:03.000Z"
+        },
+        {
+          "title": "Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT",
+          "url": "https://github.com/aws-samples/sample-incident-response-agent",
+          "source": "Hacker News",
+          "published": "2026-12-02T20:12:24.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "models",
+      "name": "大模型新能力与评测真相",
+      "score": 78,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 2,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 62,
+      "channels": [
+        "AI Radar",
+        "Hacker News",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "OpenAI 与 Anthropic 称新发现的密码学漏洞“并非迫在眉睫的威胁”",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+          "source": "TechCrunch AI",
+          "published": "2026-12-05T20:22:40.000Z"
+        },
+        {
+          "title": "Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4",
+          "url": "https://chenqiyuan.cn/article/intel-3440b4928f57d5437c4465a0",
+          "source": "AI圈报",
+          "published": "2026-12-05T16:07:52.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "models",
-      "name": "大模型新能力与评测真相",
-      "score": 77,
+      "id": "skills",
+      "name": "Skill 与 AI 工具技能化",
+      "score": 74,
       "editorial_breakdown": {
-        "freshness": 28,
-        "channelCoverage": 21,
-        "observableDiscussion": 3,
-        "readerFit": 15,
+        "freshness": 30,
+        "channelCoverage": 15,
+        "observableDiscussion": 0,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 59,
+      "evidenceCount": 14,
       "channels": [
-        "AI Radar",
-        "XNews",
-        "Hacker News"
+        "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-          "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr",
-          "source": "InfoQ 中文",
-          "published": "2026-12-04T18:11:03.000Z"
+          "title": "wpmcp/wordpress-safety-skills",
+          "url": "https://github.com/wpmcp/wordpress-safety-skills",
+          "source": "GitHub Skills",
+          "published": "2026-12-05T19:50:58.000Z"
         },
         {
-          "title": "司法竞选里，73%的选举对话会请Claude帮忙权衡，参议院只有11%",
-          "url": "https://www.anthropic.com/research/2026-midterms",
-          "source": "XNews",
-          "published": "2026-12-03T00:00:00.000Z"
+          "title": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "source": "GitHub Skills",
+          "published": "2026-12-05T20:20:30.000Z"
         }
       ]
     }
