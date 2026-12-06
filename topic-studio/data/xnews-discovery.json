@@ -3,9 +3,26 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-05T09:13:10+00:00",
-  "count": 73,
+  "synced_at": "2026-12-06T08:57:49+00:00",
+  "count": 74,
   "articles": [
+    {
+      "id": "anthropic-openai-cryptography-joint-statement",
+      "date": "2026-12-05",
+      "title": "两家实验室把自身系统的后量子迁移，从几年后提前到了2027年上半年",
+      "summary": "Anthropic和OpenAI在测试未发布模型时，分别发现了保护互联网的部分密码学里的数学弱点。他们判断，这不影响NIST后量子标准，对公众也构不成眼前的直接威胁，但已向美国政府报告，并把自身迁移提前到2027年上半年。",
+      "original_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-openai-cryptography-joint-statement",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "cryptography",
+        "post-quantum",
+        "security"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "anthropic-pacing-frontier",
       "date": "2026-12-04",
