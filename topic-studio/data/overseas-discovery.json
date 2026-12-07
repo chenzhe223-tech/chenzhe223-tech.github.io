@@ -1,13 +1,39 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-06T08:57:49+00:00",
+  "checked_at": "2026-12-07T08:20:50+00:00",
   "count": 100,
   "articles": [
     {
+      "id": "ext-9c2a900d50a2f11e05",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with U",
+      "date": "2026-12-07",
+      "original_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-3159b97282b2cc3673",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows th",
+      "date": "2026-12-06",
+      "original_url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
       "id": "ext-457c231f24523e0691",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a ",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a ",
       "date": "2026-12-05",
       "original_url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "source": "Simon Willison 技术观点",
@@ -616,19 +642,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-e7f1c23cf7eb372557",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, od",
-      "date": "2026-11-26",
-      "original_url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-a734da9d3a1d876054",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "summary": "",
@@ -655,6 +668,19 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
+      "id": "ext-e7f1c23cf7eb372557",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, od",
+      "date": "2026-11-26",
+      "original_url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
       "id": "ext-3d2697b636d74b834f",
       "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
       "summary": "",
@@ -664,19 +690,6 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-2ada6bc927bcede3f5",
-      "title": "Quoting Scott Aaronson",
-      "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture va",
-      "date": "2026-11-25",
-      "original_url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -716,6 +729,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-2ada6bc927bcede3f5",
+      "title": "Quoting Scott Aaronson",
+      "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture va",
+      "date": "2026-11-25",
+      "original_url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1271,32 +1297,6 @@
       "summary": "A little copying is better than a little dependency. — Go Proverbs , via Tags: go , programming",
       "date": "2026-11-17",
       "original_url": "https://simonwillison.net/2026/Nov/17/go-proverbs/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-8ec21efa2c62273428",
-      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-      "summary": "",
-      "date": "2026-11-16",
-      "original_url": "https://huggingface.co/blog/openrouter",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-a50437ccc021c62371",
-      "title": "llm 0.37.3",
-      "summary": "Release: llm 0.37.3 A bug fix release for LLM , mainly to cover a problem with the most recent Homebrew package of the software. Homebrew now ships the latest SQLite, 3.54.1 , which includes a fix that broke LL",
-      "date": "2026-11-16",
-      "original_url": "https://simonwillison.net/2026/Nov/16/llm/",
       "source": "Simon Willison 技术观点",
       "source_kind": "independent_original",
       "tags": [
