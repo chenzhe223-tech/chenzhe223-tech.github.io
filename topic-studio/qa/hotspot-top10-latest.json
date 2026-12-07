@@ -1,28 +1,28 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-06T09:29:59+00:00",
-  "generated_at": "2026-12-06T09:30:09.724Z",
+  "source_synced_at": "2026-12-07T10:33:47+00:00",
+  "generated_at": "2026-12-07T10:33:52.571Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 191,
+  "available_sources": 192,
   "recommendations": [
     {
       "rank": 1,
       "id": "coding",
       "name": "AI 编程与真实应用交付",
-      "score": 99,
+      "score": 100,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 19,
+        "observableDiscussion": 20,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 63,
+      "evidenceCount": 48,
       "channels": [
         "Hacker News",
-        "AI Radar",
-        "XNews"
+        "XNews",
+        "AI Radar"
       ],
       "exampleSources": [
         {
@@ -41,6 +41,72 @@
     },
     {
       "rank": 2,
+      "id": "research",
+      "name": "AI 科研与可验证发现",
+      "score": 99,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 24,
+        "observableDiscussion": 20,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 13,
+      "channels": [
+        "Hacker News",
+        "XNews",
+        "GitHub Search",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Making open-source models reliable research assistants for mathematicians",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News",
+          "published": "2026-12-06T16:04:41.000Z"
+        },
+        {
+          "title": "322个小蛋白里有35个在实验室显示出结合，五个靶点都有命中",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "source": "XNews",
+          "published": "2026-11-24T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 97,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 20,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 31,
+      "channels": [
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: Linedesk – Open-source AI phone receptionist you can self-host",
+          "url": "https://github.com/linedesk/linedesk",
+          "source": "Hacker News",
+          "published": "2026-12-04T02:29:01.000Z"
+        },
+        {
+          "title": "奥数金牌进入15B模型时代：国产开源模型手机可跑",
+          "url": "https://www.qbitai.com/2026/12/515458.html",
+          "source": "量子位",
+          "published": "2026-12-05T07:43:14.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "id": "content",
       "name": "AI 创作、内容和视觉表达",
       "score": 94,
@@ -51,7 +117,7 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 12,
+      "evidenceCount": 14,
       "channels": [
         "XNews",
         "Hacker News",
@@ -74,52 +140,83 @@
       ]
     },
     {
-      "rank": 3,
-      "id": "research",
-      "name": "AI 科研与可验证发现",
-      "score": 92,
+      "rank": 5,
+      "id": "memory",
+      "name": "Agent 记忆、检索和知识管理",
+      "score": 89,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 24,
+        "channelCoverage": 17,
         "observableDiscussion": 13,
-        "readerFit": 15,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 11,
+      "evidenceCount": 6,
       "channels": [
-        "XNews",
-        "GitHub Search",
-        "AI Radar",
-        "Hacker News"
+        "Hacker News",
+        "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "322个小蛋白里有35个在实验室显示出结合，五个靶点都有命中",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "source": "XNews",
-          "published": "2026-11-24T00:00:00.000Z"
+          "title": "LLMs can natively read and write vector databases",
+          "url": "https://gist.github.com/jxmorris12/e46b73b75415f98a3e25c435a5d6f8d8",
+          "source": "Hacker News",
+          "published": "2026-12-07T06:51:07.000Z"
         },
         {
-          "title": "blanka-alt/-ai-thesis-writing-platform",
-          "url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
-          "source": "GitHub public repositories",
-          "published": "2026-11-25T13:43:01.000Z"
+          "title": "LLMs can natively read and write vector databases",
+          "url": "https://twitter.com/jxmnop/status/2129696948122943677",
+          "source": "Hacker News",
+          "published": "2026-12-07T00:02:26.000Z"
         }
       ]
     },
     {
-      "rank": 4,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 88,
+      "rank": 6,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 85,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 12,
+        "channelCoverage": 21,
+        "observableDiscussion": 6,
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 14,
+      "evidenceCount": 15,
+      "channels": [
+        "AI Radar",
+        "Hacker News",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "用NVIDIA Groq 3 LPX降低智能体安全决策模型延迟",
+          "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+          "source": "NVIDIA Developer",
+          "published": "2026-12-01T19:58:05.000Z"
+        },
+        {
+          "title": "Ask HN: Any Prompt Injection?",
+          "url": "https://news.ycombinator.com/item?id=50787779",
+          "source": "Hacker News",
+          "published": "2026-12-06T21:10:09.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 84,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 8,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 15,
       "channels": [
         "Hacker News",
         "AI Radar"
@@ -132,94 +229,92 @@
           "published": "2026-12-06T00:57:40.000Z"
         },
         {
-          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
-          "source": "NVIDIA Blog",
-          "published": "2026-12-02T01:19:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 85,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 6,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 17,
-      "channels": [
-        "AI Radar",
-        "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "DeepSeek 发布开源 AI 风险管控文件",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IaXp3bzdWUzZJLTVERWFaVkphOHM1RVRYM2V0c3MyYzYwTmlLRF83WV9oci04VDUxZFhoNmpBdE1FS0loeE96YXJJWQ?oc=5",
+          "title": "MiniMax创始人给新模型打50分：还是要对国产芯片有信心",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWW9mM043UUNBa0ZXV1lMZnpRU3pabFI5VTVDM0ZUWi1USENscGpyLXA0UVFMTG5jczNvN3Z5VERORFRSbUNaSHJwV00yRWtrRnBsMW5mUXVIbWFTUG1QRW9rU2U?oc=5",
           "source": "Google News China AI",
-          "published": "2026-12-05T11:02:11.000Z"
-        },
-        {
-          "title": "wpmcp/wordpress-safety-skills",
-          "url": "https://github.com/wpmcp/wordpress-safety-skills",
-          "source": "GitHub Skills",
-          "published": "2026-12-05T19:50:58.000Z"
+          "published": "2026-12-06T13:07:00.000Z"
         }
       ]
     },
     {
-      "rank": 6,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 83,
+      "rank": 8,
+      "id": "skills",
+      "name": "Skill 与 AI 工具技能化",
+      "score": 82,
       "editorial_breakdown": {
-        "freshness": 30,
+        "freshness": 28,
         "channelCoverage": 18,
-        "observableDiscussion": 6,
+        "observableDiscussion": 7,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 25,
+      "evidenceCount": 10,
       "channels": [
         "Hacker News",
         "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: Linedesk – Open-source AI phone receptionist you can self-host",
-          "url": "https://github.com/linedesk/linedesk",
+          "title": "WeightMCP – Deterministic prompt-weight compiler for modern LLMs (MCP)",
+          "url": "https://github.com/bruuno-studio/weightmcp",
           "source": "Hacker News",
-          "published": "2026-12-04T02:29:01.000Z"
+          "published": "2026-12-06T23:38:47.000Z"
         },
         {
-          "title": "DeepSeek 发布开源 AI 风险管控文件",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IaXp3bzdWUzZJLTVERWFaVkphOHM1RVRYM2V0c3MyYzYwTmlLRF83WV9oci04VDUxZFhoNmpBdE1FS0loeE96YXJJWQ?oc=5",
-          "source": "Google News China AI",
-          "published": "2026-12-05T11:02:11.000Z"
+          "title": "wensity/skills",
+          "url": "https://github.com/wensity/skills",
+          "source": "GitHub Skills",
+          "published": "2026-12-04T18:48:06.000Z"
         }
       ]
     },
     {
-      "rank": 7,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 83,
+      "rank": 9,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 80,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
+        "channelCoverage": 18,
         "observableDiscussion": 3,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 13,
+      "evidenceCount": 73,
+      "channels": [
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Measuring the Agentic Web: Only 1 in 750 websites tells AI agents what it offers",
+          "url": "https://probelab.io/blog/measuring-the-agentic-web-part-1",
+          "source": "Hacker News",
+          "published": "2026-12-07T10:10:32.000Z"
+        },
+        {
+          "title": "Show HN: Agent-keyring – my AI agent needs my typed approval to touch prod",
+          "url": "https://github.com/Skyxu-001/agent-keyring",
+          "source": "Hacker News",
+          "published": "2026-12-07T05:25:09.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 79,
+      "editorial_breakdown": {
+        "freshness": 28,
+        "channelCoverage": 18,
+        "observableDiscussion": 4,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 8,
       "channels": [
         "XNews",
-        "AI Radar",
         "Hacker News"
       ],
       "exampleSources": [
@@ -234,102 +329,6 @@
           "url": "https://www.anthropic.com/research/finding-logic-bugs",
           "source": "XNews",
           "published": "2026-12-02T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 79,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 2,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 71,
-      "channels": [
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
-          "url": "https://github.com/maxkxd/extremely-autonomous-agents",
-          "source": "Hacker News",
-          "published": "2026-12-03T12:29:03.000Z"
-        },
-        {
-          "title": "Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT",
-          "url": "https://github.com/aws-samples/sample-incident-response-agent",
-          "source": "Hacker News",
-          "published": "2026-12-02T20:12:24.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "models",
-      "name": "大模型新能力与评测真相",
-      "score": 78,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 2,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 62,
-      "channels": [
-        "AI Radar",
-        "Hacker News",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "OpenAI 与 Anthropic 称新发现的密码学漏洞“并非迫在眉睫的威胁”",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
-          "source": "TechCrunch AI",
-          "published": "2026-12-05T20:22:40.000Z"
-        },
-        {
-          "title": "Anthropic 与 OpenAI 封锁蒸馏后，中国开发者转向 Google 的 Gemini 4",
-          "url": "https://chenqiyuan.cn/article/intel-3440b4928f57d5437c4465a0",
-          "source": "AI圈报",
-          "published": "2026-12-05T16:07:52.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "skills",
-      "name": "Skill 与 AI 工具技能化",
-      "score": 74,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 15,
-        "observableDiscussion": 0,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 14,
-      "channels": [
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "wpmcp/wordpress-safety-skills",
-          "url": "https://github.com/wpmcp/wordpress-safety-skills",
-          "source": "GitHub Skills",
-          "published": "2026-12-05T19:50:58.000Z"
-        },
-        {
-          "title": "sickn33/agentic-awesome-skills",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "source": "GitHub Skills",
-          "published": "2026-12-05T20:20:30.000Z"
         }
       ]
     }
