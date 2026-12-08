@@ -476,7 +476,7 @@ const mark = (status, name, detail = '') => {
       const scanCountBefore = await kp.locator('#projectCards .kp-resource-row').filter({ hasText: 'qa-auto-scan-app' }).count();
       const settingsTiles = await kp.locator('#settingsView .settings-tile').count();
       const coreTabs = await kp.locator('.module-tabs[aria-label="核心功能"] .module-tab').count();
-      mark(settingsTiles >= 6 && coreTabs === 3 ? 'PASS' : 'FAIL', 'KeyPocket 统一设置中心与精简核心导航', '设置入口 '+settingsTiles+' 项；核心导航 '+coreTabs+' 项');
+      mark(settingsTiles >= 6 && coreTabs === 4 ? 'PASS' : 'FAIL', 'KeyPocket 统一设置中心与精简核心导航', '设置入口 '+settingsTiles+' 项；核心导航 '+coreTabs+' 项');
       await kp.locator('.project-tools-menu').evaluate(el => { el.open = true; });
       await kp.locator('#scanOwnReposBtn').click();
       await kp.waitForFunction(() => (document.querySelector('#githubAutoScanStatus')?.textContent || '').includes('扫描完成'), null, { timeout: 10000 });

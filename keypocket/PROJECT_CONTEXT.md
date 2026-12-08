@@ -298,3 +298,7 @@ P2：
 - 基于 a899102。周榜以最新采集日和七天前同仓快照计算正净增，保留累计榜。旧 API 在浏览器使用相同口径即时生成周榜。
 - 修改采集器、首页及 app.js；新增 motion-lab/skill-poster.html、skill-motion.js、skill-poster.js。支持折叠详情、选 1–10 项、五种版式、六套配色、PNG、动态预览、视频和独立 HTML。
 - 采集器自测及 JS 语法通过。手机浏览器下载、录像兼容性和本次 Pages 部署需复核。
+
+## 2026-12-08 密码保险箱 P0–P4
+基准 1a50c80。index.html、app.js、passwords.js/css、privacy.html、scripts/qa-smoke.cjs。密码以 type=password 保存于加密记录，复用 key 同步通道、快照和回收站；更新恢复字段校验。旧版客户端不识别密码类型，所有设备请更新再编辑。闲置默认五分钟锁库，保留五次旧密码。
+390px Chromium 本地合成测试通过：生成十组、录入修改、历史、密文落库、快照规范化、同步加解密和应用、软删除恢复、重新解锁。另跑既有模拟云恢复测试通过（测试浏览器绕过 CSP 以运行旧版 Playwright waitForFunction，正式策略未修改）。待验证 Pages、真实双设备同步、iPhone Safari 和微信剪贴板。未完成 App Store 验收。
