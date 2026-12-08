@@ -1,8 +1,8 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-07T10:33:47+00:00",
-  "generated_at": "2026-12-07T10:33:52.571Z",
+  "source_synced_at": "2026-12-08T12:24:08+00:00",
+  "generated_at": "2026-12-08T12:24:13.218Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
   "available_sources": 192,
   "recommendations": [
@@ -18,7 +18,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 48,
+      "evidenceCount": 50,
       "channels": [
         "Hacker News",
         "XNews",
@@ -26,57 +26,23 @@
       ],
       "exampleSources": [
         {
-          "title": "Mistral Vibe: The coding agent for chonky codebases",
-          "url": "https://mistral.ai/products/vibe",
+          "title": "Show HN: Run time cost enforcement for AI coding agents – Claude Code and Codex",
+          "url": "https://github.com/dhanushkumarsivaji/kerf-cli",
           "source": "Hacker News",
-          "published": "2026-12-05T15:38:36.000Z"
+          "published": "2026-12-08T07:11:59.000Z"
         },
         {
-          "title": "When did we decide coding agents could have our whole computers?",
-          "url": "https://sgnt.ai/p/agents-whole-computer",
-          "source": "Hacker News",
-          "published": "2026-12-05T13:09:06.000Z"
+          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "source": "XNews",
+          "published": "2026-12-07T00:00:00.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "research",
-      "name": "AI 科研与可验证发现",
-      "score": 99,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 24,
-        "observableDiscussion": 20,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 13,
-      "channels": [
-        "Hacker News",
-        "XNews",
-        "GitHub Search",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "Making open-source models reliable research assistants for mathematicians",
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "source": "Hacker News",
-          "published": "2026-12-06T16:04:41.000Z"
-        },
-        {
-          "title": "322个小蛋白里有35个在实验室显示出结合，五个靶点都有命中",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "source": "XNews",
-          "published": "2026-11-24T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
+      "id": "skills",
+      "name": "Skill 与 AI 工具技能化",
       "score": 97,
       "editorial_breakdown": {
         "freshness": 30,
@@ -85,23 +51,56 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 31,
+      "evidenceCount": 17,
       "channels": [
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "NVIDIA/SkillSpector",
+          "url": "https://github.com/NVIDIA/SkillSpector",
+          "source": "GitHub Skills",
+          "published": "2026-12-08T02:53:39.000Z"
+        },
+        {
+          "title": "coreyhaines31/marketingskills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "source": "GitHub Skills",
+          "published": "2026-12-08T03:15:26.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "research",
+      "name": "AI 科研与可验证发现",
+      "score": 96,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 20,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 12,
+      "channels": [
+        "XNews",
         "Hacker News",
         "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: Linedesk – Open-source AI phone receptionist you can self-host",
-          "url": "https://github.com/linedesk/linedesk",
-          "source": "Hacker News",
-          "published": "2026-12-04T02:29:01.000Z"
+          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "source": "XNews",
+          "published": "2026-12-07T00:00:00.000Z"
         },
         {
-          "title": "奥数金牌进入15B模型时代：国产开源模型手机可跑",
-          "url": "https://www.qbitai.com/2026/12/515458.html",
-          "source": "量子位",
-          "published": "2026-12-05T07:43:14.000Z"
+          "title": "Making open-source models reliable research assistants for mathematicians",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News",
+          "published": "2026-12-06T16:04:41.000Z"
         }
       ]
     },
@@ -117,12 +116,12 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 14,
+      "evidenceCount": 15,
       "channels": [
         "XNews",
         "Hacker News",
-        "GitHub Search",
-        "AI Radar"
+        "AI Radar",
+        "GitHub Search"
       ],
       "exampleSources": [
         {
@@ -141,38 +140,72 @@
     },
     {
       "rank": 5,
-      "id": "memory",
-      "name": "Agent 记忆、检索和知识管理",
-      "score": 89,
+      "id": "education",
+      "name": "普通人的 AI 学习方法",
+      "score": 88,
       "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 17,
-        "observableDiscussion": 13,
+        "freshness": 26,
+        "channelCoverage": 18,
+        "observableDiscussion": 15,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 6,
+      "evidenceCount": 4,
       "channels": [
-        "Hacker News",
-        "AI Radar"
+        "AI Radar",
+        "XNews",
+        "GitHub Search"
       ],
       "exampleSources": [
         {
-          "title": "LLMs can natively read and write vector databases",
-          "url": "https://gist.github.com/jxmorris12/e46b73b75415f98a3e25c435a5d6f8d8",
-          "source": "Hacker News",
-          "published": "2026-12-07T06:51:07.000Z"
+          "title": "报名参加 Google 与 Kaggle 的新 AI 评估强化课程",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+          "source": "Google AI Blog",
+          "published": "2026-12-07T18:00:00.000Z"
         },
         {
-          "title": "LLMs can natively read and write vector databases",
-          "url": "https://twitter.com/jxmnop/status/2129696948122943677",
-          "source": "Hacker News",
-          "published": "2026-12-07T00:02:26.000Z"
+          "title": "wanshuiyin/Auto-claude-code-research-in-sleep",
+          "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+          "source": "GitHub Skills",
+          "published": "2026-12-08T03:34:17.000Z"
         }
       ]
     },
     {
       "rank": 6,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 85,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 5,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 74,
+      "channels": [
+        "AI Radar",
+        "Hacker News",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "Copilot Fusion：编码智能体排名第一，成本仅为三分之一",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+          "source": "GitHub Blog",
+          "published": "2026-12-07T16:54:29.000Z"
+        },
+        {
+          "title": "Actava Agent Cloud automates FDE workflow",
+          "url": "https://cloud.actava.ai",
+          "source": "Hacker News",
+          "published": "2026-12-07T19:38:16.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "id": "safety",
       "name": "AI 安全、隐私与可靠性",
       "score": 85,
@@ -183,29 +216,29 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 15,
+      "evidenceCount": 10,
       "channels": [
         "AI Radar",
-        "Hacker News",
-        "XNews"
+        "XNews",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "用NVIDIA Groq 3 LPX降低智能体安全决策模型延迟",
-          "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
-          "source": "NVIDIA Developer",
-          "published": "2026-12-01T19:58:05.000Z"
+          "title": "NVIDIA/SkillSpector",
+          "url": "https://github.com/NVIDIA/SkillSpector",
+          "source": "GitHub Skills",
+          "published": "2026-12-08T02:53:39.000Z"
         },
         {
-          "title": "Ask HN: Any Prompt Injection?",
-          "url": "https://news.ycombinator.com/item?id=50787779",
-          "source": "Hacker News",
-          "published": "2026-12-06T21:10:09.000Z"
+          "title": "回放1753次Siren会话后，蜜罐令牌能拦住大约93%的逃逸",
+          "url": "https://www.anthropic.com/research/honeytokens",
+          "source": "XNews",
+          "published": "2026-12-07T20:09:02.000Z"
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "infrastructure",
       "name": "AI 算力、芯片与使用成本",
       "score": 84,
@@ -216,7 +249,7 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 15,
+      "evidenceCount": 18,
       "channels": [
         "Hacker News",
         "AI Radar"
@@ -229,49 +262,49 @@
           "published": "2026-12-06T00:57:40.000Z"
         },
         {
-          "title": "MiniMax创始人给新模型打50分：还是要对国产芯片有信心",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWW9mM043UUNBa0ZXV1lMZnpRU3pabFI5VTVDM0ZUWi1USENscGpyLXA0UVFMTG5jczNvN3Z5VERORFRSbUNaSHJwV00yRWtrRnBsMW5mUXVIbWFTUG1QRW9rU2U?oc=5",
-          "source": "Google News China AI",
-          "published": "2026-12-06T13:07:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "skills",
-      "name": "Skill 与 AI 工具技能化",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 28,
-        "channelCoverage": 18,
-        "observableDiscussion": 7,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 10,
-      "channels": [
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "WeightMCP – Deterministic prompt-weight compiler for modern LLMs (MCP)",
-          "url": "https://github.com/bruuno-studio/weightmcp",
-          "source": "Hacker News",
-          "published": "2026-12-06T23:38:47.000Z"
-        },
-        {
-          "title": "wensity/skills",
-          "url": "https://github.com/wensity/skills",
-          "source": "GitHub Skills",
-          "published": "2026-12-04T18:48:06.000Z"
+          "title": "NVIDIA 开放模型邀请研究者跨领域突破",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+          "source": "NVIDIA Blog",
+          "published": "2026-12-07T22:09:17.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
+      "id": "memory",
+      "name": "Agent 记忆、检索和知识管理",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 5,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 7,
+      "channels": [
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "【每日瞰AI】DeepSeek 入股机器人研发公司温宇瓦力；英伟达、OpenAI 等四家公司联手推动 AI 智能体共享上下文",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TMXVkQUREUkNkVGVDYUlESl9OYS1UbHlpdFpWeGMtY2t2eVBTWHh3UUFtaWFJTWp5WmRxS01ocWJFSmZwLUJqc0VPQVFlMDRtVDQw?oc=5",
+          "source": "Google News China AI",
+          "published": "2026-12-08T03:30:00.000Z"
+        },
+        {
+          "title": "Designing Memory for AI Agents",
+          "url": "https://p99log.com/designing-memory-for-ai-agents",
+          "source": "Hacker News",
+          "published": "2026-12-08T08:32:35.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
       "score": 80,
       "editorial_breakdown": {
         "freshness": 30,
@@ -280,55 +313,23 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 73,
+      "evidenceCount": 14,
       "channels": [
         "Hacker News",
-        "AI Radar"
+        "XNews"
       ],
       "exampleSources": [
         {
-          "title": "Measuring the Agentic Web: Only 1 in 750 websites tells AI agents what it offers",
-          "url": "https://probelab.io/blog/measuring-the-agentic-web-part-1",
+          "title": "Show HN: LiveQA, a daily QA benchmark LLMs can't answer from memory",
+          "url": "https://github.com/youdotcom-oss/liveqa-evals",
           "source": "Hacker News",
-          "published": "2026-12-07T10:10:32.000Z"
+          "published": "2026-12-07T17:00:36.000Z"
         },
         {
-          "title": "Show HN: Agent-keyring – my AI agent needs my typed approval to touch prod",
-          "url": "https://github.com/Skyxu-001/agent-keyring",
+          "title": "Show HN: QA Superteam – Open-source QA skills for AI coding agents",
+          "url": "https://github.com/Yazeedx0/qa-superteam",
           "source": "Hacker News",
-          "published": "2026-12-07T05:25:09.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 79,
-      "editorial_breakdown": {
-        "freshness": 28,
-        "channelCoverage": 18,
-        "observableDiscussion": 4,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 8,
-      "channels": [
-        "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "聚变模拟的计算成本降了11.8倍，纠错量子比特从5650个降到4338个",
-          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-          "source": "XNews",
-          "published": "2026-11-23T00:00:00.000Z"
-        },
-        {
-          "title": "不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个",
-          "url": "https://www.anthropic.com/research/finding-logic-bugs",
-          "source": "XNews",
-          "published": "2026-12-02T00:00:00.000Z"
+          "published": "2026-12-07T13:59:42.000Z"
         }
       ]
     }
