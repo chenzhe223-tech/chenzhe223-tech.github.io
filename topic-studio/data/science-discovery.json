@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T08:16:20+00:00",
+  "checked_at": "2026-12-08T10:56:58+00:00",
   "sources": [
     {
       "name": "nature",
       "status": "ok",
-      "count": 26
+      "count": 9
     },
     {
       "name": "science",
@@ -14,6 +14,32 @@
     }
   ],
   "articles": [
+    {
+      "doi": "10.1038/s41586-026-11504-5",
+      "title": "Modular, portable, high-end microscopy inside and outside the lab",
+      "source": "nature",
+      "journal": "Nature",
+      "published_at": "2026-12-07",
+      "authors": "Michael Weber、Rory M. Power、Joe Li",
+      "summary": "",
+      "research_candidate": true,
+      "domain": "other",
+      "url": "https://doi.org/10.1038/s41586-026-11504-5",
+      "verification": "crossref_metadata_only"
+    },
+    {
+      "doi": "10.1038/s41586-026-11502-7",
+      "title": "Photochemical deconstruction of alkenes into alkylating reagents",
+      "source": "nature",
+      "journal": "Nature",
+      "published_at": "2026-12-07",
+      "authors": "Xiaohua Luo、Cheng-Long Ji、Jianhua Wu",
+      "summary": "",
+      "research_candidate": true,
+      "domain": "other",
+      "url": "https://doi.org/10.1038/s41586-026-11502-7",
+      "verification": "crossref_metadata_only"
+    },
     {
       "doi": "10.1126/science.aen8880",
       "title": "Unmet desire for science in policy",
@@ -2325,32 +2351,6 @@
       "summary": "",
       "domain": "material",
       "url": "https://doi.org/10.1038/s41586-026-11191-2",
-      "verification": "crossref_metadata_only",
-      "research_candidate": true
-    },
-    {
-      "doi": "10.1126/science.aeh5267",
-      "title": "Melting and resistivity of iron at Earth core conditions using pulsed Joule heating",
-      "source": "science",
-      "journal": "Science",
-      "published_at": "2026-11-08",
-      "authors": "Zachary M. Geballe、Jing Yang、Vasilije V. Dobrosavljevic",
-      "summary": "",
-      "domain": "life",
-      "url": "https://doi.org/10.1126/science.aeh5267",
-      "verification": "crossref_metadata_only",
-      "research_candidate": true
-    },
-    {
-      "doi": "10.1126/science.aen6314",
-      "title": "Can artificial intelligence align with Indigenous science?",
-      "source": "science",
-      "journal": "Science",
-      "published_at": "2026-11-05",
-      "authors": "Yvette Running Horse Collin",
-      "summary": "",
-      "domain": "ai",
-      "url": "https://doi.org/10.1126/science.aen6314",
       "verification": "crossref_metadata_only",
       "research_candidate": true
     }
