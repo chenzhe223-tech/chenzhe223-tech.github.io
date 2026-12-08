@@ -4,9 +4,20 @@
   "account_ghid": "",
   "sync_method": "workbuddy-browser",
   "sync_status": "synced_via_browser",
-  "last_synced_at": "2026-12-08T01:01:20.000+08:00",
-  "notes": "Auto-synced from DAVYLAB WeChat Official Account backend 发表记录 via logged-in browser session. Drafts and previews excluded.",
+  "last_synced_at": "2026-12-08T10:23:24+08:00",
+  "notes": "Synced from DAVYLAB WeChat OA backend 发表记录 via logged-in browser. 2 new entries; publishedAt read from row text (今天 10:03 / 09:57 -> 2026-12-08); format verified via fetch('/s/<id>') picture_page=true -> 贴图 for both. Drafts/previews excluded.",
   "articles": [
+    {
+      "id": "maLN6CuUruwB47xctG6qPw",
+      "title": "华人命也是命！",
+      "url": "https://mp.weixin.qq.com/s/maLN6CuUruwB47xctG6qPw",
+      "publishedAt": "2026-12-08",
+      "column": "",
+      "format": "贴图",
+      "summary": "",
+      "coverUrl": "http://mmbiz.qpic.cn/mmbiz_jpg/jDeq7J8kb5JwhP3jIT3ok3KLG2abrRlGZm2WpibqZmtREjm4EUnaOeud5pyhyZJv6CMGElsAzlkEvbLllrdY1QR6rpgay7bpvuHzBhQ6dQCM/0?wx_fmt=jpeg",
+      "source": "WeChat Official Account backend"
+    },
     {
       "id": "m8uKeJb2UWbqGg4tyPPdgQ",
       "title": "中国人囤房，美国人买股，日本人存钱？",
@@ -1061,6 +1072,17 @@
       "format": "文章",
       "summary": "2026华语乐坛热度榜断层第一！从《天黑黑》到《我的AI》，10张长漫带你读懂孙燕姿的成长、婚恋与顶级清醒。",
       "coverUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/jDeq7J8kb5JJWF07dgehyz3ATsAckw2HWpUjX1pYoJNHu6tJKyCwxMpwjeiaPISYkJe7HJnVx4yZPkb796ClbEqfU5iayg6fjapmuvp4hJnew/0?wx_fmt=jpeg",
+      "source": "WeChat Official Account backend"
+    },
+    {
+      "id": "etRVC4C7RI9KcxtnrHBGhg",
+      "title": "上海直飞普洱：一条航线背后，藏着三十年的山海协作",
+      "url": "https://mp.weixin.qq.com/s/etRVC4C7RI9KcxtnrHBGhg",
+      "publishedAt": "2026-12-08",
+      "column": "DAVYLAB · 深度研究与时代观察",
+      "format": "贴图",
+      "summary": "上海直飞普洱，不只是去云南喝咖啡更方便了。把时间拉长到三十年，这条航线的真正底座是沪滇东西部协作从“行政输血”走向“市场双向流动”的制度沉淀。本文拆解直飞背后的历史纵深、要素流向与支线航线的现实考题。",
+      "coverUrl": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/jDeq7J8kb5Kd0GSyHhgGRTXNiaD86OkEDhWHY10ArM598e5dT8wrssNMoFyb89RFJ5fEsTxicLlme6rgs8P7QUBPge7Owo9E7JGDFZpVBOHkc/0?wx_fmt=jpeg",
       "source": "WeChat Official Account backend"
     }
   ]
