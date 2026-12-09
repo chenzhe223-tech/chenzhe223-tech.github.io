@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "source": "DAVYLAB official public feeds and openly available media RSS",
-  "checked_at": "2026-12-09T06:39:18+00:00",
+  "checked_at": "2026-12-09T07:13:01+00:00",
   "count": 150,
-  "latest_published_at": "2026-12-09T06:24:15+00:00",
-  "china_count": 103,
+  "latest_published_at": "2026-12-09T07:07:18+00:00",
+  "china_count": 104,
   "rank_method": "finance-priority-v1",
   "rank_weights": {
     "timeliness": 25,
@@ -166,6 +166,36 @@
       "priority_rank": 3
     },
     {
+      "id": "fin-629de0eff4d8fbdeec",
+      "title": "11月新能源乘用车国内零售渗透率达72.6%",
+      "summary": "12月8日，记者从中国汽车流通协会乘用车市场信息联席分会(以下简称“乘联分会”)月度发布会获悉，11月新能源乘用车在国内总体乘用车市场的零售渗透率达72.6%，较去年同期增长13.2个百分点。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745487.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T06:40:43+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 84,
+        "value": 83,
+        "heat": 74,
+        "appeal": 71,
+        "total": 84,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 4
+    },
+    {
       "id": "fin-dbb1d6bf3e71500484",
       "title": "Spending arms race: China’s US$5tr industrial push spurs US, global rivals to ‘run faster’",
       "summary": "China is fuelling a global “industrial policy spending arms race” as its outlays to bolster industrial development continue to outpace those of every other economy, reaching as much as US$5 trillion between 201",
@@ -193,7 +223,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 4
+      "priority_rank": 5
     },
     {
       "id": "fin-7d110514a15e240959",
@@ -223,7 +253,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 5
+      "priority_rank": 6
     },
     {
       "id": "fin-8cd76848397fdf0ff2",
@@ -253,7 +283,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 6
+      "priority_rank": 7
     },
     {
       "id": "fin-8fb3cda6fb8793ece6",
@@ -283,7 +313,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 7
+      "priority_rank": 8
     },
     {
       "id": "fin-c6a5bdd67c1a0ff66e",
@@ -313,7 +343,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 8
+      "priority_rank": 9
     },
     {
       "id": "fin-535e448a0ee0579bc4",
@@ -343,7 +373,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 9
+      "priority_rank": 10
     },
     {
       "id": "fin-f4c33e3f86cde02d52",
@@ -373,7 +403,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 10
+      "priority_rank": 11
     },
     {
       "id": "fin-f2e86ae195cd3fe951",
@@ -403,7 +433,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 11
+      "priority_rank": 12
     },
     {
       "id": "fin-565b0f0ad99746bb18",
@@ -433,7 +463,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 12
+      "priority_rank": 13
     },
     {
       "id": "fin-af28f76b425dce628b",
@@ -463,7 +493,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 13
+      "priority_rank": 14
     },
     {
       "id": "fin-d4d9904163e0e65d53",
@@ -493,7 +523,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 14
+      "priority_rank": 15
     },
     {
       "id": "fin-3014e912c4b84b904a",
@@ -523,7 +553,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 15
+      "priority_rank": 16
     },
     {
       "id": "fin-838a0709bae0890477",
@@ -553,7 +583,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 16
+      "priority_rank": 17
     },
     {
       "id": "fin-b3391d51ddd4ba9de0",
@@ -583,7 +613,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 17
+      "priority_rank": 18
     },
     {
       "id": "fin-5bb1b79133b6014bd5",
@@ -613,7 +643,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 18
+      "priority_rank": 19
     },
     {
       "id": "fin-3d5194f56e1d10b5a3",
@@ -643,7 +673,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 19
+      "priority_rank": 20
     },
     {
       "id": "fin-222ed4508f46280fee",
@@ -673,7 +703,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 20
+      "priority_rank": 21
     },
     {
       "id": "fin-f6e1d89f4efede821f",
@@ -703,7 +733,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 21
+      "priority_rank": 22
     },
     {
       "id": "fin-ddebb59d93429d3742",
@@ -733,7 +763,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 22
+      "priority_rank": 23
     },
     {
       "id": "fin-2028a042c64428b874",
@@ -763,7 +793,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 23
+      "priority_rank": 24
     },
     {
       "id": "fin-a3cff6a36215773b2b",
@@ -793,7 +823,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 24
+      "priority_rank": 25
     },
     {
       "id": "fin-729b7b47b4eb666af8",
@@ -823,7 +853,37 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 25
+      "priority_rank": 26
+    },
+    {
+      "id": "fin-3ad1811a20a8fe1255",
+      "title": "A股收评：超4400只个股飘绿，三大指数集体收跌",
+      "summary": "A股收评：超4400只个股飘绿，三大指数集体收跌，科创50涨超1%；半导体翻红，量子科技、白酒上涨；通信设备下跌",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745505.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T07:07:18+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 92,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 75,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 27
     },
     {
       "id": "fin-9a9746761e6dc11117",
@@ -853,7 +913,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 26
+      "priority_rank": 28
     },
     {
       "id": "fin-04287e865e7ca9f973",
@@ -883,7 +943,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 27
+      "priority_rank": 29
     },
     {
       "id": "fin-405d505e2b0d91e292",
@@ -913,7 +973,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 28
+      "priority_rank": 30
     },
     {
       "id": "fin-a5f7bf186b77a28449",
@@ -943,7 +1003,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 29
+      "priority_rank": 31
     },
     {
       "id": "fin-d13bc11544bde96732",
@@ -973,7 +1033,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 30
+      "priority_rank": 32
     },
     {
       "id": "fin-b0e2b9ca788abd42bb",
@@ -1003,7 +1063,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 31
+      "priority_rank": 33
     },
     {
       "id": "fin-5b9b22e95689c25597",
@@ -1033,7 +1093,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 32
+      "priority_rank": 34
     },
     {
       "id": "fin-a01e096bcfb2f9864f",
@@ -1063,7 +1123,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 33
+      "priority_rank": 35
     },
     {
       "id": "fin-0f26a4a29162a78bbd",
@@ -1093,7 +1153,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 34
+      "priority_rank": 36
     },
     {
       "id": "fin-223de8770d245ca8f9",
@@ -1123,7 +1183,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 35
+      "priority_rank": 37
     },
     {
       "id": "fin-d679c7350a6bb3cebe",
@@ -1153,7 +1213,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 36
+      "priority_rank": 38
     },
     {
       "id": "fin-8e4721b6eb35fead95",
@@ -1183,7 +1243,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 37
+      "priority_rank": 39
     },
     {
       "id": "fin-9bc64909a8253326b5",
@@ -1213,7 +1273,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 38
+      "priority_rank": 40
     },
     {
       "id": "fin-8f374c9abb5ebbd4e8",
@@ -1243,7 +1303,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 39
+      "priority_rank": 41
     },
     {
       "id": "fin-ad274429e0da38ef1c",
@@ -1273,7 +1333,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 40
+      "priority_rank": 42
     },
     {
       "id": "fin-83d7679ba919ac9c39",
@@ -1303,7 +1363,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 41
+      "priority_rank": 43
     },
     {
       "id": "fin-421c060b39a36521e2",
@@ -1333,7 +1393,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 42
+      "priority_rank": 44
     },
     {
       "id": "fin-8a78a9e47e35bbabc0",
@@ -1363,37 +1423,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 43
-    },
-    {
-      "id": "fin-2468af50827f8ef4d1",
-      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-      "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
-      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-09T00:43:18+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 92,
-        "value": 67,
-        "heat": 48,
-        "appeal": 49,
-        "total": 72,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 44
+      "priority_rank": 45
     },
     {
       "id": "fin-3f1a3cdc47186d5e66",
@@ -1423,7 +1453,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 45
+      "priority_rank": 46
     },
     {
       "id": "fin-e21bda68b4905e0bf3",
@@ -1453,7 +1483,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 46
+      "priority_rank": 47
     },
     {
       "id": "fin-43ec54b18794e91313",
@@ -1483,7 +1513,37 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 47
+      "priority_rank": 48
+    },
+    {
+      "id": "fin-2468af50827f8ef4d1",
+      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+      "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
+      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-09T00:43:18+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 94,
+        "readability": 92,
+        "value": 67,
+        "heat": 48,
+        "appeal": 49,
+        "total": 71,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 49
     },
     {
       "id": "fin-2c5772dbea430f142b",
@@ -1513,7 +1573,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 48
+      "priority_rank": 50
     },
     {
       "id": "fin-27680dbfc8f29645ca",
@@ -1543,7 +1603,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 49
+      "priority_rank": 51
     },
     {
       "id": "fin-bf1cffe28abf06d3dd",
@@ -1573,7 +1633,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 50
+      "priority_rank": 52
     },
     {
       "id": "fin-82e6ae1d20d0019aff",
@@ -1603,7 +1663,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 51
+      "priority_rank": 53
     },
     {
       "id": "fin-e6f1352ff16af94029",
@@ -1633,7 +1693,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 52
+      "priority_rank": 54
     },
     {
       "id": "fin-b581676fa90f9064bb",
@@ -1663,7 +1723,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 53
+      "priority_rank": 55
     },
     {
       "id": "fin-872f3a6ec312feb8d2",
@@ -1693,7 +1753,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 54
+      "priority_rank": 56
     },
     {
       "id": "fin-b1206ec11a890a28da",
@@ -1723,7 +1783,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 55
+      "priority_rank": 57
     },
     {
       "id": "fin-74ad93148c5f623b73",
@@ -1753,7 +1813,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 56
+      "priority_rank": 58
     },
     {
       "id": "fin-9258f56481170054ff",
@@ -1783,7 +1843,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 57
+      "priority_rank": 59
     },
     {
       "id": "fin-d7f00040b39d9d8ae7",
@@ -1813,7 +1873,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 58
+      "priority_rank": 60
     },
     {
       "id": "fin-8eefd5d586f5aedc63",
@@ -1843,7 +1903,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 59
+      "priority_rank": 61
     },
     {
       "id": "fin-f694cd599777bf47fe",
@@ -1873,7 +1933,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 60
+      "priority_rank": 62
     },
     {
       "id": "fin-f537cc4c186ca1557d",
@@ -1903,7 +1963,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 61
+      "priority_rank": 63
     },
     {
       "id": "fin-2a0b43c7d088568f97",
@@ -1933,7 +1993,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 62
+      "priority_rank": 64
     },
     {
       "id": "fin-cce2b65f8580263522",
@@ -1963,7 +2023,37 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 63
+      "priority_rank": 65
+    },
+    {
+      "id": "fin-49256563aab576682d",
+      "title": "12月9日“农产品批发价格200指数”比昨天上升0.26个点",
+      "summary": "中新网12月9日电 据农业农村部网站消息，据农业农村部监测，12月9日“农产品批发价格200指数”为114.45，比昨天上升0.26个点，“菜篮子”产品批发价格指数为114.58，比昨天上升0.29个点。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745483.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T06:51:15+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 84,
+        "value": 60,
+        "heat": 34,
+        "appeal": 64,
+        "total": 69,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 66
     },
     {
       "id": "fin-c49b8fbd81b7e6da05",
@@ -1993,37 +2083,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 64
-    },
-    {
-      "id": "fin-710ff65e7cde34b787",
-      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-      "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-07T06:47:44+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "headline_or_abstract_keyword",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 70,
-        "value": 67,
-        "heat": 71,
-        "appeal": 54,
-        "total": 69,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 65
+      "priority_rank": 67
     },
     {
       "id": "fin-2a531dba3db66071e7",
@@ -2053,7 +2113,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 66
+      "priority_rank": 68
     },
     {
       "id": "fin-6ced190843318457c0",
@@ -2083,7 +2143,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 67
+      "priority_rank": 69
     },
     {
       "id": "fin-25e77e1da9bcd78b1f",
@@ -2113,7 +2173,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 68
+      "priority_rank": 70
     },
     {
       "id": "fin-4fec1b274b9c3578ee",
@@ -2143,7 +2203,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 69
+      "priority_rank": 71
     },
     {
       "id": "fin-23f8defc5c6c561814",
@@ -2173,7 +2233,37 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 70
+      "priority_rank": 72
+    },
+    {
+      "id": "fin-36419b0041e4f2bb88",
+      "title": "马斯克点赞“中国真了不起”，中国“新三样”“新新三样”全球圈粉",
+      "summary": "中新网北京12月9日电 (记者 贺劭清 王宗汉)当地时间8日，埃隆·马斯克在社交媒体平台发帖点赞中国，直言“中国真了不起”，并称美国需要“在很多领域迎头赶上”，而太阳能“尤其关键”。马斯克转发了一则贴文“尽管今年中国太阳能装机量大幅放缓，但2026年前九个月，中国新增太阳能发电装机容量几乎是美国的5倍”。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745494.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T06:50:51+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 92,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 73
     },
     {
       "id": "fin-05aa4b2448fe8e0b0a",
@@ -2203,7 +2293,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 71
+      "priority_rank": 74
     },
     {
       "id": "fin-e6492f85a65bd720db",
@@ -2233,7 +2323,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 72
+      "priority_rank": 75
     },
     {
       "id": "fin-ce5c4cf093f54ecd6c",
@@ -2263,7 +2353,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 73
+      "priority_rank": 76
     },
     {
       "id": "fin-9c8ff4d61fb120dd1f",
@@ -2293,7 +2383,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 74
+      "priority_rank": 77
     },
     {
       "id": "fin-d640caa927cff5bca7",
@@ -2323,7 +2413,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 75
+      "priority_rank": 78
     },
     {
       "id": "fin-07ce0635ca9ed9a065",
@@ -2353,7 +2443,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 76
+      "priority_rank": 79
     },
     {
       "id": "fin-4c59a0a2d150d8baf3",
@@ -2383,37 +2473,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 77
-    },
-    {
-      "id": "fin-ba4671303f624e81d4",
-      "title": "清远“圣诞订单”需求旺 玩具文化用品出口热",
-      "summary": "中新网清远12月7日电 (张璐 关清)据广州海关所属清远海关(简称“清远海关”)7日消息，据统计，今年1月至10月，清远市出口文化产品25.6亿元、玩具21.6亿元，同比分别增长26.9%、32.5%。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744222.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-07T06:44:28+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 84,
-        "value": 67,
-        "heat": 64,
-        "appeal": 49,
-        "total": 68,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 78
+      "priority_rank": 80
     },
     {
       "id": "fin-a76feba00775066515",
@@ -2443,7 +2503,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 79
+      "priority_rank": 81
     },
     {
       "id": "fin-2f055c18f1c48db626",
@@ -2473,7 +2533,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 80
+      "priority_rank": 82
     },
     {
       "id": "fin-8ad671c608089fb5e9",
@@ -2503,7 +2563,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 81
+      "priority_rank": 83
     },
     {
       "id": "fin-d71b91feafa96d6c2a",
@@ -2533,7 +2593,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 82
+      "priority_rank": 84
     },
     {
       "id": "fin-d121fa9bfc4166ebe0",
@@ -2563,7 +2623,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 83
+      "priority_rank": 85
     },
     {
       "id": "fin-92ef8ea54e514bfa16",
@@ -2593,7 +2653,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 84
+      "priority_rank": 86
     },
     {
       "id": "fin-d7f56008a6a31e2a7c",
@@ -2623,7 +2683,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 85
+      "priority_rank": 87
     },
     {
       "id": "fin-da7938cb48799056d0",
@@ -2653,7 +2713,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 86
+      "priority_rank": 88
     },
     {
       "id": "fin-4cbabd0f8e0e2c1a9a",
@@ -2683,7 +2743,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 87
+      "priority_rank": 89
     },
     {
       "id": "fin-2298049e41e16ca1ee",
@@ -2713,7 +2773,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 88
+      "priority_rank": 90
     },
     {
       "id": "fin-ae02abaed30a414e9d",
@@ -2743,7 +2803,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 89
+      "priority_rank": 91
     },
     {
       "id": "fin-5cb4499f52584087cd",
@@ -2773,7 +2833,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 90
+      "priority_rank": 92
     },
     {
       "id": "fin-8bc0530131f7bfc744",
@@ -2803,7 +2863,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 91
+      "priority_rank": 93
     },
     {
       "id": "fin-a1751b27293ae684ef",
@@ -2833,7 +2893,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 92
+      "priority_rank": 94
     },
     {
       "id": "fin-567843db878932cea1",
@@ -2863,7 +2923,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 93
+      "priority_rank": 95
     },
     {
       "id": "fin-e2cf3a8c1d84f659aa",
@@ -2893,7 +2953,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 94
+      "priority_rank": 96
     },
     {
       "id": "fin-490053c714cbfce16f",
@@ -2923,7 +2983,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 95
+      "priority_rank": 97
     },
     {
       "id": "fin-33d98bc4a60fd6df41",
@@ -2953,7 +3013,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 96
+      "priority_rank": 98
     },
     {
       "id": "fin-9b9e51ec0c8aa80b3f",
@@ -2983,7 +3043,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 97
+      "priority_rank": 99
     },
     {
       "id": "fin-80ac1243db990ec6be",
@@ -3013,7 +3073,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 98
+      "priority_rank": 100
     },
     {
       "id": "fin-2e037595c54f40e57c",
@@ -3043,7 +3103,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 99
+      "priority_rank": 101
     },
     {
       "id": "fin-accec60fd2bc1891ee",
@@ -3073,7 +3133,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 100
+      "priority_rank": 102
     },
     {
       "id": "fin-58e64ab03d889aa5d0",
@@ -3103,7 +3163,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 101
+      "priority_rank": 103
     },
     {
       "id": "fin-1c7b43b0d93389138e",
@@ -3133,7 +3193,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 102
+      "priority_rank": 104
     },
     {
       "id": "fin-5c69cfb7a4bf6444ed",
@@ -3163,7 +3223,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 103
+      "priority_rank": 105
     },
     {
       "id": "fin-660b2027eb6f1e86ef",
@@ -3193,7 +3253,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 104
+      "priority_rank": 106
     },
     {
       "id": "fin-96f5e89861e04f2641",
@@ -3223,37 +3283,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 105
-    },
-    {
-      "id": "fin-f05bcbc9160378885f",
-      "title": "China’s data centres are turning into money spinners as firms, cities export AI overseas",
-      "summary": "It is not your everyday export. Instead of shipping phones, clothes or cars overseas, Chinese companies and local governments are starting to sell artificial intelligence (AI) services powered by the country’s ",
-      "url": "https://www.scmp.com/economy/china-economy/article/3376256/chinas-data-centres-are-turning-money-spinners-firms-cities-export-ai-overseas",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-06T07:00:10+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 65,
-        "readability": 84,
-        "value": 67,
-        "heat": 64,
-        "appeal": 49,
-        "total": 66,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 106
+      "priority_rank": 107
     },
     {
       "id": "fin-7584026c236ad119dd",
@@ -3283,7 +3313,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 107
+      "priority_rank": 108
     },
     {
       "id": "fin-f599b8dbba357ee3ec",
@@ -3313,7 +3343,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 108
+      "priority_rank": 109
     },
     {
       "id": "fin-33d8d281269b2895b2",
@@ -3343,7 +3373,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 109
+      "priority_rank": 110
     },
     {
       "id": "fin-4bf71aa6cd7b55ce43",
@@ -3373,7 +3403,67 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 110
+      "priority_rank": 111
+    },
+    {
+      "id": "fin-ba4671303f624e81d4",
+      "title": "清远“圣诞订单”需求旺 玩具文化用品出口热",
+      "summary": "中新网清远12月7日电 (张璐 关清)据广州海关所属清远海关(简称“清远海关”)7日消息，据统计，今年1月至10月，清远市出口文化产品25.6亿元、玩具21.6亿元，同比分别增长26.9%、32.5%。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744222.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-07T06:44:28+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 65,
+        "readability": 84,
+        "value": 67,
+        "heat": 64,
+        "appeal": 49,
+        "total": 66,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 112
+    },
+    {
+      "id": "fin-710ff65e7cde34b787",
+      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+      "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-07T06:47:44+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "headline_or_abstract_keyword",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 65,
+        "readability": 70,
+        "value": 67,
+        "heat": 71,
+        "appeal": 54,
+        "total": 66,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 113
     },
     {
       "id": "fin-92d357909e1596b194",
@@ -3403,7 +3493,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 111
+      "priority_rank": 114
     },
     {
       "id": "fin-1c805864f6617e154a",
@@ -3433,7 +3523,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 112
+      "priority_rank": 115
     },
     {
       "id": "fin-dfc6a6ab6995ecfc5d",
@@ -3463,7 +3553,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 113
+      "priority_rank": 116
     },
     {
       "id": "fin-f2a42c90fbe79db70a",
@@ -3493,7 +3583,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 114
+      "priority_rank": 117
     },
     {
       "id": "fin-1f257367660eafa3bd",
@@ -3523,7 +3613,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 115
+      "priority_rank": 118
     },
     {
       "id": "fin-58eb617c4dd59a0b2c",
@@ -3553,7 +3643,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 116
+      "priority_rank": 119
     },
     {
       "id": "fin-932723f08bf607d168",
@@ -3583,7 +3673,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 117
+      "priority_rank": 120
     },
     {
       "id": "fin-4f0630194dbfb4a914",
@@ -3613,7 +3703,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 118
+      "priority_rank": 121
     },
     {
       "id": "fin-5a0bc77233862471bd",
@@ -3643,7 +3733,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 119
+      "priority_rank": 122
     },
     {
       "id": "fin-ba48eaaca4ed6c4879",
@@ -3673,7 +3763,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 120
+      "priority_rank": 123
     },
     {
       "id": "fin-456a235290e50023b6",
@@ -3703,7 +3793,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 121
+      "priority_rank": 124
     },
     {
       "id": "fin-997c054cc9faed6605",
@@ -3733,7 +3823,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 122
+      "priority_rank": 125
     },
     {
       "id": "fin-16a9f79516d086fa41",
@@ -3763,7 +3853,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 123
+      "priority_rank": 126
     },
     {
       "id": "fin-555e524706f89224ec",
@@ -3793,7 +3883,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 124
+      "priority_rank": 127
     },
     {
       "id": "fin-9aac7a6df335a4df50",
@@ -3823,7 +3913,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 125
+      "priority_rank": 128
     },
     {
       "id": "fin-cc06551d30505f9a2b",
@@ -3853,7 +3943,37 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 126
+      "priority_rank": 129
+    },
+    {
+      "id": "fin-acf56ddc55c24849f8",
+      "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+      "summary": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T15:48:48+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 64,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 130
     },
     {
       "id": "fin-fea153bc09be10a8ec",
@@ -3883,7 +4003,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 127
+      "priority_rank": 131
     },
     {
       "id": "fin-c250125c526b91c7ae",
@@ -3913,7 +4033,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 128
+      "priority_rank": 132
     },
     {
       "id": "fin-88b3363973f4a70d7a",
@@ -3943,7 +4063,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 129
+      "priority_rank": 133
     },
     {
       "id": "fin-5d7919a354f5381cc6",
@@ -3973,7 +4093,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 130
+      "priority_rank": 134
     },
     {
       "id": "fin-d670fb534384642f2a",
@@ -4003,7 +4123,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 131
+      "priority_rank": 135
     },
     {
       "id": "fin-42398cab380e90f6ca",
@@ -4033,7 +4153,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 132
+      "priority_rank": 136
     },
     {
       "id": "fin-82192b385e0e37ea8c",
@@ -4063,7 +4183,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 133
+      "priority_rank": 137
     },
     {
       "id": "fin-90e84fc6e3a5526ba4",
@@ -4093,7 +4213,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 134
+      "priority_rank": 138
     },
     {
       "id": "fin-400754e266cb289589",
@@ -4123,7 +4243,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 135
+      "priority_rank": 139
     },
     {
       "id": "fin-55a46c451e9c6d7661",
@@ -4153,7 +4273,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 136
+      "priority_rank": 140
     },
     {
       "id": "fin-4a2e5bb7d6ae2fe57e",
@@ -4183,7 +4303,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 137
+      "priority_rank": 141
     },
     {
       "id": "fin-5a16ccb699f68d72c5",
@@ -4213,7 +4333,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 138
+      "priority_rank": 142
     },
     {
       "id": "fin-99f778cafcc8d68bb0",
@@ -4243,7 +4363,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 139
+      "priority_rank": 143
     },
     {
       "id": "fin-81db16a0c48c8d5851",
@@ -4273,7 +4393,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 140
+      "priority_rank": 144
     },
     {
       "id": "fin-639a6361a62e6fb1dc",
@@ -4303,7 +4423,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 141
+      "priority_rank": 145
     },
     {
       "id": "fin-3954c493ddb390ee2a",
@@ -4333,7 +4453,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 142
+      "priority_rank": 146
     },
     {
       "id": "fin-e39e082d3401483d72",
@@ -4363,7 +4483,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 143
+      "priority_rank": 147
     },
     {
       "id": "fin-d4bf70b2fefceaf603",
@@ -4393,7 +4513,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 144
+      "priority_rank": 148
     },
     {
       "id": "fin-44bc0dfa00f59c9d7a",
@@ -4423,7 +4543,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 145
+      "priority_rank": 149
     },
     {
       "id": "fin-9d04f8bdb6c438c706",
@@ -4450,126 +4570,6 @@
         "reasons": [
           "近24小时新线索",
           "一般财经或行业信息",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 146
-    },
-    {
-      "id": "fin-7c5d6ac7b13095e115",
-      "title": "《机动车出厂合格证》强制性国家标准发布",
-      "summary": "中新网12月7日电 据国家市场监督管理总局网站消息，近日，市场监管总局(国家标准委)批准发布《机动车出厂合格证》(GB 21085—2026)强制性国家标准，将自2027年7月1日起正式实施。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744355.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-07T09:29:51+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 84,
-        "value": 67,
-        "heat": 38,
-        "appeal": 49,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 147
-    },
-    {
-      "id": "fin-a27a7b7f9f30106b84",
-      "title": "财政部有关负责人就修订出台《全国社会保障基金境内投资管理办法》答记者问",
-      "summary": "近日，财政部、人力资源社会保障部公布《全国社会保障基金境内投资管理办法》(财政部 人力资源社会保障部令第117号，以下简称《办法》)，自2027年1月1日起施行。日前，财政部有关负责人就《办法》相关问题回答了记者提问。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744411.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-07T10:51:35+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 84,
-        "value": 67,
-        "heat": 38,
-        "appeal": 49,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 148
-    },
-    {
-      "id": "fin-4331e57472120afe86",
-      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-07T21:44:32+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 84,
-        "value": 67,
-        "heat": 38,
-        "appeal": 49,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 149
-    },
-    {
-      "id": "fin-5948bb1a28dc7b6bbc",
-      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-      "summary": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Jensen Huang.",
-      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-07T23:29:43+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 84,
-        "value": 67,
-        "heat": 38,
-        "appeal": 49,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
