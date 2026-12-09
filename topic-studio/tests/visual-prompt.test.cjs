@@ -26,11 +26,12 @@ const topic={
  avoid:"假截图、虚构产品能力",artDirection:"保留应用结构",extra:"封面禁止渐变",
  reviewStatus:"draft",assetStatus:"not_generated"}
 };
-for(const platform of ["chatgpt","claude","gemini","other"]){
+for(const platform of ["chatgpt","claude","gemini","deepseek","other"]){
  const full=engine.build(topic,{platform});
  assert.equal(full.mode,"production");
  assert.equal(full.platform,platform);
- assert.equal(full.manifest.length,10);assert.ok(full.manifest.some(x=>x.endsWith("05_公众号内联同步版.html")));assert.ok(full.manifest.some(x=>x.endsWith("_sync_payload.json")));
+ const expectedExtras=["images/brand/davylab-editorial-masthead-v1.png","06_公众号静态备用版.html","07_动态装帧配置.json","images/motion/cover_01.jpg","images/motion/cover_02.jpg","images/motion/cover_03.jpg"];
+ assert.equal(full.manifest.length,16);assert.equal(new Set(full.manifest).size,16);for(const f of engine.manifest)assert(full.manifest.includes(f));for(const f of expectedExtras)assert(full.manifest.some(x=>x.endsWith("/"+f)),f);assert(full.text.includes("Editorial DNA V4"));assert(full.text.includes("animateTransform"));assert(full.text.includes("bc54a4534bd9b1f8ca2fb40b649db630991fd0086f5bcb119ae6bf55f0e84239"));assert.ok(full.manifest.some(x=>x.endsWith("05_公众号内联同步版.html")));assert.ok(full.manifest.some(x=>x.endsWith("_sync_payload.json")));
  for(const fragment of [
   "Vibe Coding 爆火","2200字","没有编程基础的 AI 学习者","第一人称学习者","选题最后更新",
   "极简产品风","#F6F8FB","#264769","#55A7C4","#17212C",
@@ -45,6 +46,16 @@ for(const platform of ["chatgpt","claude","gemini","other"]){
  assert(!full.text.includes("先输出 1 张封面与 2–4 张正文插图规划。"),"Old planning-only prompt must not remain");
  assert(full.text.includes(engine.PLATFORMS[platform].note),"Platform capability gate must be included");
 }
+// V4: verify six distinct themes, 5 target platforms and static fallback contract.
+const themes=[["科技 AI 模型开发","future","stagger"],["财经企业财报","capital","spring"],["文学散文","literary","fade-up"],["科学论文实验","science","orbit"],["城市旅行美食","voyage","blur"],["历史文明工业革命","chronicle","slide"]];
+for(const [title,id,effect] of themes){for(const platform of Object.keys(engine.PLATFORMS)){const x=engine.build({title,wordCount:10000},{platform});assert.equal(engine.resolveMotionEditorial({title}).theme.id,id);assert(x.text.includes('"effect":"'+effect+'"'));assert(x.text.includes("10000 中文字"));assert.equal(x.manifest.length,16);}
+const m=engine.build(topic,{motionTheme:id});assert(m.text.includes('"effect":"'+effect+'"'));}
+const staticResult=engine.build(topic,{motionTheme:"static"});
+assert.equal(staticResult.manifest.length,11);for(const f of engine.manifest)assert(staticResult.manifest.includes(f));assert(staticResult.manifest.some(x=>x.endsWith("/images/brand/davylab-editorial-masthead-v1.png")));assert(staticResult.text.includes("Editorial DNA V4"));assert(!staticResult.text.includes("【INKORA 动态装帧 Skill"));assert(!staticResult.manifest.some(x=>x.includes("/motion/")));
+for(const mode of ["planning","finance"]){assert(!engine.build(topic,{mode}).text.includes("Editorial DNA V4"));}
+assert.equal((html.match(/id="motionEditorialStyle"/g)||[]).length,1);
+const asset=fs.readFileSync(path.join(__dirname,"..","brand","davylab-editorial-masthead-v1.png"));assert.equal(require("node:crypto").createHash("sha256").update(asset).digest("hex"),"bc54a4534bd9b1f8ca2fb40b649db630991fd0086f5bcb119ae6bf55f0e84239");
+console.log("PASS Editorial DNA V4: exact 16/11 manifests, all six themes, five platforms, immutable masthead, isolated modes");
 const defaultResult=engine.build(topic);
 assert.equal(defaultResult.mode,"production");
 assert.equal(defaultResult.platform,"chatgpt");
@@ -72,7 +83,7 @@ assert(unstyled.text.includes("未保存专属配图方案"));
 const unknownVersion=engine.build({...topic,visualPlan:{version:999,name:"不应该出现"}});
 assert(!unknownVersion.text.includes("不应该出现"));
 assert.throws(()=>engine.build(null),/有效选题/);
-console.log("PASS: Vibe Coding production prompt, 4 target AI gates, style inheritance, real ZIP contract, planning fallback");
+console.log("PASS: Vibe Coding production prompt, 5 target AI gates, style inheritance, real ZIP contract, planning fallback");
 
 // Dual-mode UI acceptance contract: generator must be isolated from delivery statuses.
 for(const id of ["generatePrompt","promptInstructionStatus","promptAssetStatus","promptQaStatus","promptMode","promptPlatform"]){
