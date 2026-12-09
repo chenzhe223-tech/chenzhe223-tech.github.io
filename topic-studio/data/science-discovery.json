@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T10:56:58+00:00",
+  "checked_at": "2026-12-09T11:26:02+00:00",
   "sources": [
     {
       "name": "nature",
       "status": "ok",
-      "count": 9
+      "count": 5
     },
     {
       "name": "science",
@@ -14,6 +14,32 @@
     }
   ],
   "articles": [
+    {
+      "doi": "10.1038/s41586-026-11516-1",
+      "title": "One-step azetidine synthesis by C(sp3)–H amination of free amines",
+      "source": "nature",
+      "journal": "Nature",
+      "published_at": "2026-12-08",
+      "authors": "Yu-Kun Lin、Mike Donohoe、Jin-Quan Yu",
+      "summary": "",
+      "research_candidate": true,
+      "domain": "other",
+      "url": "https://doi.org/10.1038/s41586-026-11516-1",
+      "verification": "crossref_metadata_only"
+    },
+    {
+      "doi": "10.1038/s41586-026-11510-7",
+      "title": "A universal log for medical AI",
+      "source": "nature",
+      "journal": "Nature",
+      "published_at": "2026-12-08",
+      "authors": "Ayush Noori、Aaron E. Boussina、Hai Ho Bich",
+      "summary": "",
+      "research_candidate": true,
+      "domain": "other",
+      "url": "https://doi.org/10.1038/s41586-026-11510-7",
+      "verification": "crossref_metadata_only"
+    },
     {
       "doi": "10.1038/s41586-026-11504-5",
       "title": "Modular, portable, high-end microscopy inside and outside the lab",
@@ -2325,32 +2351,6 @@
       "summary": "",
       "domain": "other",
       "url": "https://doi.org/10.1038/s41586-026-11232-w",
-      "verification": "crossref_metadata_only",
-      "research_candidate": true
-    },
-    {
-      "doi": "10.1038/s41586-026-11204-0",
-      "title": "Human replisomes direct a dedicated leading-strand primase for fork restart",
-      "source": "nature",
-      "journal": "Nature",
-      "published_at": "2026-11-11",
-      "authors": "Cristian Polo Rivera、Johann J. Roske、Emma L. Hands",
-      "summary": "",
-      "domain": "life",
-      "url": "https://doi.org/10.1038/s41586-026-11204-0",
-      "verification": "crossref_metadata_only",
-      "research_candidate": true
-    },
-    {
-      "doi": "10.1038/s41586-026-11191-2",
-      "title": "Scale-rich network-based metamaterials",
-      "source": "nature",
-      "journal": "Nature",
-      "published_at": "2026-11-11",
-      "authors": "Csaba Both、Andrew Yen-Jong Chen、Ting-Ting Gao",
-      "summary": "",
-      "domain": "material",
-      "url": "https://doi.org/10.1038/s41586-026-11191-2",
       "verification": "crossref_metadata_only",
       "research_candidate": true
     }
