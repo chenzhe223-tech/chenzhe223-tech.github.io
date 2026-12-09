@@ -1,0 +1,17 @@
+{
+  "schema": "inkora.publishguard/v1",
+  "articleId": "REPLACE_WITH_STABLE_ARTICLE_ID",
+  "publishMode": "draft_only",
+  "htmlSource": "05_公众号内联同步版.html",
+  "payload": "_sync_payload.json",
+  "cover": "images/00_封面.jpg",
+  "masthead": "images/brand/davylab-editorial-masthead-v1.png",
+  "layout": {"paper": "#F1F3F5", "horizontalPaddingPx": 14},
+  "assets": [
+    {"path": "images/00_封面.jpg", "role": "message_cover", "width": 900, "height": 383, "sha256": "REPLACE_WITH_ACTUAL_SHA256"},
+    {"path": "images/brand/davylab-editorial-masthead-v1.png", "role": "masthead_brand", "width": 2048, "height": 302, "sha256": "bc54a4534bd9b1f8ca2fb40b649db630991fd0086f5bcb119ae6bf55f0e84239"},
+    {"path": "images/01_正文配图.jpg", "role": "hero_inline", "width": 1080, "height": 720, "sha256": "REPLACE_WITH_ACTUAL_SHA256"},
+    {"path": "images/02_正文配图.jpg", "role": "body_image", "width": 1080, "height": 720, "sha256": "REPLACE_WITH_ACTUAL_SHA256"},
+    {"path": "images/03_正文配图.jpg", "role": "body_image", "width": 1080, "height": 720, "sha256": "REPLACE_WITH_ACTUAL_SHA256"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema": "inkora.publishguard.upload/v1",
+  "articleId": "REPLACE_WITH_MATCHING_ARTICLE_ID",
+  "assets": [
+    {"path":"images/00_封面.jpg","role":"message_cover","sha256":"REPLACE_WITH_ACTUAL_SHA256","mediaId":"REPLACE_WITH_REAL_UPLOAD_RESPONSE"},
+    {"path":"images/brand/davylab-editorial-masthead-v1.png","role":"masthead_brand","sha256":"bc54a4534bd9b1f8ca2fb40b649db630991fd0086f5bcb119ae6bf55f0e84239","url":"https://mmbiz.qpic.cn/REPLACE_WITH_REAL_UPLOAD_RESPONSE"}
+  ]
+}
