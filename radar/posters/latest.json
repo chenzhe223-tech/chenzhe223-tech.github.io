@@ -1,28 +1,28 @@
 {
-  "report_date": "2026-12-08",
-  "poster": "radar/posters/2026-12-08.png",
+  "report_date": "2026-12-09",
+  "poster": "radar/posters/2026-12-09.png",
   "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
   "news_count": 5,
   "news_urls": [
-    "https://www.oschina.net/news/504123/minimax-mflashkv",
-    "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "https://www.ithome.com/1/038/419.htm",
-    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    "https://www.ithome.com/1/039/100.htm",
+    "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "https://simonwillison.net/2026/Dec/8/earshot/"
   ],
   "news_titles": [
-    "MiniMax 开源 MFlashKV，称全国产 SSD 方案可降约 99.4% 成本",
-    "Nvidia、微软、OpenAI 等联手推动 AI 智能体互操作标准",
-    "英国向三家本土 AI 芯片初创授予合计 1.468 亿英镑合同",
-    "GitHub 称 Copilot Fusion 在编码智能体指数中排名第一、成本约三分之一",
-    "Cohere 发布 Transcribe 2 语音转写模型，开发者构建实时转写网页应用"
+    "阿里巴巴成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊",
+    "Anthropic禁止Claude用于可能破解加密的网络安全研究",
+    "微软总裁称“人类已失去对AI的控制”，呼吁立法行动",
+    "Concept融资1800万美元，教AI智能体成为好同事",
+    "Earshot：留在设备上的语音转文字"
   ],
   "news_image_evidence": [
     {
-      "story_url": "https://www.oschina.net/news/504123/minimax-mflashkv",
+      "story_url": "https://www.ithome.com/1/039/100.htm",
       "image_source": "Unsplash topic illustration",
       "image_match_status": "thematic_fallback",
-      "image_sha256": "bdd05d438a4940a0660d98e3b66c8ebc6f1479fc1aa5b3cb4bf90db6f4fad213",
+      "image_sha256": "3871575f9f9bc955fba17016a286e173671bb8606d8dc20663191e2bc0dbef1a",
       "rendered_image_sha256": "979ef838e203b794a2f314bbf1b3f114a7efb9e9fd8dcb1e93c869cef78e191c",
       "rendered_visual_type": "info_card",
       "label_required": true,
@@ -30,51 +30,51 @@
       "label": "主题配图 · 非新闻现场"
     },
     {
-      "story_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "story_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "image_source": "The Verge AI",
       "image_match_status": "article_image",
-      "image_sha256": "42c8bae17f2d1ded213f2130fee5d3499779dca72fb48c447b7dbcd7e4f0f3e3",
-      "rendered_image_sha256": "42c8bae17f2d1ded213f2130fee5d3499779dca72fb48c447b7dbcd7e4f0f3e3",
+      "image_sha256": "c35718314259b4dd0a30ee74396b1ad7d22f865a69c784a58fd11b4f7704b3e2",
+      "rendered_image_sha256": "c35718314259b4dd0a30ee74396b1ad7d22f865a69c784a58fd11b4f7704b3e2",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://www.ithome.com/1/038/419.htm",
-      "image_source": "IT之家",
-      "image_match_status": "feed_image",
-      "image_sha256": "9c880fbd9800c5d1a09a3591f3ddadd48bac79683c93410f24cbe932b3e90b87",
-      "rendered_image_sha256": "c35cc05e5215f9cf09c59344d1283356ace8fb4c9933eb2f54d69d2be62c0eb5",
-      "rendered_visual_type": "info_card",
-      "label_required": false,
-      "label_applied": true,
-      "label": null
-    },
-    {
-      "story_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "image_source": "GitHub Blog",
+      "story_url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "image_source": "The Verge AI",
       "image_match_status": "article_image",
-      "image_sha256": "24794721e5cdd3a63d87da70c97d16d4e3f1c6e0cf99880603c91ea0bd633c1b",
-      "rendered_image_sha256": "24794721e5cdd3a63d87da70c97d16d4e3f1c6e0cf99880603c91ea0bd633c1b",
+      "image_sha256": "1f4553988e7742c8efe966d1476e52b4d200c5d95d3c2373545279f743f3d486",
+      "rendered_image_sha256": "1f4553988e7742c8efe966d1476e52b4d200c5d95d3c2373545279f743f3d486",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "image_source": "Simon Willison",
-      "image_match_status": "feed_image",
-      "image_sha256": "419d21931dd20dbbd26b560005f17e1067e197fda81c28665a1b789e7f9f3ed7",
-      "rendered_image_sha256": "419d21931dd20dbbd26b560005f17e1067e197fda81c28665a1b789e7f9f3ed7",
+      "story_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "image_source": "TechCrunch AI",
+      "image_match_status": "article_image",
+      "image_sha256": "35687f63ba33e4623b9fde777a99e79cfa4678bc142a14d0a9ce487b0a010594",
+      "rendered_image_sha256": "35687f63ba33e4623b9fde777a99e79cfa4678bc142a14d0a9ce487b0a010594",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
+    },
+    {
+      "story_url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "image_source": "Unsplash topic illustration",
+      "image_match_status": "thematic_fallback",
+      "image_sha256": "608b8f1e696663c07a49cec702a01991d5a774072bb49da4e172a1e935c57415",
+      "rendered_image_sha256": "979ef838e203b794a2f314bbf1b3f114a7efb9e9fd8dcb1e93c869cef78e191c",
+      "rendered_visual_type": "info_card",
+      "label_required": true,
+      "label_applied": true,
+      "label": "主题配图 · 非新闻现场"
     }
   ],
-  "skill": "mvanhorn/last30days-skill",
+  "skill": "affaan-m/ECC",
   "design": "mountain-editorial",
   "format": "PNG",
   "canvas": [
@@ -132,7 +132,7 @@
       "y": 557,
       "width": 1100,
       "height": 92,
-      "actual_width": 1092.7,
+      "actual_width": 1092.3,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -143,7 +143,7 @@
       "y": 651,
       "width": 1090,
       "height": 22,
-      "actual_width": 666.0,
+      "actual_width": 749.3,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -154,7 +154,7 @@
       "y": 817,
       "width": 206,
       "height": 66,
-      "actual_width": 202.3,
+      "actual_width": 198.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -165,7 +165,7 @@
       "y": 889,
       "width": 206,
       "height": 18,
-      "actual_width": 127.8,
+      "actual_width": 154.0,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -175,9 +175,9 @@
       "x": 48,
       "y": 968,
       "width": 206,
-      "height": 17,
-      "actual_width": 117.0,
-      "line_count": 1,
+      "height": 51,
+      "actual_width": 204.0,
+      "line_count": 3,
       "truncated": false,
       "overflow": false
     },
@@ -187,7 +187,7 @@
       "y": 817,
       "width": 206,
       "height": 66,
-      "actual_width": 188.8,
+      "actual_width": 198.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -197,9 +197,9 @@
       "x": 271,
       "y": 889,
       "width": 206,
-      "height": 36,
-      "actual_width": 195.3,
-      "line_count": 2,
+      "height": 18,
+      "actual_width": 126.5,
+      "line_count": 1,
       "truncated": false,
       "overflow": false
     },
@@ -209,7 +209,7 @@
       "y": 968,
       "width": 206,
       "height": 51,
-      "actual_width": 204.0,
+      "actual_width": 195.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -220,7 +220,7 @@
       "y": 817,
       "width": 206,
       "height": 66,
-      "actual_width": 197.9,
+      "actual_width": 198.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -230,9 +230,9 @@
       "x": 494,
       "y": 889,
       "width": 206,
-      "height": 54,
-      "actual_width": 204.5,
-      "line_count": 3,
+      "height": 18,
+      "actual_width": 154.0,
+      "line_count": 1,
       "truncated": false,
       "overflow": false
     },
@@ -242,7 +242,7 @@
       "y": 968,
       "width": 206,
       "height": 51,
-      "actual_width": 204.0,
+      "actual_width": 195.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -252,9 +252,9 @@
       "x": 717,
       "y": 817,
       "width": 206,
-      "height": 66,
-      "actual_width": 204.4,
-      "line_count": 3,
+      "height": 44,
+      "actual_width": 196.9,
+      "line_count": 2,
       "truncated": false,
       "overflow": false
     },
@@ -263,9 +263,9 @@
       "x": 717,
       "y": 889,
       "width": 206,
-      "height": 54,
-      "actual_width": 203.6,
-      "line_count": 3,
+      "height": 72,
+      "actual_width": 204.0,
+      "line_count": 4,
       "truncated": false,
       "overflow": false
     },
@@ -274,9 +274,9 @@
       "x": 717,
       "y": 968,
       "width": 206,
-      "height": 17,
-      "actual_width": 117.0,
-      "line_count": 1,
+      "height": 51,
+      "actual_width": 202.9,
+      "line_count": 3,
       "truncated": false,
       "overflow": false
     },
@@ -285,9 +285,9 @@
       "x": 940,
       "y": 817,
       "width": 206,
-      "height": 66,
-      "actual_width": 202.7,
-      "line_count": 3,
+      "height": 44,
+      "actual_width": 205.4,
+      "line_count": 2,
       "truncated": false,
       "overflow": false
     },
@@ -297,7 +297,7 @@
       "y": 889,
       "width": 206,
       "height": 18,
-      "actual_width": 49.2,
+      "actual_width": 45.5,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -308,7 +308,7 @@
       "y": 968,
       "width": 206,
       "height": 51,
-      "actual_width": 197.6,
+      "actual_width": 195.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -319,7 +319,7 @@
       "y": 1305,
       "width": 650,
       "height": 46,
-      "actual_width": 646.0,
+      "actual_width": 640.1,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -330,7 +330,7 @@
       "y": 1362,
       "width": 780,
       "height": 17,
-      "actual_width": 406.0,
+      "actual_width": 579.7,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -341,7 +341,7 @@
       "y": 1490,
       "width": 555,
       "height": 30,
-      "actual_width": 295.1,
+      "actual_width": 154.1,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -351,9 +351,9 @@
       "x": 80,
       "y": 1554,
       "width": 565,
-      "height": 38,
-      "actual_width": 564.6,
-      "line_count": 2,
+      "height": 57,
+      "actual_width": 560.3,
+      "line_count": 3,
       "truncated": false,
       "overflow": false
     },
@@ -363,7 +363,7 @@
       "y": 1628,
       "width": 565,
       "height": 14,
-      "actual_width": 338.3,
+      "actual_width": 290.2,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -372,9 +372,9 @@
   "design_variant": "mountain-editorial",
   "iso_year": 2026,
   "iso_week": 50,
-  "iso_weekday": 2,
+  "iso_weekday": 3,
   "style_cycle_index": 49,
   "style_cycle": "ISO-WEEK-ALTERNATING-V1",
   "template_version": "2.4.0",
-  "generated_at": "2026-12-08T11:44:46.122754+08:00"
+  "generated_at": "2026-12-09T12:20:06.933219+08:00"
 }
