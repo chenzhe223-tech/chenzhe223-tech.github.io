@@ -1,0 +1,11 @@
+#meridianDiscovery{grid-column:1/-1;min-width:0;overflow-wrap:anywhere;margin-bottom:16px;scroll-margin-top:70px}
+#meridianDiscovery .md-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+#meridianDiscovery h2{margin:3px 0 4px;font-size:20px}#meridianDiscovery h3{margin:4px 0;font-size:16px;line-height:1.45}
+#meridianDiscovery p{margin:6px 0;line-height:1.55}#meridianDiscovery small,#meridianDiscovery .md-meta{color:var(--muted,#617086);font-size:12px}
+#meridianDiscovery .md-controls{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+#meridianDiscovery .md-controls input,#meridianDiscovery .md-controls select{box-sizing:border-box;width:100%;min-width:0;border:1px solid var(--line,#dce2e9);background:var(--card,#fff);color:var(--ink,#182235);border-radius:8px;padding:8px;font:inherit}
+#meridianDiscovery .md-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#meridianDiscovery .md-card{min-width:0;border:1px solid var(--line,#dce2e9);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:4px}
+#meridianDiscovery .md-angle{font-size:13px}#meridianDiscovery .md-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#meridianDiscovery .md-card .md-actions{margin-top:auto;padding-top:6px}#meridianDiscovery details{font-size:12px}#meridianDiscovery details a{display:block;overflow-wrap:anywhere;margin:5px 0}#meridianDiscovery summary{cursor:pointer}
+@media(max-width:650px){#meridianDiscovery .md-controls{grid-template-columns:repeat(2,minmax(0,1fr))}#meridianDiscovery .md-list{grid-template-columns:minmax(0,1fr)}}

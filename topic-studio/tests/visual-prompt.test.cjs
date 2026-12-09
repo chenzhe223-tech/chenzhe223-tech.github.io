@@ -234,3 +234,12 @@ assert(html.includes('promptQaStatus").textContent="素材验收未通过"'),"Ge
  assert.equal(lab.researchPrompt(project),prompts[0]);
  console.log("PASS Research Lab multi-platform: ChatGPT, Gemini, Claude, DeepSeek, other; distinct adapters and shared research JSON schema");
 }
+
+// Existing smoke job validates MERIDIAN, without a new workflow.
+require("./meridian-discovery.test.cjs");
+{
+ const m={id:"qa-meridian",title:"AI 机器人测试",sourceUrl:"https://example.test/robot",meridian:{version:1,category:"具身智能",sources:[{title:"合成测试",url:"https://example.test/robot",publisher:"QA",leadOnly:true}]}};
+ for(const mode of ["production","planning","finance"]){const text=engine.build(m,{mode}).text;assert(text.includes("MERIDIAN 子午线"));assert(text.includes("https://example.test/robot"));if(mode==="production")assert(text.includes("Editorial DNA V4"));}
+ assert(!engine.build({title:"普通选题"}).text.includes("MERIDIAN 子午线"));
+ console.log("PASS MERIDIAN candidate evidence handoff A/B/C and V4 preservation");
+}
