@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "source": "DAVYLAB official public feeds and openly available media RSS",
-  "checked_at": "2026-12-08T13:08:05+00:00",
+  "checked_at": "2026-12-09T06:39:18+00:00",
   "count": 150,
-  "latest_published_at": "2026-12-08T12:55:56+00:00",
+  "latest_published_at": "2026-12-09T06:24:15+00:00",
   "china_count": 103,
   "rank_method": "finance-priority-v1",
   "rank_weights": {
@@ -14,7 +14,7 @@
     "appeal": 15
   },
   "rank_disclaimer": "Five editorial relevance scores are heuristic estimates. Heat is topic relevance, NOT real traffic, views, shares, or verified popularity.",
-  "fresh_within_72h": 86,
+  "fresh_within_72h": 116,
   "status": "ok",
   "sources": [
     {
@@ -25,7 +25,7 @@
     {
       "source": "美国证券交易委员会 · SEC",
       "status": "ok",
-      "count": 12
+      "count": 14
     },
     {
       "source": "欧洲央行 · ECB",
@@ -41,7 +41,7 @@
     {
       "source": "美国经济分析局 · BEA",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "source": "CNBC · 全球财经报道",
@@ -76,13 +76,13 @@
   ],
   "articles": [
     {
-      "id": "fin-b40effada6377c597f",
-      "title": "China’s exports top US$4 trillion as trade surplus races towards record",
-      "summary": "China’s annual exports topped US$4 trillion for the first time following a 30.2 per cent November surge that put a new trade surplus record in sight. November exports totalled US$429.7 billion, helping push the",
-      "url": "https://www.scmp.com/plus/economy/china-economy/article/3377292/chinas-exports-top-us4-trillion-trade-surplus-races-towards-record",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-08T09:30:16+00:00",
+      "id": "fin-ca5f667ff29a2c22d0",
+      "title": "外贸连续9月超过4万亿元，中国制造惠及世界",
+      "summary": "海关总署今天发布的最新数据显示，2026 年前 11 个月，我国货物贸易进出口总值 49.8 万亿元，同比增长 20.8%。其中，出口28.87万亿元，同比增长18.1%；进口20.93万亿元，同比增长24.6%。截至11月，我国外贸进出口总值连续9个月超过4万亿元，展现出强大韧性和活力。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745333.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T02:16:52+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -91,11 +91,11 @@
       "content_type": "finance",
       "score": {
         "timeliness": 100,
-        "readability": 84,
+        "readability": 92,
         "value": 83,
-        "heat": 81,
-        "appeal": 90,
-        "total": 88,
+        "heat": 74,
+        "appeal": 71,
+        "total": 85,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
@@ -106,13 +106,13 @@
       "priority_rank": 1
     },
     {
-      "id": "fin-dbb1d6bf3e71500484",
-      "title": "Spending arms race: China’s US$5tr industrial push spurs US, global rivals to ‘run faster’",
-      "summary": "China is fuelling a global “industrial policy spending arms race” as its outlays to bolster industrial development continue to outpace those of every other economy, reaching as much as US$5 trillion between 201",
-      "url": "https://www.scmp.com/economy/policy/article/3377230/spending-arms-race-chinas-us5tr-industrial-push-spurs-us-global-rivals-run-faster",
+      "id": "fin-e630e11d09a3d65c8a",
+      "title": "Tech over stimulus: why China may delay pro-business pivot until after 2027 party congress",
+      "summary": "As geopolitical tensions persist, Beijing is likely to prioritise technological self-sufficiency and limit policy support to “just enough” in the run-up to the 21st party congress, while policymakers may adopt ",
+      "url": "https://www.scmp.com/economy/policy/article/3377312/tech-over-stimulus-why-china-may-delay-pro-business-pivot-until-after-2027-party-congress",
       "source": "南华早报 · 中国经济",
       "category": "中国经济",
-      "published_at": "2026-12-08T11:30:08+00:00",
+      "published_at": "2026-12-09T06:19:01+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -136,6 +136,96 @@
       "priority_rank": 2
     },
     {
+      "id": "fin-b40effada6377c597f",
+      "title": "China’s exports top US$4 trillion as trade surplus races towards record",
+      "summary": "China’s annual exports topped US$4 trillion for the first time following a 30.2 per cent November surge that put a new trade surplus record in sight. November exports totalled US$429.7 billion, helping push the",
+      "url": "https://www.scmp.com/plus/economy/china-economy/article/3377292/chinas-exports-top-us4-trillion-trade-surplus-races-towards-record",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-08T09:30:16+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 83,
+        "heat": 81,
+        "appeal": 90,
+        "total": 85,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 3
+    },
+    {
+      "id": "fin-dbb1d6bf3e71500484",
+      "title": "Spending arms race: China’s US$5tr industrial push spurs US, global rivals to ‘run faster’",
+      "summary": "China is fuelling a global “industrial policy spending arms race” as its outlays to bolster industrial development continue to outpace those of every other economy, reaching as much as US$5 trillion between 201",
+      "url": "https://www.scmp.com/economy/policy/article/3377230/spending-arms-race-chinas-us5tr-industrial-push-spurs-us-global-rivals-run-faster",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-08T11:30:08+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 92,
+        "value": 83,
+        "heat": 74,
+        "appeal": 71,
+        "total": 82,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 4
+    },
+    {
+      "id": "fin-7d110514a15e240959",
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-09T03:01:08+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 84,
+        "value": 67,
+        "heat": 81,
+        "appeal": 68,
+        "total": 81,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 5
+    },
+    {
       "id": "fin-8cd76848397fdf0ff2",
       "title": "11月中国乘用车出口同比增长46.8%",
       "summary": "中新社北京12月8日电 (记者 刘文文)中国汽车流通协会乘用车市场信息联席分会(乘联分会)8日发布的数据显示，11月乘用车出口量同比增长46.8%。",
@@ -150,12 +240,12 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 100,
+        "timeliness": 88,
         "readability": 84,
         "value": 83,
         "heat": 74,
         "appeal": 71,
-        "total": 84,
+        "total": 81,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
@@ -163,7 +253,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 3
+      "priority_rank": 6
     },
     {
       "id": "fin-8fb3cda6fb8793ece6",
@@ -180,12 +270,12 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 100,
+        "timeliness": 88,
         "readability": 84,
         "value": 83,
         "heat": 74,
         "appeal": 71,
-        "total": 84,
+        "total": 81,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
@@ -193,7 +283,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 4
+      "priority_rank": 7
     },
     {
       "id": "fin-c6a5bdd67c1a0ff66e",
@@ -210,102 +300,12 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 100,
+        "timeliness": 88,
         "readability": 84,
         "value": 83,
         "heat": 74,
         "appeal": 71,
-        "total": 84,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 5
-    },
-    {
-      "id": "fin-9bc64909a8253326b5",
-      "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
-      "summary": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
-      "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-08T01:46:07+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "headline_or_abstract_keyword",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 94,
-        "readability": 92,
-        "value": 67,
-        "heat": 81,
-        "appeal": 68,
-        "total": 80,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 6
-    },
-    {
-      "id": "fin-5bb1b79133b6014bd5",
-      "title": "重庆发布民营经济高质量发展机会清单 共300个项目总投资超6800亿元",
-      "summary": "中新网重庆12月8日电 (记者 刘相琳)重庆市工商联8日发布《重庆市民营经济高质量发展机会清单》(以下简称清单)，精选300个优质项目，总投资超6800亿元，向民营企业家发出“合伙邀请”。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744981.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T09:13:14+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 83,
-        "heat": 48,
-        "appeal": 71,
-        "total": 79,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 7
-    },
-    {
-      "id": "fin-3d5194f56e1d10b5a3",
-      "title": "山西组建省市县助农主播团队 前10月农村网络零售额257.1亿元",
-      "summary": "中新网太原12月8日电 (记者 李庭耀)依托乡村e镇建设持续完善农村电商发展配套体系，山西农产品线上销售渠道不断拓宽：近三年全省农村网络零售额年均增速保持在20%以上，2026年1月至10月全省农村网络零售额257.1亿元，同比增长22.4%。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745066.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T11:14:25+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 83,
-        "heat": 48,
-        "appeal": 71,
-        "total": 79,
+        "total": 81,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
@@ -316,13 +316,43 @@
       "priority_rank": 8
     },
     {
-      "id": "fin-8f374c9abb5ebbd4e8",
-      "title": "China sees exports jump and imports surge in November as trade surplus nears record",
-      "summary": "China’s trade momentum strengthened in November, with exports and imports maintaining robust growth amid a global artificial intelligence boom, extending a strong run for the world’s second-largest economy – th",
-      "url": "https://www.scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-08T02:45:00+00:00",
+      "id": "fin-535e448a0ee0579bc4",
+      "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+      "summary": "The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives.",
+      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T15:27:32+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 83,
+        "heat": 55,
+        "appeal": 90,
+        "total": 80,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 9
+    },
+    {
+      "id": "fin-f4c33e3f86cde02d52",
+      "title": "北京共有产权房转让拟取消“满5限制”",
+      "summary": "原标题：北京共有产权房转让拟取消“满5限制” 业内：直接触发因素是回购渠道不畅通，部分改善需求被锁在原地",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745365.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T02:49:38+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -330,33 +360,93 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 94,
+        "timeliness": 100,
         "readability": 84,
-        "value": 67,
-        "heat": 81,
-        "appeal": 68,
+        "value": 83,
+        "heat": 48,
+        "appeal": 71,
         "total": 79,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
           "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
+          "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 9
+      "priority_rank": 10
     },
     {
-      "id": "fin-04287e865e7ca9f973",
-      "title": "China-built C909 jet to make Australian debut with new Darwin-Bali route",
-      "summary": "Indonesian airline TransNusa is set to launch flights between Bali and Australia using the China-built C909 regional jet, potentially marking a milestone in the aircraft’s international expansion with its debut",
-      "url": "https://www.scmp.com/economy/china-economy/article/3377256/china-built-c909-jet-make-australian-debut-new-darwin-bali-route",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-08T07:42:02+00:00",
+      "id": "fin-f2e86ae195cd3fe951",
+      "title": "财政部在香港成功发行2026年第六期90亿元人民币国债",
+      "summary": "中新网12月9日电 据财政部网站消息，12月9日，中华人民共和国财政部在香港特别行政区，面向机构投资者招标发行2026年第六期90亿元人民币国债，受到投资者广泛欢迎，认购倍数3.59倍。其中，2年期30亿元，发行利率1.18%；3年期30亿元，发行利率1.20%；5年期20亿元，发行利率1.31%；15年期10亿元，发行利率1.83%。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745444.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T05:56:28+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
       "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 84,
+        "value": 83,
+        "heat": 48,
+        "appeal": 71,
+        "total": 79,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 11
+    },
+    {
+      "id": "fin-565b0f0ad99746bb18",
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised)",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "source": "美国经济分析局 · BEA",
+      "category": "经济数据",
+      "published_at": "2026-12-08T13:30:00+00:00",
+      "verification": "official_source_metadata_not_independently_fact_checked",
+      "source_type": "official_primary",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 95,
+        "heat": 48,
+        "appeal": 71,
+        "total": 79,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 12
+    },
+    {
+      "id": "fin-af28f76b425dce628b",
+      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-09T03:58:35+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
       "language": "source_original",
       "content_type": "finance",
       "score": {
@@ -373,56 +463,26 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 10
+      "priority_rank": 13
     },
     {
-      "id": "fin-405d505e2b0d91e292",
-      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-      "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-08T12:35:41+00:00",
+      "id": "fin-d4d9904163e0e65d53",
+      "title": "南南集装箱贸易量增长12.1%，全球集装箱为何“南来南往”？",
+      "summary": "2025年南南集装箱贸易增速居全球主要集装箱贸易航线之首——",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745349.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T02:29:31+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
       "language": "source_original",
       "content_type": "finance",
       "score": {
         "timeliness": 100,
         "readability": 92,
-        "value": 67,
-        "heat": 74,
-        "appeal": 49,
-        "total": 78,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 11
-    },
-    {
-      "id": "fin-b1206ec11a890a28da",
-      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-      "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
-      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-08T04:08:35+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 94,
-        "readability": 84,
-        "value": 83,
+        "value": 73,
         "heat": 48,
         "appeal": 71,
         "total": 77,
@@ -433,76 +493,16 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 12
-    },
-    {
-      "id": "fin-8a78a9e47e35bbabc0",
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
-      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-05T15:23:35+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 65,
-        "readability": 84,
-        "value": 83,
-        "heat": 71,
-        "appeal": 90,
-        "total": 77,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 13
-    },
-    {
-      "id": "fin-8e4721b6eb35fead95",
-      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-      "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
-      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-08T12:00:01+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 67,
-        "heat": 74,
-        "appeal": 49,
-        "total": 76,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
       "priority_rank": 14
     },
     {
-      "id": "fin-f694cd599777bf47fe",
-      "title": "China’s oil and coal use may have peaked, more than half of energy experts believe: survey",
-      "summary": "China’s oil and coal use may have peaked or plateaued, as geopolitical shocks, including the US-Israel war on Iran, accelerate the country’s shift to clean energy, according to a survey of energy analysts. For ",
-      "url": "https://www.scmp.com/economy/china-economy/article/3377242/chinas-oil-and-coal-use-may-have-peaked-more-half-energy-experts-believe-survey",
+      "id": "fin-3014e912c4b84b904a",
+      "title": "Falling commodities slow China’s factory-gate inflation as consumer prices remain subdued",
+      "summary": "China’s factory-gate price growth slowed in November as commodity prices fell, while consumer inflation remained subdued amid weak domestic demand. China’s producer price index (PPI) rose 5.3 per cent year on y",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377051/falling-commodities-slow-chinas-factory-gate-inflation-consumer-prices-remain-subdued",
       "source": "南华早报 · 中国经济",
       "category": "中国经济",
-      "published_at": "2026-12-08T05:37:01+00:00",
+      "published_at": "2026-12-09T02:05:56+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -510,8 +510,8 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 94,
-        "readability": 92,
+        "timeliness": 100,
+        "readability": 84,
         "value": 67,
         "heat": 74,
         "appeal": 49,
@@ -526,17 +526,77 @@
       "priority_rank": 15
     },
     {
-      "id": "fin-872f3a6ec312feb8d2",
-      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-      "summary": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
-      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-07T14:51:53+00:00",
+      "id": "fin-838a0709bae0890477",
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "source": "CNBC · 全球财经报道",
+      "category": "企业与市场",
+      "published_at": "2026-12-09T02:19:47+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
+      "region": "中国",
+      "region_basis": "headline_or_abstract_keyword",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 84,
+        "value": 67,
+        "heat": 74,
+        "appeal": 49,
+        "total": 76,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 16
+    },
+    {
+      "id": "fin-b3391d51ddd4ba9de0",
+      "title": "快递包装材料性能检测评价参考样品研制成功",
+      "summary": "科技日报讯 (记者付丽丽)快递包装材料检测评价长期缺乏实物比对样本的难题近日被攻克。记者获悉，在市场监管总局组织支持下，国家邮政局组织国内一流科研院所与快递包装龙头企业，成功研制出18类快递包装材料性能检测评价参考样品，填补了国内外快递包装实物型参考样品的空白。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745438.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T06:03:17+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 84,
+        "value": 67,
+        "heat": 74,
+        "appeal": 49,
+        "total": 76,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 17
+    },
+    {
+      "id": "fin-5bb1b79133b6014bd5",
+      "title": "重庆发布民营经济高质量发展机会清单 共300个项目总投资超6800亿元",
+      "summary": "中新网重庆12月8日电 (记者 刘相琳)重庆市工商联8日发布《重庆市民营经济高质量发展机会清单》(以下简称清单)，精选300个优质项目，总投资超6800亿元，向民营企业家发出“合伙邀请”。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744981.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T09:13:14+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
       "language": "source_original",
       "content_type": "finance",
       "score": {
@@ -553,16 +613,16 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 16
+      "priority_rank": 18
     },
     {
-      "id": "fin-ad274429e0da38ef1c",
-      "title": "China’s Politburo vows to secure jobs, stabilise economy ahead of 21st party congress",
-      "summary": "China has pledged to expand domestic demand and implement an “employment-first strategy”, as Beijing seeks to shore up economic growth and ensure social stability ahead of next autumn’s 21st party congress. Aft",
-      "url": "https://www.scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-07T06:28:27+00:00",
+      "id": "fin-3d5194f56e1d10b5a3",
+      "title": "山西组建省市县助农主播团队 前10月农村网络零售额257.1亿元",
+      "summary": "中新网太原12月8日电 (记者 李庭耀)依托乡村e镇建设持续完善农村电商发展配套体系，山西农产品线上销售渠道不断拓宽：近三年全省农村网络零售额年均增速保持在20%以上，2026年1月至10月全省农村网络零售额257.1亿元，同比增长22.4%。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745066.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T11:14:25+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -570,20 +630,20 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 76,
+        "timeliness": 88,
         "readability": 84,
         "value": 83,
-        "heat": 64,
+        "heat": 48,
         "appeal": 71,
         "total": 76,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
-          "历史线索，请核对时效",
+          "近24小时新线索",
           "涉及财经政策或经营指标",
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 17
+      "priority_rank": 19
     },
     {
       "id": "fin-222ed4508f46280fee",
@@ -613,7 +673,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 18
+      "priority_rank": 20
     },
     {
       "id": "fin-f6e1d89f4efede821f",
@@ -643,16 +703,46 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 19
+      "priority_rank": 21
     },
     {
-      "id": "fin-3f1a3cdc47186d5e66",
-      "title": "国网黑龙江电力：鹤岗500千伏变电站220千伏送出工程投运",
-      "summary": "中新网鹤岗12月8日电 (王帅天 陈禹静)国网黑龙江省电力有限公司(以下简称“国网黑龙江电力”)8日对外发布消息，黑龙江鹤岗500千伏变电站220千伏送出工程于近日投产运行。该工程的投运，不仅有效增强了黑龙江东部与中部电网的供电联络，大幅提升区域供电可靠性，同时打通了鹤岗地区500千伏电源的送出通道，为当地风电、光伏等新能源汇集外送提供了重要支撑。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744925.shtml",
+      "id": "fin-ddebb59d93429d3742",
+      "title": "需求爆发，3D打印何以占据商场C位？",
+      "summary": "10月份，全国3D打印设备产量同比增长超85%——",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745357.shtml",
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
-      "published_at": "2026-12-08T08:26:32+00:00",
+      "published_at": "2026-12-09T02:41:20+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 79,
+        "value": 73,
+        "heat": 48,
+        "appeal": 71,
+        "total": 75,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 22
+    },
+    {
+      "id": "fin-2028a042c64428b874",
+      "title": "A股午评：超4800只个股飘绿，三大指数集体收跌，科创50收涨",
+      "summary": "A股午评：超4800只个股飘绿，三大指数集体收跌，科创50收涨；油气、酒类、银行上涨；通信设备、房地产、半导体下跌",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745406.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T03:38:39+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -673,20 +763,80 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 20
+      "priority_rank": 23
     },
     {
-      "id": "fin-da7938cb48799056d0",
-      "title": "China’s November import growth hit five-year high, outpacing exports for second month",
-      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-08T04:22:53+00:00",
+      "id": "fin-a3cff6a36215773b2b",
+      "title": "促绿网协同、赋产业新能，上海电气输配电集团亮相2026EP电力展",
+      "summary": "12月3日至5日，第三十三届中国国际电力设备及技术展览会(EP Shanghai2026)在上海新国际博览中心举行。上海电气输配电集团以“促绿网协同，赋产业新能”为主题，集中展示覆盖电源、电网、负荷、储能与用户侧的整体解决方案能力，系统呈现了面向新型电力系统的技术储备与工程实践能力，与行业伙伴共话能源转型与协同发展。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745448.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T05:53:02+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
-      "region_basis": "headline_or_abstract_keyword",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 92,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 75,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 24
+    },
+    {
+      "id": "fin-729b7b47b4eb666af8",
+      "title": "从“交易通道”到“财富生态”：北京银行APP11.0焕新，解锁有温度的数字金融",
+      "summary": "围绕“新产品、新服务、新体验”三大维度进行了全面重构升级，在“焕新启程共见美好”的主题下，北京银行手机银行11.0版本日前正式焕新上线。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745456.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T06:05:23+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 92,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 75,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 25
+    },
+    {
+      "id": "fin-9a9746761e6dc11117",
+      "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+      "summary": "Marvell Technology CEO Matt Murphy defended the chipmaker's planned acquisition of Lumentum.",
+      "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-09T00:24:32+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
       "language": "source_original",
       "content_type": "finance",
       "score": {
@@ -703,20 +853,170 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 21
+      "priority_rank": 26
     },
     {
-      "id": "fin-2c5772dbea430f142b",
-      "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-      "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-      "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+      "id": "fin-04287e865e7ca9f973",
+      "title": "China-built C909 jet to make Australian debut with new Darwin-Bali route",
+      "summary": "Indonesian airline TransNusa is set to launch flights between Bali and Australia using the China-built C909 regional jet, potentially marking a milestone in the aircraft’s international expansion with its debut",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377256/china-built-c909-jet-make-australian-debut-new-darwin-bali-route",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-08T07:42:02+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 60,
+        "heat": 67,
+        "appeal": 83,
+        "total": 75,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 27
+    },
+    {
+      "id": "fin-405d505e2b0d91e292",
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
       "source": "CNBC · 全球新闻分析",
       "category": "全球市场",
-      "published_at": "2026-12-08T07:53:49+00:00",
+      "published_at": "2026-12-08T14:32:57+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "全球",
       "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 92,
+        "value": 67,
+        "heat": 74,
+        "appeal": 49,
+        "total": 75,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 28
+    },
+    {
+      "id": "fin-a5f7bf186b77a28449",
+      "title": "中国首条“电力天路”投运15周年 送电进藏超170亿千瓦时",
+      "summary": "中新社西宁12月9日电 (李隽 董庆芳 杨玲)中国首条通往西藏的“电力天路”——青藏联网工程9日迎来安全运行15周年。中国国家电网青海省电力公司统计，15年来工程累计向西藏输送电量170.22亿千瓦时。今年前三季度送藏电量创同期新高，冬春枯水期西藏电力供应保障能力得到实质性提升。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745382.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T03:17:44+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 84,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 74,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 29
+    },
+    {
+      "id": "fin-d13bc11544bde96732",
+      "title": "勇毅前行开新局——2026年中国经济回望丨我国持续推进高水平对外开放",
+      "summary": "今年以来，国际形势变乱交织，各种风险挑战层出不穷，中国持续推进高水平对外开放，不断深化国际合作，以自身高质量发展为世界注入更多确定性和新动能。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745390.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T03:22:16+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 84,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 74,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 30
+    },
+    {
+      "id": "fin-b0e2b9ca788abd42bb",
+      "title": "2026年冰箱行业用户满意度测评结果发布",
+      "summary": "中新网北京12月9日电 (记者 尹倩芸)中国质量协会9日发布2026年冰箱行业用户满意度测评结果。数据显示，本年度冰箱行业用户满意度为83分(满分100分)，同比下降1分。行业在品质进阶、用户留存以及服务信任构建方面面临较大压力。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745398.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T03:44:03+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 84,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 74,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 31
+    },
+    {
+      "id": "fin-5b9b22e95689c25597",
+      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+      "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-09T04:59:38+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "headline_or_abstract_keyword",
       "language": "source_original",
       "content_type": "finance",
       "score": {
@@ -733,16 +1033,16 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 22
+      "priority_rank": 32
     },
     {
-      "id": "fin-27680dbfc8f29645ca",
-      "title": "中国太保2026年资本市场开放日聚焦巨灾风险管理体系与实践",
-      "summary": "12月3日，中国太保2026年资本市场开放日在上海举行。本次活动以“巨灾风险管理体系与实践”为主题，中国太保产险董事会秘书刘增波、首席风险官雷大鹏、首席信息官苏金华、团客中心市场发展总监成军分别作主题报告。从整体经营、巨灾管控体系、巨灾承保策略、气候风险与未来展望四个层面，集中回答一个问题：进入气候风险加剧的周期，中国太保产险靠什么保持经营的稳健性和可持续性？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744963.shtml",
+      "id": "fin-a01e096bcfb2f9864f",
+      "title": "11月中国CPI同比涨幅回落至0.6%",
+      "summary": "中新社北京12月9日电 (记者 王恩博)中国国家统计局9日公布，11月，中国居民消费价格指数(CPI)同比上涨0.6%，涨幅比上月小幅回落0.1个百分点。其中，黄金饰品价格2022年3月以来首次转降。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745427.shtml",
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
-      "published_at": "2026-12-08T08:50:29+00:00",
+      "published_at": "2026-12-09T05:02:55+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -763,16 +1063,16 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 23
+      "priority_rank": 33
     },
     {
-      "id": "fin-bf1cffe28abf06d3dd",
-      "title": "报告称到2030年中国低空装备产业产值规模或达2650亿元",
-      "summary": "中新社广东珠海12月8日电 (记者 阮煜琳)中国航空工业集团8日在珠海发布《低空装备与技术发展展望(2026—2035)》报告。报告预计，基准情景下，到2030年中国低空装备产业产值规模约达2650亿元(人民币，下同)。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744973.shtml",
+      "id": "fin-0f26a4a29162a78bbd",
+      "title": "11月中国PPI环比由涨转降",
+      "summary": "中新社北京12月9日电 (记者 王恩博)中国国家统计局9日公布，11月，中国工业生产者出厂价格指数(PPI)环比由上月上涨0.7%转为下降0.3%；同比上涨5.3%，涨幅比上月回落0.4个百分点。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745430.shtml",
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
-      "published_at": "2026-12-08T09:02:12+00:00",
+      "published_at": "2026-12-09T05:15:56+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -793,16 +1093,16 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 24
+      "priority_rank": 34
     },
     {
-      "id": "fin-82e6ae1d20d0019aff",
-      "title": "航空材料研制“国家队”在中国航展签约11.87亿元",
-      "summary": "中新网珠海12月8日电 (记者 孙自法)第十六届中国国际航空航天博览会(中国航展)12月8日进入第二天。作为航空材料研制“国家队”、主力军，中国航发北京航空材料研究院(航材院)当天在推介活动现场签约11.87亿元人民币。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745044.shtml",
+      "id": "fin-223de8770d245ca8f9",
+      "title": "大容量发电装备迈向“无氢化” 世界首台700兆瓦双水内冷汽轮发电机通过鉴定并下线",
+      "summary": "随着新能源占比持续提升，电力系统对发电装备提出新的要求：既要安全可靠，又要能深度调峰、快速变负荷。长期以来，大容量汽轮发电机主流采用水氢冷技术路线，需配套制氢站，并面临氢气泄漏、氢爆等风险。近期，上海电气集团旗下上海发电机厂自主研制的世界首台700兆瓦双水内冷汽轮发电机通过中国电机工程学会组织的技术鉴定并下线，填补了大容量无氢化发电装备市场空白。该机组将落地应用于国能云南小龙潭发电厂四期扩建工程。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745458.shtml",
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
-      "published_at": "2026-12-08T10:49:36+00:00",
+      "published_at": "2026-12-09T06:06:31+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -823,46 +1123,76 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 25
+      "priority_rank": 35
     },
     {
-      "id": "fin-e6f1352ff16af94029",
-      "title": "国内首个抗15级台风的海上风光机组级同场融合示范项目投运",
-      "summary": "中新网海口12月8日电 (王晓斌 王訑翾 王立闯)中国华能集团有限公司8日消息，在海南自贸港全岛封关运作满一年之际，华能临高海上风光同场固定式光伏科技示范项目于12月5日顺利投入运行，该项目是国内首个按抵御15级台风标准设计的海上风光机组级同场融合示范项目。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745043.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T10:49:40+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 60,
-        "heat": 60,
-        "appeal": 64,
-        "total": 74,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "一般财经或行业信息",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 26
-    },
-    {
-      "id": "fin-d121fa9bfc4166ebe0",
-      "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-      "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
-      "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+      "id": "fin-d679c7350a6bb3cebe",
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
       "source": "CNBC · 全球新闻分析",
       "category": "全球市场",
-      "published_at": "2026-12-07T19:34:51+00:00",
+      "published_at": "2026-12-09T06:24:15+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 84,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 74,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 36
+    },
+    {
+      "id": "fin-8e4721b6eb35fead95",
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T17:13:26+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 67,
+        "heat": 74,
+        "appeal": 49,
+        "total": 74,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 37
+    },
+    {
+      "id": "fin-9bc64909a8253326b5",
+      "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+      "summary": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
+      "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T01:46:07+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -870,89 +1200,29 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 88,
-        "readability": 84,
+        "timeliness": 76,
+        "readability": 92,
         "value": 67,
-        "heat": 74,
-        "appeal": 49,
-        "total": 74,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 27
-    },
-    {
-      "id": "fin-92ef8ea54e514bfa16",
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "source": "CNBC · 全球财经报道",
-      "category": "企业与市场",
-      "published_at": "2026-12-07T20:42:19+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 88,
-        "readability": 84,
-        "value": 67,
-        "heat": 74,
-        "appeal": 49,
-        "total": 74,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 28
-    },
-    {
-      "id": "fin-d7f56008a6a31e2a7c",
-      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
-      "summary": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
-      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-07T23:36:15+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 88,
-        "readability": 84,
-        "value": 67,
-        "heat": 55,
+        "heat": 71,
         "appeal": 68,
-        "total": 73,
+        "total": 74,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
-          "近24小时新线索",
+          "历史线索，请核对时效",
           "涉及财经政策或经营指标",
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 29
+      "priority_rank": 38
     },
     {
-      "id": "fin-accec60fd2bc1891ee",
-      "title": "12月2日人民币对美元中间价报6.7079 下调10个基点",
-      "summary": "中新网12月2日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月2日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7079元，下调10个基点。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741093.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-02T01:33:25+00:00",
+      "id": "fin-8f374c9abb5ebbd4e8",
+      "title": "China sees exports jump and imports surge in November as trade surplus nears record",
+      "summary": "China’s trade momentum strengthened in November, with exports and imports maintaining robust growth amid a global artificial intelligence boom, extending a strong run for the world’s second-largest economy – th",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-08T02:45:00+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -960,11 +1230,41 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 47,
+        "timeliness": 76,
+        "readability": 84,
+        "value": 67,
+        "heat": 71,
+        "appeal": 68,
+        "total": 73,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 39
+    },
+    {
+      "id": "fin-ad274429e0da38ef1c",
+      "title": "China’s Politburo vows to secure jobs, stabilise economy ahead of 21st party congress",
+      "summary": "China has pledged to expand domestic demand and implement an “employment-first strategy”, as Beijing seeks to shore up economic growth and ensure social stability ahead of next autumn’s 21st party congress. Aft",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-07T06:28:27+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 65,
         "readability": 84,
         "value": 83,
-        "heat": 71,
-        "appeal": 90,
+        "heat": 64,
+        "appeal": 71,
         "total": 73,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
@@ -973,7 +1273,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 30
+      "priority_rank": 40
     },
     {
       "id": "fin-83d7679ba919ac9c39",
@@ -1003,7 +1303,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 31
+      "priority_rank": 41
     },
     {
       "id": "fin-421c060b39a36521e2",
@@ -1033,16 +1333,136 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 32
+      "priority_rank": 42
     },
     {
-      "id": "fin-05aa4b2448fe8e0b0a",
-      "title": "婴幼儿服装国家标准升级 强化重金属等化学物质限量管控",
-      "summary": "记者今天了解到，市场监管总局批准发布《机织婴幼儿服装》国家标准。该标准适用于36个月及以下婴幼儿，覆盖以纺织机织物为主要面料生产的服装，从绳带附件、化学物质、服用质量维度构建系统化技术规范，为婴幼儿健康成长保驾护航。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744975.shtml",
+      "id": "fin-8a78a9e47e35bbabc0",
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-05T15:23:35+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 47,
+        "readability": 84,
+        "value": 83,
+        "heat": 71,
+        "appeal": 90,
+        "total": 73,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 43
+    },
+    {
+      "id": "fin-2468af50827f8ef4d1",
+      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+      "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
+      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-09T00:43:18+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 92,
+        "value": 67,
+        "heat": 48,
+        "appeal": 49,
+        "total": 72,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 44
+    },
+    {
+      "id": "fin-3f1a3cdc47186d5e66",
+      "title": "国网黑龙江电力：鹤岗500千伏变电站220千伏送出工程投运",
+      "summary": "中新网鹤岗12月8日电 (王帅天 陈禹静)国网黑龙江省电力有限公司(以下简称“国网黑龙江电力”)8日对外发布消息，黑龙江鹤岗500千伏变电站220千伏送出工程于近日投产运行。该工程的投运，不仅有效增强了黑龙江东部与中部电网的供电联络，大幅提升区域供电可靠性，同时打通了鹤岗地区500千伏电源的送出通道，为当地风电、光伏等新能源汇集外送提供了重要支撑。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744925.shtml",
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
-      "published_at": "2026-12-08T09:03:14+00:00",
+      "published_at": "2026-12-08T08:26:32+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 92,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 72,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 45
+    },
+    {
+      "id": "fin-e21bda68b4905e0bf3",
+      "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+      "summary": "The S&P 500's annualized total return this year is 7.1% vs. the average this century of 8%.",
+      "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T13:35:52+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 92,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 72,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 46
+    },
+    {
+      "id": "fin-43ec54b18794e91313",
+      "title": "贵州—非洲国家经贸投资合作推介会在贵阳举行",
+      "summary": "中新社贵阳12月9日电 (记者 张伟)贵州—非洲国家经贸投资合作推介会9日在贵州省贵阳市举行，贵州与非洲国家代表共商产业协作，共谋发展机遇。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745426.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T05:02:49+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -1063,28 +1483,28 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 33
+      "priority_rank": 47
     },
     {
-      "id": "fin-e6492f85a65bd720db",
-      "title": "宁夏银川探路算力词元化交易",
-      "summary": "中新网银川12月8日电 (记者 李佩珊)12月8日，宁夏银川市词元运营服务平台上线次日，银川AIGC数字文化产业基地工位上几乎没空位，几个团队正围着电脑赶制新片，一部AI漫剧已经进入最后的合成阶段。这样的片子，6人的团队7天就能做完一部，单部成本3万元(人民币，下同)至5万元。基地负责人王东说，这类活计放在两年前，得先租机房、买设备才敢接。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744999.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T09:38:40+00:00",
+      "id": "fin-2c5772dbea430f142b",
+      "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+      "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T07:53:49+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 100,
+        "timeliness": 88,
         "readability": 84,
         "value": 67,
-        "heat": 48,
-        "appeal": 49,
+        "heat": 74,
+        "appeal": 35,
         "total": 71,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
@@ -1093,136 +1513,16 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 34
+      "priority_rank": 48
     },
     {
-      "id": "fin-ce5c4cf093f54ecd6c",
-      "title": "青海省成品油市场智慧监管平台全面建成投运",
-      "summary": "中新网西宁12月8日电 (李隽)记者8日从青海省商务厅获悉，该省历时两年，建成全覆盖、全链条、智能化的成品油智慧监管平台，全省780座加油站实现一网统管、智慧监管、闭环治理，该省成品油流通规范化、数字化、智能化治理水平迈上新台阶。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745012.shtml",
+      "id": "fin-27680dbfc8f29645ca",
+      "title": "中国太保2026年资本市场开放日聚焦巨灾风险管理体系与实践",
+      "summary": "12月3日，中国太保2026年资本市场开放日在上海举行。本次活动以“巨灾风险管理体系与实践”为主题，中国太保产险董事会秘书刘增波、首席风险官雷大鹏、首席信息官苏金华、团客中心市场发展总监成军分别作主题报告。从整体经营、巨灾管控体系、巨灾承保策略、气候风险与未来展望四个层面，集中回答一个问题：进入气候风险加剧的周期，中国太保产险靠什么保持经营的稳健性和可持续性？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744963.shtml",
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
-      "published_at": "2026-12-08T10:05:23+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 67,
-        "heat": 48,
-        "appeal": 49,
-        "total": 71,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 35
-    },
-    {
-      "id": "fin-9c8ff4d61fb120dd1f",
-      "title": "（乡村行·看振兴）福建洋墩柑橘“出海”红火",
-      "summary": "中新网福建顺昌12月8日电 (记者 张丽君)12月8日，福建南平顺昌县洋墩乡监管仓内一派繁忙，满载柑橘的货车有序装柜，新鲜芦柑经分选打包后直发东南亚市场。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745070.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T11:35:48+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 67,
-        "heat": 48,
-        "appeal": 49,
-        "total": 71,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 36
-    },
-    {
-      "id": "fin-d640caa927cff5bca7",
-      "title": "青海推出多项金融便民举措 守护民众金融“钱袋子”",
-      "summary": "中新网西宁12月8日电 (记者 孙睿)已故人士金融身后事“一站式”办理、金融纠纷人民调解对消费者完全免费、个人贷款业务明示综合融资成本、“青海金融消保通”配套藏语版等版本上线……8日，青海省人民政府新闻办公室举行青海省金融消费者权益保护工作新闻发布会。青海金融监管局党委书记、局长赵江围绕“十五五”规划建议中强化消费者权益保护要求，介绍一批金融为民惠民举措。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745079.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T11:46:39+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 67,
-        "heat": 48,
-        "appeal": 49,
-        "total": 71,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 37
-    },
-    {
-      "id": "fin-07ce0635ca9ed9a065",
-      "title": "上海发布酒店纺织品洗涤成本核算模型 引导行业跳出单一低价比价",
-      "summary": "中新网上海12月8日电 (吴友铭)上海洗染业行业协会8日正式对外发布《上海市酒店纺织品洗涤成本核算模型》。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745101.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T12:22:55+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 67,
-        "heat": 48,
-        "appeal": 49,
-        "total": 71,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 38
-    },
-    {
-      "id": "fin-660b2027eb6f1e86ef",
-      "title": "US suppliers land bigger roles in China’s C929 widebody project despite tech-ban risks",
-      "summary": "More American aviation companies are set to play key roles in the development of China’s latest widebody passenger jet, the C929, in a move that opens fresh avenues for cooperation between Beijing and Washingto",
-      "url": "https://www.scmp.com/economy/policy/article/3377108/us-suppliers-land-bigger-roles-chinas-c929-widebody-project-despite-tech-ban-risks",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-07T14:30:09+00:00",
+      "published_at": "2026-12-08T08:50:29+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -1243,16 +1543,16 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 39
+      "priority_rank": 49
     },
     {
-      "id": "fin-96f5e89861e04f2641",
-      "title": "China set to overtake France as world No 2 in installed nuclear power",
-      "summary": "It is a classic tale of the student surpassing the master. More than 30 years ago, China used French technology to build its first commercial nuclear power project in Shenzhen’s Daya Bay. Now, the country is se",
-      "url": "https://www.scmp.com/economy/china-economy/article/3377167/china-poised-overtake-france-world-no-2-installed-nuclear-power",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-07T15:00:14+00:00",
+      "id": "fin-bf1cffe28abf06d3dd",
+      "title": "报告称到2030年中国低空装备产业产值规模或达2650亿元",
+      "summary": "中新社广东珠海12月8日电 (记者 阮煜琳)中国航空工业集团8日在珠海发布《低空装备与技术发展展望(2026—2035)》报告。报告预计，基准情景下，到2030年中国低空装备产业产值规模约达2650亿元(人民币，下同)。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744973.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T09:02:12+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -1273,7 +1573,67 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 40
+      "priority_rank": 50
+    },
+    {
+      "id": "fin-82e6ae1d20d0019aff",
+      "title": "航空材料研制“国家队”在中国航展签约11.87亿元",
+      "summary": "中新网珠海12月8日电 (记者 孙自法)第十六届中国国际航空航天博览会(中国航展)12月8日进入第二天。作为航空材料研制“国家队”、主力军，中国航发北京航空材料研究院(航材院)当天在推介活动现场签约11.87亿元人民币。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745044.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T10:49:36+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 71,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 51
+    },
+    {
+      "id": "fin-e6f1352ff16af94029",
+      "title": "国内首个抗15级台风的海上风光机组级同场融合示范项目投运",
+      "summary": "中新网海口12月8日电 (王晓斌 王訑翾 王立闯)中国华能集团有限公司8日消息，在海南自贸港全岛封关运作满一年之际，华能临高海上风光同场固定式光伏科技示范项目于12月5日顺利投入运行，该项目是国内首个按抵御15级台风标准设计的海上风光机组级同场融合示范项目。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745043.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T10:49:40+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 71,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 52
     },
     {
       "id": "fin-b581676fa90f9064bb",
@@ -1303,7 +1663,67 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 41
+      "priority_rank": 53
+    },
+    {
+      "id": "fin-872f3a6ec312feb8d2",
+      "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+      "summary": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
+      "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-07T14:51:53+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 76,
+        "readability": 84,
+        "value": 83,
+        "heat": 38,
+        "appeal": 71,
+        "total": 71,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 54
+    },
+    {
+      "id": "fin-b1206ec11a890a28da",
+      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+      "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
+      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T04:08:35+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 76,
+        "readability": 84,
+        "value": 83,
+        "heat": 38,
+        "appeal": 71,
+        "total": 71,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 55
     },
     {
       "id": "fin-74ad93148c5f623b73",
@@ -1333,16 +1753,16 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 42
+      "priority_rank": 56
     },
     {
-      "id": "fin-400754e266cb289589",
-      "title": "Economic data in the West refutes ‘China Shock 2.0’ narrative: Chinese scholar",
-      "summary": "Fears of a so-called China Shock 2.0 sweeping across Western economies are overblown, with data suggesting that China’s export boom has not caused the widespread economic damage that critics had warned of, a Ch",
-      "url": "https://www.scmp.com/economy/china-economy/article/3376534/economic-data-west-refutes-china-shock-20-narrative-chinese-scholar",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-02T06:05:57+00:00",
+      "id": "fin-9258f56481170054ff",
+      "title": "国家统计局：11月份CPI温和上涨 PPI涨幅有所回落",
+      "summary": "中新网12月9日电 据国家统计局网站消息，国家统计局城市司首席统计师董莉娟解读2026年11月份CPI和PPI数据。11月份，居民消费价格指数(CPI)环比由上月持平转为下降0.2%；同比上涨0.6%，涨幅比上月小幅回落0.1个百分点；扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与上月相同。工业生产者出厂价格指数(PPI)环比由上月上涨0.7%转为下降0.3%，同比上涨5.3%，涨幅比上月回落0.4个百分点。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745311.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T02:03:34+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -1350,20 +1770,110 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 47,
+        "timeliness": 100,
         "readability": 92,
-        "value": 83,
+        "value": 60,
+        "heat": 34,
+        "appeal": 64,
+        "total": 70,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 57
+    },
+    {
+      "id": "fin-d7f00040b39d9d8ae7",
+      "title": "国家统计局：11月工业生产者出厂价格同比上涨5.3%",
+      "summary": "中新网12月9日电 据国家统计局网站消息，2026年11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。工业生产者购进价格同比上涨8.4%，环比上涨0.4%。1—11月平均，工业生产者出厂价格比上年同期上涨2.9%，工业生产者购进价格上涨4.4%。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745304.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T02:11:42+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 92,
+        "value": 60,
+        "heat": 34,
+        "appeal": 64,
+        "total": 70,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 58
+    },
+    {
+      "id": "fin-8eefd5d586f5aedc63",
+      "title": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+      "summary": "CNBC's Jim Cramer warned that the Federal Reserve's expected interest rate hike will do little to tame inflation.",
+      "url": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T23:51:12+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 94,
+        "readability": 84,
+        "value": 67,
+        "heat": 48,
+        "appeal": 49,
+        "total": 70,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 59
+    },
+    {
+      "id": "fin-f694cd599777bf47fe",
+      "title": "China’s oil and coal use may have peaked, more than half of energy experts believe: survey",
+      "summary": "China’s oil and coal use may have peaked or plateaued, as geopolitical shocks, including the US-Israel war on Iran, accelerate the country’s shift to clean energy, according to a survey of energy analysts. For ",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377242/chinas-oil-and-coal-use-may-have-peaked-more-half-energy-experts-believe-survey",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-08T05:37:01+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 76,
+        "readability": 92,
+        "value": 67,
         "heat": 64,
-        "appeal": 71,
+        "appeal": 49,
         "total": 70,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "历史线索，请核对时效",
           "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
+          "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 43
+      "priority_rank": 60
     },
     {
       "id": "fin-f537cc4c186ca1557d",
@@ -1393,56 +1903,56 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 44
+      "priority_rank": 61
     },
     {
-      "id": "fin-58e64ab03d889aa5d0",
-      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-      "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
-      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+      "id": "fin-2a0b43c7d088568f97",
+      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+      "summary": "Multiple Megaspeed executives were reportedly in contact with China’s top spy agency as U.S. prosecutors brought chip-diversion charges.",
+      "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
       "source": "CNBC · 全球新闻分析",
       "category": "全球市场",
-      "published_at": "2026-12-08T12:33:16+00:00",
+      "published_at": "2026-12-09T04:12:45+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
+      "region": "中国",
+      "region_basis": "headline_or_abstract_keyword",
       "language": "source_original",
       "content_type": "finance",
       "score": {
         "timeliness": 100,
-        "readability": 70,
-        "value": 60,
-        "heat": 41,
-        "appeal": 69,
+        "readability": 84,
+        "value": 44,
+        "heat": 67,
+        "appeal": 47,
         "total": 69,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
           "一般财经或行业信息",
-          "标题出现数字，需核实口径"
+          "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 45
+      "priority_rank": 62
     },
     {
-      "id": "fin-c250125c526b91c7ae",
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "summary": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used ",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "source": "美国证券交易委员会 · SEC",
-      "category": "资本市场",
-      "published_at": "2026-12-07T17:58:00+00:00",
-      "verification": "official_source_metadata_not_independently_fact_checked",
-      "source_type": "official_primary",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
+      "id": "fin-cce2b65f8580263522",
+      "title": "长护险覆盖超3.4亿人 累计超460万人享受待遇",
+      "summary": "中新网12月9日电 据国家医保局微信公众号消息，国家医保局落实《关于加快建立长期护理保险制度的意见》，推动长护险从制度试点探索转向全国建制、全面推行。27个省份及兵团印发省级实施方案，制度覆盖超3.4亿人，累计超460万人享受待遇，基金支出累计超1300亿元。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745423.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T04:47:14+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 88,
+        "timeliness": 100,
         "readability": 84,
-        "value": 72,
+        "value": 60,
         "heat": 34,
         "appeal": 64,
         "total": 69,
@@ -1453,7 +1963,37 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 46
+      "priority_rank": 63
+    },
+    {
+      "id": "fin-c49b8fbd81b7e6da05",
+      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T15:16:12+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 60,
+        "heat": 60,
+        "appeal": 50,
+        "total": 69,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 64
     },
     {
       "id": "fin-710ff65e7cde34b787",
@@ -1483,97 +2023,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 47
-    },
-    {
-      "id": "fin-7f462aad85171f48ea",
-      "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
-      "summary": "Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents",
-      "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-01T21:33:05+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 69,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 48
-    },
-    {
-      "id": "fin-6355fefd98cb438653",
-      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-      "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-02T01:15:17+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 69,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 49
-    },
-    {
-      "id": "fin-546f6b3ae72ec17db7",
-      "title": "12月2日央行开展7060亿元隔夜逆回购操作",
-      "summary": "中新网12月2日电 据中国人民银行网站消息，2026年12月2日中国人民银行以固定利率、数量招标方式开展了7060亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741102.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-02T01:34:29+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 69,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 50
+      "priority_rank": 65
     },
     {
       "id": "fin-2a531dba3db66071e7",
@@ -1603,7 +2053,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 51
+      "priority_rank": 66
     },
     {
       "id": "fin-6ced190843318457c0",
@@ -1633,16 +2083,76 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 52
+      "priority_rank": 67
     },
     {
-      "id": "fin-1f257367660eafa3bd",
-      "title": "中船科技：以深蓝之名，行品牌之远",
-      "summary": "近日，以“十五五启新程：从能源大国迈向能源强国”为主题的2026第九届中国能源产业发展年会在北京举行。会上发布2026中国能源企业500强等成果，中船科技凭借品牌形象塑造与价值传递的扎实实践，入选能源企业500强和新型电力系统建设品牌传播入围企业。榜单背后，认可的是中船科技“服务国家战略、引领风电行业、建设绿色生态”的使命担当，也是一台台“海装造”风电机组攒下的市场口碑。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745001.shtml",
+      "id": "fin-25e77e1da9bcd78b1f",
+      "title": "“水质越清”增长越稳：这家图书电商平台治理正当时",
+      "summary": "2026年，图书电商的卖家们曾经历了一场罕见的集体整顿。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745307.shtml",
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
-      "published_at": "2026-12-08T09:39:42+00:00",
+      "published_at": "2026-12-09T01:49:53+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 79,
+        "value": 57,
+        "heat": 48,
+        "appeal": 49,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 68
+    },
+    {
+      "id": "fin-4fec1b274b9c3578ee",
+      "title": "生物制造，哪些增长点将被激发？",
+      "summary": "到2030年产值规模较“十四五”末翻一番——",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745363.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T02:48:12+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 79,
+        "value": 57,
+        "heat": 48,
+        "appeal": 49,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 69
+    },
+    {
+      "id": "fin-23f8defc5c6c561814",
+      "title": "两机构联合发布消费提示：警惕商品包装陷阱",
+      "summary": "中新网12月9日电 据中国消费者协会网站消息，近日，一名老人误将外观酷似饮料的洁厕慕斯当成饮品误食，导致口腔和食道被灼伤，引发社会广泛关注。涉事清洁产品采用粉色瓶身、白桃水果图案、香甜气味设计，整体外观与果味饮料高度相似，加之产品警示标识不醒目、品名字体偏小，最终导致老人误食。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745362.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T02:53:38+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -1663,67 +2173,187 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 53
+      "priority_rank": 70
     },
     {
-      "id": "fin-58eb617c4dd59a0b2c",
-      "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-      "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-08T12:37:25+00:00",
+      "id": "fin-05aa4b2448fe8e0b0a",
+      "title": "婴幼儿服装国家标准升级 强化重金属等化学物质限量管控",
+      "summary": "记者今天了解到，市场监管总局批准发布《机织婴幼儿服装》国家标准。该标准适用于36个月及以下婴幼儿，覆盖以纺织机织物为主要面料生产的服装，从绳带附件、化学物质、服用质量维度构建系统化技术规范，为婴幼儿健康成长保驾护航。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744975.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T09:03:14+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 100,
-        "readability": 92,
-        "value": 44,
-        "heat": 60,
-        "appeal": 42,
+        "timeliness": 88,
+        "readability": 84,
+        "value": 67,
+        "heat": 48,
+        "appeal": 49,
         "total": 68,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
-          "一般财经或行业信息",
+          "涉及财经政策或经营指标",
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 54
+      "priority_rank": 71
     },
     {
-      "id": "fin-2ac36a132af4bc74cc",
-      "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-      "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
-      "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-08T02:14:58+00:00",
+      "id": "fin-e6492f85a65bd720db",
+      "title": "宁夏银川探路算力词元化交易",
+      "summary": "中新网银川12月8日电 (记者 李佩珊)12月8日，宁夏银川市词元运营服务平台上线次日，银川AIGC数字文化产业基地工位上几乎没空位，几个团队正围着电脑赶制新片，一部AI漫剧已经进入最后的合成阶段。这样的片子，6人的团队7天就能做完一部，单部成本3万元(人民币，下同)至5万元。基地负责人王东说，这类活计放在两年前，得先租机房、买设备才敢接。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744999.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T09:38:40+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 94,
+        "timeliness": 88,
         "readability": 84,
-        "value": 60,
-        "heat": 34,
-        "appeal": 64,
+        "value": 67,
+        "heat": 48,
+        "appeal": 49,
         "total": 68,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
-          "一般财经或行业信息",
-          "标题出现数字，需核实口径"
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 55
+      "priority_rank": 72
+    },
+    {
+      "id": "fin-ce5c4cf093f54ecd6c",
+      "title": "青海省成品油市场智慧监管平台全面建成投运",
+      "summary": "中新网西宁12月8日电 (李隽)记者8日从青海省商务厅获悉，该省历时两年，建成全覆盖、全链条、智能化的成品油智慧监管平台，全省780座加油站实现一网统管、智慧监管、闭环治理，该省成品油流通规范化、数字化、智能化治理水平迈上新台阶。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745012.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T10:05:23+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 67,
+        "heat": 48,
+        "appeal": 49,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 73
+    },
+    {
+      "id": "fin-9c8ff4d61fb120dd1f",
+      "title": "（乡村行·看振兴）福建洋墩柑橘“出海”红火",
+      "summary": "中新网福建顺昌12月8日电 (记者 张丽君)12月8日，福建南平顺昌县洋墩乡监管仓内一派繁忙，满载柑橘的货车有序装柜，新鲜芦柑经分选打包后直发东南亚市场。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745070.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T11:35:48+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 67,
+        "heat": 48,
+        "appeal": 49,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 74
+    },
+    {
+      "id": "fin-d640caa927cff5bca7",
+      "title": "青海推出多项金融便民举措 守护民众金融“钱袋子”",
+      "summary": "中新网西宁12月8日电 (记者 孙睿)已故人士金融身后事“一站式”办理、金融纠纷人民调解对消费者完全免费、个人贷款业务明示综合融资成本、“青海金融消保通”配套藏语版等版本上线……8日，青海省人民政府新闻办公室举行青海省金融消费者权益保护工作新闻发布会。青海金融监管局党委书记、局长赵江围绕“十五五”规划建议中强化消费者权益保护要求，介绍一批金融为民惠民举措。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745079.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T11:46:39+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 67,
+        "heat": 48,
+        "appeal": 49,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 75
+    },
+    {
+      "id": "fin-07ce0635ca9ed9a065",
+      "title": "上海发布酒店纺织品洗涤成本核算模型 引导行业跳出单一低价比价",
+      "summary": "中新网上海12月8日电 (吴友铭)上海洗染业行业协会8日正式对外发布《上海市酒店纺织品洗涤成本核算模型》。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745101.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T12:22:55+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 67,
+        "heat": 48,
+        "appeal": 49,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 76
     },
     {
       "id": "fin-4c59a0a2d150d8baf3",
@@ -1732,7 +2362,7 @@
       "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
       "source": "CNBC · 全球财经报道",
       "category": "企业与市场",
-      "published_at": "2026-12-07T20:14:20+00:00",
+      "published_at": "2026-12-08T17:01:51+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "全球",
@@ -1753,157 +2383,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 56
-    },
-    {
-      "id": "fin-4331e57472120afe86",
-      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-07T21:44:32+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 88,
-        "readability": 84,
-        "value": 67,
-        "heat": 48,
-        "appeal": 49,
-        "total": 68,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 57
-    },
-    {
-      "id": "fin-5948bb1a28dc7b6bbc",
-      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-      "summary": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Jensen Huang.",
-      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-07T23:29:43+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 88,
-        "readability": 84,
-        "value": 67,
-        "heat": 48,
-        "appeal": 49,
-        "total": 68,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 58
-    },
-    {
-      "id": "fin-f599b8dbba357ee3ec",
-      "title": "AI is changing the labor market — even if it’s not killing jobs",
-      "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-06T15:06:45+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 84,
-        "value": 67,
-        "heat": 64,
-        "appeal": 49,
-        "total": 68,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 59
-    },
-    {
-      "id": "fin-33d8d281269b2895b2",
-      "title": "Does Tesla have to dispose of its Shanghai assembly amid merger talks with SpaceX?",
-      "summary": "Speculation about the fate of Tesla’s Shanghai Gigafactory has resurfaced amid a potential merger between the carmaker and SpaceX as Elon Musk consolidates his business empire. Industry officials and analysts s",
-      "url": "https://www.scmp.com/business/china-evs/article/3376966/does-tesla-have-dispose-its-shanghai-assembly-amid-merger-talks-spacex",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-07T00:00:16+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 84,
-        "value": 67,
-        "heat": 64,
-        "appeal": 49,
-        "total": 68,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 60
-    },
-    {
-      "id": "fin-4bf71aa6cd7b55ce43",
-      "title": "Ex-Merkel adviser on how to avoid an EU-China trade war",
-      "summary": "Lars-Hendrik Roller is the chairman and founder of the Berlin Global Dialogue think tank and served as former German Chancellor Angela Merkel’s director general for economic and financial policy between 2011 an",
-      "url": "https://www.scmp.com/plus/economy/china-economy/article/3377057/ex-merkel-adviser-how-avoid-eu-china-trade-war",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-07T02:35:49+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 84,
-        "value": 67,
-        "heat": 64,
-        "appeal": 49,
-        "total": 68,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 61
+      "priority_rank": 77
     },
     {
       "id": "fin-ba4671303f624e81d4",
@@ -1933,7 +2413,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 62
+      "priority_rank": 78
     },
     {
       "id": "fin-a76feba00775066515",
@@ -1963,7 +2443,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 63
+      "priority_rank": 79
     },
     {
       "id": "fin-2f055c18f1c48db626",
@@ -1993,7 +2473,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 64
+      "priority_rank": 80
     },
     {
       "id": "fin-8ad671c608089fb5e9",
@@ -2023,7 +2503,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 65
+      "priority_rank": 81
     },
     {
       "id": "fin-d71b91feafa96d6c2a",
@@ -2053,7 +2533,127 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 66
+      "priority_rank": 82
+    },
+    {
+      "id": "fin-d121fa9bfc4166ebe0",
+      "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+      "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+      "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-07T19:34:51+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "headline_or_abstract_keyword",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 76,
+        "readability": 84,
+        "value": 67,
+        "heat": 64,
+        "appeal": 49,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 83
+    },
+    {
+      "id": "fin-92ef8ea54e514bfa16",
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "source": "CNBC · 全球财经报道",
+      "category": "企业与市场",
+      "published_at": "2026-12-07T20:42:19+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 76,
+        "readability": 84,
+        "value": 67,
+        "heat": 64,
+        "appeal": 49,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 84
+    },
+    {
+      "id": "fin-d7f56008a6a31e2a7c",
+      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+      "summary": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-07T23:36:15+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 76,
+        "readability": 84,
+        "value": 67,
+        "heat": 45,
+        "appeal": 68,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 85
+    },
+    {
+      "id": "fin-da7938cb48799056d0",
+      "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T04:22:53+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "headline_or_abstract_keyword",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 76,
+        "readability": 84,
+        "value": 67,
+        "heat": 64,
+        "appeal": 49,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 86
     },
     {
       "id": "fin-4cbabd0f8e0e2c1a9a",
@@ -2083,7 +2683,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 67
+      "priority_rank": 87
     },
     {
       "id": "fin-2298049e41e16ca1ee",
@@ -2113,7 +2713,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 68
+      "priority_rank": 88
     },
     {
       "id": "fin-ae02abaed30a414e9d",
@@ -2143,16 +2743,16 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 69
+      "priority_rank": 89
     },
     {
-      "id": "fin-456a235290e50023b6",
-      "title": "盐宜高铁长江隧道盾构机转入长江水域掘进",
-      "summary": "中新网南京12月8日电 (许文峰 吕山山)8日，盐宜高铁长江隧道苏铁“奋楫号”盾构机掘进里程达到1034米，穿过长江江北大堤，由陆域段转入长江水域段掘进施工。这标志着中国首座采用承插式管片的高铁盾构隧道，进入穿越江底的核心施工阶段。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744927.shtml",
+      "id": "fin-5cb4499f52584087cd",
+      "title": "模式转换调整 稳楼市还需努力",
+      "summary": "中共中央政治局12月7日召开会议分析研究2027年经济工作，提出要推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745329.shtml",
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
-      "published_at": "2026-12-08T08:26:54+00:00",
+      "published_at": "2026-12-09T02:12:34+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -2173,106 +2773,16 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 70
+      "priority_rank": 90
     },
     {
-      "id": "fin-997c054cc9faed6605",
-      "title": "从“中餐”申遗看古井贡酒的“酒道”",
-      "summary": "12月1日，中餐申遗成功了。联合国教科文组织把“中餐——中国人关于食物烹饪及享用的知识和实践”写进了人类非物质文化遗产代表作名录。每一个中国人都在某种意义上成了一项人类非遗的传承人，因为每个人每天都在“吃”里实践着这套传统。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744962.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T08:48:01+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 44,
-        "heat": 60,
-        "appeal": 42,
-        "total": 67,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "一般财经或行业信息",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 71
-    },
-    {
-      "id": "fin-16a9f79516d086fa41",
-      "title": "Treasury yields are little changed ahead of Fed’s December meeting",
-      "summary": "Yields on U.S. Treasurys were little changed on Tuesday.",
-      "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+      "id": "fin-8bc0530131f7bfc744",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
       "source": "CNBC · 全球新闻分析",
       "category": "全球市场",
-      "published_at": "2026-12-08T11:20:33+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 44,
-        "heat": 60,
-        "appeal": 42,
-        "total": 67,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "一般财经或行业信息",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 72
-    },
-    {
-      "id": "fin-555e524706f89224ec",
-      "title": "聚焦“AI+生命健康” 民营经济大讲堂共探产融协同新路径",
-      "summary": "中新网杭州12月8日电(奚金燕)人工智能浪潮奔涌，生命健康赛道风起。8日，第四期民营经济大讲堂在浙江杭州举办。活动以“AI遇到生命健康产业的浙江机遇与产融协同”为主题，汇聚学界专家、科创企业家、金融机构代表，搭建政产学研金对话平台，解码人工智能与生物医药融合创新的浙江机遇，共话浙江民营经济在生命健康新赛道上的创新故事。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745077.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T11:53:43+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 44,
-        "heat": 60,
-        "appeal": 42,
-        "total": 67,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "一般财经或行业信息",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 73
-    },
-    {
-      "id": "fin-9aac7a6df335a4df50",
-      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
-      "summary": "The AI infrastructure industry is racing to adjust to new U.S. rules concerning remote access to advanced computing.",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-08T11:59:31+00:00",
+      "published_at": "2026-12-09T03:22:14+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -2293,20 +2803,20 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 74
+      "priority_rank": 91
     },
     {
-      "id": "fin-cc06551d30505f9a2b",
-      "title": "长三角区域首份银行业普惠金融发展报告在沪发布",
-      "summary": "中新网上海12月8日电 (高志苗)长三角普惠金融交流座谈会暨《长三角银行业普惠金融发展报告》发布仪式8日在沪举办。上海市银行同业公会联合中国建设银行长三角一体化发展推进小组共同发布《长三角银行业普惠金融发展报告(2026)》(以下简称《报告》)，这是长三角区域首份银行业普惠金融发展报告。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745087.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T12:20:15+00:00",
+      "id": "fin-a1751b27293ae684ef",
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "source": "CNBC · 全球财经报道",
+      "category": "企业与市场",
+      "published_at": "2026-12-09T06:03:11+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
       "language": "source_original",
       "content_type": "finance",
       "score": {
@@ -2323,37 +2833,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 75
-    },
-    {
-      "id": "fin-773aab68fd9997c117",
-      "title": "Demographic divergence fuelling gap between Chinese production and demand: study",
-      "summary": "China’s widening gap between strong production capacity and weak domestic demand stems not just from the property slump or temporary consumer caution, but from a deeper demographic divergence, recent research s",
-      "url": "https://www.scmp.com/economy/china-economy/article/3377221/demographic-divergence-fuelling-gap-between-chinese-production-and-demand-study",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-08T03:15:45+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 94,
-        "readability": 92,
-        "value": 44,
-        "heat": 60,
-        "appeal": 42,
-        "total": 67,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "一般财经或行业信息",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 76
+      "priority_rank": 92
     },
     {
       "id": "fin-567843db878932cea1",
@@ -2383,37 +2863,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 77
-    },
-    {
-      "id": "fin-1d203502a53ff73689",
-      "title": "China’s strategy to ride a wave of demographic change: ‘tidal schools’",
-      "summary": "When Suxi Middle School opened in the eastern Chinese city of Yiwu this autumn, it welcomed pupils in the first two years of junior high school as well as the first year of senior high school. But the campus ha",
-      "url": "https://www.scmp.com/economy/china-economy/article/3376880/chinas-strategy-ride-wave-demographic-change-tidal-schools",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-06T03:00:14+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 65,
-        "readability": 92,
-        "value": 67,
-        "heat": 64,
-        "appeal": 49,
-        "total": 67,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 78
+      "priority_rank": 93
     },
     {
       "id": "fin-e2cf3a8c1d84f659aa",
@@ -2443,7 +2893,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 79
+      "priority_rank": 94
     },
     {
       "id": "fin-490053c714cbfce16f",
@@ -2473,7 +2923,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 80
+      "priority_rank": 95
     },
     {
       "id": "fin-33d98bc4a60fd6df41",
@@ -2503,7 +2953,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 81
+      "priority_rank": 96
     },
     {
       "id": "fin-9b9e51ec0c8aa80b3f",
@@ -2533,7 +2983,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 82
+      "priority_rank": 97
     },
     {
       "id": "fin-80ac1243db990ec6be",
@@ -2563,7 +3013,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 83
+      "priority_rank": 98
     },
     {
       "id": "fin-2e037595c54f40e57c",
@@ -2593,16 +3043,46 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 84
+      "priority_rank": 99
     },
     {
-      "id": "fin-9d04f8bdb6c438c706",
-      "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-      "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
-      "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+      "id": "fin-accec60fd2bc1891ee",
+      "title": "12月2日人民币对美元中间价报6.7079 下调10个基点",
+      "summary": "中新网12月2日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月2日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7079元，下调10个基点。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741093.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-02T01:33:25+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 24,
+        "readability": 84,
+        "value": 83,
+        "heat": 71,
+        "appeal": 90,
+        "total": 67,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 100
+    },
+    {
+      "id": "fin-58e64ab03d889aa5d0",
+      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+      "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
+      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
       "source": "CNBC · 全球新闻分析",
       "category": "全球市场",
-      "published_at": "2026-12-08T10:10:20+00:00",
+      "published_at": "2026-12-08T14:24:05+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "全球",
@@ -2610,110 +3090,20 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 44,
+        "timeliness": 88,
+        "readability": 70,
+        "value": 60,
         "heat": 41,
-        "appeal": 61,
+        "appeal": 69,
         "total": 66,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
           "一般财经或行业信息",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 85
-    },
-    {
-      "id": "fin-d4bf70b2fefceaf603",
-      "title": "长赣高铁全线最长隧道累计掘进突破千米 江西段建设获阶段性成果",
-      "summary": "中新网吉安12月8日电 (刘力鑫 杨志恒 李俊)8日，随着智能化三臂凿岩台车对隧道掌子面机械化钻孔作业完成，长赣高铁全线最长隧道井冈山隧道掘进突破1000米，这也标志着长赣高铁江西段建设取得阶段性成果，为后续隧道全线贯通奠定了坚实基础。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745011.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T10:42:39+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 44,
-        "heat": 41,
-        "appeal": 61,
-        "total": 66,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "一般财经或行业信息",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 86
-    },
-    {
-      "id": "fin-a63463fa363f1b53dc",
-      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-      "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
-      "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-      "source": "CNBC · 全球财经报道",
-      "category": "企业与市场",
-      "published_at": "2026-12-07T00:52:54+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "headline_or_abstract_keyword",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 84,
-        "value": 60,
-        "heat": 50,
-        "appeal": 64,
-        "total": 66,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "一般财经或行业信息",
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 87
-    },
-    {
-      "id": "fin-527968771cc0917d37",
-      "title": "China to showcase progress on its C919, C929 models at Zhuhai air show",
-      "summary": "China’s leading civilian aircraft manufacturer will parade its marquee products, including the C919 jet and its widebody sibling the C929 – which is currently under development – at an air show in Zhuhai this w",
-      "url": "https://www.scmp.com/economy/china-economy/article/3376884/china-showcase-progress-its-c919-c929-models-zhuhai-air-show",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-07T04:00:21+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 84,
-        "value": 60,
-        "heat": 50,
-        "appeal": 64,
-        "total": 66,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "一般财经或行业信息",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 88
+      "priority_rank": 101
     },
     {
       "id": "fin-1c7b43b0d93389138e",
@@ -2743,7 +3133,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 89
+      "priority_rank": 102
     },
     {
       "id": "fin-5c69cfb7a4bf6444ed",
@@ -2773,7 +3163,67 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 90
+      "priority_rank": 103
+    },
+    {
+      "id": "fin-660b2027eb6f1e86ef",
+      "title": "US suppliers land bigger roles in China’s C929 widebody project despite tech-ban risks",
+      "summary": "More American aviation companies are set to play key roles in the development of China’s latest widebody passenger jet, the C929, in a move that opens fresh avenues for cooperation between Beijing and Washingto",
+      "url": "https://www.scmp.com/economy/policy/article/3377108/us-suppliers-land-bigger-roles-chinas-c929-widebody-project-despite-tech-ban-risks",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-07T14:30:09+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 76,
+        "readability": 84,
+        "value": 60,
+        "heat": 50,
+        "appeal": 64,
+        "total": 66,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 104
+    },
+    {
+      "id": "fin-96f5e89861e04f2641",
+      "title": "China set to overtake France as world No 2 in installed nuclear power",
+      "summary": "It is a classic tale of the student surpassing the master. More than 30 years ago, China used French technology to build its first commercial nuclear power project in Shenzhen’s Daya Bay. Now, the country is se",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377167/china-poised-overtake-france-world-no-2-installed-nuclear-power",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-07T15:00:14+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 76,
+        "readability": 84,
+        "value": 60,
+        "heat": 50,
+        "appeal": 64,
+        "total": 66,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 105
     },
     {
       "id": "fin-f05bcbc9160378885f",
@@ -2803,7 +3253,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 91
+      "priority_rank": 106
     },
     {
       "id": "fin-7584026c236ad119dd",
@@ -2833,7 +3283,97 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 92
+      "priority_rank": 107
+    },
+    {
+      "id": "fin-f599b8dbba357ee3ec",
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-06T15:06:45+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 65,
+        "readability": 84,
+        "value": 67,
+        "heat": 64,
+        "appeal": 49,
+        "total": 66,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 108
+    },
+    {
+      "id": "fin-33d8d281269b2895b2",
+      "title": "Does Tesla have to dispose of its Shanghai assembly amid merger talks with SpaceX?",
+      "summary": "Speculation about the fate of Tesla’s Shanghai Gigafactory has resurfaced amid a potential merger between the carmaker and SpaceX as Elon Musk consolidates his business empire. Industry officials and analysts s",
+      "url": "https://www.scmp.com/business/china-evs/article/3376966/does-tesla-have-dispose-its-shanghai-assembly-amid-merger-talks-spacex",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-07T00:00:16+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 65,
+        "readability": 84,
+        "value": 67,
+        "heat": 64,
+        "appeal": 49,
+        "total": 66,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 109
+    },
+    {
+      "id": "fin-4bf71aa6cd7b55ce43",
+      "title": "Ex-Merkel adviser on how to avoid an EU-China trade war",
+      "summary": "Lars-Hendrik Roller is the chairman and founder of the Berlin Global Dialogue think tank and served as former German Chancellor Angela Merkel’s director general for economic and financial policy between 2011 an",
+      "url": "https://www.scmp.com/plus/economy/china-economy/article/3377057/ex-merkel-adviser-how-avoid-eu-china-trade-war",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-07T02:35:49+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 65,
+        "readability": 84,
+        "value": 67,
+        "heat": 64,
+        "appeal": 49,
+        "total": 66,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 110
     },
     {
       "id": "fin-92d357909e1596b194",
@@ -2863,7 +3403,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 93
+      "priority_rank": 111
     },
     {
       "id": "fin-1c805864f6617e154a",
@@ -2893,7 +3433,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 94
+      "priority_rank": 112
     },
     {
       "id": "fin-dfc6a6ab6995ecfc5d",
@@ -2923,76 +3463,16 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 95
+      "priority_rank": 113
     },
     {
-      "id": "fin-71f12749ef01642860",
-      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-      "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+      "id": "fin-f2a42c90fbe79db70a",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
       "source": "CNBC · 全球新闻分析",
       "category": "全球市场",
-      "published_at": "2026-12-08T02:17:56+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "headline_or_abstract_keyword",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 94,
-        "readability": 84,
-        "value": 44,
-        "heat": 60,
-        "appeal": 42,
-        "total": 65,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "一般财经或行业信息",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 96
-    },
-    {
-      "id": "fin-2b5e34cf4712e38e15",
-      "title": "Australia charges man who allegedly hired private investigator to spy for China",
-      "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
-      "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-08T04:02:20+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "headline_or_abstract_keyword",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 94,
-        "readability": 84,
-        "value": 44,
-        "heat": 60,
-        "appeal": 42,
-        "total": 65,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "一般财经或行业信息",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 97
-    },
-    {
-      "id": "fin-2c91cd0bb39823e384",
-      "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
-      "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
-      "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-07T05:49:05+00:00",
+      "published_at": "2026-12-08T19:52:12+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "全球",
@@ -3000,20 +3480,80 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 76,
+        "timeliness": 94,
         "readability": 84,
-        "value": 60,
-        "heat": 31,
-        "appeal": 83,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
         "total": 65,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
-          "历史线索，请核对时效",
+          "近24小时新线索",
           "一般财经或行业信息",
-          "标题出现数字，需核实口径"
+          "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 98
+      "priority_rank": 114
+    },
+    {
+      "id": "fin-1f257367660eafa3bd",
+      "title": "中船科技：以深蓝之名，行品牌之远",
+      "summary": "近日，以“十五五启新程：从能源大国迈向能源强国”为主题的2026第九届中国能源产业发展年会在北京举行。会上发布2026中国能源企业500强等成果，中船科技凭借品牌形象塑造与价值传递的扎实实践，入选能源企业500强和新型电力系统建设品牌传播入围企业。榜单背后，认可的是中船科技“服务国家战略、引领风电行业、建设绿色生态”的使命担当，也是一台台“海装造”风电机组攒下的市场口碑。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745001.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T09:39:42+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 92,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 65,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 115
+    },
+    {
+      "id": "fin-58eb617c4dd59a0b2c",
+      "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+      "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T12:37:25+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 92,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 65,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 116
     },
     {
       "id": "fin-932723f08bf607d168",
@@ -3043,7 +3583,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 99
+      "priority_rank": 117
     },
     {
       "id": "fin-4f0630194dbfb4a914",
@@ -3073,58 +3613,28 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 100
+      "priority_rank": 118
     },
     {
-      "id": "fin-55a7053d5f64e9df31",
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Invest",
-      "summary": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more t",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "source": "美国证券交易委员会 · SEC",
-      "category": "资本市场",
-      "published_at": "2026-12-07T17:09:00+00:00",
-      "verification": "official_source_metadata_not_independently_fact_checked",
-      "source_type": "official_primary",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 88,
-        "readability": 47,
-        "value": 79,
-        "heat": 48,
-        "appeal": 35,
-        "total": 64,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 101
-    },
-    {
-      "id": "fin-03d4a69f6b1bfcb51e",
-      "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
-      "summary": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
-      "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-08T00:55:47+00:00",
+      "id": "fin-5a0bc77233862471bd",
+      "title": "金价反弹，记者实探水贝黄金市场：有人一次性买二三百克黄金，检测要排队",
+      "summary": "每经记者｜潘婷",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745360.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-09T02:45:12+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
-      "region_basis": "headline_or_abstract_keyword",
+      "region_basis": "china_scope_feed",
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 88,
-        "readability": 70,
-        "value": 44,
-        "heat": 67,
-        "appeal": 47,
+        "timeliness": 100,
+        "readability": 79,
+        "value": 34,
+        "heat": 60,
+        "appeal": 42,
         "total": 64,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
@@ -3133,16 +3643,16 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 102
+      "priority_rank": 119
     },
     {
-      "id": "fin-92c26ec4304d4f95c2",
-      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "id": "fin-ba48eaaca4ed6c4879",
+      "title": "Lululemon says it will exit footwear category, reports declining sales",
+      "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
       "source": "CNBC · 全球新闻分析",
       "category": "全球市场",
-      "published_at": "2026-12-06T20:23:06+00:00",
+      "published_at": "2026-12-08T23:19:51+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "全球",
@@ -3150,20 +3660,200 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 76,
-        "readability": 70,
-        "value": 67,
-        "heat": 64,
-        "appeal": 35,
+        "timeliness": 94,
+        "readability": 84,
+        "value": 44,
+        "heat": 41,
+        "appeal": 61,
         "total": 64,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
+          "近24小时新线索",
+          "一般财经或行业信息",
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 103
+      "priority_rank": 120
+    },
+    {
+      "id": "fin-456a235290e50023b6",
+      "title": "盐宜高铁长江隧道盾构机转入长江水域掘进",
+      "summary": "中新网南京12月8日电 (许文峰 吕山山)8日，盐宜高铁长江隧道苏铁“奋楫号”盾构机掘进里程达到1034米，穿过长江江北大堤，由陆域段转入长江水域段掘进施工。这标志着中国首座采用承插式管片的高铁盾构隧道，进入穿越江底的核心施工阶段。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744927.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T08:26:54+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 64,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 121
+    },
+    {
+      "id": "fin-997c054cc9faed6605",
+      "title": "从“中餐”申遗看古井贡酒的“酒道”",
+      "summary": "12月1日，中餐申遗成功了。联合国教科文组织把“中餐——中国人关于食物烹饪及享用的知识和实践”写进了人类非物质文化遗产代表作名录。每一个中国人都在某种意义上成了一项人类非遗的传承人，因为每个人每天都在“吃”里实践着这套传统。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744962.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T08:48:01+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 64,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 122
+    },
+    {
+      "id": "fin-16a9f79516d086fa41",
+      "title": "Treasury yields are little changed ahead of Fed’s December meeting",
+      "summary": "Yields on U.S. Treasurys were little changed on Tuesday.",
+      "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T11:20:33+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 64,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 123
+    },
+    {
+      "id": "fin-555e524706f89224ec",
+      "title": "聚焦“AI+生命健康” 民营经济大讲堂共探产融协同新路径",
+      "summary": "中新网杭州12月8日电(奚金燕)人工智能浪潮奔涌，生命健康赛道风起。8日，第四期民营经济大讲堂在浙江杭州举办。活动以“AI遇到生命健康产业的浙江机遇与产融协同”为主题，汇聚学界专家、科创企业家、金融机构代表，搭建政产学研金对话平台，解码人工智能与生物医药融合创新的浙江机遇，共话浙江民营经济在生命健康新赛道上的创新故事。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745077.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T11:53:43+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 64,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 124
+    },
+    {
+      "id": "fin-9aac7a6df335a4df50",
+      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+      "summary": "The AI infrastructure industry is racing to adjust to new U.S. rules concerning remote access to advanced computing.",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T11:59:31+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "headline_or_abstract_keyword",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 64,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 125
+    },
+    {
+      "id": "fin-cc06551d30505f9a2b",
+      "title": "长三角区域首份银行业普惠金融发展报告在沪发布",
+      "summary": "中新网上海12月8日电 (高志苗)长三角普惠金融交流座谈会暨《长三角银行业普惠金融发展报告》发布仪式8日在沪举办。上海市银行同业公会联合中国建设银行长三角一体化发展推进小组共同发布《长三角银行业普惠金融发展报告(2026)》(以下简称《报告》)，这是长三角区域首份银行业普惠金融发展报告。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745087.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-08T12:20:15+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 64,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 126
     },
     {
       "id": "fin-fea153bc09be10a8ec",
@@ -3193,7 +3883,37 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 104
+      "priority_rank": 127
+    },
+    {
+      "id": "fin-c250125c526b91c7ae",
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "summary": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used ",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "source": "美国证券交易委员会 · SEC",
+      "category": "资本市场",
+      "published_at": "2026-12-07T17:58:00+00:00",
+      "verification": "official_source_metadata_not_independently_fact_checked",
+      "source_type": "official_primary",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 76,
+        "readability": 84,
+        "value": 72,
+        "heat": 24,
+        "appeal": 64,
+        "total": 64,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 128
     },
     {
       "id": "fin-88b3363973f4a70d7a",
@@ -3223,7 +3943,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 105
+      "priority_rank": 129
     },
     {
       "id": "fin-5d7919a354f5381cc6",
@@ -3253,7 +3973,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 106
+      "priority_rank": 130
     },
     {
       "id": "fin-d670fb534384642f2a",
@@ -3283,7 +4003,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 107
+      "priority_rank": 131
     },
     {
       "id": "fin-42398cab380e90f6ca",
@@ -3313,7 +4033,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 108
+      "priority_rank": 132
     },
     {
       "id": "fin-82192b385e0e37ea8c",
@@ -3343,7 +4063,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 109
+      "priority_rank": 133
     },
     {
       "id": "fin-90e84fc6e3a5526ba4",
@@ -3373,7 +4093,37 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 110
+      "priority_rank": 134
+    },
+    {
+      "id": "fin-400754e266cb289589",
+      "title": "Economic data in the West refutes ‘China Shock 2.0’ narrative: Chinese scholar",
+      "summary": "Fears of a so-called China Shock 2.0 sweeping across Western economies are overblown, with data suggesting that China’s export boom has not caused the widespread economic damage that critics had warned of, a Ch",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376534/economic-data-west-refutes-china-shock-20-narrative-chinese-scholar",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-02T06:05:57+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 24,
+        "readability": 92,
+        "value": 83,
+        "heat": 64,
+        "appeal": 71,
+        "total": 64,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 135
     },
     {
       "id": "fin-55a46c451e9c6d7661",
@@ -3403,7 +4153,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 111
+      "priority_rank": 136
     },
     {
       "id": "fin-4a2e5bb7d6ae2fe57e",
@@ -3433,7 +4183,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 112
+      "priority_rank": 137
     },
     {
       "id": "fin-5a16ccb699f68d72c5",
@@ -3463,7 +4213,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 113
+      "priority_rank": 138
     },
     {
       "id": "fin-99f778cafcc8d68bb0",
@@ -3493,7 +4243,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 114
+      "priority_rank": 139
     },
     {
       "id": "fin-81db16a0c48c8d5851",
@@ -3523,7 +4273,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 115
+      "priority_rank": 140
     },
     {
       "id": "fin-639a6361a62e6fb1dc",
@@ -3553,16 +4303,16 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 116
+      "priority_rank": 141
     },
     {
-      "id": "fin-6fb4cbd41c2de47e60",
-      "title": "瑞美好·众人行，把金融向善落在每一次公益行动中",
-      "summary": "摘要：金融向善是一场没有终点的接力。三年时间不长，对于一个公益项目而言，或许只是序章，但改变正是从微小的积累开始。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744964.shtml",
+      "id": "fin-3954c493ddb390ee2a",
+      "title": "三十年“四次创业”科伦集团：“做难而正确的事”",
+      "summary": "中新网成都12月9日电 题：三十年“四次创业”科伦集团：“做难而正确的事”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745328.shtml",
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
-      "published_at": "2026-12-08T08:56:21+00:00",
+      "published_at": "2026-12-09T02:14:24+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -3583,16 +4333,16 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 117
+      "priority_rank": 142
     },
     {
-      "id": "fin-7bbfefb48ebcfe6405",
-      "title": "文明实践站成传习新阵地：渝东南非遗在重庆酉阳同台“赶集”",
-      "summary": "中新网重庆12月8日电 (罗永皓)酉阳民歌唱出田埂上的儿女情长，黔江南溪号子用高腔倾诉山野豪情，武隆川江号子再现船工搏击江滩与险浪……7日至8日，“山水同源·武陵同梦”——“我在文明实践站学非遗”项目展演展示暨2026年武陵山区(渝东南)土家族苗族文化生态保护区交流活动在重庆市酉阳县举行。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744993.shtml",
+      "id": "fin-e39e082d3401483d72",
+      "title": "爱康集团荣登《经济观察报》“受尊敬企业”榜单，创始人张黎刚获评“受尊敬企业家”",
+      "summary": "12月8日，由《经济观察报》主办的“AI大时代向上向善·共生共荣”——2026年度受尊敬企业年会在北京举行。爱康集团荣获“2026年度受尊敬企业”，爱康集团创始人、首席执行官张黎刚获评“2026年度受尊敬企业家”。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745339.shtml",
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
-      "published_at": "2026-12-08T09:36:14+00:00",
+      "published_at": "2026-12-09T02:22:23+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -3613,16 +4363,16 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 118
+      "priority_rank": 143
     },
     {
-      "id": "fin-ea14a9292d69e94242",
-      "title": "无印良品回应“过度服务”争议：反馈集中的服务已取消",
-      "summary": "中新网北京12月8日电(记者 王昊)近日，有媒体报道，无印良品门店陷入“过度服务”争议：有消费者称，进店五分钟听到不下十次“欢迎光临”，店员还会主动搭话。有店员透露，品牌推行CS(顾客满意度检查)，若未按规定完成问候、递篮等流程，店员会被扣分罚款，兼职人员甚至可能被劝退。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745013.shtml",
+      "id": "fin-d4bf70b2fefceaf603",
+      "title": "长赣高铁全线最长隧道累计掘进突破千米 江西段建设获阶段性成果",
+      "summary": "中新网吉安12月8日电 (刘力鑫 杨志恒 李俊)8日，随着智能化三臂凿岩台车对隧道掌子面机械化钻孔作业完成，长赣高铁全线最长隧道井冈山隧道掘进突破1000米，这也标志着长赣高铁江西段建设取得阶段性成果，为后续隧道全线贯通奠定了坚实基础。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745011.shtml",
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
-      "published_at": "2026-12-08T10:22:40+00:00",
+      "published_at": "2026-12-08T10:42:39+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -3630,11 +4380,11 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 100,
-        "readability": 92,
+        "timeliness": 88,
+        "readability": 84,
         "value": 44,
-        "heat": 34,
-        "appeal": 42,
+        "heat": 41,
+        "appeal": 61,
         "total": 63,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
@@ -3643,28 +4393,58 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 119
+      "priority_rank": 144
     },
     {
-      "id": "fin-80cab95b7c3b970f91",
-      "title": "辽宁大连：五艘大型油轮同日命名 刷新造船行业纪录",
-      "summary": "中新网大连12月8日电 (记者 杨毅)12月7日，恒力重工为国际知名船东举行五艘114000载重吨LR2型成品油轮命名仪式，其中三艘于该日签字交付，刷新了造船行业内船厂为同一船东同日批量交付大型远洋船舶的纪录。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745111.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-08T12:55:56+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
+      "id": "fin-44bc0dfa00f59c9d7a",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "summary": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. ",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "source": "美国证券交易委员会 · SEC",
+      "category": "资本市场",
+      "published_at": "2026-12-08T12:10:05+00:00",
+      "verification": "official_source_metadata_not_independently_fact_checked",
+      "source_type": "official_primary",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 100,
-        "readability": 92,
-        "value": 44,
+        "timeliness": 88,
+        "readability": 55,
+        "value": 72,
         "heat": 34,
-        "appeal": 42,
+        "appeal": 50,
+        "total": 63,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 145
+    },
+    {
+      "id": "fin-9d04f8bdb6c438c706",
+      "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+      "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-08T13:12:17+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 44,
+        "heat": 41,
+        "appeal": 61,
         "total": 63,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
@@ -3673,7 +4453,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 120
+      "priority_rank": 146
     },
     {
       "id": "fin-7c5d6ac7b13095e115",
@@ -3703,7 +4483,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 121
+      "priority_rank": 147
     },
     {
       "id": "fin-a27a7b7f9f30106b84",
@@ -3733,844 +4513,64 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 122
-    },
-    {
-      "id": "fin-efc1f5a0424355b059",
-      "title": "报告预计2027年中国海洋石油产量将突破7000万吨",
-      "summary": "中新社北京12月1日电 (邸子瀛)第六届海洋能源发展论坛12月1日在北京举行。论坛发布的《中国海洋能源发展报告2026》预测，2027年中国海洋石油产量将突破7000万吨大关，持续作为中国原油增产核心支柱。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740908.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-01T13:32:24+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 60,
-        "heat": 57,
-        "appeal": 83,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "一般财经或行业信息",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 123
-    },
-    {
-      "id": "fin-0f1bde8ec505a39834",
-      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-      "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
-      "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-01T15:07:46+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 38,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 124
-    },
-    {
-      "id": "fin-b0420b366ee25b7f6d",
-      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-      "summary": "The nearly daylong Outlook outage will result in credits for affected clients, as Microsoft faces emerging competition in productivity software.",
-      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-02T00:42:10+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 38,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 125
-    },
-    {
-      "id": "fin-03f7b30322e9212f90",
-      "title": "财政部将于12月在香港发行90亿元人民币国债",
-      "summary": "中新网12月2日电 据财政部网站消息，根据有关工作安排，财政部将于12月9日在香港特别行政区发行2026年第六期人民币国债，发行规模为90亿元，具体发行安排将在香港金融管理局债务工具中央结算系统(CMU)公布。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741099.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-02T01:34:11+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 38,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 126
-    },
-    {
-      "id": "fin-9f2dfc88dd65e434fa",
-      "title": "“至诚山东 品质生活”2026儒商合作对接会在济南举办 现场签约20个项目",
-      "summary": "中新网济南12月2日电(孙婷婷 周艺伟)“至诚山东 品质生活”2026儒商合作对接会12月2日在山东济南举办。对接会现场签约20个代表性项目，总投资额36.3亿元(人民币，下同)，覆盖生活服务消费、数字服务消费、健康消费等重点领域。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741648.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-02T13:01:42+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 38,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 127
-    },
-    {
-      "id": "fin-3ab22dd336c931811d",
-      "title": "Private companies added 76,000 jobs in November, close to expectations",
-      "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
-      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-02T15:25:52+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 38,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 128
-    },
-    {
-      "id": "fin-5fdd52be5542c0191e",
-      "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
-      "summary": "Treasury yields rose on Wednesday, with the 10-year holding above 5% after rising sharply on Tuesday in response to better-than-expected manufacturing PMI data.",
-      "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-02T21:03:18+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 38,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 129
-    },
-    {
-      "id": "fin-82ebc01e156312a98d",
-      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-      "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
-      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-02T23:09:21+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 38,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 130
-    },
-    {
-      "id": "fin-5ba6ac50a2e4613e00",
-      "title": "Anthropic rises 8%, closing above $111.50 debut price",
-      "summary": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
-      "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-03T21:40:08+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 38,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 131
-    },
-    {
-      "id": "fin-782bc4e3bd5a9cff0c",
-      "title": "Bitcoin drops 12% as quantum security worries grow",
-      "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
-      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-03T21:49:33+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 60,
-        "heat": 57,
-        "appeal": 83,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "一般财经或行业信息",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 132
-    },
-    {
-      "id": "fin-70b04929e2d2e36b62",
-      "title": "11月中国物流业景气指数为50.9% 连续7个月保持扩张",
-      "summary": "中国物流与采购联合会今天(4日)发布11月份中国物流业景气指数。指数较上月有小幅回落，但已连续7个月保持在扩张区间。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742443.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-04T01:11:31+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 60,
-        "heat": 57,
-        "appeal": 83,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "一般财经或行业信息",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 133
-    },
-    {
-      "id": "fin-78eed8eea8f49327a1",
-      "title": "前10个月我国软件业务收入超13万亿元 利润总额增势平稳",
-      "summary": "央视网消息：记者12月2日从工业和信息化部了解到，今年前10个月，我国软件和信息技术服务业运行态势良好，软件业务收入稳健增长，利润总额增势平稳。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742531.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-04T02:49:18+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 83,
-        "heat": 38,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 134
-    },
-    {
-      "id": "fin-fd81ded3013d828915",
-      "title": "11月中国仓储指数重回扩张区间 行业运行企稳向好",
-      "summary": "中新社北京12月5日电 (记者 阮煜琳)中国物流与采购联合会5日发布的数据显示，11月份，中国仓储指数为51.4%，较上月回升1.6个百分点，时隔三个月重回扩张区间，行业运行企稳向好。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743506.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-05T12:58:36+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 47,
-        "readability": 84,
-        "value": 60,
-        "heat": 57,
-        "appeal": 83,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "一般财经或行业信息",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 135
-    },
-    {
-      "id": "fin-7a3eee6f8b7f95e85b",
-      "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-      "summary": "Kalshi traders have cut the odds of OpenAI confirming an IPO before June 2027, as AI stocks and related markets have weakened.",
-      "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
-      "source": "CNBC · 全球财经报道",
-      "category": "企业与市场",
-      "published_at": "2026-11-25T17:08:03+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 136
-    },
-    {
-      "id": "fin-a34694cafff6d0e7ea",
-      "title": "鲁苏原油精品航线协同监管显效 长江扬州段原油吞吐量同比增长31.66%",
-      "summary": "中新网扬州11月26日电 (陈菊琴 倪茗)11月26日，扬州海事局召开新闻发布会，解读其联合东营海事局出台的《原油水路运输“一件事”全链条安全监管工作方案》。方案针对鲁宁原油管道停运后东营至仪征原油水路运输保供新格局，锚定“一零六百三提升”目标，聚焦托运、承运、装卸、运输、应急五个环节，推动跨区域协同监管，共建鲁苏原油运输精品航线。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-26/10738033.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-26T05:56:22+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 137
-    },
-    {
-      "id": "fin-03a71947c20797323c",
-      "title": "前10月中国电力市场交易电量同比增长18.3%",
-      "summary": "中新社北京11月26日电 据中国国家能源局26日消息，2026年1—10月，中国各电力交易机构累计完成交易电量64971亿千瓦时，同比增长18.3%。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-26/10738038.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-26T06:16:00+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 138
-    },
-    {
-      "id": "fin-a2123becd6d91e9cf1",
-      "title": "四川1至10月货物进出口9207.4亿元 中欧班列（成渝）累计开行超3万列",
-      "summary": "中新网成都11月26日电 (祝欢)“今年1至10月，四川全省货物进出口9207.4亿元、增长8.4%，全年有望迈上1.1万亿元新台阶。”26日，四川省商务厅一级巡视员易旸在成都表示，中欧班列(成渝)累计开行超3万列、居全国第一，联通境外城市增至140个，集结中心支撑基地城市增至10个，“钢铁驼队”打通向西陆路开放大动脉。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-26/10738058.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-26T06:35:25+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 139
-    },
-    {
-      "id": "fin-b0420149da17ae3705",
-      "title": "福建漳州核电4号机组内穹顶吊装就位",
-      "summary": "中新网漳州11月26日电 (记者 张金川)11月26日，“国家名片”华龙一号批量化建设项目再传喜讯，中核集团旗下中国核电投资控股的福建漳州核电4号机组内穹顶吊装就位，标志着其已从土建施工全面转入设备安装阶段，为后续安装调试及并网发电奠定了坚实基础。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-26/10738060.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-26T06:35:55+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 140
-    },
-    {
-      "id": "fin-25c139802c50ff95db",
-      "title": "10月中国规上工业企业利润同比增速加快至20.1%",
-      "summary": "中新社北京11月27日电 (记者 王恩博)中国国家统计局27日公布，10月份，全国规模以上工业企业利润同比增长20.1%，较9月份加快5.7个百分点。1—10月份累计，全国规上工业企业利润同比增长16%。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738676.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-27T05:58:51+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 141
-    },
-    {
-      "id": "fin-3bbdb2361f6fecf428",
-      "title": "2026“创客中国”国际中小企业创新创业大赛在穗举行 香港项目夺冠",
-      "summary": "中新网广州11月27日电 (张璐 焦婵娟)2026“创客中国”国际中小企业创新创业大赛(简称“赛事”)决赛24日至26日在广州开发区、黄埔区举行，来自海内外的创新创业团队围绕前沿技术和产业应用展开角逐。决赛期间，10个创新项目与相关产业载体、投资机构达成意向合作。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738707.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-27T07:06:21+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 142
-    },
-    {
-      "id": "fin-e173814518f76256df",
-      "title": "黑龙江前10个月货物贸易进出口总值2830.1亿元 同比增长9.7%",
-      "summary": "中新网哈尔滨11月27日电 (记者 王妮娜)哈尔滨海关27日发布消息，2026年前10个月，黑龙江省货物贸易进出口总值2830.1亿元(人民币，下同)，增长(比去年同期，下同)9.7%。其中，出口877.3亿元，增长21.2%；进口1952.8亿元，增长5.2%。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738754.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-27T07:48:51+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 143
-    },
-    {
-      "id": "fin-6db3a5c4e8ff806e40",
-      "title": "10月中国发行新增地方政府债券3484亿元",
-      "summary": "中新社北京11月27日电 (记者 赵建华)中国财政部27日公布的地方政府债券发行和债务余额数据显示，今年10月，全国发行新增地方政府债券3484亿元(人民币，下同)，其中一般债券204亿元、专项债券3280亿元。全国发行再融资债券3154亿元，发行地方政府债券合计6638亿元。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738893.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-27T10:00:24+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 144
-    },
-    {
-      "id": "fin-0335f94276f58628f7",
-      "title": "中国官方集中约谈15家电动自行车企业",
-      "summary": "中新社北京11月27日电 (记者 刘亮)中国国家市场监管总局27日对雅迪、台铃、爱玛、新日、小刀、绿源、金箭、九号、小牛、绿佳、绿驹、立马、极跃、赛鸽、极核等15家电动自行车企业进行集中约谈。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738896.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-27T10:01:04+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 145
-    },
-    {
-      "id": "fin-76942f19aa058f881a",
-      "title": "前10月中国社会物流总额312.4万亿元 同比增长4.8%",
-      "summary": "中新社北京11月28日电 (记者 阮煜琳)中国物流与采购联合会28日发布数据显示，1—10月，全国社会物流总额312.4万亿元(人民币，下同)，同比增长4.8%。中国物流运行延续稳中有进、质效提升的发展态势。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739294.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-28T09:10:14+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 146
-    },
-    {
-      "id": "fin-080ff3ae77c472b5cb",
-      "title": "大额存单新规来了！起存门槛降到10万",
-      "summary": "买大额存单的门槛调低了！11月27日，央行出台新版《大额存单管理办法》，改动都有哪些，对咱们存钱有啥影响？",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739557.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-29T05:30:50+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 147
-    },
-    {
-      "id": "fin-b47e1e9799e303356a",
-      "title": "“2026中国企业500强”发布 千亿级企业扩容",
-      "summary": "11月30日，中国企业联合会、中国企业家协会发布“2026中国企业500强”。其中，营业收入超千亿元企业275家，较上年增长8家。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740110.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-30T07:38:22+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 24,
-        "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
-        "total": 63,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
       "priority_rank": 148
     },
     {
-      "id": "fin-1388c2f5bbd3db93f3",
-      "title": "2026第二十三届中国并购年会在西安举行 聚焦并购生态构建与产业新机遇",
-      "summary": "中新网西安11月30日电 由全联并购公会、陕西省工商业联合会主办的2026第二十三届中国并购年会近日在西安举行。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740134.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-30T08:49:12+00:00",
+      "id": "fin-4331e57472120afe86",
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-07T21:44:32+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 24,
+        "timeliness": 76,
         "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
+        "value": 67,
+        "heat": 38,
+        "appeal": 49,
         "total": 63,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "历史线索，请核对时效",
           "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
+          "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
       "priority_rank": 149
     },
     {
-      "id": "fin-a76418b52ac8a73a42",
-      "title": "前10月中国营业性货运量同比增2.2%",
-      "summary": "中新社北京11月30日电 (记者 刘文文)2026年1至10月，中国完成营业性货运量480.1亿吨，同比增长2.2%。",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740174.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-11-30T09:34:24+00:00",
+      "id": "fin-5948bb1a28dc7b6bbc",
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "summary": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Jensen Huang.",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-07T23:29:43+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 24,
+        "timeliness": 76,
         "readability": 84,
-        "value": 83,
-        "heat": 64,
-        "appeal": 71,
+        "value": 67,
+        "heat": 38,
+        "appeal": 49,
         "total": 63,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "历史线索，请核对时效",
           "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
+          "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
       "priority_rank": 150
