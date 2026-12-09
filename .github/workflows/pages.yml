@@ -12,7 +12,7 @@ on:
       - "!radar/data/**"
       - "!radar/posters/**"
   schedule:
-    # Beijing time: target 08:30. Recovery runs at 09:15, 10:00 and 10:45
+    # Beijing time: delivery target 11:30. Recovery runs at 09:15, 10:00 and 10:45
     # if a complete AI-curated report is still missing. GitHub Actions cron uses UTC.
     # Scheduled starts may be delayed during periods of high load; use workflow_dispatch for manual recovery.
     # Start at 06:30 Beijing time, with pre-deadline recovery at 07:15 and 08:05.
@@ -23,6 +23,8 @@ on:
     - cron: "15 1 * * *"
     - cron: "0 2 * * *"
     - cron: "45 2 * * *"
+    # Explicit delivery acceptance/recovery at 11:30 Beijing time.
+    - cron: "30 3 * * *"
     # Watchdog recovery: retry through the China-time day, never overwrite on failure.
     - cron: "17 3-14 * * *"
   workflow_dispatch:
@@ -654,7 +656,7 @@ jobs:
                   assert len(data.get('news', [])) >= 5, 'fewer than five general news items'
                   assert sum(1 for x in data['news'] if x.get('url', '').startswith('https://')) >= 5, 'general news source links missing'
                   china_news = data.get('china_ai_news', [])
-                  assert isinstance(china_news, list), 'China AI stories field missing'
+                  assert isinstance(china_news, list) and len(china_news) >= 6, 'fewer than six China AI stories'
                   for story in china_news:
                       assert story.get('url', '').startswith('https://'), 'China AI story source URL missing'
                       assert story.get('image_url', '').startswith('https://'), 'China AI story image missing'
@@ -724,6 +726,10 @@ jobs:
                       assert skill.get('official_website','').startswith('https://'), 'daily Skill official project page URL missing'
                       assert skill.get('skill_file_paths'), 'daily Skill actual SKILL.md evidence missing'
                       assert skill.get('readme_verified') is True, 'daily Skill README was not verified'
+                  with urllib.request.urlopen(urllib.request.Request(base + 'data/archive/' + today + '.json?verify=' + stamp, headers=headers), timeout=15) as archive_response:
+                      archive_bytes = archive_response.read()
+                  assert_matches_repo('radar/data/archive/' + today + '.json', archive_bytes)
+                  assert json.loads(archive_bytes).get('report_date') == today, 'current archive date mismatch'
                   old_days = [x for x in history.get('days',[]) if x != today + '.json']
                   if old_days:
                       old_url = base + 'data/archive/' + old_days[0] + '?verify=' + stamp
@@ -759,7 +765,7 @@ jobs:
         run: |
           set -euo pipefail
           title="Radar production failure $(TZ=Asia/Shanghai date +%F)"
-          body="Production gates failed. Previous valid files were retained unless all pre-publication gates passed. Inspect run: $RUN_URL. Live verification failure requires immediate investigation. Scheduled watchdog will retry; do not bypass P0."
+          body="QA result: ${{ needs.qa.result }}; live verification result: ${{ needs.verify-live.result }}. Production gates failed. Previous valid files were retained unless all pre-publication gates passed. Inspect run: $RUN_URL. Live verification failure requires immediate investigation. Scheduled watchdog will retry; do not bypass P0."
           echo "$body" >> "$GITHUB_STEP_SUMMARY"
           issue=$(gh issue list --state open --search "$title in:title" --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -1)
           if [ -n "$issue" ]; then
