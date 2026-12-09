@@ -3,9 +3,26 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-08T11:55:15+00:00",
-  "count": 76,
+  "synced_at": "2026-12-09T06:38:22+00:00",
+  "count": 77,
   "articles": [
+    {
+      "id": "anthropic-new-dwarf-planet-candidate",
+      "date": "2026-12-08",
+      "title": "不到五小时，Claude在公开档案里找到一颗矮行星候选体，估计直径700到900公里",
+      "summary": "多伦多大学天体物理学博士生Nolan Koblischke让Claude Fable 5.2去找第九行星。不到五小时，Claude在公开望远镜档案里找到一颗明亮的矮行星候选体。MIT的Te Han团队在更宽的搜索里独立找到同一个天体，论文里称为TESS TNO-2。",
+      "original_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-new-dwarf-planet-candidate",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "astronomy",
+        "dwarf planet",
+        "science"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "anthropic-social-science-rct",
       "date": "2026-12-07",

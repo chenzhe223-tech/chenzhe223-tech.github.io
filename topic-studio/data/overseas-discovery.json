@@ -1,9 +1,113 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-08T11:55:15+00:00",
+  "checked_at": "2026-12-09T06:38:22+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-8a7d1a62092ecfa47e",
+      "title": "datasette 1.0a48",
+      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a vi",
+      "date": "2026-12-09",
+      "original_url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-0fc82d38e312d9f8f9",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos,",
+      "date": "2026-12-09",
+      "original_url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-dfd262922e5828820f",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new inte",
+      "date": "2026-12-08",
+      "original_url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-de77ce4ef05a038f5d",
+      "title": "Earshot: speech to text that stays on your device",
+      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, ",
+      "date": "2026-12-08",
+      "original_url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-64ff7288212de32d1c",
+      "title": "Quoting Anthropic",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Up",
+      "date": "2026-12-08",
+      "original_url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-cfe0f2ee6e233cf6e7",
+      "title": "datasette 0.65.7",
+      "summary": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+      "date": "2026-12-08",
+      "original_url": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-03c2db5bfcdf675f66",
+      "title": "Secure your repository in two minutes with gh secure",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The Gi",
+      "date": "2026-12-08",
+      "original_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "GitHub AI 官方博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-4816f202c85eefc039",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary": "",
+      "date": "2026-12-08",
+      "original_url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-21baa3a3dd6fd4ff7e",
       "title": "Post-quantum SSH on the Hub",
@@ -265,11 +369,11 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-c86dc9c84cf7f4909b",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "id": "ext-cbe7fe7c43bf2c4248",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "summary": "",
       "date": "2026-12-03",
-      "original_url": "https://huggingface.co/blog/allenai/molmo3",
+      "original_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
@@ -278,11 +382,11 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-cbe7fe7c43bf2c4248",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "id": "ext-c86dc9c84cf7f4909b",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "summary": "",
       "date": "2026-12-03",
-      "original_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "original_url": "https://huggingface.co/blog/allenai/molmo3",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
@@ -603,6 +707,19 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
+      "id": "ext-edaed740a369273314",
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "",
+      "date": "2026-11-28",
+      "original_url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
       "id": "ext-dd05f6b63cb654859a",
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output mode",
@@ -642,11 +759,11 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-edaed740a369273314",
-      "title": "Evaluating agents entirely on the Hub",
+      "id": "ext-c2bd7953104652e48b",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "summary": "",
-      "date": "2026-11-28",
-      "original_url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "date": "2026-11-27",
+      "original_url": "https://huggingface.co/blog/video-trainium3",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
@@ -664,19 +781,6 @@
       "source_kind": "independent_original",
       "tags": [
         "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-c2bd7953104652e48b",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "summary": "",
-      "date": "2026-11-27",
-      "original_url": "https://huggingface.co/blog/video-trainium3",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1193,110 +1297,6 @@
       "summary": "",
       "date": "2026-11-18",
       "original_url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-e55c8f2df06c07ffc9",
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "summary": "",
-      "date": "2026-11-18",
-      "original_url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-ec56b5eff9affb1c33",
-      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-      "summary": "",
-      "date": "2026-11-18",
-      "original_url": "https://huggingface.co/blog/moe-expert-streaming",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-5b89a2db7f60ae9099",
-      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-      "summary": "",
-      "date": "2026-11-18",
-      "original_url": "https://huggingface.co/blog/rumble-2-flash",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-02f125d9c6cc44016c",
-      "title": "llm-gemini 0.38",
-      "summary": "Release: llm-gemini 0.38 Today Google introduced Gemini 4 Neon . I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse. Previously the Gemini 4 lin",
-      "date": "2026-11-18",
-      "original_url": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-5f73b59a3fca2b791e",
-      "title": "datasette-arrows 0.1a0",
-      "summary": "Release: datasette-arrows 0.1a0 Datasette 1.0a43 added the ability for plugins to implement streaming export formats. Datasette core supports streaming CSV and TSV - you can export millions of lines of data fro",
-      "date": "2026-11-18",
-      "original_url": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-27f7b51e3bf8f5a874",
-      "title": "Quoting Daniel Stenberg",
-      "summary": "During the time these agents converted 185,000 lines of C code into 340,000 lines of Rust code (I counted), we merged over 300 commits in the actual curl project. We actually improved curl during these a little",
-      "date": "2026-11-18",
-      "original_url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-d6b88907cbdaa3084d",
-      "title": "The PSF end-of-year fundraiser",
-      "summary": "The PSF end-of-year fundraiser With my Python Software Foundation board director hat on: we've launched our end-of-year fundraiser for the non-profit that supports Python development and the Python community. I",
-      "date": "2026-11-18",
-      "original_url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-aef632472a5e3af7f9",
-      "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-      "summary": "",
-      "date": "2026-11-18",
-      "original_url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
