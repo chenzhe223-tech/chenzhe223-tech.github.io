@@ -8,11 +8,12 @@
   if(root)root.DAVYLABProductionPrompt=api;
 })(typeof window!=="undefined"?window:null,function(){
 "use strict";
-const VERSION="1.6.0-longform-revisions";
+const VERSION="1.8.0-editorial-dna-v4";
 const PLATFORMS=Object.freeze({
  chatgpt:{label:"ChatGPT",note:"根据本对话实际提供的搜索、图像生成、文件写入与压缩工具逐一验证；Chat 模式和 Work 模式能力可能不同。",link:"https://chatgpt.com/"},
  claude:{label:"Claude",note:"检查当前 Claude 会话是否实际具备网页研究、图像生成与文件/ZIP 输出工具；不要把文字描述的图片当作生成成功。",link:"https://claude.ai/"},
  gemini:{label:"Gemini",note:"检查当前 Gemini 会话是否支持事实检索、生图、文件落盘与 ZIP 打包；不同产品界面与套餐能力可能不同。",link:"https://gemini.google.com/"},
+ deepseek:{label:"DeepSeek",note:"核验当前会话的联网研究、生图与文件/ZIP工具，缺失时如实标记 BLOCKED 或 INCOMPLETE，不得把提示词当成真实素材。",link:"https://chat.deepseek.com/"},
  other:{label:"其他 AI",note:"先列出本次会话可调用的真实工具，逐项验证；仅凭模型名称不得推断工具可用。",link:""}
 });
 const required=["来源研究与网页访问","真实图片生成/编辑","写入 Markdown、HTML、JPG 文件","本地执行或等效文件检查","ZIP 创建、解压验证、下载链接"];
@@ -58,6 +59,81 @@ function visual(t){
 
 const layoutThemes=Object.freeze({alabaster:"白瓷黑金",vermilion:"冷墨赤朱",sage:"松石青岩",technology:"科技杂志",science:"科学杂志",finance:"财经杂志",literature:"文学杂志",culture:"人文杂志",minimal:"极简杂志"});
 const layoutRoles=Object.freeze({intro:"开头导语",heading:"各级小标题",quote:"引用与重点引文",conclusion:"结尾总结"});
+/* INKORA Motion Editorial production skill, embedded in the portable prompt. By DAVYLAB.
+ * Source: uploaded davylab-wechat-magazine Skill, design-tokens, components and builder;
+ * Motion Editorial V2's six themes and verified Motion Lab v1 configuration protocol.
+ */
+const motionEditorialThemes=Object.freeze([
+ {id:'future',name:'科技前沿',tags:'AI、科技、产品、开发、工具',paper:'#F1F3F5',ink:'#182235',accent:'#2857C5',soft:'#E5EDF9',dark:'#101B32',font:'无衬线',pad:20,leading:1.9,spacing:.4,design:'科技网格章节、横排大标题、结构化章节、步骤与架构图',effect:'stagger'},
+ {id:'capital',name:'资本视界',tags:'财经、商业、企业、市场',paper:'#F5F4F1',ink:'#20242C',accent:'#886229',soft:'#EEE7DB',dark:'#101B32',font:'衬线标题、正文无衬线优先',pad:20,leading:1.85,spacing:.3,design:'商业杂志章节、指标卡、证据图表、时间及单位标注',effect:'spring'},
+ {id:'literary',name:'纸上时光',tags:'文学、散文、随笔、生活美学',paper:'#F8F7F5',ink:'#342F2A',accent:'#9B692B',soft:'#EDE5DA',dark:'#51473E',font:'宋体标题、正文系统字体',pad:20,leading:2,spacing:.5,design:'原 Skill 的竖排宋体内封、错落双列文字、摄影与宽留白、小幅插画',effect:'fade-up'},
+ {id:'science',name:'万物原理',tags:'科学、论文、科普、实验',paper:'#F3F5F8',ink:'#182235',accent:'#354F73',soft:'#E5EAF0',dark:'#263D58',font:'无衬线',pad:20,leading:1.9,spacing:.3,design:'原理分步图、假设与验证、证据卡，严禁以示意动画冒充实验结果',effect:'orbit'},
+ {id:'voyage',name:'山海之间',tags:'旅行、城市、风景、自然、美食',paper:'#F2F4F5',ink:'#2D3A42',accent:'#995938',soft:'#E9E3D9',dark:'#354D60',font:'无衬线',pad:20,leading:2,spacing:.5,design:'沉浸式摄影、地点图鉴、多镜头画册、图文错落',effect:'blur'},
+ {id:'chronicle',name:'时代纵深',tags:'历史、社会、文明、深度研究',paper:'#F5F3F0',ink:'#29323D',accent:'#A04B3C',soft:'#ECE5DD',dark:'#29323D',font:'衬线标题、正文系统字体',pad:20,leading:1.95,spacing:.5,design:'档案式章节、阶段演进时间轴、观点与证据分层',effect:'slide'}
+]);
+const motionExtraManifest=Object.freeze([
+ 'DAVYLAB_文章主题_公众号素材包/06_公众号静态备用版.html',
+ 'DAVYLAB_文章主题_公众号素材包/07_动态装帧配置.json',
+ 'DAVYLAB_文章主题_公众号素材包/images/motion/cover_01.jpg',
+ 'DAVYLAB_文章主题_公众号素材包/images/motion/cover_02.jpg',
+ 'DAVYLAB_文章主题_公众号素材包/images/motion/cover_03.jpg'
+]);
+const motionNames=Object.freeze({'fade-up':'淡入上移',spring:'弹性聚焦',slide:'方向滑入',blur:'清晰显影',stagger:'错峰展开',orbit:'空间回旋'});
+const motionLayoutMap=Object.freeze({technology:'future',finance:'capital',literature:'literary',science:'science',culture:'chronicle'});
+function motionPreference(value){return value==='static'||value==='auto'||motionEditorialThemes.some(x=>x.id===value)?value:'auto'}
+function resolveMotionEditorial(topic={},options={}){
+ const requested=motionPreference(options.motionTheme??topic.motionEditorialStyle);
+ if(requested==='static')return {enabled:false,requested};
+ const explicit=motionEditorialThemes.find(x=>x.id===requested);
+ const saved=motionLayoutMap[topic.articleLayoutPlan?.theme];
+ // Use the series title before per-article title so a series can keep a shared visual direction.
+ const series=String(topic.continuity?.mode==='series'?(topic.continuity.seriesName||options.continuityContext?.seriesName||''):'');
+ const topicText=[topic.title,topic.angle,topic.summary,topic.column].filter(Boolean).join(' ');
+ const rules=[['capital',/财经|金融|市场|股票|资本|营收|商业|财报|经济/g],['literary',/文学|散文|诗歌|感悟|生活|随笔|小说/g],['science',/科学|论文|研究成果|实验|原理|科普|Nature|Science/gi],['voyage',/旅行|旅游|城市|风景|美食|度假|山海/g],['chronicle',/历史|时代|工业革命|社会|文明|档案|长文/g],['future',/AI|科技|模型|技术|软件|开发|智能体/gi]];
+ function guess(s){return rules.map(([id,re])=>[id,(String(s).match(re)||[]).length]).sort((a,b)=>b[1]-a[1]).find(x=>x[1])?.[0]}
+ const theme=explicit||motionEditorialThemes.find(x=>x.id===(saved||guess(series)||guess(topicText)||'future'));
+ const directed=['fade-up','slide'].includes(theme.effect);
+ const config={schema:'davylab.visual-dna-motion/v1',effect:theme.effect,durationMs:theme.effect==='orbit'?4000:1800,intensityPercent:65,distancePx:24,direction:directed?'up':'not-applicable',easing:theme.effect==='orbit'?'cubic-bezier(0.65,0,0.35,1)':'cubic-bezier(0.22,1,0.36,1)',playback:'once',globalTokens:{speed:1,staggerMs:90,reducedMotion:false},accessibility:{respectsPrefersReducedMotion:true,reducedMotionBehavior:'skip non-essential motion and keep final state visible'}};
+ return {enabled:true,requested,theme,config,reason:explicit?'作者选择':saved?'继承已保存文章主题':series&&guess(series)?'系列题材匹配':'选题关键词匹配'};
+}
+const editorialBrandAsset=Object.freeze({url:'https://chenzhe223-tech.github.io/topic-studio/brand/davylab-editorial-masthead-v1.png',path:'images/brand/davylab-editorial-masthead-v1.png',sha256:'bc54a4534bd9b1f8ca2fb40b649db630991fd0086f5bcb119ae6bf55f0e84239',width:2048,height:302});
+const editorialBrandManifest='DAVYLAB_文章主题_公众号素材包/'+editorialBrandAsset.path;
+function editorialDNA(topic,options,mode){if(mode!=='production')return [];return [
+ '【INKORA Editorial DNA V4｜全局装帧强制规范｜静态和动态共同适用】',
+ '本节优先于旧 Skill 的50px内边距、旧主题默认宽留白及默认两端对齐；作者当次明确指定的特殊要求优先，不能凭AI审美擅自覆盖。',
+ '固定品牌刊头：全篇第一视觉模块，使用作者已选定的几何 D 字标原图，左侧 DAVYLAB，右侧 EDITORIAL JOURNAL 与 把想法，做成能用的工具。保持原始图形、字体、比例和颜色；不重绘、不重新生图、不用文字近似替代、不变形。资产地址 '+editorialBrandAsset.url+'；下载原始PNG至 '+editorialBrandAsset.path+'，尺寸2048×302；SHA-256='+editorialBrandAsset.sha256+'。校验哈希；若网络不可用则使用作者提供的相同资产；无法取得原图时标记品牌资产缺失，不伪造刊头，不标记 COMPLETE。',
+ '刊头必须为宽100%、高度auto、display:block的单张固定图，单独占满微信可用版心；只出现一次。与下方主图间隔6–8px。栏目/日期作为次级元数据，不重复堆叠品牌名或口号。',
+ '全局版心：文章根 section width:100%;max-width:100%;margin:0;padding:0;box-sizing:border-box。微信原生留白不重复加宽。根容器覆盖可用内容宽度至少98%；普通正文一层18–24px水平内边距（默认20px，320px时建议16–18px）；禁止50px旧默认、重复容器外边距及卡片二次压缩。满版图/刊头/章节视觉直接放在根容器下，不继承正文左右内边距；同一阅读轴对齐。',
+ '纸面默认#F1F3F5，品牌色#101B32与#C9A465，正文#182235；选定的六款主题可替换纸面和内容强调色；作者已保存的合法色值优先。全文一个连续纸面，标题、导语、正文、日期、章节共享背景，图片满版或内嵌；仅在证据、引用、结论必要时使用局部背景。不要堆叠圆角卡片或绿色随机品牌条。',
+ '正文默认15.5–16px，行高1.85–2.0，字距0–0.5px，左对齐，混合中英文自然换行。标题26–30px，标题层级清晰；保留作者明确指定字号。适当留白与细线，正文不要贴底色边缘。署名DAVYLAB，口号只在固定刊头出现，正文必要作者元数据可保留。',
+ '动态模式按内容选择横版紧凑内封、竖版内封或章节轮播；禁止强制所有文章使用1080×1747超长内封；消息封面900×383独立。静态模式不强制制作动态组件。',
+ '交付与验收：所有正式文章预览、05内联版、动态模式06静态备用版及Markdown均引用同一真实刊头PNG；相对路径可离线加载，WorkBuddy发布前替换为真实微信素材URL。将固定刊头纳入素材清单及_sync_payload.json的assetMap；不能用臆造URL或data URI冒充微信素材。320/375/390/430px实际预览检查品牌一致、宽度占比、每一层水平留白、无横向溢出、文字裁切、图片失效；结果写入03使用说明。仅浏览器通过不等于微信草稿通过。'
+ ];}
+function productionManifest(topic,options={}){return resolveMotionEditorial(topic,options).enabled?[...manifest,editorialBrandManifest,...motionExtraManifest]:[...manifest,editorialBrandManifest]}
+function motionProductionSkill(topic,options={},mode='production'){
+ if(mode!=='production')return [];
+ const r=resolveMotionEditorial(topic,options);
+ if(!r.enabled)return ['【装帧模式】作者选择静态排版：沿用原静态文章素材生产流程，同时执行 Editorial DNA V4 固定刊头和版心规范，不新增动态内封、SVG SMIL 或动态素材清单。'];
+ const t=r.theme,c=r.config;
+ const compatibility={stagger:'将非关键装饰或流程标记逐个 opacity 显现；不得把必读步骤只藏在轮播内。',spring:'关键指标保持静止，只对装饰或画面做克制的 SVG scale/translate 回弹。', 'fade-up':'非关键图形用 SVG translate 与 opacity，正文和标题保持静止。',orbit:'只旋转示意轨道或装饰标记，不旋转照片、文字或数据。',blur:'微信版改为 opacity 显影，不承诺真实模糊滤镜。',slide:'非关键画面用 SVG translate 方向滑入，避免切掉重要文字。'}[c.effect];
+ return [
+ '','【INKORA 动态装帧 Skill｜已内嵌完整执行规则｜必须实际生产】',
+ '本段是自包含的制作规范，不是外部链接、待安装 Skill 或要求作者另开工作室。AI 执行者必须自行根据文章主题组织完整正文、独立生成真实图片、合成动态装帧与静态备份、预览、检查并打包；禁止仅输出 HTML 示例、提示词、效果描述、配置 JSON 或另一个编辑器。',
+ '装帧方案：'+t.name+'（'+t.id+'；'+r.reason+'）。适用：'+t.tags+'。构图：'+t.design+'。',
+ '视觉参数：纸面 '+t.paper+'；文字 '+t.ink+'；强调 '+t.accent+'；局部卡片 '+t.soft+'；深色内封 '+t.dark+'；字体方向 '+t.font+'；正文参考 15.5–16px、单层左右内边距 '+t.pad+'px、行高 '+t.leading+'、字距 '+t.spacing+'px。320–430px 手机宽度以可读性为准，窄屏允许减少过宽留白。',
+ '规则优先级：已确认的正文 articleLayoutPlan、配图 visualPlan、栏目与特殊要求继续有效；动态主题负责内封、章节和动态组件的结构及视觉节奏。已明确指定的正文色号/字体和配图禁忌不得被动态默认色替换。未保存方案时正文改用上述主题默认值而非白瓷黑金默认值。系列沿用统一的题材和模板，当前篇章内容必须独立；若无已保存系列模板，不声称已经完成全系列同步。',
+ '【动效引擎】原 Skill 的 SVG SMIL 逐帧切换：动态内封优先紧凑横版 1080×460 或根据需要采用 1080×1440 / 1080×1747（非公众号消息封面），章节按内容选择宽高比；同一组件全部帧尺寸一致；每帧默认 1.5 秒，3 帧 dur=4.5s，4 帧 dur=6s；values 为 0 0;0 -H;0 -2H…；calcMode=discrete、repeatCount=indefinite、begin=0s、end=click、fill=freeze。透明 rect 命中层设 pointer-events:painted，图片层与文字叠层 pointer-events:none；点击画面定格，必须实际检查浏览器行为。',
+ 'Motion Lab 配置（来自真实 davylab.visual-dna-motion/v1 协议，非虚构引擎）：'+JSON.stringify(c)+'。推荐 '+motionNames[c.effect]+'；'+compatibility+'。网页可用 WAAPI 预览，公众号正文只能采用行内 CSS + SVG SMIL 的受限转译，不导入 GSAP、Three.js、JS、外部 CSS 或 Web 字体；不得宣称两端缓动完全一致。动效可关闭，关停时完整文字和首帧仍可见。',
+ '【真实素材映射】保留原有 900×383 消息封面 JPG 和至少 3 张独立正文 JPG；另制作 3 张主题一致、内容不同、尺寸统一的内封帧（默认紧凑横版1080×460，按需选择1080×1440或1080×1747） cover_01/02/03.jpg。仅当正文关键章节确有叙事价值时使用 3–4 张内容相关真图构成动态分镜；可直接使用既有正文图（仅当尺寸、内容及对应位置确实合适），否则在 images/motion/ 中另制独立章节帧。不要无意义地为每个段落增加轮播，长文按论证节点设置。图片独立逐张制作，按文章顺序；禁止拼图冒充多帧、重复帧、假新闻现场、无内容占位、用虚构数据做图。动态帧可使用原创科学示意/图形绘制而非摄影，但必须真实落盘且标注性质。',
+ '【动态组件可执行骨架】以下是生成器参考结构，不能把示例路径、固定标题或占位文字留在正式文件。对每个组件按其 H、帧数、实际图片文件路径、视图裁切和主题排版自动生成。使用原 Skill 的 foreignObject 内嵌 SVG 背景结构；所有标签闭合、属性转义，避免重复 SVG id。',
+ '<section style="width:100%;overflow:hidden;box-sizing:border-box;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" style="width:100%;display:block;pointer-events:none;"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1440;0 -2880" dur="4.5s" calcMode="discrete" repeatCount="indefinite" begin="0s" end="click" fill="freeze"></animateTransform><foreignObject x="0" y="0" width="1080" height="1440" style="pointer-events:none;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" style="width:100%;height:100%;display:block;background-size:cover;background-position:center;background-image:url(\'images/01_正文配图.jpg\');"></svg></foreignObject><foreignObject x="0" y="1440" width="1080" height="1440" style="pointer-events:none;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" style="width:100%;height:100%;display:block;background-size:cover;background-position:center;background-image:url(\'images/02_正文配图.jpg\');"></svg></foreignObject><foreignObject x="0" y="2880" width="1080" height="1440" style="pointer-events:none;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1440" style="width:100%;height:100%;display:block;background-size:cover;background-position:center;background-image:url(\'images/03_正文配图.jpg\');"></svg></foreignObject><rect x="0" y="0" width="1080" height="1440" opacity="0" fill="#ffffff" style="pointer-events:painted;"></rect><rect x="0" y="1440" width="1080" height="1440" opacity="0" fill="#ffffff" style="pointer-events:painted;"></rect><rect x="0" y="2880" width="1080" height="1440" opacity="0" fill="#ffffff" style="pointer-events:painted;"></rect></g></svg></section>',
+ '内封标题采用独立 SVG text/tspan 或逐字排版，文学主题可用竖排，其他主题按各自结构。字号随文字长度调整；正文信息、数据和引用不能仅存在于动态画面。金色细线可保留，固定刊头之外避免重复品牌署名，禁止遮住标题与主体。章节、图注、局部背景与正文按文章逻辑组织。',
+ '【必须输出的实际文件】02_公众号排版预览.html 为本地可打开的移动预览（可含预览专用播放/静态切换及富文本复制脚本，文章区域本身仍无脚本）；05_公众号内联同步版.html 为同一动态文章的纯 HTML 片段（仅行内样式与 SVG SMIL，无 JS、style 标签、外链 CSS、class 依赖或浮层）；06_公众号静态备用版.html 内容逐段一致，所有动态组改为可读静态首帧及必要的其余信息；07_动态装帧配置.json 必须含 schema=inkora.motion-editorial.production/v1、theme、motionLab（上面的完整配置）、frameSec=1.5、blocks（按实际顺序记录类型、实际帧路径、尺寸、图注/正文定位）、staticFallback、assets 与各自来源/权利状态。03_使用说明包含实际动画/图片验收、微信兼容限制和导入方式；Markdown 保持全文和图片相对引用。',
+ '【微信交接】预览用相对路径、离线真实文件；05 中 img src 与 SVG background-image: url(...) 等真实图片引用均须可由 WorkBuddy 上传微信素材并替换成实际 mmbiz.qpic.cn 等微信可用 CDN URL；不要编造 CDN 地址、直接把 data URI 当成正式微信素材或误称本地路径可发布。_sync_payload.json 仍使用 inkora.wechat.handoff/v1，contentHtml 必须与 05 逐字一致；另记录 dynamicLayout、staticFallback 和 assetMap 供交接，旧字段保持不变。若 WorkBuddy 尚不能处理 SVG 内嵌图片路径，明确列为待验证，不得宣称推送通过。审批状态保持 draft。',
+ '【动态专项验收】解压实际 ZIP，逐个解码 JPG、核对 900×383、实际声明的内封与章节尺寸、同组件帧尺寸一致、帧数/独立性及内容顺序，确认 05 与 JSON 一致、资源均存在、无脚本/外链样式、没有残留占位。实际打开 02 检查自动切换、点击定格、320/375/390/430px 下不溢出及静态版本；没有浏览器工具则明确标记动态行为未验证，不能把结构测试当运行测试。微信客户端未实测就注明待真实草稿验证。不得把可生成的图片和文件留给作者手工补做；缺少必要工具时交付已完成部分，标记 BLOCKED/INCOMPLETE，而非伪造成功。'
+ ];
+}
+
 function articleLayout(t){
  const a=t?.articleLayoutPlan;
  if(!a||a.version!==1||!Object.hasOwn(layoutThemes,a.theme))return ["【文章排版】当前选题未保存专属排版方案；推荐默认白瓷黑金（纸面 #FFFFFF、正文与标题 #111110、香槟金点缀 #B68D40、引用 #F7F6F3、代码 #F2F0EC），15.5px、1.85行高、手机优先；不得声称作者已确认特定版式。"];
@@ -167,6 +243,7 @@ function build(topic,options={}){
  if(!topic||typeof topic!=="object")throw Error("必须先选择有效选题");
  const mode=options.mode==="finance"?"finance":options.mode==="planning"?"planning":"production";
  const needs=mode==="planning"?planningRequired:required;
+ const activeManifest=mode==="production"?productionManifest(topic,options):manifest;
  const id=Object.hasOwn(PLATFORMS,options.platform)?options.platform:"chatgpt";
  const p=PLATFORMS[id];
  const title=v(topic.title||topic.angle||"未命名选题");
@@ -196,7 +273,7 @@ function build(topic,options={}){
  "【执行前能力门禁】先根据当前实际可调用工具逐项确认："+needs.join("；")+"。",
  "平台能力提示（非实时检测）："+p.note,
  "不能仅凭所属平台声称已具备以上能力。工具缺失时说明缺口并明确标记 BLOCKED；不得虚报研究完成、已产图片、HTML、ZIP、下载链接或素材验收。",
- "【任务输入】",...metadata,...longform,...researchPlanLines(topic),...continuityPrompt(options.continuityContext),...visual(topic),...articleLayout(topic),
+ "【任务输入】",...metadata,...longform,...researchPlanLines(topic),...continuityPrompt(options.continuityContext),...visual(topic),...((mode==="production"&&!(topic?.articleLayoutPlan?.version===1&&Object.hasOwn(layoutThemes,topic.articleLayoutPlan.theme)))?[]:articleLayout(topic)),...motionProductionSkill(topic,options,mode),...editorialDNA(topic,options,mode),
  "【品牌与审批边界】署名统一 DAVYLAB；只写经证实的事实，作者未提供的经历标为待确认；使用 AI 辅助说明；未经作者批准不得视为 approved 或向公众号发表；图片来源和版权需核验。",
  "如内容涉及协助写作 AI 的开发商，披露相关关系；财经内容标注不构成投资建议。"
  ];
@@ -212,16 +289,16 @@ function build(topic,options={}){
  "1. 事实研究：优先找一手资料，保留每项关键主张的原始 URL、发布时间、核对结论。区分已核实／作者判断／未核实；不得伪造来源。无法联网则标记研究能力缺口。",
  "2. 完整文章：产出可直接编辑发布的正文而非提纲，包含≤30字的3个候选标题、推荐标题与理由、署名 DAVYLAB、开头钩子、通俗概念解释、正文、≤5条行动清单、术语词典、来源与 AI 协助声明。另给≤120字摘要、2–3版朋友圈文案、互动问题及下一篇预告。没有证据的经历不要编造。",
  "3. 实际生图：必须生成一张真实 900×383 封面 JPG 和至少三张独立、真实的正文 JPG（建议宽 1080px），逐张落实指定风格与精确色值，不得用占位图、重复图、文字提示词或空白画布代替。文字后期可控排版并检查错字；不制造虚假产品截图。若选题视觉方案指定不同规格，除交付基础 JPG 外另附加对应格式。",
- "4. 图文排版：严格落实上方已保存的文章排版方案，将四张 JPG 嵌入正文合理位置；编写独立可打开的 HTML，使用 images/ 的相对路径、行内 CSS、宽度自适应（max-width:100%）与清晰图注。Markdown 也要引用真实图片路径；确保断网打开 HTML 时本地资源可加载。",
+ "4. 图文排版：严格落实上方已保存的文章排版方案，将真实正文 JPG 嵌入正文合理位置，并在根容器顶部放置固定品牌刊头 PNG；编写独立可打开的 HTML，使用 images/ 的相对路径、行内 CSS、宽度自适应（max-width:100%）与清晰图注。Markdown 也要引用真实图片路径；确保断网打开 HTML 时本地资源可加载。",
  "5. 素材打包：在实际文件系统创建以下目录及文件（根目录名用安全的文章主题替换）：",
- ...manifest.map(x=>"  "+x),
+ ...activeManifest.map(x=>"  "+x),
  "03_使用说明.txt 记录图片尺寸、相对路径、公众号粘贴方法、已完成/待确认项和版权注意；04_事实核查与来源.md 逐条列出核对结果、证据链接与未核实事项。05_公众号内联同步版.html 必须是与实际成稿一致的可粘贴 HTML 片段，样式全部写入行内 style，禁止 class、外部 CSS、脚本和浮层；图片真实引用本地素材并由 WorkBuddy 上传后替换微信可用地址。_sync_payload.json 必须为有效 JSON，含 schema=inkora.wechat.handoff/v1、product=INKORA、brand=DAVYLAB、title、author、contentHtml（与05正文逐字一致）、action=prepare_wechat_draft_only、approvalStatus=draft、requiresAuthorApproval=true、wechatDraftVerified=false、published=false；不能把私有草稿公开或伪造同步回执。不得把图片提示词或文件清单当作实际文件。",
- "6. 质量验收必须由真实文件检查而非口头自评：Markdown 文章完整；观点与标题一致；来源可追溯；4 张不同的真实图片可解码且尺寸满足要求；文字与保存风格符合；HTML 本地打开无资源 404，已保存文章排版配置在实际 HTML 内落实并逐项核验；05 内联 HTML 和 JSON 内容一致且无外部样式或脚本；ZIP 真正存在、可解压并包含全部要求文件、无空文件。",
+ "6. 质量验收必须由真实文件检查而非口头自评：Markdown 文章完整；观点与标题一致；来源可追溯；至少 4 张独立真实内容图片及固定品牌刊头均可解码且尺寸满足要求；文字与保存风格符合；HTML 本地打开无资源 404，已保存文章排版配置在实际 HTML 内落实并逐项核验；05 内联 HTML 和 JSON 内容一致且无外部样式或脚本；ZIP 真正存在、可解压并包含全部要求文件、无空文件。",
  "7. 实际压缩上述根目录为 DAVYLAB_文章主题_公众号素材包.zip，解压复核后返回当前环境可点击的真实下载链接。绝不捏造 sandbox 路径、平台下载链接或上传成功状态。",
  "【验收状态】只有所有核心项 PASS 且 ZIP 已验证可下载，才能标注 COMPLETE；缺工具或某环节失败标记 BLOCKED / INCOMPLETE，准确列出缺口和已产生的文件，不能将任务转为仅策划并冒称完成。",
  "【执行顺序】优先直接制作和验收；按当前会话实际能力选择合法工具。若研究、生图、创建文件或压缩能力缺失，应说明缺哪一项、不能交付完整素材包，并仅交付真实已经完成的部分。"
  ];
- return{mode,platform:id,platformLabel:p.label,manifest,deliverables:manifest.slice(),capabilityRequirements:required.slice(),requiresFullCapability:true,text:[...intro,...production].join("\n")};
+ return{mode,platform:id,platformLabel:p.label,manifest:activeManifest,deliverables:activeManifest.slice(),capabilityRequirements:required.slice(),requiresFullCapability:true,text:[...intro,...production].join("\n")};
 }
-return Object.freeze({VERSION,PLATFORMS,required,planningRequired,planningDeliverables,manifest,financeStyles,financeRequired,financeManifest,continuityModes,normalizeMemory,seriesMembers,resolvedRefs,validateContinuity,resolveContinuity,build});
+return Object.freeze({VERSION,motionEditorialThemes,resolveMotionEditorial,productionManifest,PLATFORMS,required,planningRequired,planningDeliverables,manifest,financeStyles,financeRequired,financeManifest,continuityModes,normalizeMemory,seriesMembers,resolvedRefs,validateContinuity,resolveContinuity,build});
 });
