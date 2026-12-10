@@ -1,24 +1,24 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-09T13:43:01+00:00",
-  "generated_at": "2026-12-09T13:43:07.125Z",
+  "source_synced_at": "2026-12-10T15:59:53+00:00",
+  "generated_at": "2026-12-10T15:59:56.859Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 190,
+  "available_sources": 166,
   "recommendations": [
     {
       "rank": 1,
-      "id": "research",
-      "name": "AI 科研与可验证发现",
-      "score": 96,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 97,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 20,
-        "readerFit": 15,
+        "observableDiscussion": 17,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 12,
+      "evidenceCount": 9,
       "channels": [
         "XNews",
         "Hacker News",
@@ -26,62 +26,92 @@
       ],
       "exampleSources": [
         {
-          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
-          "url": "https://www.anthropic.com/research/social-science-rct",
+          "title": "不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个",
+          "url": "https://www.anthropic.com/research/finding-logic-bugs",
           "source": "XNews",
-          "published": "2026-12-07T00:00:00.000Z"
+          "published": "2026-12-02T00:00:00.000Z"
         },
         {
-          "title": "Making open-source models reliable research assistants for mathematicians",
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "title": "Bounded quadratic systems have at most two limit cycles (formalized in Lean 4)",
+          "url": "https://github.com/feixukeji/bqs-two-limit-cycles",
           "source": "Hacker News",
-          "published": "2026-12-06T16:04:41.000Z"
+          "published": "2026-12-10T15:53:18.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 94,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 86,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 24,
-        "observableDiscussion": 12,
-        "readerFit": 18,
+        "channelCoverage": 18,
+        "observableDiscussion": 9,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 15,
+      "evidenceCount": 28,
       "channels": [
-        "XNews",
-        "AI Radar",
         "Hacker News",
-        "GitHub Search"
+        "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "专门生图模型改的是整张位图，他用代码把鸮鹦鹉海报做成了可直接改字的SVG",
-          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-          "source": "XNews",
-          "published": "2026-11-28T00:00:00.000Z"
+          "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
+          "url": "https://crewtavo.com",
+          "source": "Hacker News",
+          "published": "2026-12-09T17:45:07.000Z"
         },
         {
-          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
-          "source": "Google AI Blog",
-          "published": "2026-12-08T17:00:00.000Z"
+          "title": "AI新时代 共建新生态丨2026昇腾开源软件大会将于12月12日在北京召开",
+          "url": "https://www.oschina.net/news/504146",
+          "source": "开源中国",
+          "published": "2026-12-08T11:26:06.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 84,
+      "id": "skills",
+      "name": "Skill 与 AI 工具技能化",
+      "score": 85,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 18,
         "observableDiscussion": 8,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 13,
+      "channels": [
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "KKKKhazix/khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "source": "GitHub Skills",
+          "published": "2026-12-09T15:09:22.000Z"
+        },
+        {
+          "title": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "source": "GitHub Skills",
+          "published": "2026-12-09T16:58:43.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 85,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 9,
         "readerFit": 18,
         "sourceTrace": 10
       },
@@ -92,86 +122,86 @@
       ],
       "exampleSources": [
         {
-          "title": "美国司法部将Megaspeed与英伟达芯片走私指控关联",
-          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-          "source": "The Verge AI",
-          "published": "2026-12-08T19:40:46.000Z"
+          "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+          "source": "NVIDIA Blog",
+          "published": "2026-12-08T16:12:03.000Z"
         },
         {
-          "title": "用NVIDIA健康验证评估AI工厂中的GPU节点健康",
-          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+          "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+          "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
           "source": "NVIDIA Developer",
-          "published": "2026-12-08T18:23:01.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 2,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 44,
-      "channels": [
-        "Hacker News",
-        "XNews",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: Run time cost enforcement for AI coding agents – Claude Code and Codex",
-          "url": "https://github.com/dhanushkumarsivaji/kerf-cli",
-          "source": "Hacker News",
-          "published": "2026-12-08T07:11:59.000Z"
-        },
-        {
-          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
-          "url": "https://www.anthropic.com/research/social-science-rct",
-          "source": "XNews",
-          "published": "2026-12-07T00:00:00.000Z"
+          "published": "2026-12-08T15:33:42.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "id": "skills",
-      "name": "Skill 与 AI 工具技能化",
-      "score": 82,
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
+      "score": 84,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 5,
+        "channelCoverage": 21,
+        "observableDiscussion": 4,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 16,
+      "evidenceCount": 37,
       "channels": [
-        "Hacker News",
-        "AI Radar"
+        "XNews",
+        "AI Radar",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
-          "url": "https://github.com/mroops0111/openapi-mcp-gateway",
-          "source": "Hacker News",
-          "published": "2026-12-09T13:40:32.000Z"
+          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "source": "XNews",
+          "published": "2026-12-07T00:00:00.000Z"
         },
         {
-          "title": "K-Dense-AI/scientific-agent-skills",
-          "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+          "title": "Vincentwei1021/video-shotcraft",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
           "source": "GitHub Skills",
-          "published": "2026-12-09T04:11:38.000Z"
+          "published": "2026-12-09T16:52:19.000Z"
         }
       ]
     },
     {
       "rank": 6,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 84,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 8,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 10,
+      "channels": [
+        "Hacker News",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "DeepSeek sets limits on open-source models as global AI safety fears mount",
+          "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03",
+          "source": "Hacker News",
+          "published": "2026-12-10T09:26:22.000Z"
+        },
+        {
+          "title": "Open-Source Chinese AI Matches Advanced US Models for Cyber Attacks, Says AISI",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+          "source": "Hacker News",
+          "published": "2026-12-09T14:36:21.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "id": "agent-workflows",
       "name": "智能体进入真实工作流",
       "score": 81,
@@ -182,105 +212,105 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 61,
+      "evidenceCount": 69,
       "channels": [
-        "Hacker News",
         "AI Radar",
+        "Hacker News",
         "XNews"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: AgentPulse – web analytics that tells people apart from AI agents",
-          "url": "https://useagentpulse.com",
-          "source": "Hacker News",
-          "published": "2026-12-09T08:18:19.000Z"
+          "title": "AgentPhone融资450万美元，让AI智能体拥有自己的电话号码",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+          "source": "TechCrunch AI",
+          "published": "2026-12-09T15:25:26.000Z"
         },
         {
-          "title": "Show HN: hubnx Agent – A personal AI agent that asks before it acts",
-          "url": "https://github.com/hubnx/agent",
-          "source": "Hacker News",
-          "published": "2026-12-08T22:54:46.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 81,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 5,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 17,
-      "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "Anthropic禁止Claude用于可能破解加密的网络安全研究",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-          "source": "The Verge AI",
-          "published": "2026-12-08T21:31:00.000Z"
-        },
-        {
-          "title": "硬件就位，超高清画质怎么跟上？火山引擎为PICO注入AI画质增强“引擎”",
-          "url": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi",
-          "source": "InfoQ 中文",
-          "published": "2026-12-08T18:45:27.000Z"
+          "title": "thisisbernat/dear-agent",
+          "url": "https://github.com/thisisbernat/dear-agent",
+          "source": "GitHub Skills",
+          "published": "2026-12-09T16:30:03.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
+      "id": "research",
+      "name": "AI 科研与可验证发现",
       "score": 81,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 1,
-        "readerFit": 19,
+        "channelCoverage": 18,
+        "observableDiscussion": 8,
+        "readerFit": 15,
         "sourceTrace": 10
       },
-      "evidenceCount": 15,
+      "evidenceCount": 13,
       "channels": [
-        "Hacker News",
         "XNews",
-        "AI Radar"
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: NoCompiler – Let AI optimize binaries directly, verified in Lean 4",
-          "url": "https://nocompiler.dev",
-          "source": "Hacker News",
-          "published": "2026-12-08T23:46:06.000Z"
+          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "source": "XNews",
+          "published": "2026-12-07T00:00:00.000Z"
         },
         {
-          "title": "Show HN: QA Superteam – Open-source QA skills for AI coding agents",
-          "url": "https://github.com/Yazeedx0/qa-superteam",
-          "source": "Hacker News",
-          "published": "2026-12-07T13:59:42.000Z"
+          "title": "不到五小时，Claude在公开档案里找到一颗矮行星候选体，估计直径700到900公里",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "source": "XNews",
+          "published": "2026-12-08T00:00:00.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "id": "models",
-      "name": "大模型新能力与评测真相",
-      "score": 78,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 81,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
         "observableDiscussion": 2,
-        "readerFit": 15,
+        "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 57,
+      "evidenceCount": 9,
+      "channels": [
+        "XNews",
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "专门生图模型改的是整张位图，他用代码把鸮鹦鹉海报做成了可直接改字的SVG",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "source": "XNews",
+          "published": "2026-11-28T00:00:00.000Z"
+        },
+        {
+          "title": "Vincentwei1021/video-shotcraft",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "source": "GitHub Skills",
+          "published": "2026-12-09T16:52:19.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "education",
+      "name": "普通人的 AI 学习方法",
+      "score": 81,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 4,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 4,
       "channels": [
         "AI Radar",
         "Hacker News",
@@ -288,47 +318,16 @@
       ],
       "exampleSources": [
         {
-          "title": "Anthropic禁止Claude用于可能破解加密的网络安全研究",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-          "source": "The Verge AI",
-          "published": "2026-12-08T21:31:00.000Z"
-        },
-        {
-          "title": "Anthropic禁止用Claude研究广泛使用加密算法的漏洞",
-          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+          "title": "Reflection Robotics新模型瞄准电子制造的一次性学习",
+          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
           "source": "TechCrunch AI",
-          "published": "2026-12-08T19:45:07.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 78,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 15,
-        "observableDiscussion": 4,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 31,
-      "channels": [
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: Readyrepo – Check if your repo is ready for AI coding agents",
-          "url": "https://github.com/ccalabro/readyrepo",
-          "source": "Hacker News",
-          "published": "2026-12-07T15:23:52.000Z"
+          "published": "2026-12-09T12:00:00.000Z"
         },
         {
-          "title": "Show HN: CastBay – Free and Open-Source AirPlay/DLNA Receiver for Android TV",
-          "url": "https://castbay.weenas.com",
+          "title": "AI is eroding my coding skills and I don't care. For beginners I do",
+          "url": "https://flaviocopes.com/ai-eroding-skills-beginners",
           "source": "Hacker News",
-          "published": "2026-12-09T12:58:27.000Z"
+          "published": "2026-12-10T15:40:43.000Z"
         }
       ]
     }
