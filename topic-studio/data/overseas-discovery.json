@@ -1,9 +1,126 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-09T12:55:50+00:00",
+  "checked_at": "2026-12-10T15:27:48+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-636c24a29654ccb3ab",
+      "title": "Quoting Claude Model 4",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. ",
+      "date": "2026-12-10",
+      "original_url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-24e0f6616006568a8f",
+      "title": "PSF Fundraiser campaign for 2026",
+      "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cris",
+      "date": "2026-12-10",
+      "original_url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-7508621543cf5c8ed5",
+      "title": "GitHub availability report: November 2026",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+      "date": "2026-12-10",
+      "original_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "source": "GitHub AI 官方博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-33270ab39ee3c0db26",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "",
+      "date": "2026-12-10",
+      "original_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-83f53d7fcbd43b0dff",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "",
+      "date": "2026-12-10",
+      "original_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-361e2de483d07cc468",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "summary": "",
+      "date": "2026-12-10",
+      "original_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-bdc4caaf08bc9b9b9f",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ",
+      "date": "2026-12-09",
+      "original_url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-1bbd1bbba6b6a80ed1",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo vi",
+      "date": "2026-12-09",
+      "original_url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-8e1f3261dca77971c9",
+      "title": "datasette-llama-server 0.1a0",
+      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and response",
+      "date": "2026-12-09",
+      "original_url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-8a7d1a62092ecfa47e",
       "title": "datasette 1.0a48",
@@ -27,6 +144,71 @@
       "source_kind": "independent_original",
       "tags": [
         "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-ecd6b38b3c564e5b83",
+      "title": "Creative coding from algoraves to quantum computing",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first o",
+      "date": "2026-12-09",
+      "original_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub AI 官方博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-8c408ba7c6bff1671f",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. ",
+      "date": "2026-12-09",
+      "original_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "source": "GitHub AI 官方博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-28093f77227eb7cb76",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "summary": "",
+      "date": "2026-12-09",
+      "original_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-43db9794c5546acd7b",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "summary": "",
+      "date": "2026-12-09",
+      "original_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-39b148bd8d8c416770",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "summary": "",
+      "date": "2026-12-09",
+      "original_url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -96,11 +278,11 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-4816f202c85eefc039",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "id": "ext-21baa3a3dd6fd4ff7e",
+      "title": "Post-quantum SSH on the Hub",
       "summary": "",
       "date": "2026-12-08",
-      "original_url": "https://huggingface.co/blog/allenai/specter3",
+      "original_url": "https://huggingface.co/blog/ssh-post-quantum",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
@@ -109,11 +291,11 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-21baa3a3dd6fd4ff7e",
-      "title": "Post-quantum SSH on the Hub",
+      "id": "ext-4816f202c85eefc039",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "summary": "",
       "date": "2026-12-08",
-      "original_url": "https://huggingface.co/blog/ssh-post-quantum",
+      "original_url": "https://huggingface.co/blog/allenai/specter3",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
@@ -166,6 +348,19 @@
       "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with U",
       "date": "2026-12-07",
       "original_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-f0768c86437794dbdb",
+      "title": "Datasette release notes to Markdown",
+      "summary": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through Gi",
+      "date": "2026-12-07",
+      "original_url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
       "source": "Simon Willison 技术观点",
       "source_kind": "independent_original",
       "tags": [
@@ -577,19 +772,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-58cacbea92d686c370",
-      "title": "Week Progress",
-      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through ",
-      "date": "2026-11-30",
-      "original_url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-b972b6e5c46914ab28",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
@@ -664,6 +846,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-58cacbea92d686c370",
+      "title": "Week Progress",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through ",
+      "date": "2026-11-30",
+      "original_url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1108,201 +1303,6 @@
         "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-1fa53f2a8e4fe66f3c",
-      "title": "llm-glm 0.1",
-      "summary": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
-      "date": "2026-11-23",
-      "original_url": "https://simonwillison.net/2026/Nov/23/llm-glm/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-d26bd4b314a87a6551",
-      "title": "datasette-charts 0.1a0",
-      "summary": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this i",
-      "date": "2026-11-23",
-      "original_url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-9df42dcfee07380b60",
-      "title": "datasette 1.0a44",
-      "summary": "Release: datasette 1.0a44 Alpha release that settles a great deal of the outstanding JSON and internal APIs needed prior to the stable 1.0 release. Tags: datasette",
-      "date": "2026-11-23",
-      "original_url": "https://simonwillison.net/2026/Nov/23/datasette/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-eb2701ff66febea272",
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "summary": "",
-      "date": "2026-11-23",
-      "original_url": "https://huggingface.co/blog/allenai/robotrack",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-b0c1b6250591975f9e",
-      "title": "Select Styling Specimens",
-      "summary": "Tool: Select Styling Specimens I got frustrated at how HTML <select> boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this pag",
-      "date": "2026-11-22",
-      "original_url": "https://simonwillison.net/2026/Nov/22/select-styling/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-dc9b4a0c426ddc42fd",
-      "title": "Muru",
-      "summary": "Muru Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to pr",
-      "date": "2026-11-21",
-      "original_url": "https://simonwillison.net/2026/Nov/21/muru/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-824c03b970f1dc58ca",
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "summary": "",
-      "date": "2026-11-20",
-      "original_url": "https://huggingface.co/blog/inkling2mini",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-701a571706ec6c00de",
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "summary": "",
-      "date": "2026-11-20",
-      "original_url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-cf3b0c6c1cbc2369e5",
-      "title": "Quoting Ravi Vakil",
-      "summary": "Alessandro Masullo has a proposed proof of [Generalized Riemann Hypothesis], and Brian Conrad has been looking closely at it for months and gave extensive feedback which is being incorporated, and it is so far ",
-      "date": "2026-11-20",
-      "original_url": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-f27b1f34ce20932cc3",
-      "title": "Quoting Levent Alpöge",
-      "summary": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with m",
-      "date": "2026-11-20",
-      "original_url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-8b57b72566ad3c58d8",
-      "title": "llm-gemini 0.38.1",
-      "summary": "Release: llm-gemini 0.38.1 Gemini 4 Carbon only supports low , medium and high reasoning levels - but Gemini 4 Hydrogen and Gemini 4 Neon both have an extra xhigh level. I missed that when I added those models ",
-      "date": "2026-11-20",
-      "original_url": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-478ea25aeed3c99796",
-      "title": "Token fraud is here and it’s BAD (YouTube)",
-      "summary": "Token fraud is here and it’s BAD (YouTube) Claire Vo runs ChatPRD , an AI platform that helps product managers \"turn an idea into a spec\". The product has been live since the GPT-4 era, and Claire has been buil",
-      "date": "2026-11-20",
-      "original_url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-bb116fd88398543aeb",
-      "title": "The best things in open source are built together",
-      "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub",
-      "date": "2026-11-19",
-      "original_url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-      "source": "GitHub AI 官方博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-a457925fbd609abe8f",
-      "title": "PostgreSQL 19 Released",
-      "summary": "PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as p",
-      "date": "2026-11-19",
-      "original_url": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-f0b81ce3c146128806",
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "summary": "",
-      "date": "2026-11-18",
-      "original_url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
     }
   ],
   "sources": [
@@ -1319,7 +1319,7 @@
     {
       "source": "Hugging Face 博客",
       "status": "ok",
-      "count": 32
+      "count": 33
     }
   ],
   "note": "Original public metadata only; NOT XNews translated articles."

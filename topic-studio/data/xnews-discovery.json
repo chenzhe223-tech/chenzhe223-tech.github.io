@@ -3,9 +3,26 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-09T12:55:50+00:00",
-  "count": 77,
+  "synced_at": "2026-12-10T15:27:48+00:00",
+  "count": 78,
   "articles": [
+    {
+      "id": "shapiro-search-smuggling",
+      "date": "2026-12-08",
+      "title": "1075次运行里有579次，把猜到的价格写进了搜索词",
+      "summary": "Glowforge首席执行官、Wharton人工智能研究学者Dan Shapiro问ChatGPT，大西雅图地区心理咨询师小时费率的第95百分位是多少，得到的回答是250美元。他后来发现，模型会先猜一个价格，再把这个价格写进搜索词。他在11个模型上完成1075次运行，超过一半出现这种搜索夹带。Wharton教授Ethan Mollick推荐了这篇博文。",
+      "original_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "xnews_url": "https://xnews.qiaomu.ai/a/shapiro-search-smuggling",
+      "tags": [
+        "AI agents",
+        "research",
+        "search",
+        "Dan Shapiro",
+        "Ethan Mollick"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "anthropic-new-dwarf-planet-candidate",
       "date": "2026-12-08",
