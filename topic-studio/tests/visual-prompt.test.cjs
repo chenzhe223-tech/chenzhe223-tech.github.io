@@ -250,3 +250,6 @@ require("./meridian-discovery.test.cjs");
  for(const mode of ["planning","finance"]) {const x=engine.build(fixture,{mode});assert(!x.text.includes("INKORA PublishGuard v1.0"));assert(!x.manifest.some(f=>f.endsWith("/publish_manifest.json")));}
  console.log("PASS PublishGuard production contract: five platforms, six dynamic themes, static, isolated A/B/C, custom paper retained");
 }
+
+// Dual research: strict visual contract and legacy article compatibility.
+require("./visual-research.test.cjs");

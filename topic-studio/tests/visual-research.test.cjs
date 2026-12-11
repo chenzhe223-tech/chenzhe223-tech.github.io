@@ -1,0 +1,25 @@
+"use strict";
+const assert=require("node:assert/strict"),v=require("../visual-research.js"),prod=require("../ai-production-prompt.js");
+const c=v.example(),source={id:"S1",title:"Boeing Airport Planning Manuals",url:"https://www.boeing.com/commercial/airports/plan-manuals",note:"真实目录链接，逐型号资料仍须查阅；本测试不认证任何机型特征"};
+const objects=c.objects.map(name=>({id:name,name:"波音 "+name,features:["QA待核实：可见部位与比例"],confusable:["逐型号核查"],views:["侧视","正视"],annotations:["需核实的特征部位"],avoid:["禁止错误轮廓"],sourceIds:["S1"],status:"待核实"}));
+const page=i=>({index:i,role:v.pageRole(c,i),title:i===1?"机场飞机型号识别":i===8?"六种机型速查":objects[i-2].name,point:"外观识别，不讨论商业史",subject:"按具体子型号核实真实轮廓",view:"侧视和局部",labels:["待核实标注"],objectIds:i===1||i===8?objects.map(o=>o.id):[objects[i-2].id],sourceIds:["S1"],avoid:["不套财经模板"],qa:"对照原始图纸，逐个核对可见特征"});
+const plan={schema:v.VERSION,objects,sources:[source],pages:Array.from({length:8},(_,i)=>page(i+1)),gaps:["QA样例，具体外观特征未独立核验"]};
+let n=0;const check=(fn)=>{fn();n++};
+check(()=>assert.equal(c.count,8));check(()=>assert.deepEqual(v.recommend("atlas",6),[1,5,8,10]));check(()=>assert.deepEqual(v.batchRanges(25),[[1,12],[13,24],[25,25]]));check(()=>assert.equal(v.contract({...c,count:123}).count,123));check(()=>assert.throws(()=>v.contract({...c,count:0})));check(()=>assert.throws(()=>v.contract({...c,count:2})));check(()=>assert.throws(()=>v.contract({...c,platforms:[]})));check(()=>assert.throws(()=>v.contract({...c,messageCover:true})));
+check(()=>assert.equal(v.suggest({goal:"通过图片快速辨别飞机型号"}),"visual"));check(()=>assert.equal(v.suggest({title:"工业革命和AI历史研究"}),"article"));
+check(()=>assert.equal(v.review(c,plan).ok,true));check(()=>assert(v.review(c,plan).warnings.length>0));check(()=>assert.equal(v.review(c,{...plan,pages:plan.pages.slice(0,3)}).ok,false));check(()=>assert.throws(()=>v.normalizeResearch({schema:"inkora.research.v1",chapters:[]},c)));check(()=>assert.throws(()=>v.normalizeResearch({...plan,pages:[page(1),page(1)]},c)));check(()=>assert.throws(()=>v.normalizeResearch({...plan,pages:[{...page(1),role:"content"}]},c)));check(()=>assert.throws(()=>v.normalizeResearch({...plan,pages:[{...page(2),objectIds:["unknown"]}]},c)));check(()=>assert.equal(v.review(c,{...plan,pages:plan.pages.map(x=>x.index===2?{...x,objectIds:["747"]}:x)}).ok,false));
+check(()=>assert.equal(v.normalizeResearch("~~~json\n"+JSON.stringify(plan)+"\n~~~",c).pages.length,8));
+const partial={...plan,pages:plan.pages.slice(0,4)},last={...plan,pages:plan.pages.slice(4)};
+check(()=>assert.equal(v.mergeResearch(partial,last,c).pages.length,8));check(()=>assert.throws(()=>v.mergeResearch(partial,{...plan,pages:[{...page(2),title:"冲突"}]},c)));
+check(()=>assert.equal(v.manifest(c,plan).filter(x=>/^images\/\d+\.png$/.test(x)).length,8));check(()=>assert.equal(v.manifest(c,plan).filter(x=>/^platform\//.test(x)).length,2));
+check(()=>assert(v.researchPrompt(c,"gemini",[3,5]).includes("第 3–5 张")));
+const topic=v.buildTopic(c,plan,[],"qa","project");
+check(()=>assert.equal(topic.format,"贴图"));check(()=>assert.equal(topic.approvalStatus,"draft"));check(()=>assert.equal(topic.productionMode,"visual"));
+check(()=>assert.equal(v.buildTopic(c,plan,[topic],"qa2","project").id,"qa"));check(()=>assert.equal(v.buildTopic(c,plan,[{...topic,status:"published"}],"qa2","project").id,"qa2"));
+for(const platform of Object.keys(v.AI))for(const mode of ["production","planning","finance","visual"]){check(()=>{const x=prod.build(topic,{platform,mode});assert.equal(x.mode,"visual");assert.equal(x.manifest.filter(f=>/^images\/\d+\.png$/.test(f)).length,8);assert(x.text.includes("外观识别"));assert(x.text.includes("逐张独立生成"));assert(x.text.includes(source.url));assert(!x.text.includes("【INKORA Editorial DNA V4"));assert(!x.text.includes("【C｜财经"));assert(!x.text.includes("1800–2500"));assert(!x.manifest.some(f=>f.includes(".html")))})}
+check(()=>assert(prod.build({title:"未研究视觉选题",researchTrack:"visual"},{mode:"finance"}).text.startsWith("BLOCKED")));check(()=>assert(prod.build({title:"普通文章"},{mode:"visual"}).text.startsWith("BLOCKED")));
+for(const mode of ["production","planning","finance"])check(()=>assert.equal(prod.build({title:"普通文章"},{mode}).mode,mode));
+const store={data:"[]",getItem(){return this.data},setItem(k,x){this.data=x}};
+check(()=>{v.save(store,{id:"vr1",contract:c,plan});assert.equal(v.projects(store)[0].plan.pages.length,8)});
+check(()=>{const many=v.contract({...c,count:25,cover:false,ending:false,objects:[]});const p={...plan,pages:Array.from({length:25},(_,i)=>({...page(2),index:i+1,role:"content",objectIds:objects.map(o=>o.id)}))};assert.equal(v.manifest(many,p).filter(x=>/^images\//.test(x)).length,25)});
+console.log("PASS "+n+" visual research checks: 8-page aircraft regression, 25 images, independent modes, multi-platform, batch merge, incomplete guard, draft protection. Test fixture facts NOT verified.");

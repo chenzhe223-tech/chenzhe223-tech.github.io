@@ -8,7 +8,7 @@
   if(root)root.DAVYLABProductionPrompt=api;
 })(typeof window!=="undefined"?window:null,function(){
 "use strict";
-const VERSION="2.0.0-publishguard-v1";
+const VERSION="2.1.0-dual-research-visual-v1";
 const PLATFORMS=Object.freeze({
  chatgpt:{label:"ChatGPT",note:"根据本对话实际提供的搜索、图像生成、文件写入与压缩工具逐一验证；Chat 模式和 Work 模式能力可能不同。",link:"https://chatgpt.com/"},
  claude:{label:"Claude",note:"检查当前 Claude 会话是否实际具备网页研究、图像生成与文件/ZIP 输出工具；不要把文字描述的图片当作生成成功。",link:"https://claude.ai/"},
@@ -256,6 +256,12 @@ function researchPlanLines(topic){
 }
 function build(topic,options={}){
  if(!topic||typeof topic!=="object")throw Error("必须先选择有效选题");
+ const visualEngine=typeof window!=="undefined"?window.INKORAVisualResearch:typeof module==="object"&&module.exports?require("./visual-research.js"):null;
+ if(topic.researchTrack==="visual"||topic.visualResearch?.version===1||options.mode==="visual"){
+  if(!visualEngine)return {mode:"visual",platform:options.platform||"chatgpt",manifest:[],deliverables:[],capabilityRequirements:[],text:"BLOCKED｜视觉引擎未加载；禁止回退文章或财经模板"};
+  const task=topic.visualResearch;if(!task?.reviewed||!task.contract||!task.plan)return visualEngine.blocked("缺少已确认的成果契约和完整脚本",options.platform);
+  try{return visualEngine.production(task.contract,task.plan,options.platform||"chatgpt")}catch(e){return visualEngine.blocked(e.message,options.platform)}
+ }
  const mode=options.mode==="finance"?"finance":options.mode==="planning"?"planning":"production";
  const needs=mode==="planning"?planningRequired:required;
  const activeManifest=mode==="production"?productionManifest(topic,options):manifest;
