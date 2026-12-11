@@ -1,0 +1,380 @@
+{
+  "report_date": "2026-12-12",
+  "poster": "radar/posters/2026-12-12.png",
+  "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
+  "news_count": 5,
+  "news_urls": [
+    "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+    "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+    "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+    "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+  ],
+  "news_titles": [
+    "Zyphra发布ZAYA1.5-8B-Diffusion：自推测MoE扩散语言模型",
+    "Sakana AI的AutoSim将物理数据转为可执行仿真代码",
+    "谷歌新Gemini转写模型直接内置在应用中",
+    "遭强烈反对后，Chamberlain改口称不拥有你的数据",
+    "黄仁勋称英伟达将“保留所有权”以打击芯片走私"
+  ],
+  "news_image_evidence": [
+    {
+      "story_url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+      "image_source": "MarkTechPost",
+      "image_match_status": "article_image",
+      "image_sha256": "eda9525b0805a780a5b2e9d35270ab19fb1609be56d992ef5915e40b8cf94728",
+      "rendered_image_sha256": "eda9525b0805a780a5b2e9d35270ab19fb1609be56d992ef5915e40b8cf94728",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+      "image_source": "MarkTechPost",
+      "image_match_status": "article_image",
+      "image_sha256": "27e92bbdf2dca2ce578c9a2eac4168c340604077d8edf2d5aeb496adae269dfd",
+      "rendered_image_sha256": "27e92bbdf2dca2ce578c9a2eac4168c340604077d8edf2d5aeb496adae269dfd",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "603cc5e95dc1be39d4ed1019bf7a25365cb1fed0b000f99c08e60d5d195d7621",
+      "rendered_image_sha256": "603cc5e95dc1be39d4ed1019bf7a25365cb1fed0b000f99c08e60d5d195d7621",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "5f5ccfaee334e3a08177faefa8e608f76b7637d853bc1ec76a6f87e3ba7601e0",
+      "rendered_image_sha256": "5f5ccfaee334e3a08177faefa8e608f76b7637d853bc1ec76a6f87e3ba7601e0",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "f7fe9261eb57e76fdb9448efa94973caf799e320b88d921e3c04bed2c5b6627c",
+      "rendered_image_sha256": "f7fe9261eb57e76fdb9448efa94973caf799e320b88d921e3c04bed2c5b6627c",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    }
+  ],
+  "skill": "OpenMontageInc/OpenMontage",
+  "design": "mountain-editorial",
+  "format": "PNG",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "layout_regions": {
+    "masthead": [
+      48,
+      24,
+      1152,
+      104
+    ],
+    "hero-title-date": [
+      48,
+      145,
+      1152,
+      520
+    ],
+    "five-column-news-grid": [
+      48,
+      750,
+      1152,
+      1278
+    ],
+    "today-insight-banner": [
+      48,
+      1290,
+      868,
+      1425
+    ],
+    "skill-recommendation": [
+      48,
+      1440,
+      868,
+      1688
+    ],
+    "right-qr-panel": [
+      900,
+      1290,
+      1164,
+      1664
+    ],
+    "brand-footer": [
+      48,
+      1720,
+      1152,
+      1800
+    ]
+  },
+  "text_bounds": [
+    {
+      "block": "hero_headline",
+      "x": 48,
+      "y": 557,
+      "width": 1100,
+      "height": 92,
+      "actual_width": 1064.0,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 50,
+      "y": 651,
+      "width": 1090,
+      "height": 22,
+      "actual_width": 756.0,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_1_title",
+      "x": 48,
+      "y": 817,
+      "width": 206,
+      "height": 66,
+      "actual_width": 204.4,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_1_summary",
+      "x": 48,
+      "y": 889,
+      "width": 206,
+      "height": 72,
+      "actual_width": 204.8,
+      "line_count": 4,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_1_why",
+      "x": 48,
+      "y": 968,
+      "width": 206,
+      "height": 51,
+      "actual_width": 195.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_2_title",
+      "x": 271,
+      "y": 817,
+      "width": 206,
+      "height": 66,
+      "actual_width": 201.2,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_2_summary",
+      "x": 271,
+      "y": 889,
+      "width": 206,
+      "height": 18,
+      "actual_width": 29.1,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_2_why",
+      "x": 271,
+      "y": 968,
+      "width": 206,
+      "height": 51,
+      "actual_width": 195.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_3_title",
+      "x": 494,
+      "y": 817,
+      "width": 206,
+      "height": 44,
+      "actual_width": 202.1,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_3_summary",
+      "x": 494,
+      "y": 889,
+      "width": 206,
+      "height": 18,
+      "actual_width": 89.3,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_3_why",
+      "x": 494,
+      "y": 968,
+      "width": 206,
+      "height": 51,
+      "actual_width": 195.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_4_title",
+      "x": 717,
+      "y": 817,
+      "width": 206,
+      "height": 44,
+      "actual_width": 205.2,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_4_summary",
+      "x": 717,
+      "y": 889,
+      "width": 206,
+      "height": 18,
+      "actual_width": 142.6,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_4_why",
+      "x": 717,
+      "y": 968,
+      "width": 206,
+      "height": 51,
+      "actual_width": 195.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_5_title",
+      "x": 940,
+      "y": 817,
+      "width": 206,
+      "height": 44,
+      "actual_width": 198.0,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_5_summary",
+      "x": 940,
+      "y": 889,
+      "width": 206,
+      "height": 36,
+      "actual_width": 196.0,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "story_5_why",
+      "x": 940,
+      "y": 968,
+      "width": 206,
+      "height": 51,
+      "actual_width": 195.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 190,
+      "y": 1305,
+      "width": 650,
+      "height": 46,
+      "actual_width": 646.0,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 66,
+      "y": 1362,
+      "width": 780,
+      "height": 17,
+      "actual_width": 406.0,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "skill_name",
+      "x": 80,
+      "y": 1490,
+      "width": 555,
+      "height": 30,
+      "actual_width": 364.6,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 80,
+      "y": 1554,
+      "width": 565,
+      "height": 57,
+      "actual_width": 561.1,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 80,
+      "y": 1628,
+      "width": 565,
+      "height": 14,
+      "actual_width": 215.8,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    }
+  ],
+  "design_variant": "mountain-editorial",
+  "iso_year": 2026,
+  "iso_week": 50,
+  "iso_weekday": 6,
+  "style_cycle_index": 49,
+  "style_cycle": "ISO-WEEK-ALTERNATING-V1",
+  "template_version": "2.4.0",
+  "generated_at": "2026-12-12T00:34:35.141448+08:00"
+}

@@ -1,80 +1,80 @@
 {
-  "report_date": "2026-12-11",
-  "poster": "radar/posters/2026-12-11.png",
+  "report_date": "2026-12-12",
+  "poster": "radar/posters/2026-12-12.png",
   "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
   "news_count": 5,
   "news_urls": [
-    "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
-    "https://www.oschina.net/news/504197",
-    "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
-    "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-    "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+    "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+    "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+    "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
   ],
   "news_titles": [
-    "MiniMax 开源 MFlashKV：以 HBM 速度运行的 SSD KV 缓存引擎",
-    "小米 MiMo 团队公布循环语言模型架构研究，扩展至 700B 参数",
-    "Mend.io 报告：AI 写代码，谁来保障安全？",
-    "Nscale 为 Anthropic 建的数据中心暂停施工",
-    "Palantir 校友创业公司 Conduct 估值达 13.5 亿美元"
+    "Zyphra发布ZAYA1.5-8B-Diffusion：自推测MoE扩散语言模型",
+    "Sakana AI的AutoSim将物理数据转为可执行仿真代码",
+    "谷歌新Gemini转写模型直接内置在应用中",
+    "遭强烈反对后，Chamberlain改口称不拥有你的数据",
+    "黄仁勋称英伟达将“保留所有权”以打击芯片走私"
   ],
   "news_image_evidence": [
     {
-      "story_url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+      "story_url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
       "image_source": "MarkTechPost",
       "image_match_status": "article_image",
-      "image_sha256": "1af9be30cdcea3e653112240f4aa21aabb4effe087229c61b09e38d4a69ac0b4",
-      "rendered_image_sha256": "1af9be30cdcea3e653112240f4aa21aabb4effe087229c61b09e38d4a69ac0b4",
+      "image_sha256": "eda9525b0805a780a5b2e9d35270ab19fb1609be56d992ef5915e40b8cf94728",
+      "rendered_image_sha256": "eda9525b0805a780a5b2e9d35270ab19fb1609be56d992ef5915e40b8cf94728",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://www.oschina.net/news/504197",
-      "image_source": "Unsplash topic illustration",
-      "image_match_status": "thematic_fallback",
-      "image_sha256": "f24916bbfd0814fee86571d4f7cf4637353842673d52731742f8afad6f9f89ab",
-      "rendered_image_sha256": "979ef838e203b794a2f314bbf1b3f114a7efb9e9fd8dcb1e93c869cef78e191c",
-      "rendered_visual_type": "info_card",
-      "label_required": true,
-      "label_applied": true,
-      "label": "主题配图 · 非新闻现场"
-    },
-    {
-      "story_url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
+      "story_url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
       "image_source": "MarkTechPost",
       "image_match_status": "article_image",
-      "image_sha256": "fdb9ab1202573cc92463c97daa3cd136848aa7f3c527ce8e8dccb2d876198045",
-      "rendered_image_sha256": "fdb9ab1202573cc92463c97daa3cd136848aa7f3c527ce8e8dccb2d876198045",
+      "image_sha256": "27e92bbdf2dca2ce578c9a2eac4168c340604077d8edf2d5aeb496adae269dfd",
+      "rendered_image_sha256": "27e92bbdf2dca2ce578c9a2eac4168c340604077d8edf2d5aeb496adae269dfd",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "image_source": "TechCrunch AI",
+      "story_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "image_source": "The Verge AI",
       "image_match_status": "article_image",
-      "image_sha256": "aadf3ea165854818504232522071b959b468c8c07b7db97798b98238fa9caeab",
-      "rendered_image_sha256": "aadf3ea165854818504232522071b959b468c8c07b7db97798b98238fa9caeab",
+      "image_sha256": "603cc5e95dc1be39d4ed1019bf7a25365cb1fed0b000f99c08e60d5d195d7621",
+      "rendered_image_sha256": "603cc5e95dc1be39d4ed1019bf7a25365cb1fed0b000f99c08e60d5d195d7621",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "image_source": "TechCrunch AI",
+      "story_url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "image_source": "The Verge AI",
       "image_match_status": "article_image",
-      "image_sha256": "0c2a6ddf4abd8b58d66f950716dd72ad04886be105e0bd8ffc7d272792a1203b",
-      "rendered_image_sha256": "0c2a6ddf4abd8b58d66f950716dd72ad04886be105e0bd8ffc7d272792a1203b",
+      "image_sha256": "5f5ccfaee334e3a08177faefa8e608f76b7637d853bc1ec76a6f87e3ba7601e0",
+      "rendered_image_sha256": "5f5ccfaee334e3a08177faefa8e608f76b7637d853bc1ec76a6f87e3ba7601e0",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "f7fe9261eb57e76fdb9448efa94973caf799e320b88d921e3c04bed2c5b6627c",
+      "rendered_image_sha256": "f7fe9261eb57e76fdb9448efa94973caf799e320b88d921e3c04bed2c5b6627c",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     }
   ],
-  "skill": "tt-a1i/archify",
+  "skill": "OpenMontageInc/OpenMontage",
   "design": "mountain-editorial",
   "format": "PNG",
   "canvas": [
@@ -132,7 +132,7 @@
       "y": 557,
       "width": 1100,
       "height": 92,
-      "actual_width": 1088.0,
+      "actual_width": 1064.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -143,7 +143,7 @@
       "y": 651,
       "width": 1090,
       "height": 22,
-      "actual_width": 638.2,
+      "actual_width": 756.0,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -154,7 +154,7 @@
       "y": 817,
       "width": 206,
       "height": 66,
-      "actual_width": 198.2,
+      "actual_width": 204.4,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -164,9 +164,9 @@
       "x": 48,
       "y": 889,
       "width": 206,
-      "height": 18,
-      "actual_width": 15.8,
-      "line_count": 1,
+      "height": 72,
+      "actual_width": 204.8,
+      "line_count": 4,
       "truncated": false,
       "overflow": false
     },
@@ -176,7 +176,7 @@
       "y": 968,
       "width": 206,
       "height": 51,
-      "actual_width": 204.2,
+      "actual_width": 195.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -187,7 +187,7 @@
       "y": 817,
       "width": 206,
       "height": 66,
-      "actual_width": 199.7,
+      "actual_width": 201.2,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -197,9 +197,9 @@
       "x": 271,
       "y": 889,
       "width": 206,
-      "height": 36,
-      "actual_width": 197.4,
-      "line_count": 2,
+      "height": 18,
+      "actual_width": 29.1,
+      "line_count": 1,
       "truncated": false,
       "overflow": false
     },
@@ -220,7 +220,7 @@
       "y": 817,
       "width": 206,
       "height": 44,
-      "actual_width": 200.5,
+      "actual_width": 202.1,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -231,7 +231,7 @@
       "y": 889,
       "width": 206,
       "height": 18,
-      "actual_width": 171.0,
+      "actual_width": 89.3,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -241,9 +241,9 @@
       "x": 494,
       "y": 968,
       "width": 206,
-      "height": 34,
-      "actual_width": 197.6,
-      "line_count": 2,
+      "height": 51,
+      "actual_width": 195.0,
+      "line_count": 3,
       "truncated": false,
       "overflow": false
     },
@@ -253,7 +253,7 @@
       "y": 817,
       "width": 206,
       "height": 44,
-      "actual_width": 200.8,
+      "actual_width": 205.2,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -263,9 +263,9 @@
       "x": 717,
       "y": 889,
       "width": 206,
-      "height": 72,
-      "actual_width": 196.4,
-      "line_count": 4,
+      "height": 18,
+      "actual_width": 142.6,
+      "line_count": 1,
       "truncated": false,
       "overflow": false
     },
@@ -275,7 +275,7 @@
       "y": 968,
       "width": 206,
       "height": 51,
-      "actual_width": 197.6,
+      "actual_width": 195.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -286,7 +286,7 @@
       "y": 817,
       "width": 206,
       "height": 44,
-      "actual_width": 202.8,
+      "actual_width": 198.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -296,9 +296,9 @@
       "x": 940,
       "y": 889,
       "width": 206,
-      "height": 72,
-      "actual_width": 202.2,
-      "line_count": 4,
+      "height": 36,
+      "actual_width": 196.0,
+      "line_count": 2,
       "truncated": false,
       "overflow": false
     },
@@ -307,9 +307,9 @@
       "x": 940,
       "y": 968,
       "width": 206,
-      "height": 34,
-      "actual_width": 200.9,
-      "line_count": 2,
+      "height": 51,
+      "actual_width": 195.0,
+      "line_count": 3,
       "truncated": false,
       "overflow": false
     },
@@ -319,7 +319,7 @@
       "y": 1305,
       "width": 650,
       "height": 46,
-      "actual_width": 635.7,
+      "actual_width": 646.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -330,7 +330,7 @@
       "y": 1362,
       "width": 780,
       "height": 17,
-      "actual_width": 470.4,
+      "actual_width": 406.0,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -341,7 +341,7 @@
       "y": 1490,
       "width": 555,
       "height": 30,
-      "actual_width": 144.3,
+      "actual_width": 364.6,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -352,7 +352,7 @@
       "y": 1554,
       "width": 565,
       "height": 57,
-      "actual_width": 564.3,
+      "actual_width": 561.1,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -363,7 +363,7 @@
       "y": 1628,
       "width": 565,
       "height": 14,
-      "actual_width": 376.5,
+      "actual_width": 215.8,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -372,9 +372,9 @@
   "design_variant": "mountain-editorial",
   "iso_year": 2026,
   "iso_week": 50,
-  "iso_weekday": 5,
+  "iso_weekday": 6,
   "style_cycle_index": 49,
   "style_cycle": "ISO-WEEK-ALTERNATING-V1",
   "template_version": "2.4.0",
-  "generated_at": "2026-12-11T00:25:56.225255+08:00"
+  "generated_at": "2026-12-12T00:34:35.141448+08:00"
 }
