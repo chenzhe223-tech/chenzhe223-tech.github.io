@@ -3,9 +3,26 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-10T15:27:48+00:00",
-  "count": 78,
+  "synced_at": "2026-12-11T12:54:08+00:00",
+  "count": 79,
   "articles": [
+    {
+      "id": "openai-cryoanalysisbench",
+      "date": "2026-12-10",
+      "title": "不用RELION，GPT-6.2 Astra在三个标准样品上把冷冻电镜密度图做到与专家相差不到0.1 Å",
+      "summary": "OpenAI和Ligo Biosciences发布CryoAnalysisBench，用100个任务检验AI智能体能不能独立完成冷冻电镜分析。GPT-6.2 Astra自己写处理软件，部分数据集几小时就能做完，但专家级表现主要出现在较容易的复合物上。",
+      "original_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "xnews_url": "https://xnews.qiaomu.ai/a/openai-cryoanalysisbench",
+      "tags": [
+        "OpenAI",
+        "GPT-6.2 Astra",
+        "cryo-EM",
+        "science",
+        "benchmark"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "shapiro-search-smuggling",
       "date": "2026-12-08",
