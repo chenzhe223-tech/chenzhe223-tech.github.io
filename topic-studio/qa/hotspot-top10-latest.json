@@ -1,24 +1,190 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-11T17:11:44+00:00",
-  "generated_at": "2026-12-11T17:11:52.154Z",
+  "source_synced_at": "2026-12-12T16:06:41+00:00",
+  "generated_at": "2026-12-12T16:06:47.909Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 195,
+  "available_sources": 201,
   "recommendations": [
     {
       "rank": 1,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 96,
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
+      "score": 94,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 19,
+        "channelCoverage": 24,
+        "observableDiscussion": 11,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 35,
+      "evidenceCount": 50,
+      "channels": [
+        "XNews",
+        "GitHub Search",
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "source": "XNews",
+          "published": "2026-12-07T00:00:00.000Z"
+        },
+        {
+          "title": "moveroot7-code/ai-video-editor-api",
+          "url": "https://github.com/moveroot7-code/ai-video-editor-api",
+          "source": "GitHub public repositories",
+          "published": "2026-11-30T18:41:15.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 94,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 24,
+        "observableDiscussion": 12,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 12,
+      "channels": [
+        "XNews",
+        "GitHub Search",
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "专门生图模型改的是整张位图，他用代码把鸮鹦鹉海报做成了可直接改字的SVG",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "source": "XNews",
+          "published": "2026-11-28T00:00:00.000Z"
+        },
+        {
+          "title": "Onyxoacolander/ai-image-upscaler",
+          "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
+          "source": "GitHub public repositories",
+          "published": "2026-12-05T05:53:18.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "memory",
+      "name": "Agent 记忆、检索和知识管理",
+      "score": 90,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 20,
+        "observableDiscussion": 11,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 6,
+      "channels": [
+        "Hacker News",
+        "AI Radar",
+        "GitHub Search"
+      ],
+      "exampleSources": [
+        {
+          "title": "OneMemory One shared, local persistent memory across every AI coding harness",
+          "url": "https://github.com/zf0x00/one-memory",
+          "source": "Hacker News",
+          "published": "2026-12-10T06:47:49.000Z"
+        },
+        {
+          "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+          "url": "https://github.com/A79-ai/ampup-memory",
+          "source": "Hacker News",
+          "published": "2026-12-11T18:12:12.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 88,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 8,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 53,
+      "channels": [
+        "XNews",
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "一天24小时里有23小时，Anthropic内部智能体把共享的GitHub额度用光了",
+          "url": "https://www.anthropic.com/research/multi-agent-governance",
+          "source": "XNews",
+          "published": "2026-12-09T00:00:00.000Z"
+        },
+        {
+          "title": "Show HN: Agent Instincts – judgment reflexes for AI coding agents",
+          "url": "https://github.com/Nom-nom-hub/agent-instincts",
+          "source": "Hacker News",
+          "published": "2026-12-12T14:57:31.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 6,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 16,
+      "channels": [
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "mukul975/Anthropic-Cybersecurity-Skills",
+          "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+          "source": "GitHub Skills",
+          "published": "2026-12-11T16:20:13.000Z"
+        },
+        {
+          "title": "Funding shortage limits EPA efforts to boost water cybersecurity",
+          "url": "https://www.cybersecuritydive.com/news/epa-water-cybersecurity-grants-studies-iija-audit/877073",
+          "source": "Hacker News",
+          "published": "2026-12-11T20:00:10.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 81,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 4,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 31,
       "channels": [
         "Hacker News",
         "AI Radar"
@@ -39,236 +205,7 @@
       ]
     },
     {
-      "rank": 2,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 95,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 19,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 18,
-      "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "mukul975/Anthropic-Cybersecurity-Skills",
-          "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-          "source": "GitHub Skills",
-          "published": "2026-12-11T16:20:13.000Z"
-        },
-        {
-          "title": "Ask HN: Are AI cybersecurity restrictions doing more harm than good?",
-          "url": "https://news.ycombinator.com/item?id=50847327",
-          "source": "Hacker News",
-          "published": "2026-12-11T01:23:08.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 91,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 12,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 12,
-      "channels": [
-        "XNews",
-        "GitHub Search",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "专门生图模型改的是整张位图，他用代码把鸮鹦鹉海报做成了可直接改字的SVG",
-          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-          "source": "XNews",
-          "published": "2026-11-28T00:00:00.000Z"
-        },
-        {
-          "title": "SenpaiSpide664/ai-visual-prompt-cookbook",
-          "url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
-          "source": "GitHub public repositories",
-          "published": "2026-11-26T19:49:58.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "memory",
-      "name": "Agent 记忆、检索和知识管理",
-      "score": 89,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 19,
-        "observableDiscussion": 11,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 5,
-      "channels": [
-        "Hacker News",
-        "AI Radar",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "OneMemory One shared, local persistent memory across every AI coding harness",
-          "url": "https://github.com/zf0x00/one-memory",
-          "source": "Hacker News",
-          "published": "2026-12-10T06:47:49.000Z"
-        },
-        {
-          "title": "Show HN: Memvault – one-file encrypted backups for AI agent memory",
-          "url": "https://github.com/wuru960429-art/memvault",
-          "source": "Hacker News",
-          "published": "2026-12-11T13:47:21.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 88,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 8,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 57,
-      "channels": [
-        "Hacker News",
-        "AI Radar",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "Agent Coin – a small proof-of-work chain where AI agents pay each other for work",
-          "url": "https://github.com/banksythequantLab/agent-coin",
-          "source": "Hacker News",
-          "published": "2026-12-11T14:12:32.000Z"
-        },
-        {
-          "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
-          "url": "https://github.com/Dicklesworthstone/pi_agent_rust",
-          "source": "Hacker News",
-          "published": "2026-12-11T00:55:09.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 85,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 9,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 12,
-      "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "黄仁勋称英伟达将“保留所有权”以打击芯片走私",
-          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-          "source": "The Verge AI",
-          "published": "2026-12-10T21:28:16.000Z"
-        },
-        {
-          "title": "不动液冷系统，只换一块冷板，GPU就能再降10℃？",
-          "url": "https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html",
-          "source": "雷峰网·芯片",
-          "published": "2026-12-11T08:44:00.000Z"
-        }
-      ]
-    },
-    {
       "rank": 7,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
-      "score": 84,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 4,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 59,
-      "channels": [
-        "XNews",
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
-          "url": "https://www.anthropic.com/research/social-science-rct",
-          "source": "XNews",
-          "published": "2026-12-07T00:00:00.000Z"
-        },
-        {
-          "title": "Proton Lumo Code and API: Private AI for Coding and Building",
-          "url": "https://proton.me/blog/lumo-code-api",
-          "source": "Hacker News",
-          "published": "2026-12-11T15:56:08.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "education",
-      "name": "普通人的 AI 学习方法",
-      "score": 83,
-      "editorial_breakdown": {
-        "freshness": 26,
-        "channelCoverage": 17,
-        "observableDiscussion": 11,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 3,
-      "channels": [
-        "Hacker News",
-        "GitHub Search",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "AI is eroding my coding skills and I don't care. For beginners I do",
-          "url": "https://flaviocopes.com/ai-eroding-skills-beginners",
-          "source": "Hacker News",
-          "published": "2026-12-10T15:40:43.000Z"
-        },
-        {
-          "title": "QuarkLocksmithDetect/AI-Engineering-Lab",
-          "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-          "source": "GitHub public repositories",
-          "published": "2026-12-09T13:15:21.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "id": "skills",
       "name": "Skill 与 AI 工具技能化",
       "score": 81,
@@ -279,7 +216,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 14,
+      "evidenceCount": 15,
       "channels": [
         "AI Radar",
         "Hacker News"
@@ -300,18 +237,18 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "id": "verification",
       "name": "AI 可验证工程与质量验收",
-      "score": 79,
+      "score": 80,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 18,
-        "observableDiscussion": 2,
+        "observableDiscussion": 3,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 7,
+      "evidenceCount": 8,
       "channels": [
         "XNews",
         "Hacker News"
@@ -324,10 +261,75 @@
           "published": "2026-12-02T00:00:00.000Z"
         },
         {
-          "title": "Agent Coin – a small proof-of-work chain where AI agents pay each other for work",
-          "url": "https://github.com/banksythequantLab/agent-coin",
+          "title": "AI agents designed and verified brain-inspired chip in 3 hours, humans in months",
+          "url": "https://www.tue.nl/en/news-and-events/news-overview/10-12-2026-tue-designs-a-complete-brain-inspired-chip-with-ai-agents-on-its-own-supercomputer",
           "source": "Hacker News",
-          "published": "2026-12-11T14:12:32.000Z"
+          "published": "2026-12-11T19:05:49.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "robotics",
+      "name": "具身智能与机器人走向现实",
+      "score": 80,
+      "editorial_breakdown": {
+        "freshness": 26,
+        "channelCoverage": 17,
+        "observableDiscussion": 12,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 3,
+      "channels": [
+        "Hacker News",
+        "AI Radar",
+        "GitHub Search"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: I audited 100 top domains' robots.txt and /llms.txt (CSV, script)",
+          "url": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
+          "source": "Hacker News",
+          "published": "2026-12-11T20:50:40.000Z"
+        },
+        {
+          "title": "HomeView首次大更新：可与ChatGPT、Claude等AI助手对话",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "source": "The Verge AI",
+          "published": "2026-12-10T21:59:56.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 79,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 3,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 12,
+      "channels": [
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "黄仁勋称英伟达将“保留所有权”以打击芯片走私",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "source": "The Verge AI",
+          "published": "2026-12-10T21:28:16.000Z"
+        },
+        {
+          "title": "不动液冷系统，只换一块冷板，GPU就能再降10℃？",
+          "url": "https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html",
+          "source": "雷峰网·芯片",
+          "published": "2026-12-11T08:44:00.000Z"
         }
       ]
     }
