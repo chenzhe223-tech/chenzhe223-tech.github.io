@@ -3,8 +3,8 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-11T16:32:49+00:00",
-  "count": 79,
+  "synced_at": "2026-12-12T15:40:16+00:00",
+  "count": 80,
   "articles": [
     {
       "id": "openai-cryoanalysisbench",
@@ -19,6 +19,23 @@
         "cryo-EM",
         "science",
         "benchmark"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-multi-agent-governance",
+      "date": "2026-12-09",
+      "title": "一天24小时里有23小时，Anthropic内部智能体把共享的GitHub额度用光了",
+      "summary": "Anthropic的研究者整理了内部多智能体系统里的集体失灵：共享资源被耗尽、规则越积越多、撞车做同一件事、错误说法被一路传下去。实验里，写明谁负责什么的指令最管用，收费和同伴惩罚往往不起作用。",
+      "original_url": "https://www.anthropic.com/research/multi-agent-governance",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-multi-agent-governance",
+      "tags": [
+        "Anthropic",
+        "multi-agent",
+        "governance",
+        "agents",
+        "research"
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
