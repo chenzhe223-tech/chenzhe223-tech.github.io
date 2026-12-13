@@ -1,81 +1,81 @@
 {
-  "report_date": "2026-12-13",
-  "poster": "radar/posters/2026-12-13.png",
+  "report_date": "2026-12-14",
+  "poster": "radar/posters/2026-12-14.png",
   "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
   "news_count": 5,
   "news_urls": [
-    "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-    "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
-    "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+    "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+    "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "https://www.ithome.com/1/041/225.htm"
   ],
   "news_titles": [
-    "OpenAI推出GPT‑6.3 Astra新旗舰模型",
-    "OpenAI称GPT-6.3 Astra原生理解视频与音频",
-    "GPT-6.3 Astra自报基准领先，第三方评分仍落后",
-    "Thinking Machines发布Inkling 2 Mini Base开放基础模型",
-    "谷歌SynthID Detector新增检测C2PA元数据"
+    "OpenAI发布GPT-6.3 Astra：Terminal-Bench 4.1得分67.3%，价格不变",
+    "Google DeepMind发布AlphaFold Kinome：覆盖6个物种的1.54亿条激酶预测",
+    "Cloudflare发布Clef 2：Workers AI上的开放权重决策模型",
+    "研究人员用电子游戏扰乱AI网络攻击",
+    "金山办公CEO章庆元：员工用AI写PPT对企业价值并不大"
   ],
   "news_image_evidence": [
     {
-      "story_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "image_source": "OpenAI",
-      "image_match_status": "article_image",
-      "image_sha256": "318c52cd7a0a91e6f886585b53c65f04082724e070aba67f914095fd1d1ebd27",
-      "rendered_image_sha256": "318c52cd7a0a91e6f886585b53c65f04082724e070aba67f914095fd1d1ebd27",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "image_source": "The Verge AI",
-      "image_match_status": "article_image",
-      "image_sha256": "33a3c3c21be5a2da3d19fbd11b4aae5f4e70d35db1b79a55ac39ac9f25fcdf04",
-      "rendered_image_sha256": "33a3c3c21be5a2da3d19fbd11b4aae5f4e70d35db1b79a55ac39ac9f25fcdf04",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-      "image_source": "Simon Willison",
-      "image_match_status": "feed_image",
-      "image_sha256": "66094bb65ef6703ad08547cb22a3f4aa802d4d1ff8364a49b08c3f5ff0305a96",
-      "rendered_image_sha256": "66094bb65ef6703ad08547cb22a3f4aa802d4d1ff8364a49b08c3f5ff0305a96",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+      "story_url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
       "image_source": "MarkTechPost",
       "image_match_status": "article_image",
-      "image_sha256": "ea86b4977c1fe234adce8117cdff8a59077055c839cb5ef71d659134aa0dcbb5",
-      "rendered_image_sha256": "ea86b4977c1fe234adce8117cdff8a59077055c839cb5ef71d659134aa0dcbb5",
+      "image_sha256": "849f34f755a110efa21886fe4c7963f5535815bb7f162ef17758da7ebdff616b",
+      "rendered_image_sha256": "849f34f755a110efa21886fe4c7963f5535815bb7f162ef17758da7ebdff616b",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "image_source": "The Verge AI",
+      "story_url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+      "image_source": "MarkTechPost",
       "image_match_status": "article_image",
-      "image_sha256": "0f43ec9171001fd04774b2a552fd57d73bd5e8dd826c115ec274a9bb7f3bc89d",
-      "rendered_image_sha256": "0f43ec9171001fd04774b2a552fd57d73bd5e8dd826c115ec274a9bb7f3bc89d",
+      "image_sha256": "f4c85e830b8ef117cfcdc9e8028f5f0d3f47278a751ecdbb8809429dd3feb89f",
+      "rendered_image_sha256": "f4c85e830b8ef117cfcdc9e8028f5f0d3f47278a751ecdbb8809429dd3feb89f",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
+    },
+    {
+      "story_url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+      "image_source": "MarkTechPost",
+      "image_match_status": "article_image",
+      "image_sha256": "3d84eeb049000bd9e50c6cfeae19e3542a2caa4f5341bac57454ca7f800afeb5",
+      "rendered_image_sha256": "3d84eeb049000bd9e50c6cfeae19e3542a2caa4f5341bac57454ca7f800afeb5",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "0775d93b27b59a9d09718c7dc54e2d59ab7e7f89511d5055248bd602b255023e",
+      "rendered_image_sha256": "0775d93b27b59a9d09718c7dc54e2d59ab7e7f89511d5055248bd602b255023e",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.ithome.com/1/041/225.htm",
+      "image_source": "Unsplash topic illustration",
+      "image_match_status": "thematic_fallback",
+      "image_sha256": "d8e5373ce4c33d794fe8e04a27fa7aea805f5b574e9c2c7cd1d15b127fadb1da",
+      "rendered_image_sha256": "db596b88cf62f920befdc969c253acb969dbbd46ada8339099f855ca58f311c2",
+      "rendered_visual_type": "info_card",
+      "label_required": true,
+      "label_applied": true,
+      "label": "主题配图 · 非新闻现场"
     }
   ],
-  "skill": "virgiliojr94/book-to-skill",
-  "design": "mountain-editorial",
+  "skill": "Moddingflow/better-design",
+  "design": "geometric-navy",
   "format": "PNG",
   "canvas": [
     1200,
@@ -83,34 +83,40 @@
   ],
   "layout_regions": {
     "masthead": [
-      48,
-      24,
+      58,
+      42,
       1152,
-      104
+      110
     ],
-    "hero-title-date": [
+    "geometric-hero": [
+      0,
+      0,
+      1200,
+      425
+    ],
+    "editorial-observation": [
       48,
-      145,
+      450,
       1152,
-      520
+      575
     ],
-    "five-column-news-grid": [
-      48,
-      750,
-      1152,
-      1278
+    "three-column-news-grid": [
+      50,
+      608,
+      1150,
+      1122
     ],
-    "today-insight-banner": [
-      48,
-      1290,
-      868,
-      1425
+    "two-news-summary-row": [
+      50,
+      1136,
+      1150,
+      1280
     ],
     "skill-recommendation": [
       48,
-      1440,
+      1324,
       868,
-      1688
+      1538
     ],
     "right-qr-panel": [
       900,
@@ -119,262 +125,185 @@
       1664
     ],
     "brand-footer": [
-      48,
-      1720,
-      1152,
+      0,
+      1700,
+      1200,
       1800
     ]
   },
   "text_bounds": [
     {
-      "block": "hero_headline",
-      "x": 48,
-      "y": 557,
-      "width": 1100,
-      "height": 92,
-      "actual_width": 1081.2,
+      "block": "paragraph",
+      "x": 64,
+      "y": 329,
+      "width": 1070,
+      "height": 50,
+      "actual_width": 1056.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
     },
     {
       "block": "paragraph",
-      "x": 50,
-      "y": 651,
-      "width": 1090,
-      "height": 22,
-      "actual_width": 594.0,
-      "line_count": 1,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_1_title",
-      "x": 48,
-      "y": 817,
-      "width": 206,
-      "height": 44,
-      "actual_width": 196.6,
+      "x": 250,
+      "y": 469,
+      "width": 850,
+      "height": 56,
+      "actual_width": 847.0,
       "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_1_summary",
-      "x": 48,
-      "y": 889,
-      "width": 206,
-      "height": 54,
-      "actual_width": 202.4,
-      "line_count": 3,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_1_why",
-      "x": 48,
-      "y": 968,
-      "width": 206,
-      "height": 34,
-      "actual_width": 200.1,
-      "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_2_title",
-      "x": 271,
-      "y": 817,
-      "width": 206,
-      "height": 44,
-      "actual_width": 188.2,
-      "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_2_summary",
-      "x": 271,
-      "y": 889,
-      "width": 206,
-      "height": 72,
-      "actual_width": 204.5,
-      "line_count": 4,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_2_why",
-      "x": 271,
-      "y": 968,
-      "width": 206,
-      "height": 34,
-      "actual_width": 195.0,
-      "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_3_title",
-      "x": 494,
-      "y": 817,
-      "width": 206,
-      "height": 44,
-      "actual_width": 199.2,
-      "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_3_summary",
-      "x": 494,
-      "y": 889,
-      "width": 206,
-      "height": 18,
-      "actual_width": 31.5,
-      "line_count": 1,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_3_why",
-      "x": 494,
-      "y": 968,
-      "width": 206,
-      "height": 34,
-      "actual_width": 195.0,
-      "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_4_title",
-      "x": 717,
-      "y": 817,
-      "width": 206,
-      "height": 66,
-      "actual_width": 203.2,
-      "line_count": 3,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_4_summary",
-      "x": 717,
-      "y": 889,
-      "width": 206,
-      "height": 18,
-      "actual_width": 19.1,
-      "line_count": 1,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_4_why",
-      "x": 717,
-      "y": 968,
-      "width": 206,
-      "height": 34,
-      "actual_width": 195.0,
-      "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_5_title",
-      "x": 940,
-      "y": 817,
-      "width": 206,
-      "height": 44,
-      "actual_width": 192.2,
-      "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_5_summary",
-      "x": 940,
-      "y": 889,
-      "width": 206,
-      "height": 72,
-      "actual_width": 205.3,
-      "line_count": 4,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "story_5_why",
-      "x": 940,
-      "y": 968,
-      "width": 206,
-      "height": 34,
-      "actual_width": 194.2,
-      "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "paragraph",
-      "x": 190,
-      "y": 1305,
-      "width": 650,
-      "height": 23,
-      "actual_width": 627.0,
-      "line_count": 1,
       "truncated": false,
       "overflow": false
     },
     {
       "block": "paragraph",
       "x": 66,
-      "y": 1362,
-      "width": 780,
-      "height": 17,
-      "actual_width": 434.9,
-      "line_count": 1,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "skill_name",
-      "x": 80,
-      "y": 1490,
-      "width": 555,
-      "height": 30,
-      "actual_width": 266.7,
-      "line_count": 1,
+      "y": 823,
+      "width": 318,
+      "height": 75,
+      "actual_width": 315.0,
+      "line_count": 3,
       "truncated": false,
       "overflow": false
     },
     {
       "block": "paragraph",
-      "x": 80,
-      "y": 1554,
-      "width": 565,
-      "height": 38,
-      "actual_width": 555.4,
+      "x": 66,
+      "y": 906,
+      "width": 318,
+      "height": 105,
+      "actual_width": 314.8,
+      "line_count": 5,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
+      "y": 823,
+      "width": 318,
+      "height": 75,
+      "actual_width": 313.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
+      "y": 906,
+      "width": 318,
+      "height": 105,
+      "actual_width": 311.8,
+      "line_count": 5,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 816,
+      "y": 823,
+      "width": 318,
+      "height": 50,
+      "actual_width": 317.7,
       "line_count": 2,
       "truncated": false,
       "overflow": false
     },
     {
       "block": "paragraph",
-      "x": 80,
-      "y": 1628,
+      "x": 816,
+      "y": 881,
+      "width": 318,
+      "height": 105,
+      "actual_width": 312.6,
+      "line_count": 5,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 195,
+      "y": 1176,
+      "width": 372,
+      "height": 21,
+      "actual_width": 286.9,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 195,
+      "y": 1201,
+      "width": 372,
+      "height": 48,
+      "actual_width": 364.2,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 758,
+      "y": 1176,
+      "width": 372,
+      "height": 42,
+      "actual_width": 368.3,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 758,
+      "y": 1222,
+      "width": 372,
+      "height": 17,
+      "actual_width": 132.0,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1380,
+      "width": 550,
+      "height": 27,
+      "actual_width": 294.4,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1434,
       "width": 565,
+      "height": 30,
+      "actual_width": 556.9,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1500,
+      "width": 550,
       "height": 14,
-      "actual_width": 371.5,
+      "actual_width": 304.2,
       "line_count": 1,
       "truncated": false,
       "overflow": false
     }
   ],
-  "design_variant": "mountain-editorial",
+  "design_variant": "geometric-navy",
   "iso_year": 2026,
-  "iso_week": 50,
-  "iso_weekday": 7,
-  "style_cycle_index": 49,
+  "iso_week": 51,
+  "iso_weekday": 1,
+  "style_cycle_index": 50,
   "style_cycle": "ISO-WEEK-ALTERNATING-V1",
   "template_version": "2.4.0",
-  "generated_at": "2026-12-13T00:35:15.459734+08:00"
+  "generated_at": "2026-12-14T00:43:37.771740+08:00"
 }
