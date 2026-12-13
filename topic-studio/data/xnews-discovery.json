@@ -3,8 +3,8 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-12T15:40:16+00:00",
-  "count": 80,
+  "synced_at": "2026-12-13T14:32:16+00:00",
+  "count": 81,
   "articles": [
     {
       "id": "openai-cryoanalysisbench",
@@ -19,6 +19,23 @@
         "cryo-EM",
         "science",
         "benchmark"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-acceleration-ai-capabilities",
+      "date": "2026-12-10",
+      "title": "219种情景里，多数显示AI能力指数会在2028年底前超过300",
+      "summary": "Anthropic的经济学家用一个递归自我改进模型推演AI能力的未来路径：2025年10月后指数斜率翻了一倍多，多数情景在2028年底前越过300分。作者同时列出了测量误差、薄弱环节和定速措施这些限定。",
+      "original_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-acceleration-ai-capabilities",
+      "tags": [
+        "Anthropic",
+        "AI capabilities",
+        "recursive self-improvement",
+        "economics",
+        "forecasting"
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
