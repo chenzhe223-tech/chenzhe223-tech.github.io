@@ -1,0 +1,309 @@
+{
+  "report_date": "2026-12-15",
+  "poster": "radar/posters/2026-12-15.png",
+  "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
+  "news_count": 5,
+  "news_urls": [
+    "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+    "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "https://www.ithome.com/1/041/784.htm",
+    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+  ],
+  "news_titles": [
+    "Aleph Alpha发布Bienenelfe-Mini：11.9B MoE，0.65B激活参数",
+    "shot-scraper video：帮助智能体录制工作视频（Datasette Advent 第13天）",
+    "华为云：中国TOP30车企中已有95%选择华为云，承载联网车辆数超7000万",
+    "医生每小时获500美元报酬制作自己的AI克隆",
+    "出版商称Meta曾计划扫描数百万册图书用于AI训练"
+  ],
+  "news_image_evidence": [
+    {
+      "story_url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+      "image_source": "MarkTechPost",
+      "image_match_status": "article_image",
+      "image_sha256": "4f84d80d88661239ae7e63ded3debde7f5152f97016acc6cf82b14a14b92bf45",
+      "rendered_image_sha256": "4f84d80d88661239ae7e63ded3debde7f5152f97016acc6cf82b14a14b92bf45",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "image_source": "Simon Willison",
+      "image_match_status": "article_image",
+      "image_sha256": "2377c082ed10c47fffe5d4d5198d850893aba70ebdffa3afae27d3409e225972",
+      "rendered_image_sha256": "2377c082ed10c47fffe5d4d5198d850893aba70ebdffa3afae27d3409e225972",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.ithome.com/1/041/784.htm",
+      "image_source": "IT之家",
+      "image_match_status": "feed_image",
+      "image_sha256": "73e5940bfe45b91f3ffde5336df887d0024a0e5e8c13d550397d1470b64778cb",
+      "rendered_image_sha256": "73e5940bfe45b91f3ffde5336df887d0024a0e5e8c13d550397d1470b64778cb",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "image_source": "MIT Technology Review AI",
+      "image_match_status": "article_image",
+      "image_sha256": "824360bf39dd88ca809c4c30fca2c2dad5b2387e191919e20eb78d1ba414bc61",
+      "rendered_image_sha256": "824360bf39dd88ca809c4c30fca2c2dad5b2387e191919e20eb78d1ba414bc61",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "956ac57a41de4d62a4776090b68cb2b17fad832c7512628e8cec651d22610844",
+      "rendered_image_sha256": "956ac57a41de4d62a4776090b68cb2b17fad832c7512628e8cec651d22610844",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    }
+  ],
+  "skill": "sickn33/agentic-awesome-skills",
+  "design": "geometric-navy",
+  "format": "PNG",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "layout_regions": {
+    "masthead": [
+      58,
+      42,
+      1152,
+      110
+    ],
+    "geometric-hero": [
+      0,
+      0,
+      1200,
+      425
+    ],
+    "editorial-observation": [
+      48,
+      450,
+      1152,
+      575
+    ],
+    "three-column-news-grid": [
+      50,
+      608,
+      1150,
+      1122
+    ],
+    "two-news-summary-row": [
+      50,
+      1136,
+      1150,
+      1280
+    ],
+    "skill-recommendation": [
+      48,
+      1324,
+      868,
+      1538
+    ],
+    "right-qr-panel": [
+      900,
+      1290,
+      1164,
+      1664
+    ],
+    "brand-footer": [
+      0,
+      1700,
+      1200,
+      1800
+    ]
+  },
+  "text_bounds": [
+    {
+      "block": "paragraph",
+      "x": 64,
+      "y": 329,
+      "width": 1070,
+      "height": 50,
+      "actual_width": 1054.6,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 250,
+      "y": 469,
+      "width": 850,
+      "height": 56,
+      "actual_width": 838.7,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 66,
+      "y": 823,
+      "width": 318,
+      "height": 50,
+      "actual_width": 304.3,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 66,
+      "y": 881,
+      "width": 318,
+      "height": 84,
+      "actual_width": 314.2,
+      "line_count": 4,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
+      "y": 823,
+      "width": 318,
+      "height": 75,
+      "actual_width": 313.7,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
+      "y": 906,
+      "width": 318,
+      "height": 63,
+      "actual_width": 312.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 816,
+      "y": 823,
+      "width": 318,
+      "height": 75,
+      "actual_width": 315.8,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 816,
+      "y": 906,
+      "width": 318,
+      "height": 63,
+      "actual_width": 313.3,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 195,
+      "y": 1176,
+      "width": 372,
+      "height": 21,
+      "actual_width": 352.6,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 195,
+      "y": 1201,
+      "width": 372,
+      "height": 51,
+      "actual_width": 364.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 758,
+      "y": 1176,
+      "width": 372,
+      "height": 42,
+      "actual_width": 363.8,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 758,
+      "y": 1222,
+      "width": 372,
+      "height": 51,
+      "actual_width": 364.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1380,
+      "width": 550,
+      "height": 27,
+      "actual_width": 337.4,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1434,
+      "width": 565,
+      "height": 45,
+      "actual_width": 563.2,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1500,
+      "width": 550,
+      "height": 14,
+      "actual_width": 342.8,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    }
+  ],
+  "design_variant": "geometric-navy",
+  "iso_year": 2026,
+  "iso_week": 51,
+  "iso_weekday": 2,
+  "style_cycle_index": 50,
+  "style_cycle": "ISO-WEEK-ALTERNATING-V1",
+  "template_version": "2.4.0",
+  "generated_at": "2026-12-15T00:54:41.344445+08:00"
+}
