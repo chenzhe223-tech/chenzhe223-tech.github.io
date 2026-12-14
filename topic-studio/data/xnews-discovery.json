@@ -3,9 +3,27 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-13T14:32:16+00:00",
-  "count": 81,
+  "synced_at": "2026-12-14T15:49:05+00:00",
+  "count": 82,
   "articles": [
+    {
+      "id": "simonw-astra-video-3d",
+      "date": "2026-12-13",
+      "title": "Sora停掉之后，Astra用六张图和一套C++引擎做出了30秒动画",
+      "summary": "Simon Willison拆开GPT-6.3 Astra做的一段动画，发现它先生成六张三联图，再用专门写的C++代码做动画、配音、配乐和字幕；他也记下了游戏画风雷同和鸮鹦鹉脸部脱节这些毛病。",
+      "original_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "xnews_url": "https://xnews.qiaomu.ai/a/simonw-astra-video-3d",
+      "tags": [
+        "GPT-6.3 Astra",
+        "video",
+        "3D",
+        "Blender",
+        "Simon Willison",
+        "OpenAI"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "openai-cryoanalysisbench",
       "date": "2026-12-10",

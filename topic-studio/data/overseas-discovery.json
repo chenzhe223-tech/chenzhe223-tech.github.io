@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-13T14:32:16+00:00",
+  "checked_at": "2026-12-14T15:49:05+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-c7705fb4ece042b3e3",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting",
+      "date": "2026-12-13",
+      "original_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-e778e8e8502a35e8ea",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and mod",
+      "date": "2026-12-13",
+      "original_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-809d5ea15c65ed5e7d",
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -642,19 +668,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-c973dd454d97bfb1bc",
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasett",
-      "date": "2026-12-04",
-      "original_url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-4d233fcb8e8623e42c",
       "title": "Ash: a leading Physical AI model built for the edge",
       "summary": "",
@@ -677,6 +690,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-c973dd454d97bfb1bc",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasett",
+      "date": "2026-12-04",
+      "original_url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1275,32 +1301,6 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-9c60ae96c5680390aa",
-      "title": "How to choose the next safe step in application modernization",
-      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appe",
-      "date": "2026-11-25",
-      "original_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-      "source": "GitHub AI 官方博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-2ada6bc927bcede3f5",
-      "title": "Quoting Scott Aaronson",
-      "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture va",
-      "date": "2026-11-25",
-      "original_url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     }
