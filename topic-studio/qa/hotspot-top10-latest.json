@@ -1,179 +1,209 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-13T15:04:06+00:00",
-  "generated_at": "2026-12-13T15:04:10.629Z",
+  "source_synced_at": "2026-12-14T16:24:25+00:00",
+  "generated_at": "2026-12-14T16:24:33.727Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 187,
+  "available_sources": 184,
   "recommendations": [
     {
       "rank": 1,
       "id": "coding",
       "name": "AI 编程与真实应用交付",
-      "score": 91,
+      "score": 94,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
+        "channelCoverage": 24,
         "observableDiscussion": 11,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 47,
+      "evidenceCount": 45,
       "channels": [
+        "AI Radar",
         "Hacker News",
         "XNews",
         "GitHub Search"
       ],
       "exampleSources": [
+        {
+          "title": "跨平台AI技能共享：一套代码适配DeepSeek、Codex与Claude",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hTHEzcHBEalcxdzhpbDlOeFppNWpyY3d4ejFLeGV2VS1IQ3lDZXdHanRVMEoxSzVJLXhzMldNYjlnZFdPTllkdG9zNlVkUFhpSElxanNNbDRDb1YxaWdF?oc=5",
+          "source": "Google News China AI",
+          "published": "2026-12-13T06:54:10.000Z"
+        },
         {
           "title": "Codex skill for Claude Code: how to use both AI coding agents together",
           "url": "https://properpath.ai/resources/codex-skill-for-claude-code",
           "source": "Hacker News",
           "published": "2026-12-13T05:24:49.000Z"
-        },
-        {
-          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
-          "url": "https://www.anthropic.com/research/social-science-rct",
-          "source": "XNews",
-          "published": "2026-12-07T00:00:00.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 91,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 94,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 12,
-        "readerFit": 18,
+        "channelCoverage": 15,
+        "observableDiscussion": 20,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 16,
+      "evidenceCount": 22,
       "channels": [
-        "AI Radar",
-        "GitHub Search",
         "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "OpenAI称GPT-6.3 Astra现已原生理解视频和音频",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-          "source": "The Verge AI",
-          "published": "2026-12-11T19:00:00.000Z"
+          "title": "Nvidia open-sources SoloSpec weights on HF for faster local LLM inference",
+          "url": "https://huggingface.co/collections/nvidia/solospec",
+          "source": "Hacker News",
+          "published": "2026-12-14T05:14:32.000Z"
         },
         {
-          "title": "Onyxoacolander/ai-image-upscaler",
-          "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
-          "source": "GitHub public repositories",
-          "published": "2026-12-05T05:53:18.000Z"
+          "title": "Show HN: PlexCast – Self-hosted Plex radio for Tesla and smart screens",
+          "url": "https://github.com/sajacy/plexcast",
+          "source": "Hacker News",
+          "published": "2026-12-13T23:45:36.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 90,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 94,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 20,
+        "channelCoverage": 24,
         "observableDiscussion": 12,
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 6,
+      "evidenceCount": 18,
       "channels": [
-        "Hacker News",
         "AI Radar",
-        "GitHub Search"
+        "GitHub Search",
+        "Hacker News",
+        "XNews"
       ],
       "exampleSources": [
         {
-          "title": "A web-based computer whose wires are coloured lamps and musical chords",
-          "url": "https://citizenlink.net/chordos",
-          "source": "Hacker News",
-          "published": "2026-12-13T13:08:27.000Z"
+          "title": "Moddingflow/better-design",
+          "url": "https://github.com/Moddingflow/better-design",
+          "source": "GitHub Skills",
+          "published": "2026-12-12T18:33:04.000Z"
         },
         {
-          "title": "同时服务更多顾客：用NVIDIA Nemotron扩展零售AI助手",
-          "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
-          "source": "NVIDIA Developer",
-          "published": "2026-12-11T22:35:56.000Z"
+          "title": "网络上流传的AI维京人低质视频背后另有隐情",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+          "source": "TechCrunch AI",
+          "published": "2026-12-13T16:00:00.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 89,
+      "id": "skills",
+      "name": "Skill 与 AI 工具技能化",
+      "score": 94,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 9,
+        "observableDiscussion": 14,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 55,
+      "evidenceCount": 11,
       "channels": [
-        "XNews",
+        "AI Radar",
         "Hacker News",
-        "AI Radar"
+        "GitHub Search"
       ],
       "exampleSources": [
         {
-          "title": "一天24小时里有23小时，Anthropic内部智能体把共享的GitHub额度用光了",
-          "url": "https://www.anthropic.com/research/multi-agent-governance",
-          "source": "XNews",
-          "published": "2026-12-09T00:00:00.000Z"
+          "title": "RitvikChunamari/rcs-frontend-skill",
+          "url": "https://github.com/RitvikChunamari/rcs-frontend-skill",
+          "source": "GitHub Skills",
+          "published": "2026-12-13T14:22:29.000Z"
         },
         {
-          "title": "An Agent Skill that makes AI agents direct creative work instead of predicting",
-          "url": "https://github.com/D3Br4nd/Directing-Creative-Work",
+          "title": "Show HN: Static pre-install scanner for agent skills (no LLM)",
+          "url": "https://uvp.diaporia.com",
           "source": "Hacker News",
-          "published": "2026-12-13T13:11:35.000Z"
+          "published": "2026-12-14T14:07:04.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "id": "education",
-      "name": "普通人的 AI 学习方法",
-      "score": 87,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 86,
       "editorial_breakdown": {
-        "freshness": 26,
-        "channelCoverage": 21,
-        "observableDiscussion": 11,
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 9,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 4,
+      "evidenceCount": 54,
       "channels": [
         "Hacker News",
-        "AI Radar",
-        "GitHub Search",
         "XNews"
       ],
       "exampleSources": [
         {
-          "title": "AI is eroding my coding skills and I don't care. For beginners I do",
-          "url": "https://flaviocopes.com/ai-eroding-skills-beginners",
+          "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+          "url": "https://agentjam.com",
           "source": "Hacker News",
-          "published": "2026-12-10T15:40:43.000Z"
+          "published": "2026-12-14T15:50:47.000Z"
         },
         {
-          "title": "virgiliojr94/book-to-skill",
-          "url": "https://github.com/virgiliojr94/book-to-skill",
-          "source": "GitHub Skills",
-          "published": "2026-12-12T15:57:54.000Z"
+          "title": "一天24小时里有23小时，Anthropic内部智能体把共享的GitHub额度用光了",
+          "url": "https://www.anthropic.com/research/multi-agent-governance",
+          "source": "XNews",
+          "published": "2026-12-09T00:00:00.000Z"
         }
       ]
     },
     {
       "rank": 6,
+      "id": "memory",
+      "name": "Agent 记忆、检索和知识管理",
+      "score": 86,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 16,
+        "observableDiscussion": 11,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 5,
+      "channels": [
+        "Hacker News",
+        "GitHub Search"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: IQ-Stream – Resumable LLM token streams held only in memory",
+          "url": "https://iq-stream.dev/blog/iq-stream-1-0-release",
+          "source": "Hacker News",
+          "published": "2026-12-14T16:12:13.000Z"
+        },
+        {
+          "title": "LLM Memory Calculator",
+          "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+          "source": "Hacker News",
+          "published": "2026-12-14T16:01:18.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "id": "safety",
       "name": "AI 安全、隐私与可靠性",
       "score": 85,
@@ -184,7 +214,7 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 11,
+      "evidenceCount": 10,
       "channels": [
         "AI Radar",
         "Hacker News",
@@ -192,128 +222,65 @@
       ],
       "exampleSources": [
         {
-          "title": "Mozilla如何用GPT-6 Cyber发现146个Firefox漏洞",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "source": "OpenAI",
-          "published": "2026-12-11T00:00:00.000Z"
+          "title": "前OpenAI和Anthropic安全人士转向立法者，寻求约束前雇主",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+          "source": "TechCrunch AI",
+          "published": "2026-12-12T18:00:00.000Z"
         },
         {
-          "title": "Bipartisan Legislation to Stop Cybercriminals from Using OS AI Hacking Tools",
-          "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "url": "https://agentic.tracebit.com/agents-play-games",
           "source": "Hacker News",
-          "published": "2026-12-12T21:03:31.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "memory",
-      "name": "Agent 记忆、检索和知识管理",
-      "score": 83,
-      "editorial_breakdown": {
-        "freshness": 28,
-        "channelCoverage": 15,
-        "observableDiscussion": 11,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 4,
-      "channels": [
-        "Hacker News",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "Lumen, a small, no-GC, memory-safe systems programming language",
-          "url": "https://github.com/nomad-software/lumen",
-          "source": "Hacker News",
-          "published": "2026-12-12T18:23:02.000Z"
-        },
-        {
-          "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
-          "url": "https://github.com/A79-ai/ampup-memory",
-          "source": "Hacker News",
-          "published": "2026-12-11T18:12:12.000Z"
+          "published": "2026-12-14T14:38:35.000Z"
         }
       ]
     },
     {
       "rank": 8,
-      "id": "skills",
-      "name": "Skill 与 AI 工具技能化",
-      "score": 82,
+      "id": "education",
+      "name": "普通人的 AI 学习方法",
+      "score": 85,
       "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 5,
+        "freshness": 26,
+        "channelCoverage": 19,
+        "observableDiscussion": 11,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 15,
+      "evidenceCount": 5,
       "channels": [
-        "Hacker News",
-        "AI Radar"
+        "AI Radar",
+        "GitHub Search",
+        "XNews"
       ],
       "exampleSources": [
         {
-          "title": "Ask HN: What's Going on with ChatGPT MCP, Plugins, Apps, etc.?",
-          "url": "https://news.ycombinator.com/item?id=50869595",
-          "source": "Hacker News",
-          "published": "2026-12-12T21:06:02.000Z"
+          "title": "大语言模型如何训练：从原始网页文本到推理模型的分步指南",
+          "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained",
+          "source": "MarkTechPost",
+          "published": "2026-12-13T11:27:32.000Z"
         },
         {
-          "title": "virgiliojr94/book-to-skill",
-          "url": "https://github.com/virgiliojr94/book-to-skill",
-          "source": "GitHub Skills",
-          "published": "2026-12-12T15:57:54.000Z"
+          "title": "独家：华工博士团队创业，瞄准仿生机器人“造脸”",
+          "url": "https://www.leiphone.com/category/robot/TFDNSGnJWR7GfgOj.html",
+          "source": "雷峰网·机器人",
+          "published": "2026-12-11T02:26:00.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 81,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 84,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 18,
+        "channelCoverage": 21,
         "observableDiscussion": 4,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 29,
-      "channels": [
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: Crewtavo – An open-source, self-hosted alternative to Jobber",
-          "url": "https://crewtavo.com",
-          "source": "Hacker News",
-          "published": "2026-12-09T17:45:07.000Z"
-        },
-        {
-          "title": "AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办",
-          "url": "https://www.oschina.net/news/504237",
-          "source": "开源中国",
-          "published": "2026-12-12T12:19:37.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 80,
-      "editorial_breakdown": {
-        "freshness": 28,
-        "channelCoverage": 21,
-        "observableDiscussion": 2,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 7,
+      "evidenceCount": 8,
       "channels": [
         "XNews",
         "Hacker News",
@@ -327,10 +294,42 @@
           "published": "2026-12-02T00:00:00.000Z"
         },
         {
-          "title": "Ask HN: How to create worktests in the AI coding era?",
-          "url": "https://news.ycombinator.com/item?id=50847563",
+          "title": "Show HN: Mutaprobe – Zero-LLM test-theater audit and diff mutation gate",
+          "url": "https://github.com/atul48kumar90/mutaprobe",
           "source": "Hacker News",
-          "published": "2026-12-11T02:00:03.000Z"
+          "published": "2026-12-14T10:47:17.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 80,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 4,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 12,
+      "channels": [
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: Agent-cost-radar – AI agent token, caching and cost simulator",
+          "url": "https://5um-4n.github.io/agent-cost-radar",
+          "source": "Hacker News",
+          "published": "2026-12-14T15:50:21.000Z"
+        },
+        {
+          "title": "亚洲芯片股因AI融资担忧下跌；MiniMax大涨",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11NkgxQXJjUDExVnlVT1p5eGxIRDQ0WDJIelByek41c0QyRV9kQ091NnJqQmNGWGVObGpvVTMtRURKUmpSTFF3NG40VDdKYTZ6ZjdaQ3VrWVJ4SHc?oc=5",
+          "source": "Google News China AI",
+          "published": "2026-12-13T07:52:13.000Z"
         }
       ]
     }
