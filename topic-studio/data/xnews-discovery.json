@@ -3,8 +3,8 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-14T15:49:05+00:00",
-  "count": 82,
+  "synced_at": "2026-12-15T20:25:47+00:00",
+  "count": 83,
   "articles": [
     {
       "id": "simonw-astra-video-3d",
@@ -37,6 +37,24 @@
         "cryo-EM",
         "science",
         "benchmark"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-your-thoughts-on-ai",
+      "date": "2026-12-10",
+      "title": "49万人谈AI：自己的经济账多数是赚的，身边人的账八成是亏的",
+      "summary": "Anthropic 访谈了 180 个国家的 490,074 人。高收入国家更想要安全的 AI，低收入国家更想用得上；说到自己，76% 的经济经历是 AI 帮了忙，说到身边人，82% 是受了损害。",
+      "original_url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-your-thoughts-on-ai",
+      "tags": [
+        "Anthropic",
+        "AI 与社会",
+        "调查",
+        "公众态度",
+        "工作",
+        "教育"
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
