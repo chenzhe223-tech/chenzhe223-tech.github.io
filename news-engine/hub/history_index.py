@@ -7,6 +7,7 @@ A same-URL observation only proves a repeat listing, never factual truth.
 from __future__ import annotations
 from datetime import datetime, timedelta, timezone
 from hub.audit import canonical_digest
+from hub.contracts import load_registry, normalize_record
 from hub.query import query_shadow, _utc
 
 MAX_HISTORY_DAYS = 90
@@ -31,6 +32,8 @@ def validate_state(state):
         or len(state["records"]) > MAX_RECORDS or len(state["runs"]) > MAX_RUNS):
         raise ValueError("invalid/oversized history state")
     last = None
+    hashes = set()
+    catalog = {s["id"]: s for s in load_registry()["sources"]}
     for run in state["runs"]:
         if not isinstance(run,dict) or set(run) != {"at","snapshot_hash","accepted","coverage_complete"}:
             raise ValueError("invalid history run")
@@ -39,9 +42,12 @@ def validate_state(state):
             or not isinstance(run["snapshot_hash"],str)
             or not run["snapshot_hash"].startswith("sha256:")
             or len(run["snapshot_hash"]) != 71
+            or any(c not in "0123456789abcdef" for c in run["snapshot_hash"][7:])
+            or run["snapshot_hash"] in hashes
             or type(run["accepted"]) is not int or run["accepted"] < 0
-            or type(run["coverage_complete"]) is not bool):
+            or run["coverage_complete"] is not True):
             raise ValueError("invalid history run ordering or digest")
+        hashes.add(run["snapshot_hash"])
         last = at
     for rid,item in state["records"].items():
         if (not isinstance(rid,str) or len(rid)!=24
@@ -50,7 +56,7 @@ def validate_state(state):
             or set(item) != {"source_id","source_url","first_seen","last_seen","last_title","last_published","observations","metadata_changes"}):
             raise ValueError("invalid record metadata")
         first,last_seen = _timestamp(item["first_seen"]),_timestamp(item["last_seen"])
-        if first > last_seen or (last is not None and last_seen > last):
+        if last is None or first > last_seen or last_seen > last:
             raise ValueError("history chronology violated")
         if (not isinstance(item["source_url"],str) or not item["source_url"].startswith("https://")
             or not isinstance(item["source_id"],str)
@@ -59,7 +65,13 @@ def validate_state(state):
             or item["metadata_changes"] >= item["observations"]
             or not isinstance(item["last_title"],str)):
             raise ValueError("invalid state record")
-        _timestamp(item["last_published"])
+        source = catalog.get(item["source_id"])
+        if source is None:
+            raise ValueError("unknown historical source")
+        expected = normalize_record({"title": item["last_title"], "url": item["source_url"],
+                                     "published_at": item["last_published"]}, source, last_seen)
+        if expected["record_id"] != rid or expected["title"] != item["last_title"]:
+            raise ValueError("historical record identity mismatch")
     return state
 
 def advance_history(previous, snapshot, *, now=None):
@@ -88,6 +100,8 @@ def advance_history(previous, snapshot, *, now=None):
     for row in snapshot["data"]:
         rid = row["record_id"]
         observed = _timestamp(row["observed_at"])
+        if observed > capture or (prior["runs"] and observed <= _timestamp(prior["runs"][-1]["at"])):
+            raise ValueError("observation does not belong to new capture")
         if rid not in records:
             additions += 1
             records[rid] = {
