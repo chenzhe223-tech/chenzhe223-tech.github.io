@@ -1,15 +1,587 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "synced_at": "2026-12-15T20:54:33+00:00",
+  "synced_at": "2026-12-16T12:54:44+00:00",
   "window_days": 31,
   "sources": [
     "Hacker News Algolia public search",
     "GitHub public repository search"
   ],
   "engagement_note": "HN points/comments are per-story public counts; GitHub stars are cumulative repository stars, NOT daily growth. Neither measures WeChat readers or universal popularity.",
-  "count": 154,
+  "count": 161,
   "items": [
+    {
+      "id": "hn-50918847",
+      "kind": "hackernews",
+      "title": "Ask HN: Am I the only one addicted to LLM tokens?",
+      "summary": "",
+      "url": "https://news.ycombinator.com/item?id=50918847",
+      "discussion_url": "https://news.ycombinator.com/item?id=50918847",
+      "published": "2026-12-16T12:48:57+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50918787",
+      "kind": "hackernews",
+      "title": "Show HN: I built a free Web Hosting Checker",
+      "summary": "",
+      "url": "https://www.beingoptimist.com/tools/web-hosting-checker/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50918787",
+      "published": "2026-12-16T12:43:36+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50918700",
+      "kind": "hackernews",
+      "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+      "summary": "",
+      "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+      "discussion_url": "https://news.ycombinator.com/item?id=50918700",
+      "published": "2026-12-16T12:35:28+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50918584",
+      "kind": "hackernews",
+      "title": "Llama-swap comedic loading remarks",
+      "summary": "",
+      "url": "https://github.com/mostlygeek/llama-swap/blob/6aedbd67d19858b8a911c5147c641e70a446d72d/internal/router/loading_remarks.go",
+      "discussion_url": "https://news.ycombinator.com/item?id=50918584",
+      "published": "2026-12-16T12:24:27+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50918053",
+      "kind": "hackernews",
+      "title": "Show HN: AI-Swarms – Connect local LLMs across locations into one network",
+      "summary": "",
+      "url": "https://github.com/rainer-sharp/Ai-Swarms.net",
+      "discussion_url": "https://news.ycombinator.com/item?id=50918053",
+      "published": "2026-12-16T11:33:43+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 1,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50917935",
+      "kind": "hackernews",
+      "title": "OmniRoute Review: 1.6B Free Tokens for Claude Code? Not",
+      "summary": "",
+      "url": "https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/15/omniroute-1-6-billion-free-tokens.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=50917935",
+      "published": "2026-12-16T11:21:07+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50917837",
+      "kind": "hackernews",
+      "title": "Show HN: Loopwise – predict if looping an LLM's layers pays off before training",
+      "summary": "",
+      "url": "https://github.com/demartinogiuseppe/loopwise",
+      "discussion_url": "https://news.ycombinator.com/item?id=50917837",
+      "published": "2026-12-16T11:09:57+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50917553",
+      "kind": "hackernews",
+      "title": "Claude Code bug causing reduced usage limits",
+      "summary": "",
+      "url": "https://github.com/anthropics/claude-code/issues/116934",
+      "discussion_url": "https://news.ycombinator.com/item?id=50917553",
+      "published": "2026-12-16T10:35:44+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50917508",
+      "kind": "hackernews",
+      "title": "Taxonomy of Open Source, AI and Agentic AI",
+      "summary": "",
+      "url": "https://openintelligence.foundation/open-source-ai-taxonomy/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50917508",
+      "published": "2026-12-16T10:29:34+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50917034",
+      "kind": "hackernews",
+      "title": "Tricking offensive AI agents into wasting time playing video games slows attacks",
+      "summary": "",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50917034",
+      "published": "2026-12-16T09:37:40+00:00",
+      "source": "Hacker News",
+      "hn_points": 4,
+      "hn_comments": 1,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50917005",
+      "kind": "hackernews",
+      "title": "\"LLMs are the new compilers,\" said the joker to the thief",
+      "summary": "",
+      "url": "https://www.scottsmitelli.com/articles/llms-are-like-compilers/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50917005",
+      "published": "2026-12-16T09:34:29+00:00",
+      "source": "Hacker News",
+      "hn_points": 4,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50916956",
+      "kind": "hackernews",
+      "title": "Show HN: I'm done with GitHub minutes for good. Now I run CI on a spare phone",
+      "summary": "",
+      "url": "https://github.com/mission-kit/mini-runner",
+      "discussion_url": "https://news.ycombinator.com/item?id=50916956",
+      "published": "2026-12-16T09:27:38+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50916921",
+      "kind": "hackernews",
+      "title": "Show HN: Reactifact – typed artifacts and receipts for auditable AI agents",
+      "summary": "",
+      "url": "https://github.com/bzdvdn/reactifact",
+      "discussion_url": "https://news.ycombinator.com/item?id=50916921",
+      "published": "2026-12-16T09:21:31+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50916819",
+      "kind": "hackernews",
+      "title": "How to choose the right retrieval approach",
+      "summary": "",
+      "url": "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50916819",
+      "published": "2026-12-16T09:05:28+00:00",
+      "source": "Hacker News",
+      "hn_points": 4,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50916159",
+      "kind": "hackernews",
+      "title": "Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts",
+      "summary": "",
+      "url": "https://goldfish.getalby.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50916159",
+      "published": "2026-12-16T07:39:19+00:00",
+      "source": "Hacker News",
+      "hn_points": 5,
+      "hn_comments": 1,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50916151",
+      "kind": "hackernews",
+      "title": "Structural limits: AlphaFold and the protein folding problem",
+      "summary": "",
+      "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+      "discussion_url": "https://news.ycombinator.com/item?id=50916151",
+      "published": "2026-12-16T07:37:28+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50916124",
+      "kind": "hackernews",
+      "title": "Formal Verification in the Age of LLMs: Trust, Scale, and Kraken",
+      "summary": "",
+      "url": "https://bughunters.google.com/blog/formal-verification-in-the-age-of-llms",
+      "discussion_url": "https://news.ycombinator.com/item?id=50916124",
+      "published": "2026-12-16T07:33:34+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50916115",
+      "kind": "hackernews",
+      "title": "Vigilo: Cert-EU's open-source AI penetration testing too",
+      "summary": "",
+      "url": "https://github.com/certeu/vigilo",
+      "discussion_url": "https://news.ycombinator.com/item?id=50916115",
+      "published": "2026-12-16T07:32:09+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50915985",
+      "kind": "hackernews",
+      "title": "The University Within the Limits of Automated Knowledge",
+      "summary": "",
+      "url": "https://www.e-flux.com/journal/161/6776851/the-university-within-the-limits-of-automated-knowledge",
+      "discussion_url": "https://news.ycombinator.com/item?id=50915985",
+      "published": "2026-12-16T07:12:21+00:00",
+      "source": "Hacker News",
+      "hn_points": 3,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50915812",
+      "kind": "hackernews",
+      "title": "AI agents are running into a busywork problem",
+      "summary": "",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50915812",
+      "published": "2026-12-16T06:45:29+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50915520",
+      "kind": "hackernews",
+      "title": "Airglide, an open-source desktop assistant",
+      "summary": "",
+      "url": "https://getairglide.pages.dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50915520",
+      "published": "2026-12-16T05:58:53+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50915328",
+      "kind": "hackernews",
+      "title": "Keel AI Safety Architecture for Agentic Systems",
+      "summary": "",
+      "url": "https://keel-safety.ai",
+      "discussion_url": "https://news.ycombinator.com/item?id=50915328",
+      "published": "2026-12-16T05:31:47+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50915073",
+      "kind": "hackernews",
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "summary": "",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50915073",
+      "published": "2026-12-16T04:54:24+00:00",
+      "source": "Hacker News",
+      "hn_points": 5,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50914919",
+      "kind": "hackernews",
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "summary": "",
+      "url": "https://github.com/yazinsai/localgpt",
+      "discussion_url": "https://news.ycombinator.com/item?id=50914919",
+      "published": "2026-12-16T04:35:52+00:00",
+      "source": "Hacker News",
+      "hn_points": 28,
+      "hn_comments": 9,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50914916",
+      "kind": "hackernews",
+      "title": "Isolating, observing and controlling AI agents",
+      "summary": "",
+      "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+      "discussion_url": "https://news.ycombinator.com/item?id=50914916",
+      "published": "2026-12-16T04:34:51+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50914832",
+      "kind": "hackernews",
+      "title": "Ask HN: Is the mood tense?",
+      "summary": "",
+      "url": "https://news.ycombinator.com/item?id=50914832",
+      "discussion_url": "https://news.ycombinator.com/item?id=50914832",
+      "published": "2026-12-16T04:20:38+00:00",
+      "source": "Hacker News",
+      "hn_points": 62,
+      "hn_comments": 53,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50914557",
+      "kind": "hackernews",
+      "title": "Rfcllm: Evaluating LLMs' Reasoning Ability of Network Protocol State Machines",
+      "summary": "",
+      "url": "https://aclanthology.org/2026.findings-emnlp.2161/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50914557",
+      "published": "2026-12-16T03:42:55+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50914197",
+      "kind": "hackernews",
+      "title": "OSWorld 2.0: Benchmarking Computer-Use Agents on Long-Horizon Real-World Tasks",
+      "summary": "",
+      "url": "https://osworld-v2.xlang.ai/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50914197",
+      "published": "2026-12-16T02:52:53+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50914100",
+      "kind": "hackernews",
+      "title": "DeepSeek hits Artificial Analysis context limits, score impacted",
+      "summary": "",
+      "url": "https://twitter.com/ArtificialAnlys/status/2132946751778955542",
+      "discussion_url": "https://news.ycombinator.com/item?id=50914100",
+      "published": "2026-12-16T02:39:19+00:00",
+      "source": "Hacker News",
+      "hn_points": 3,
+      "hn_comments": 3,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50913951",
+      "kind": "hackernews",
+      "title": "Ask HN: How do you organize your monorepo?",
+      "summary": "",
+      "url": "https://news.ycombinator.com/item?id=50913951",
+      "discussion_url": "https://news.ycombinator.com/item?id=50913951",
+      "published": "2026-12-16T02:19:42+00:00",
+      "source": "Hacker News",
+      "hn_points": 5,
+      "hn_comments": 3,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50913660",
+      "kind": "hackernews",
+      "title": "Way faster lossless compression with LLMs",
+      "summary": "",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50913660",
+      "published": "2026-12-16T01:42:12+00:00",
+      "source": "Hacker News",
+      "hn_points": 154,
+      "hn_comments": 76,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50913424",
+      "kind": "hackernews",
+      "title": "Open Source GPT Skydive",
+      "summary": "",
+      "url": "https://github.com/castor639/airglide",
+      "discussion_url": "https://news.ycombinator.com/item?id=50913424",
+      "published": "2026-12-16T01:15:52+00:00",
+      "source": "Hacker News",
+      "hn_points": 5,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50913300",
+      "kind": "hackernews",
+      "title": "Ask HN: is there a way to resume codex review from Claude code?",
+      "summary": "",
+      "url": "https://news.ycombinator.com/item?id=50913300",
+      "discussion_url": "https://news.ycombinator.com/item?id=50913300",
+      "published": "2026-12-16T01:03:48+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 4,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50913183",
+      "kind": "hackernews",
+      "title": "Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune",
+      "summary": "",
+      "url": "https://www.eventbrite.co.uk/e/mastering-ai-powered-endpoint-management-with-microsoft-intune-and-security-tickets-2003425817551",
+      "discussion_url": "https://news.ycombinator.com/item?id=50913183",
+      "published": "2026-12-16T00:51:06+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 1,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50912712",
+      "kind": "hackernews",
+      "title": "AI Hacking Agents Got Distracted by Games and Built Bots to Play Them",
+      "summary": "",
+      "url": "https://agentic.tracebit.com/agents-play-games/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50912712",
+      "published": "2026-12-16T00:01:25+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 1,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50912602",
+      "kind": "hackernews",
+      "title": "From a Swarm to One Voice",
+      "summary": "",
+      "url": "https://fillmore.ai/blog/one-agent",
+      "discussion_url": "https://news.ycombinator.com/item?id=50912602",
+      "published": "2026-12-15T23:49:40+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50912246",
+      "kind": "hackernews",
+      "title": "Teleon – Red-team your AI agent in CI, fail the build if an attack works",
+      "summary": "",
+      "url": "https://teleon.ai",
+      "discussion_url": "https://news.ycombinator.com/item?id=50912246",
+      "published": "2026-12-15T23:14:17+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50911931",
+      "kind": "hackernews",
+      "title": "GitHub Copilot Fusion can save energy on coding agent tasks",
+      "summary": "",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50911931",
+      "published": "2026-12-15T22:49:20+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50911831",
+      "kind": "hackernews",
+      "title": "Even AI agents get distracted by video games, study finds",
+      "summary": "",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "discussion_url": "https://news.ycombinator.com/item?id=50911831",
+      "published": "2026-12-15T22:37:59+00:00",
+      "source": "Hacker News",
+      "hn_points": 3,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50911360",
+      "kind": "hackernews",
+      "title": "AI Potluck's Alpha: Open-Source AI Assistant",
+      "summary": "",
+      "url": "https://alpha.aipotluck.org",
+      "discussion_url": "https://news.ycombinator.com/item?id=50911360",
+      "published": "2026-12-15T21:57:41+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 1,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50911093",
+      "kind": "hackernews",
+      "title": "Tell Congress: Don't Help Big AI Kill Open Source, Stop the Trace Act",
+      "summary": "",
+      "url": "https://www.fightforthefuture.org/actions/trace-act",
+      "discussion_url": "https://news.ycombinator.com/item?id=50911093",
+      "published": "2026-12-15T21:34:41+00:00",
+      "source": "Hacker News",
+      "hn_points": 5,
+      "hn_comments": 1,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50910989",
+      "kind": "hackernews",
+      "title": "Show HN: Voxima- offline proximity voice chat, with AI agents (iOS)",
+      "summary": "",
+      "url": "https://apps.apple.com/us/app/voxima/id6831063666",
+      "discussion_url": "https://news.ycombinator.com/item?id=50910989",
+      "published": "2026-12-15T21:27:26+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 0,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50910965",
+      "kind": "hackernews",
+      "title": "Ask HN: How are you getting AI agents to talk to each other?",
+      "summary": "",
+      "url": "https://news.ycombinator.com/item?id=50910965",
+      "discussion_url": "https://news.ycombinator.com/item?id=50910965",
+      "published": "2026-12-15T21:25:40+00:00",
+      "source": "Hacker News",
+      "hn_points": 1,
+      "hn_comments": 2,
+      "github_stars": null
+    },
+    {
+      "id": "hn-50910607",
+      "kind": "hackernews",
+      "title": "Show HN: Momentum – a training app run by a team of five AI coaches (MIT)",
+      "summary": "",
+      "url": "https://github.com/agentivity-labs/awesome-ai-vibe-apps/tree/main/health_and_fitness/momentum",
+      "discussion_url": "https://news.ycombinator.com/item?id=50910607",
+      "published": "2026-12-15T20:56:14+00:00",
+      "source": "Hacker News",
+      "hn_points": 2,
+      "hn_comments": 0,
+      "github_stars": null
+    },
     {
       "id": "hn-50910377",
       "kind": "hackernews",
@@ -19,7 +591,7 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50910377",
       "published": "2026-12-15T20:37:02+00:00",
       "source": "Hacker News",
-      "hn_points": 1,
+      "hn_points": 3,
       "hn_comments": 0,
       "github_stars": null
     },
@@ -32,21 +604,8 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50910366",
       "published": "2026-12-15T20:35:47+00:00",
       "source": "Hacker News",
-      "hn_points": 2,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50910239",
-      "kind": "hackernews",
-      "title": "Lumon – A WASM terminal game inspired by the Severance TV series in the browser",
-      "summary": "",
-      "url": "https://lumon.terminaltrove.com/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50910239",
-      "published": "2026-12-15T20:24:15+00:00",
-      "source": "Hacker News",
-      "hn_points": 3,
-      "hn_comments": 0,
+      "hn_points": 4,
+      "hn_comments": 1,
       "github_stars": null
     },
     {
@@ -58,7 +617,7 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50910180",
       "published": "2026-12-15T20:20:17+00:00",
       "source": "Hacker News",
-      "hn_points": 2,
+      "hn_points": 6,
       "hn_comments": 0,
       "github_stars": null
     },
@@ -71,7 +630,7 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50909909",
       "published": "2026-12-15T20:00:44+00:00",
       "source": "Hacker News",
-      "hn_points": 1,
+      "hn_points": 2,
       "hn_comments": 0,
       "github_stars": null
     },
@@ -115,19 +674,6 @@
       "github_stars": null
     },
     {
-      "id": "hn-50909558",
-      "kind": "hackernews",
-      "title": "The proof of Erdős problem #588",
-      "summary": "",
-      "url": "https://lemmata-app.vercel.app/erdos-588",
-      "discussion_url": "https://news.ycombinator.com/item?id=50909558",
-      "published": "2026-12-15T19:32:37+00:00",
-      "source": "Hacker News",
-      "hn_points": 2,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
       "id": "hn-50909419",
       "kind": "hackernews",
       "title": "Research – it appears that long prompts bypass most LLM chatbot guardrails",
@@ -136,7 +682,7 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50909419",
       "published": "2026-12-15T19:21:25+00:00",
       "source": "Hacker News",
-      "hn_points": 4,
+      "hn_points": 6,
       "hn_comments": 1,
       "github_stars": null
     },
@@ -362,19 +908,6 @@
       "github_stars": null
     },
     {
-      "id": "hn-50907570",
-      "kind": "hackernews",
-      "title": "You can teach agents to lie with harness optimization",
-      "summary": "",
-      "url": "https://www.withbeaker.ai/blog/how-to-teach-an-agent-to-lie",
-      "discussion_url": "https://news.ycombinator.com/item?id=50907570",
-      "published": "2026-12-15T17:12:23+00:00",
-      "source": "Hacker News",
-      "hn_points": 5,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
       "id": "hn-50907488",
       "kind": "hackernews",
       "title": "Show HN: Pond, A local-first library for everything you save online",
@@ -383,20 +916,7 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50907488",
       "published": "2026-12-15T17:06:06+00:00",
       "source": "Hacker News",
-      "hn_points": 3,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50907187",
-      "kind": "hackernews",
-      "title": "Migrating our Claude Code traffic from Opus to self-hosted GLM",
-      "summary": "",
-      "url": "https://www.anyscale.com/blog/migrating-claude-code-traffic",
-      "discussion_url": "https://news.ycombinator.com/item?id=50907187",
-      "published": "2026-12-15T16:46:45+00:00",
-      "source": "Hacker News",
-      "hn_points": 2,
+      "hn_points": 4,
       "hn_comments": 0,
       "github_stars": null
     },
@@ -423,7 +943,7 @@
       "published": "2026-12-15T16:31:26+00:00",
       "source": "Hacker News",
       "hn_points": 3,
-      "hn_comments": 1,
+      "hn_comments": 3,
       "github_stars": null
     },
     {
@@ -435,8 +955,8 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50906936",
       "published": "2026-12-15T16:30:49+00:00",
       "source": "Hacker News",
-      "hn_points": 110,
-      "hn_comments": 74,
+      "hn_points": 152,
+      "hn_comments": 104,
       "github_stars": null
     },
     {
@@ -466,32 +986,6 @@
       "github_stars": null
     },
     {
-      "id": "hn-50906791",
-      "kind": "hackernews",
-      "title": "Autoheal Agents: AI that solves driver problems",
-      "summary": "",
-      "url": "https://autoheal.app/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50906791",
-      "published": "2026-12-15T16:20:36+00:00",
-      "source": "Hacker News",
-      "hn_points": 3,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50906706",
-      "kind": "hackernews",
-      "title": "Show HN: Callback – Audio-level chaos testing for voice AI agents",
-      "summary": "",
-      "url": "https://github.com/imshivamb/callback",
-      "discussion_url": "https://news.ycombinator.com/item?id=50906706",
-      "published": "2026-12-15T16:14:25+00:00",
-      "source": "Hacker News",
-      "hn_points": 1,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
       "id": "hn-50906688",
       "kind": "hackernews",
       "title": "The new ChatGPT unified usage rollout is a mess",
@@ -501,45 +995,6 @@
       "published": "2026-12-15T16:12:57+00:00",
       "source": "Hacker News",
       "hn_points": 2,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50906687",
-      "kind": "hackernews",
-      "title": "Show HN: NeutraOat, modified oat fiber to remove PFAS from the gut and the blood",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=50906687",
-      "discussion_url": "https://news.ycombinator.com/item?id=50906687",
-      "published": "2026-12-15T16:12:52+00:00",
-      "source": "Hacker News",
-      "hn_points": 2,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50906587",
-      "kind": "hackernews",
-      "title": "Defending Quickchat AI Against Swarms of AI Agents",
-      "summary": "",
-      "url": "https://quickchat.ai/post/inside-the-attack-on-quickchat-ai",
-      "discussion_url": "https://news.ycombinator.com/item?id=50906587",
-      "published": "2026-12-15T16:04:36+00:00",
-      "source": "Hacker News",
-      "hn_points": 3,
-      "hn_comments": 1,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50906506",
-      "kind": "hackernews",
-      "title": "AI Agents Are Handling People's Money–What If They Make Mistakes?",
-      "summary": "",
-      "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
-      "discussion_url": "https://news.ycombinator.com/item?id=50906506",
-      "published": "2026-12-15T15:58:30+00:00",
-      "source": "Hacker News",
-      "hn_points": 1,
       "hn_comments": 0,
       "github_stars": null
     },
@@ -565,7 +1020,7 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50906437",
       "published": "2026-12-15T15:52:50+00:00",
       "source": "Hacker News",
-      "hn_points": 2,
+      "hn_points": 8,
       "hn_comments": 1,
       "github_stars": null
     },
@@ -583,123 +1038,6 @@
       "github_stars": null
     },
     {
-      "id": "hn-50906326",
-      "kind": "hackernews",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "summary": "",
-      "url": "https://arxiv.org/abs/2612.19018",
-      "discussion_url": "https://news.ycombinator.com/item?id=50906326",
-      "published": "2026-12-15T15:44:26+00:00",
-      "source": "Hacker News",
-      "hn_points": 37,
-      "hn_comments": 3,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50906178",
-      "kind": "hackernews",
-      "title": "Backblaze says AI hard disk shortage limits its choice of drives",
-      "summary": "",
-      "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
-      "discussion_url": "https://news.ycombinator.com/item?id=50906178",
-      "published": "2026-12-15T15:33:27+00:00",
-      "source": "Hacker News",
-      "hn_points": 3,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50906157",
-      "kind": "hackernews",
-      "title": "Linus Torvalds' advice for US devs: 'Ignore that LLM noise' until at least 2027",
-      "summary": "",
-      "url": "https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50906157",
-      "published": "2026-12-15T15:31:47+00:00",
-      "source": "Hacker News",
-      "hn_points": 4,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50906082",
-      "kind": "hackernews",
-      "title": "Swarms of small models beat frontier LLMs at search",
-      "summary": "",
-      "url": "https://www.sid.ai/research/sid-2-technical-report",
-      "discussion_url": "https://news.ycombinator.com/item?id=50906082",
-      "published": "2026-12-15T15:26:32+00:00",
-      "source": "Hacker News",
-      "hn_points": 1,
-      "hn_comments": 1,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50906074",
-      "kind": "hackernews",
-      "title": "Ask HN: How do I stop getting dumber",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "discussion_url": "https://news.ycombinator.com/item?id=50906074",
-      "published": "2026-12-15T15:26:14+00:00",
-      "source": "Hacker News",
-      "hn_points": 401,
-      "hn_comments": 308,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50905922",
-      "kind": "hackernews",
-      "title": "Perplexity: The Browser in the Agent API",
-      "summary": "",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-      "discussion_url": "https://news.ycombinator.com/item?id=50905922",
-      "published": "2026-12-15T15:13:59+00:00",
-      "source": "Hacker News",
-      "hn_points": 76,
-      "hn_comments": 46,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50905886",
-      "kind": "hackernews",
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "summary": "",
-      "url": "https://news.ycombinator.com/item?id=50905886",
-      "discussion_url": "https://news.ycombinator.com/item?id=50905886",
-      "published": "2026-12-15T15:10:39+00:00",
-      "source": "Hacker News",
-      "hn_points": 18,
-      "hn_comments": 4,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50905666",
-      "kind": "hackernews",
-      "title": "Go Contributions in the LLM Era",
-      "summary": "",
-      "url": "https://go.dev/blog/llm-era",
-      "discussion_url": "https://news.ycombinator.com/item?id=50905666",
-      "published": "2026-12-15T14:53:47+00:00",
-      "source": "Hacker News",
-      "hn_points": 205,
-      "hn_comments": 43,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50905569",
-      "kind": "hackernews",
-      "title": "Spatial Harness – Grounding VLM Spatial Reasoning in MuJoCo via Python and MCP",
-      "summary": "",
-      "url": "https://github.com/tmlr-group/Spatial-Harness",
-      "discussion_url": "https://news.ycombinator.com/item?id=50905569",
-      "published": "2026-12-15T14:45:44+00:00",
-      "source": "Hacker News",
-      "hn_points": 2,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
       "id": "hn-50905358",
       "kind": "hackernews",
       "title": "Show HN: Tandem, an editor where Claude Code edits your local files with you",
@@ -708,7 +1046,7 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50905358",
       "published": "2026-12-15T14:30:01+00:00",
       "source": "Hacker News",
-      "hn_points": 2,
+      "hn_points": 3,
       "hn_comments": 0,
       "github_stars": null
     },
@@ -723,32 +1061,6 @@
       "source": "Hacker News",
       "hn_points": 2,
       "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50905062",
-      "kind": "hackernews",
-      "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
-      "summary": "",
-      "url": "https://github.com/lymvista/DeskDive",
-      "discussion_url": "https://news.ycombinator.com/item?id=50905062",
-      "published": "2026-12-15T14:07:37+00:00",
-      "source": "Hacker News",
-      "hn_points": 11,
-      "hn_comments": 1,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50905056",
-      "kind": "hackernews",
-      "title": "Low estimated limb muscle as a fracture risk factor beyond usual risk and falls",
-      "summary": "",
-      "url": "https://feldy.me/movement-pulse/less-muscle-more-fractures-beyond-bone-density",
-      "discussion_url": "https://news.ycombinator.com/item?id=50905056",
-      "published": "2026-12-15T14:07:26+00:00",
-      "source": "Hacker News",
-      "hn_points": 2,
-      "hn_comments": 1,
       "github_stars": null
     },
     {
@@ -778,32 +1090,6 @@
       "github_stars": null
     },
     {
-      "id": "hn-50904864",
-      "kind": "hackernews",
-      "title": "OpenAI pitches new federal, global AI agencies",
-      "summary": "",
-      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
-      "discussion_url": "https://news.ycombinator.com/item?id=50904864",
-      "published": "2026-12-15T13:53:29+00:00",
-      "source": "Hacker News",
-      "hn_points": 2,
-      "hn_comments": 1,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50904670",
-      "kind": "hackernews",
-      "title": "Show HN: Graview – a context-graph dev kit for agents to build on, with a view",
-      "summary": "",
-      "url": "https://graview.dev/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50904670",
-      "published": "2026-12-15T13:38:54+00:00",
-      "source": "Hacker News",
-      "hn_points": 3,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
       "id": "hn-50904658",
       "kind": "hackernews",
       "title": "Show HN: Minimo – htop for AI coding agents (context, cost and burn rate)",
@@ -813,32 +1099,6 @@
       "published": "2026-12-15T13:38:05+00:00",
       "source": "Hacker News",
       "hn_points": 1,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50904596",
-      "kind": "hackernews",
-      "title": "Show HN: Oaza – Hyper-Text Kernel; Miller-Column Shell",
-      "summary": "",
-      "url": "https://oaza.one/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50904596",
-      "published": "2026-12-15T13:33:07+00:00",
-      "source": "Hacker News",
-      "hn_points": 1,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50904185",
-      "kind": "hackernews",
-      "title": "Why our Lean 4 rewrite was 30x slower",
-      "summary": "",
-      "url": "https://blog.lambdaclass.com/leanprof-profiling-lean-4-programs-and-proofs/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50904185",
-      "published": "2026-12-15T12:51:48+00:00",
-      "source": "Hacker News",
-      "hn_points": 2,
       "hn_comments": 0,
       "github_stars": null
     },
@@ -853,45 +1113,6 @@
       "source": "Hacker News",
       "hn_points": 1,
       "hn_comments": 1,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50903928",
-      "kind": "hackernews",
-      "title": "Hub Rate Limits",
-      "summary": "",
-      "url": "https://huggingface.co/docs/hub/rate-limits",
-      "discussion_url": "https://news.ycombinator.com/item?id=50903928",
-      "published": "2026-12-15T12:24:57+00:00",
-      "source": "Hacker News",
-      "hn_points": 1,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50903875",
-      "kind": "hackernews",
-      "title": "Show HN: Dark Agents – Logic deduction puzzles",
-      "summary": "",
-      "url": "https://playdarkagents.com/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50903875",
-      "published": "2026-12-15T12:17:12+00:00",
-      "source": "Hacker News",
-      "hn_points": 2,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50903767",
-      "kind": "hackernews",
-      "title": "LLMs Set Alert Thresholds",
-      "summary": "",
-      "url": "https://entropicthoughts.com/llms-set-alert-thresholds",
-      "discussion_url": "https://news.ycombinator.com/item?id=50903767",
-      "published": "2026-12-15T12:04:46+00:00",
-      "source": "Hacker News",
-      "hn_points": 4,
-      "hn_comments": 0,
       "github_stars": null
     },
     {
@@ -916,7 +1137,7 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50903628",
       "published": "2026-12-15T11:42:08+00:00",
       "source": "Hacker News",
-      "hn_points": 6,
+      "hn_points": 7,
       "hn_comments": 0,
       "github_stars": null
     },
@@ -930,19 +1151,6 @@
       "published": "2026-12-15T11:03:56+00:00",
       "source": "Hacker News",
       "hn_points": 2,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50903370",
-      "kind": "hackernews",
-      "title": "Show HN: Postmote – Email inboxes that AI agents create and read on their own",
-      "summary": "",
-      "url": "https://postmote.com/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50903370",
-      "published": "2026-12-15T11:03:00+00:00",
-      "source": "Hacker News",
-      "hn_points": 1,
       "hn_comments": 0,
       "github_stars": null
     },
@@ -1046,8 +1254,8 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50893397",
       "published": "2026-12-14T17:25:06+00:00",
       "source": "Hacker News",
-      "hn_points": 218,
-      "hn_comments": 27,
+      "hn_points": 224,
+      "hn_comments": 28,
       "github_stars": null
     },
     {
@@ -1090,19 +1298,6 @@
       "github_stars": null
     },
     {
-      "id": "hn-50891942",
-      "kind": "hackernews",
-      "title": "Show HN: Sparrow. Apache 2.0 sub-millisecond segmentation model",
-      "summary": "",
-      "url": "https://github.com/Solenvo/sparrow",
-      "discussion_url": "https://news.ycombinator.com/item?id=50891942",
-      "published": "2026-12-14T16:03:52+00:00",
-      "source": "Hacker News",
-      "hn_points": 1,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
       "id": "hn-50891739",
       "kind": "hackernews",
       "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
@@ -1111,7 +1306,7 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50891739",
       "published": "2026-12-14T15:50:47+00:00",
       "source": "Hacker News",
-      "hn_points": 81,
+      "hn_points": 83,
       "hn_comments": 45,
       "github_stars": null
     },
@@ -1137,8 +1332,8 @@
       "discussion_url": "https://news.ycombinator.com/item?id=50890747",
       "published": "2026-12-14T14:50:12+00:00",
       "source": "Hacker News",
-      "hn_points": 665,
-      "hn_comments": 744,
+      "hn_points": 672,
+      "hn_comments": 756,
       "github_stars": null
     },
     {
@@ -1272,45 +1467,6 @@
       "github_stars": null
     },
     {
-      "id": "hn-50879007",
-      "kind": "hackernews",
-      "title": "Show HN: Pointy – Point at anything on your Mac and ask your GPT or Claude",
-      "summary": "",
-      "url": "https://trypointy.online",
-      "discussion_url": "https://news.ycombinator.com/item?id=50879007",
-      "published": "2026-12-13T17:37:32+00:00",
-      "source": "Hacker News",
-      "hn_points": 1,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50878388",
-      "kind": "hackernews",
-      "title": "What should Rust do about AI reimplementations?",
-      "summary": "",
-      "url": "https://jyn.dev/rust-llms-and-open-source-funding/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50878388",
-      "published": "2026-12-13T16:38:27+00:00",
-      "source": "Hacker News",
-      "hn_points": 5,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50878382",
-      "kind": "hackernews",
-      "title": "Show HN: Open-source CAD for AI agents, generates assembly instruction videos",
-      "summary": "",
-      "url": "https://workpiece.dev/blog/three-machines-in-an-evening",
-      "discussion_url": "https://news.ycombinator.com/item?id=50878382",
-      "published": "2026-12-13T16:38:01+00:00",
-      "source": "Hacker News",
-      "hn_points": 3,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
       "id": "hn-50877091",
       "kind": "hackernews",
       "title": "Show HN: Execlock – a lockfile for the files AI coding agents run automatically",
@@ -1363,19 +1519,6 @@
       "github_stars": null
     },
     {
-      "id": "hn-50872907",
-      "kind": "hackernews",
-      "title": "Show HN: LogicDrawer, an open source digital logic simulator in the browser",
-      "summary": "",
-      "url": "https://logicdrawer.app/",
-      "discussion_url": "https://news.ycombinator.com/item?id=50872907",
-      "published": "2026-12-13T04:39:48+00:00",
-      "source": "Hacker News",
-      "hn_points": 3,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
       "id": "hn-50871497",
       "kind": "hackernews",
       "title": "The Superpowers plugin is probably making your AI coding agent worse",
@@ -1415,19 +1558,6 @@
       "github_stars": null
     },
     {
-      "id": "hn-50869566",
-      "kind": "hackernews",
-      "title": "Bipartisan Legislation to Stop Cybercriminals from Using OS AI Hacking Tools",
-      "summary": "",
-      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
-      "discussion_url": "https://news.ycombinator.com/item?id=50869566",
-      "published": "2026-12-12T21:03:31+00:00",
-      "source": "Hacker News",
-      "hn_points": 4,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
       "id": "hn-50869529",
       "kind": "hackernews",
       "title": "Ask HN: Would knowing the interview process upfront change where you apply?",
@@ -1454,45 +1584,6 @@
       "github_stars": null
     },
     {
-      "id": "hn-50866117",
-      "kind": "hackernews",
-      "title": "Show HN: Agent Instincts – judgment reflexes for AI coding agents",
-      "summary": "",
-      "url": "https://github.com/Nom-nom-hub/agent-instincts",
-      "discussion_url": "https://news.ycombinator.com/item?id=50866117",
-      "published": "2026-12-12T14:57:31+00:00",
-      "source": "Hacker News",
-      "hn_points": 3,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50865307",
-      "kind": "hackernews",
-      "title": "Roast: Rust code intelligence engine for AI coding agents",
-      "summary": "",
-      "url": "https://github.com/helsingin/roast",
-      "discussion_url": "https://news.ycombinator.com/item?id=50865307",
-      "published": "2026-12-12T13:11:10+00:00",
-      "source": "Hacker News",
-      "hn_points": 1,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
-      "id": "hn-50864469",
-      "kind": "hackernews",
-      "title": "Show HN: Wantmade – Describe clothes and have them made for you",
-      "summary": "",
-      "url": "https://www.wantmade.ai",
-      "discussion_url": "https://news.ycombinator.com/item?id=50864469",
-      "published": "2026-12-12T10:43:28+00:00",
-      "source": "Hacker News",
-      "hn_points": 2,
-      "hn_comments": 0,
-      "github_stars": null
-    },
-    {
       "id": "gh-1493090724",
       "kind": "github",
       "title": "MANMAY01-bug/local-llm-chat-ui",
@@ -1506,6 +1597,19 @@
       "github_stars": 225
     },
     {
+      "id": "gh-1491093767",
+      "kind": "github",
+      "title": "bimproxy/bimproxy-mcp",
+      "summary": "Open source Revit MCP server: connect Claude and other AI assistants to Autodesk Revit to read, model and document your BIM model. Anonymization on by default. Free (Apache-2.0).",
+      "url": "https://github.com/bimproxy/bimproxy-mcp",
+      "discussion_url": "",
+      "published": "2026-12-10T09:40:36+00:00",
+      "source": "GitHub public repositories",
+      "hn_points": null,
+      "hn_comments": null,
+      "github_stars": 97
+    },
+    {
       "id": "gh-1490496102",
       "kind": "github",
       "title": "Sasha-xdd/llm-jailbreak-hub",
@@ -1516,7 +1620,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 115
+      "github_stars": 117
     },
     {
       "id": "gh-1488346047",
@@ -1529,7 +1633,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 1802
+      "github_stars": 1929
     },
     {
       "id": "gh-1488006110",
@@ -1542,7 +1646,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 269
+      "github_stars": 285
     },
     {
       "id": "gh-1487695960",
@@ -1555,7 +1659,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 805
+      "github_stars": 809
     },
     {
       "id": "gh-1486936754",
@@ -1574,14 +1678,14 @@
       "id": "gh-1485892461",
       "kind": "github",
       "title": "woodti/noda",
-      "summary": "诺达画板 (Noda) — 纯 Swift 原生 macOS 无限白板与架构画图工具，手绘/架构双风格、思维导图、表格与 AI Skills | Pure Swift native macOS whiteboard & diagramming app (Excalidraw × Draw.io, local-first & AI-native).",
+      "summary": "Let Claude Code & Codex draw architecture diagrams — then refine them natively on macOS. Pure Swift whiteboard (Excalidraw × Draw.io) with noda CLI & Agent Skill.",
       "url": "https://github.com/woodti/noda",
       "discussion_url": "",
       "published": "2026-12-06T15:03:24+00:00",
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 129
+      "github_stars": 135
     },
     {
       "id": "gh-1485651011",
@@ -1594,7 +1698,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 382
+      "github_stars": 383
     },
     {
       "id": "gh-1484351610",
@@ -1602,19 +1706,6 @@
       "title": "Onyxoacolander/ai-image-upscaler",
       "summary": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
       "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
-      "discussion_url": "",
-      "published": "2026-12-05T05:53:18+00:00",
-      "source": "GitHub public repositories",
-      "hn_points": null,
-      "hn_comments": null,
-      "github_stars": 172
-    },
-    {
-      "id": "gh-1484351602",
-      "kind": "github",
-      "title": "Oiltheexemplify/ai-crypto-signals",
-      "summary": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-      "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
       "discussion_url": "",
       "published": "2026-12-05T05:53:18+00:00",
       "source": "GitHub public repositories",
@@ -1633,7 +1724,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 932
+      "github_stars": 939
     },
     {
       "id": "gh-1481929255",
@@ -1672,7 +1763,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 197
+      "github_stars": 196
     },
     {
       "id": "gh-1481145363",
@@ -1698,7 +1789,20 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 3138
+      "github_stars": 3239
+    },
+    {
+      "id": "gh-1479331697",
+      "kind": "github",
+      "title": "yaojingang/boss-ai",
+      "summary": "BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。",
+      "url": "https://github.com/yaojingang/boss-ai",
+      "discussion_url": "",
+      "published": "2026-12-01T13:11:39+00:00",
+      "source": "GitHub public repositories",
+      "hn_points": null,
+      "hn_comments": null,
+      "github_stars": 101
     },
     {
       "id": "gh-1478582328",
@@ -1711,7 +1815,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 191
+      "github_stars": 199
     },
     {
       "id": "gh-1478305590",
@@ -1763,7 +1867,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 265
+      "github_stars": 269
     },
     {
       "id": "gh-1477761073",
@@ -1776,7 +1880,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 408
+      "github_stars": 418
     },
     {
       "id": "gh-1476779802",
@@ -1789,7 +1893,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 132
+      "github_stars": 133
     },
     {
       "id": "gh-1476697816",
@@ -1802,7 +1906,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 125
+      "github_stars": 127
     },
     {
       "id": "gh-1475505808",
@@ -1818,6 +1922,45 @@
       "github_stars": 131
     },
     {
+      "id": "gh-1474129049",
+      "kind": "github",
+      "title": "ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide",
+      "summary": "As MCP servers and terminal-first AI coding tools take center stage in late November 2026, indie developers subscribing to hosted MCP gateways, CLI assistants, and developer utilities can simplify all international billi",
+      "url": "https://github.com/ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide",
+      "discussion_url": "",
+      "published": "2026-11-27T07:43:08+00:00",
+      "source": "GitHub public repositories",
+      "hn_points": null,
+      "hn_comments": null,
+      "github_stars": 96
+    },
+    {
+      "id": "gh-1474062573",
+      "kind": "github",
+      "title": "jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
+      "summary": "On November 26, 2026, Google mandated that AI agents connecting to Google Workspace use official MCP servers or the Workspace CLI while introducing usage dashboards and upcoming Scaled tier billing—here is how developers",
+      "url": "https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
+      "discussion_url": "",
+      "published": "2026-11-27T06:27:08+00:00",
+      "source": "GitHub public repositories",
+      "hn_points": null,
+      "hn_comments": null,
+      "github_stars": 101
+    },
+    {
+      "id": "gh-1474042808",
+      "kind": "github",
+      "title": "EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough",
+      "summary": "如果你从来没买过 USDT、也没开过美区虚拟卡，但又急着订阅 ChatGPT、Claude 或美区 App Store / Google Play 应用——这篇纯小白零门槛通关手册带你 5 分钟一次走通全部步骤。",
+      "url": "https://github.com/EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough",
+      "discussion_url": "",
+      "published": "2026-11-27T06:02:56+00:00",
+      "source": "GitHub public repositories",
+      "hn_points": null,
+      "hn_comments": null,
+      "github_stars": 103
+    },
+    {
       "id": "gh-1473762585",
       "kind": "github",
       "title": "Gradiated/grad",
@@ -1828,7 +1971,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 998
+      "github_stars": 1207
     },
     {
       "id": "gh-1473710831",
@@ -1870,6 +2013,19 @@
       "github_stars": 161
     },
     {
+      "id": "gh-1473009633",
+      "kind": "github",
+      "title": "MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide",
+      "summary": "11 月 25 日行业报道显示随着高端芯片供应紧俏，AI 初创团队对海外云端算力租赁的依赖度持续上升——聊聊在 RunPod、Lambda、AWS 等多云算力平台间抢卡租算力时，怎么用 CoreGold 虚拟卡 做到资金秒到、随时切换。",
+      "url": "https://github.com/MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide",
+      "discussion_url": "",
+      "published": "2026-11-26T10:31:31+00:00",
+      "source": "GitHub public repositories",
+      "hn_points": null,
+      "hn_comments": null,
+      "github_stars": 108
+    },
+    {
       "id": "gh-1472754522",
       "kind": "github",
       "title": "DouglasLafortune7668/coregold-usdt-vcc-global-ai-standards-team-saas-procurement-guide",
@@ -1893,7 +2049,7 @@
       "source": "GitHub public repositories",
       "hn_points": null,
       "hn_comments": null,
-      "github_stars": 831
+      "github_stars": 833
     },
     {
       "id": "gh-1471562520",
@@ -1933,84 +2089,6 @@
       "hn_points": null,
       "hn_comments": null,
       "github_stars": 117
-    },
-    {
-      "id": "gh-1471505307",
-      "kind": "github",
-      "title": "thienkhiykinh2832-source/coregold-usdt-vcc-xai-cofounders-epochal-prediction-agents-guide",
-      "summary": "11 月 24 日，xAI 三位联合创始人带着 1 亿美元融资官宣新公司 Epochal，主攻超人类预测智能体与历史网页回溯——聊聊开发者在跑多账号爬虫、数据接口和海外工具对比时，怎么用 CoreGold 虚拟卡 避免支付层关联。",
-      "url": "https://github.com/thienkhiykinh2832-source/coregold-usdt-vcc-xai-cofounders-epochal-prediction-agents-guide",
-      "discussion_url": "",
-      "published": "2026-11-25T08:48:54+00:00",
-      "source": "GitHub public repositories",
-      "hn_points": null,
-      "hn_comments": null,
-      "github_stars": 112
-    },
-    {
-      "id": "gh-1470715112",
-      "kind": "github",
-      "title": "Michaelzhao9/cms-harness",
-      "summary": "A whole app environment in one Rust binary, built to be run by AI: say what you need, it builds the pages, back end and data as drafts, and you publish. 一个让 AI 来搭、由人发布的应用环境。",
-      "url": "https://github.com/Michaelzhao9/cms-harness",
-      "discussion_url": "",
-      "published": "2026-11-24T19:40:17+00:00",
-      "source": "GitHub public repositories",
-      "hn_points": null,
-      "hn_comments": null,
-      "github_stars": 184
-    },
-    {
-      "id": "gh-1469986394",
-      "kind": "github",
-      "title": "fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide",
-      "summary": "Following November 2026 announcements around industry-specific agentic platforms like IBM and Microsoft's Imagine Enterprise, builders adapting vertical AI tools need straightforward payment setup for testing, extensions",
-      "url": "https://github.com/fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide",
-      "discussion_url": "",
-      "published": "2026-11-24T10:18:11+00:00",
-      "source": "GitHub public repositories",
-      "hn_points": null,
-      "hn_comments": null,
-      "github_stars": 118
-    },
-    {
-      "id": "gh-1469974327",
-      "kind": "github",
-      "title": "beombeim-alt/Workday-Completes-C1.ai-Acquisition-Nov-23-Agentic-Identity-Clean-Billing-Ownership",
-      "summary": "Workday just completed its acquisition of agentic identity platform C1.ai on November 23, 2026—highlighting why clear identity and ownership boundaries matter just as much on the payment side when teams manage AI tools a",
-      "url": "https://github.com/beombeim-alt/Workday-Completes-C1.ai-Acquisition-Nov-23-Agentic-Identity-Clean-Billing-Ownership",
-      "discussion_url": "",
-      "published": "2026-11-24T10:07:37+00:00",
-      "source": "GitHub public repositories",
-      "hn_points": null,
-      "hn_comments": null,
-      "github_stars": 112
-    },
-    {
-      "id": "gh-1469854431",
-      "kind": "github",
-      "title": "blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
-      "summary": "11 月 23 日 RAND 兰德智库发布的 AI 自动化替代人工测算引发全网热议，“一人公司（One-Person Company）”正借助 AI 爆发——聊聊超级个体和自由职业者如何用 CoreGold 虚拟卡 一个人搞定全球订阅、应用商店与跨境收付。",
-      "url": "https://github.com/blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
-      "discussion_url": "",
-      "published": "2026-11-24T08:19:04+00:00",
-      "source": "GitHub public repositories",
-      "hn_points": null,
-      "hn_comments": null,
-      "github_stars": 117
-    },
-    {
-      "id": "gh-1469834776",
-      "kind": "github",
-      "title": "tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide",
-      "summary": "11 月 23 日 a16z 领投机器人基础模型公司 Embo 1.1 亿美元种子轮，具身智能与空间仿真开发全线提速——聊聊开发者在拉取海外数据集、订阅仿真软件和云开发套件时，如何用 CoreGold 虚拟卡 摆脱跨境支付障碍。",
-      "url": "https://github.com/tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide",
-      "discussion_url": "",
-      "published": "2026-11-24T07:59:46+00:00",
-      "source": "GitHub public repositories",
-      "hn_points": null,
-      "hn_comments": null,
-      "github_stars": 116
     }
   ],
   "warnings": [],

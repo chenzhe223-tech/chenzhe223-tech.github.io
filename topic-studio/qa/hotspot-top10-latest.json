@@ -1,10 +1,10 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-15T20:54:33+00:00",
-  "generated_at": "2026-12-15T20:54:37.570Z",
+  "source_synced_at": "2026-12-16T12:54:44+00:00",
+  "generated_at": "2026-12-16T12:54:48.881Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 182,
+  "available_sources": 187,
   "recommendations": [
     {
       "rank": 1,
@@ -18,24 +18,24 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 66,
+      "evidenceCount": 70,
       "channels": [
-        "Hacker News",
         "XNews",
+        "Hacker News",
         "AI Radar"
       ],
       "exampleSources": [
+        {
+          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "source": "XNews",
+          "published": "2026-12-15T00:00:00.000Z"
+        },
         {
           "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
           "url": "https://news.ycombinator.com/item?id=50891739",
           "source": "Hacker News",
           "published": "2026-12-14T15:50:47.000Z"
-        },
-        {
-          "title": "一天24小时里有23小时，Anthropic内部智能体把共享的GitHub额度用光了",
-          "url": "https://www.anthropic.com/research/multi-agent-governance",
-          "source": "XNews",
-          "published": "2026-12-09T00:00:00.000Z"
         }
       ]
     },
@@ -43,11 +43,11 @@
       "rank": 2,
       "id": "content",
       "name": "AI 创作、内容和视觉表达",
-      "score": 95,
+      "score": 94,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 24,
-        "observableDiscussion": 13,
+        "observableDiscussion": 12,
         "readerFit": 18,
         "sourceTrace": 10
       },
@@ -77,19 +77,20 @@
       "rank": 3,
       "id": "safety",
       "name": "AI 安全、隐私与可靠性",
-      "score": 88,
+      "score": 93,
       "editorial_breakdown": {
-        "freshness": 28,
-        "channelCoverage": 21,
+        "freshness": 30,
+        "channelCoverage": 24,
         "observableDiscussion": 11,
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 10,
+      "evidenceCount": 9,
       "channels": [
         "Hacker News",
         "GitHub Search",
-        "XNews"
+        "XNews",
+        "AI Radar"
       ],
       "exampleSources": [
         {
@@ -99,26 +100,59 @@
           "published": "2026-12-15T18:06:18.000Z"
         },
         {
-          "title": "Low estimated limb muscle as a fracture risk factor beyond usual risk and falls",
-          "url": "https://feldy.me/movement-pulse/less-muscle-more-fractures-beyond-bone-density",
-          "source": "Hacker News",
-          "published": "2026-12-15T14:07:26.000Z"
+          "title": "Sasha-xdd/llm-jailbreak-hub",
+          "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+          "source": "GitHub public repositories",
+          "published": "2026-12-09T21:57:01.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
-      "score": 83,
+      "id": "skills",
+      "name": "Skill 与 AI 工具技能化",
+      "score": 91,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 3,
+        "observableDiscussion": 11,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 43,
+      "evidenceCount": 16,
+      "channels": [
+        "AI Radar",
+        "GitHub Search",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "zzzf1ame/paper-check-skills",
+          "url": "https://github.com/zzzf1ame/paper-check-skills",
+          "source": "GitHub Skills",
+          "published": "2026-12-15T14:42:12.000Z"
+        },
+        {
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "source": "GitHub Skills",
+          "published": "2026-12-15T16:10:20.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
+      "score": 85,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 5,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 48,
       "channels": [
         "Hacker News",
         "XNews",
@@ -140,71 +174,7 @@
       ]
     },
     {
-      "rank": 5,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 83,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 6,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 27,
-      "channels": [
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "What AI coding agents leave behind in 20k popular GitHub repos",
-          "url": "https://offleash-sec.github.io/offleash",
-          "source": "Hacker News",
-          "published": "2026-12-15T13:55:22.000Z"
-        },
-        {
-          "title": "Show HN: Koi – Open-source Profound alternative, self-hostable",
-          "url": "https://github.com/koihq/koi",
-          "source": "Hacker News",
-          "published": "2026-12-15T12:46:22.000Z"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "id": "skills",
-      "name": "Skill 与 AI 工具技能化",
-      "score": 83,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 6,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 15,
-      "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "zzzf1ame/paper-check-skills",
-          "url": "https://github.com/zzzf1ame/paper-check-skills",
-          "source": "GitHub Skills",
-          "published": "2026-12-15T14:42:12.000Z"
-        },
-        {
-          "title": "mvanhorn/last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "source": "GitHub Skills",
-          "published": "2026-12-15T16:10:20.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "id": "verification",
       "name": "AI 可验证工程与质量验收",
       "score": 83,
@@ -215,7 +185,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 11,
+      "evidenceCount": 10,
       "channels": [
         "XNews",
         "AI Radar",
@@ -237,7 +207,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "robotics",
       "name": "具身智能与机器人走向现实",
       "score": 83,
@@ -269,18 +239,50 @@
       ]
     },
     {
+      "rank": 8,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 5,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 31,
+      "channels": [
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "What AI coding agents leave behind in 20k popular GitHub repos",
+          "url": "https://offleash-sec.github.io/offleash",
+          "source": "Hacker News",
+          "published": "2026-12-15T13:55:22.000Z"
+        },
+        {
+          "title": "Show HN: Koi – Open-source Profound alternative, self-hostable",
+          "url": "https://github.com/koihq/koi",
+          "source": "Hacker News",
+          "published": "2026-12-15T12:46:22.000Z"
+        }
+      ]
+    },
+    {
       "rank": 9,
       "id": "research",
       "name": "AI 科研与可验证发现",
-      "score": 80,
+      "score": 81,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 4,
+        "observableDiscussion": 5,
         "readerFit": 15,
         "sourceTrace": 10
       },
-      "evidenceCount": 14,
+      "evidenceCount": 15,
       "channels": [
         "XNews",
         "AI Radar",
@@ -294,10 +296,10 @@
           "published": "2026-12-07T00:00:00.000Z"
         },
         {
-          "title": "zzzf1ame/paper-check-skills",
-          "url": "https://github.com/zzzf1ame/paper-check-skills",
-          "source": "GitHub Skills",
-          "published": "2026-12-15T14:42:12.000Z"
+          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "source": "XNews",
+          "published": "2026-12-15T00:00:00.000Z"
         }
       ]
     },
@@ -313,7 +315,7 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 9,
+      "evidenceCount": 10,
       "channels": [
         "AI Radar",
         "Hacker News"
