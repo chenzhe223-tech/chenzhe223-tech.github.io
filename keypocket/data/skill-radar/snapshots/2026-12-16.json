@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-16",
-  "collectedAt": "2026-12-15T19:39:57.621Z",
+  "collectedAt": "2026-12-16T11:48:56.720Z",
   "source": "GitHub REST API repository search + recursive Git trees",
   "queryCount": 3,
   "candidatesChecked": 180,
@@ -14,9 +14,9 @@
       "repoName": "rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 500404,
-      "forks": 120033,
-      "openIssues": 1054,
+      "stars": 501205,
+      "forks": 120148,
+      "openIssues": 1071,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -40,8 +40,8 @@
         "touhou",
         "typescript"
       ],
-      "pushedAt": "2026-12-15T19:38:23Z",
-      "updatedAt": "2026-12-15T19:39:39Z",
+      "pushedAt": "2026-12-16T11:47:26Z",
+      "updatedAt": "2026-12-16T11:48:44Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -56,7 +56,7 @@
         ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:50.455Z"
+      "verifiedAt": "2026-12-16T11:48:49.798Z"
     },
     {
       "id": 1148788086,
@@ -65,13 +65,13 @@
       "repoName": "skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 348085,
-      "forks": 29568,
-      "openIssues": 228,
+      "stars": 348966,
+      "forks": 29641,
+      "openIssues": 226,
       "language": "Shell",
       "topics": [],
-      "pushedAt": "2026-12-15T13:20:28Z",
-      "updatedAt": "2026-12-15T19:39:02Z",
+      "pushedAt": "2026-12-16T08:07:36Z",
+      "updatedAt": "2026-12-16T11:47:44Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -90,7 +90,7 @@
         "skills/engineering/research/SKILL.md"
       ],
       "readmeRelevance": 65,
-      "verifiedAt": "2026-12-15T19:39:50.187Z"
+      "verifiedAt": "2026-12-16T11:48:49.496Z"
     },
     {
       "id": 1073224795,
@@ -99,9 +99,9 @@
       "repoName": "superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 338406,
-      "forks": 30200,
-      "openIssues": 242,
+      "stars": 338930,
+      "forks": 30238,
+      "openIssues": 243,
       "language": "Shell",
       "topics": [
         "ai",
@@ -113,8 +113,8 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "pushedAt": "2026-12-12T00:33:23Z",
-      "updatedAt": "2026-12-15T19:38:19Z",
+      "pushedAt": "2026-12-15T23:21:03Z",
+      "updatedAt": "2026-12-16T11:48:34Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -133,7 +133,7 @@
         "skills/using-superpowers/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:50.213Z"
+      "verifiedAt": "2026-12-16T11:48:49.557Z"
     },
     {
       "id": 1136590548,
@@ -142,9 +142,9 @@
       "repoName": "ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 323365,
-      "forks": 47301,
-      "openIssues": 281,
+      "stars": 323727,
+      "forks": 47345,
+      "openIssues": 284,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -156,8 +156,8 @@
         "mcp",
         "productivity"
       ],
-      "pushedAt": "2026-12-15T13:35:58Z",
-      "updatedAt": "2026-12-15T19:39:13Z",
+      "pushedAt": "2026-12-16T02:51:03Z",
+      "updatedAt": "2026-12-16T11:43:26Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -176,7 +176,7 @@
         ".agents/skills/competitive-platform-analysis/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:50.326Z"
+      "verifiedAt": "2026-12-16T11:48:49.659Z"
     },
     {
       "id": 787076358,
@@ -185,9 +185,9 @@
       "repoName": "firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 220691,
-      "forks": 11628,
-      "openIssues": 948,
+      "stars": 220922,
+      "forks": 11637,
+      "openIssues": 962,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -210,8 +210,8 @@
         "web-search",
         "webscraping"
       ],
-      "pushedAt": "2026-12-15T17:44:21Z",
-      "updatedAt": "2026-12-15T19:29:14Z",
+      "pushedAt": "2026-12-16T07:11:35Z",
+      "updatedAt": "2026-12-16T11:39:34Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -223,7 +223,7 @@
         "skills/firecrawl-build/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:50.338Z"
+      "verifiedAt": "2026-12-16T11:48:49.575Z"
     },
     {
       "id": 1266797999,
@@ -232,9 +232,9 @@
       "repoName": "ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 213805,
-      "forks": 12685,
-      "openIssues": 387,
+      "stars": 214336,
+      "forks": 12732,
+      "openIssues": 401,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -249,7 +249,7 @@
         "yagni"
       ],
       "pushedAt": "2026-12-14T17:44:57Z",
-      "updatedAt": "2026-12-15T19:34:32Z",
+      "updatedAt": "2026-12-16T11:48:21Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -268,7 +268,7 @@
         "skills/ponytail-review/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:50.186Z"
+      "verifiedAt": "2026-12-16T11:48:49.529Z"
     },
     {
       "id": 1061953414,
@@ -277,15 +277,15 @@
       "repoName": "skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
-      "stars": 208375,
-      "forks": 24406,
-      "openIssues": 1631,
+      "stars": 208585,
+      "forks": 24426,
+      "openIssues": 1628,
       "language": "Python",
       "topics": [
         "agent-skills"
       ],
       "pushedAt": "2026-12-04T17:29:03Z",
-      "updatedAt": "2026-12-15T19:38:22Z",
+      "updatedAt": "2026-12-16T11:47:02Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -304,7 +304,7 @@
         "skills/pdf/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:50.353Z"
+      "verifiedAt": "2026-12-16T11:48:49.699Z"
     },
     {
       "id": 1106996539,
@@ -313,9 +313,9 @@
       "repoName": "ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 164093,
-      "forks": 17223,
-      "openIssues": 96,
+      "stars": 164344,
+      "forks": 17247,
+      "openIssues": 94,
       "language": "Python",
       "topics": [
         "ai-skills",
@@ -338,8 +338,8 @@
         "uikit",
         "windsurf-ai"
       ],
-      "pushedAt": "2026-12-15T19:05:39Z",
-      "updatedAt": "2026-12-15T19:39:11Z",
+      "pushedAt": "2026-12-16T10:04:44Z",
+      "updatedAt": "2026-12-16T11:46:59Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -358,7 +358,7 @@
         "cli/assets/skills/slides/SKILL.md"
       ],
       "readmeRelevance": 85,
-      "verifiedAt": "2026-12-15T19:39:50.488Z"
+      "verifiedAt": "2026-12-16T11:48:49.848Z"
     },
     {
       "id": 1200597263,
@@ -367,9 +367,9 @@
       "repoName": "graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 161319,
-      "forks": 15571,
-      "openIssues": 2016,
+      "stars": 161566,
+      "forks": 15600,
+      "openIssues": 2019,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -394,7 +394,7 @@
         "tree-sitter"
       ],
       "pushedAt": "2026-12-13T21:58:48Z",
-      "updatedAt": "2026-12-15T19:37:33Z",
+      "updatedAt": "2026-12-16T11:47:17Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "v8",
@@ -402,7 +402,7 @@
         "skills/graphify/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:50.570Z"
+      "verifiedAt": "2026-12-16T11:48:49.829Z"
     },
     {
       "id": 1179264259,
@@ -411,9 +411,9 @@
       "repoName": "gstack",
       "url": "https://github.com/garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-      "stars": 144179,
-      "forks": 21407,
-      "openIssues": 50,
+      "stars": 144294,
+      "forks": 21422,
+      "openIssues": 61,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -422,8 +422,8 @@
         "code-review",
         "codex"
       ],
-      "pushedAt": "2026-12-15T19:37:11Z",
-      "updatedAt": "2026-12-15T19:32:18Z",
+      "pushedAt": "2026-12-16T11:44:08Z",
+      "updatedAt": "2026-12-16T11:46:57Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -436,7 +436,7 @@
         "qm/sandbox/skills/gstack-review/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:50.750Z"
+      "verifiedAt": "2026-12-16T11:48:50.038Z"
     },
     {
       "id": 1162099055,
@@ -445,8 +445,8 @@
       "repoName": "taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "stars": 129610,
-      "forks": 8793,
+      "stars": 129828,
+      "forks": 8806,
       "openIssues": 40,
       "language": "JavaScript",
       "topics": [
@@ -462,8 +462,8 @@
         "ui-design",
         "web-design"
       ],
-      "pushedAt": "2026-12-15T16:03:03Z",
-      "updatedAt": "2026-12-15T19:32:25Z",
+      "pushedAt": "2026-12-16T11:27:42Z",
+      "updatedAt": "2026-12-16T11:44:42Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -471,7 +471,7 @@
         "skills/taste-skill/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:50.700Z"
+      "verifiedAt": "2026-12-16T11:48:50.064Z"
     },
     {
       "id": 1206390571,
@@ -480,9 +480,9 @@
       "repoName": "VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "stars": 128421,
-      "forks": 14449,
-      "openIssues": 67,
+      "stars": 128722,
+      "forks": 14480,
+      "openIssues": 71,
       "language": "Python",
       "topics": [
         "ai",
@@ -506,7 +506,7 @@
         "workflow"
       ],
       "pushedAt": "2026-12-14T17:46:50Z",
-      "updatedAt": "2026-12-15T19:32:31Z",
+      "updatedAt": "2026-12-16T11:46:34Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -517,7 +517,7 @@
         "skills/voicestudio/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:50.888Z"
+      "verifiedAt": "2026-12-16T11:48:50.115Z"
     },
     {
       "id": 1097346685,
@@ -526,9 +526,9 @@
       "repoName": "impeccable",
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "stars": 126885,
-      "forks": 7743,
-      "openIssues": 89,
+      "stars": 127130,
+      "forks": 7758,
+      "openIssues": 71,
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -537,8 +537,8 @@
         "design",
         "slop"
       ],
-      "pushedAt": "2026-12-15T19:29:49Z",
-      "updatedAt": "2026-12-15T19:31:32Z",
+      "pushedAt": "2026-12-16T06:15:49Z",
+      "updatedAt": "2026-12-16T11:42:37Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -557,7 +557,7 @@
         ".opencode/skills/impeccable/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:50.827Z"
+      "verifiedAt": "2026-12-16T11:48:50.238Z"
     },
     {
       "id": 1158722119,
@@ -566,9 +566,9 @@
       "repoName": "agent-skills",
       "url": "https://github.com/addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
-      "stars": 124946,
-      "forks": 13025,
-      "openIssues": 125,
+      "stars": 125174,
+      "forks": 13049,
+      "openIssues": 133,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -579,7 +579,7 @@
         "skills"
       ],
       "pushedAt": "2026-12-03T05:46:19Z",
-      "updatedAt": "2026-12-15T19:39:32Z",
+      "updatedAt": "2026-12-16T11:37:58Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -598,7 +598,7 @@
         "skills/doubt-driven-development/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:50.806Z"
+      "verifiedAt": "2026-12-16T11:48:50.079Z"
     },
     {
       "id": 1170821064,
@@ -607,9 +607,9 @@
       "repoName": "paperclip",
       "url": "https://github.com/paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
-      "stars": 122142,
-      "forks": 20415,
-      "openIssues": 6791,
+      "stars": 122301,
+      "forks": 20440,
+      "openIssues": 6722,
       "language": "TypeScript",
       "topics": [
         "acpx",
@@ -633,8 +633,8 @@
         "project-management",
         "workflow-automation"
       ],
-      "pushedAt": "2026-12-15T19:37:59Z",
-      "updatedAt": "2026-12-15T19:39:29Z",
+      "pushedAt": "2026-12-16T11:36:13Z",
+      "updatedAt": "2026-12-16T11:47:22Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "master",
@@ -653,7 +653,7 @@
         ".agents/skills/create-verification-skill/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:51.279Z"
+      "verifiedAt": "2026-12-16T11:48:50.474Z"
     },
     {
       "id": 1223170290,
@@ -662,9 +662,9 @@
       "repoName": "open-design",
       "url": "https://github.com/nexu-io/open-design",
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "stars": 112337,
-      "forks": 12611,
-      "openIssues": 1613,
+      "stars": 112410,
+      "forks": 12614,
+      "openIssues": 1620,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -688,8 +688,8 @@
         "ui-generator",
         "vibe-coding"
       ],
-      "pushedAt": "2026-12-15T18:05:23Z",
-      "updatedAt": "2026-12-15T19:36:01Z",
+      "pushedAt": "2026-12-16T11:43:04Z",
+      "updatedAt": "2026-12-16T11:38:56Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -708,7 +708,7 @@
         "skills/brainstorming/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:51.245Z"
+      "verifiedAt": "2026-12-16T11:48:50.564Z"
     },
     {
       "id": 1211139949,
@@ -717,9 +717,9 @@
       "repoName": "archify",
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 110840,
-      "forks": 7607,
-      "openIssues": 382,
+      "stars": 111256,
+      "forks": 7639,
+      "openIssues": 381,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -743,8 +743,8 @@
         "system-design",
         "visualization"
       ],
-      "pushedAt": "2026-12-15T17:48:23Z",
-      "updatedAt": "2026-12-15T19:33:15Z",
+      "pushedAt": "2026-12-16T01:25:17Z",
+      "updatedAt": "2026-12-16T11:39:49Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -755,7 +755,7 @@
         ".agents/skills/test-value/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:50.989Z"
+      "verifiedAt": "2026-12-16T11:48:50.309Z"
     },
     {
       "id": 1177402105,
@@ -764,9 +764,9 @@
       "repoName": "hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 106417,
-      "forks": 10067,
-      "openIssues": 311,
+      "stars": 107785,
+      "forks": 10152,
+      "openIssues": 325,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -790,8 +790,8 @@
         "video-editor",
         "video-generation"
       ],
-      "pushedAt": "2026-12-15T19:37:28Z",
-      "updatedAt": "2026-12-15T19:39:10Z",
+      "pushedAt": "2026-12-16T11:45:19Z",
+      "updatedAt": "2026-12-16T11:48:38Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -810,7 +810,7 @@
         ".claude/skills/seam-craft/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:51.298Z"
+      "verifiedAt": "2026-12-16T11:48:50.649Z"
     },
     {
       "id": 1182081931,
@@ -819,9 +819,9 @@
       "repoName": "Understand-Anything",
       "url": "https://github.com/KnowifyLab/Understand-Anything",
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-      "stars": 96530,
-      "forks": 8205,
-      "openIssues": 390,
+      "stars": 96633,
+      "forks": 8211,
+      "openIssues": 381,
       "language": "TypeScript",
       "topics": [
         "antigravity-skills",
@@ -842,8 +842,8 @@
         "understandcode",
         "vibe-coding"
       ],
-      "pushedAt": "2026-12-15T19:24:24Z",
-      "updatedAt": "2026-12-15T19:37:59Z",
+      "pushedAt": "2026-12-16T07:41:41Z",
+      "updatedAt": "2026-12-16T11:23:42Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -860,7 +860,7 @@
         "understand-anything-plugin/skills/understand/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:51.064Z"
+      "verifiedAt": "2026-12-16T11:48:50.387Z"
     },
     {
       "id": 730534580,
@@ -869,9 +869,9 @@
       "repoName": "ragflow",
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "stars": 95564,
-      "forks": 11615,
-      "openIssues": 1237,
+      "stars": 95593,
+      "forks": 11622,
+      "openIssues": 1251,
       "language": "Go",
       "topics": [
         "agent-harness",
@@ -891,8 +891,8 @@
         "retrieval-harness",
         "search-harness"
       ],
-      "pushedAt": "2026-12-15T15:01:49Z",
-      "updatedAt": "2026-12-15T18:47:35Z",
+      "pushedAt": "2026-12-16T11:26:07Z",
+      "updatedAt": "2026-12-16T11:05:57Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -904,7 +904,7 @@
         "plugins/ragflow/skills/ragflow-python-sdk/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:51.317Z"
+      "verifiedAt": "2026-12-16T11:48:50.620Z"
     },
     {
       "id": 1130564872,
@@ -913,9 +913,9 @@
       "repoName": "worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "stars": 94962,
-      "forks": 14771,
-      "openIssues": 372,
+      "stars": 95129,
+      "forks": 14785,
+      "openIssues": 370,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -932,8 +932,8 @@
         "palantir",
         "situation"
       ],
-      "pushedAt": "2026-12-15T19:39:16Z",
-      "updatedAt": "2026-12-15T19:30:20Z",
+      "pushedAt": "2026-12-16T10:19:47Z",
+      "updatedAt": "2026-12-16T11:48:03Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -952,7 +952,7 @@
         "antigravity-plugin/skills/hazard-watch/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:51.466Z"
+      "verifiedAt": "2026-12-16T11:48:50.798Z"
     },
     {
       "id": 1157102282,
@@ -961,9 +961,9 @@
       "repoName": "OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "stars": 94267,
-      "forks": 14967,
-      "openIssues": 1350,
+      "stars": 94379,
+      "forks": 14992,
+      "openIssues": 1140,
       "language": "TypeScript",
       "topics": [
         "a2a",
@@ -987,8 +987,8 @@
         "qwen",
         "token-saver"
       ],
-      "pushedAt": "2026-12-15T19:18:15Z",
-      "updatedAt": "2026-12-15T19:39:23Z",
+      "pushedAt": "2026-12-16T11:46:47Z",
+      "updatedAt": "2026-12-16T11:46:58Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "release/v3.8.56",
@@ -1007,7 +1007,7 @@
         "skills/cli-models/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:51.979Z"
+      "verifiedAt": "2026-12-16T11:48:51.233Z"
     },
     {
       "id": 1201476594,
@@ -1015,35 +1015,35 @@
       "owner": "career-ops-hq",
       "repoName": "career-ops",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
-      "stars": 88734,
-      "forks": 16113,
-      "openIssues": 726,
+      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+      "stars": 88877,
+      "forks": 16139,
+      "openIssues": 745,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
         "ai-agent",
         "ai-job-search",
         "ats",
-        "career",
         "career-ops",
         "claude-code",
         "claude-code-plugin",
         "claude-plugin",
         "cover-letter",
-        "cv",
         "gemini-cli-extension",
         "good-first-issue",
         "interview-preparation",
         "job-application",
+        "job-board",
         "job-hunting",
         "job-search",
         "job-search-tools",
+        "mcp",
         "open-source",
         "resume"
       ],
-      "pushedAt": "2026-12-15T16:09:33Z",
-      "updatedAt": "2026-12-15T19:37:02Z",
+      "pushedAt": "2026-12-16T11:23:04Z",
+      "updatedAt": "2026-12-16T11:41:53Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1061,7 +1061,7 @@
         "openai-directory/skills/career-ops/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:51.416Z"
+      "verifiedAt": "2026-12-16T11:48:50.785Z"
     },
     {
       "id": 1195360525,
@@ -1070,9 +1070,9 @@
       "repoName": "OpenMontage",
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-      "stars": 88546,
-      "forks": 12112,
-      "openIssues": 368,
+      "stars": 88875,
+      "forks": 12148,
+      "openIssues": 379,
       "language": "Python",
       "topics": [
         "agent",
@@ -1095,8 +1095,8 @@
         "video-generation",
         "video-production"
       ],
-      "pushedAt": "2026-12-15T17:20:17Z",
-      "updatedAt": "2026-12-15T19:39:01Z",
+      "pushedAt": "2026-12-16T00:43:17Z",
+      "updatedAt": "2026-12-16T11:34:03Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1115,7 +1115,7 @@
         ".agents/skills/character-animation-qa/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:51.507Z"
+      "verifiedAt": "2026-12-16T11:48:50.761Z"
     },
     {
       "id": 1273427276,
@@ -1124,13 +1124,13 @@
       "repoName": "security-audit-skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "stars": 87946,
-      "forks": 6242,
-      "openIssues": 31,
+      "stars": 88154,
+      "forks": 6258,
+      "openIssues": 28,
       "language": "JavaScript",
       "topics": [],
-      "pushedAt": "2026-12-15T11:14:46Z",
-      "updatedAt": "2026-12-15T19:33:11Z",
+      "pushedAt": "2026-12-16T10:56:27Z",
+      "updatedAt": "2026-12-16T11:43:37Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1138,7 +1138,7 @@
         "skills/security-audit/SKILL.md"
       ],
       "readmeRelevance": 65,
-      "verifiedAt": "2026-12-15T19:39:51.511Z"
+      "verifiedAt": "2026-12-16T11:48:50.802Z"
     },
     {
       "id": 643445235,
@@ -1147,9 +1147,9 @@
       "repoName": "lobehub",
       "url": "https://github.com/lobehub/lobehub",
       "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-      "stars": 86706,
-      "forks": 16423,
-      "openIssues": 1389,
+      "stars": 86712,
+      "forks": 16430,
+      "openIssues": 1398,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -1163,8 +1163,8 @@
         "super-agent",
         "task-management"
       ],
-      "pushedAt": "2026-12-15T18:49:40Z",
-      "updatedAt": "2026-12-15T19:22:32Z",
+      "pushedAt": "2026-12-16T11:22:46Z",
+      "updatedAt": "2026-12-16T09:25:38Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "canary",
@@ -1183,7 +1183,7 @@
         ".agents/skills/cleanup-git-worktrees/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:52.074Z"
+      "verifiedAt": "2026-12-16T11:48:51.438Z"
     },
     {
       "id": 765083837,
@@ -1192,9 +1192,9 @@
       "repoName": "MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "stars": 85242,
-      "forks": 7009,
-      "openIssues": 13,
+      "stars": 85274,
+      "forks": 7013,
+      "openIssues": 15,
       "language": "Python",
       "topics": [
         "ai4science",
@@ -1214,8 +1214,8 @@
         "python",
         "xlsx"
       ],
-      "pushedAt": "2026-12-15T18:28:03Z",
-      "updatedAt": "2026-12-15T19:08:21Z",
+      "pushedAt": "2026-12-16T09:20:23Z",
+      "updatedAt": "2026-12-16T11:47:21Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "master",
@@ -1223,7 +1223,7 @@
         "skills/mineru/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:51.569Z"
+      "verifiedAt": "2026-12-16T11:48:50.860Z"
     },
     {
       "id": 1113573066,
@@ -1232,8 +1232,8 @@
       "repoName": "ppt-master",
       "url": "https://github.com/hugohe3/ppt-master",
       "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-      "stars": 84868,
-      "forks": 6559,
+      "stars": 85026,
+      "forks": 6565,
       "openIssues": 1,
       "language": "Python",
       "topics": [
@@ -1249,7 +1249,7 @@
         "slides"
       ],
       "pushedAt": "2026-12-15T14:40:54Z",
-      "updatedAt": "2026-12-15T19:33:37Z",
+      "updatedAt": "2026-12-16T11:39:55Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1257,7 +1257,7 @@
         "skills/ppt-master/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:51.740Z"
+      "verifiedAt": "2026-12-16T11:48:51.253Z"
     },
     {
       "id": 1140843380,
@@ -1266,9 +1266,9 @@
       "repoName": "last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "stars": 84726,
-      "forks": 7685,
-      "openIssues": 56,
+      "stars": 84934,
+      "forks": 7706,
+      "openIssues": 57,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1292,8 +1292,8 @@
         "twitter",
         "youtube"
       ],
-      "pushedAt": "2026-12-15T10:56:12Z",
-      "updatedAt": "2026-12-15T19:32:12Z",
+      "pushedAt": "2026-12-16T06:26:29Z",
+      "updatedAt": "2026-12-16T11:47:06Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1301,7 +1301,7 @@
         "skills/last30days/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:51.646Z"
+      "verifiedAt": "2026-12-16T11:48:51.011Z"
     },
     {
       "id": 1212769188,
@@ -1310,9 +1310,9 @@
       "repoName": "diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "stars": 82290,
-      "forks": 5681,
-      "openIssues": 38,
+      "stars": 82424,
+      "forks": 5690,
+      "openIssues": 33,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -1324,8 +1324,8 @@
         "mermaid",
         "svg"
       ],
-      "pushedAt": "2026-12-14T10:47:14Z",
-      "updatedAt": "2026-12-15T19:37:03Z",
+      "pushedAt": "2026-12-16T00:51:18Z",
+      "updatedAt": "2026-12-16T11:44:21Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1333,7 +1333,7 @@
         "skills/diagram-design/SKILL.md"
       ],
       "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:51.766Z"
+      "verifiedAt": "2026-12-16T11:48:51.047Z"
     },
     {
       "id": 1136666433,
@@ -1342,8 +1342,8 @@
       "repoName": "humanizer",
       "url": "https://github.com/blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
-      "stars": 81080,
-      "forks": 6443,
+      "stars": 81286,
+      "forks": 6461,
       "openIssues": 5,
       "language": "Python",
       "topics": [
@@ -1362,7 +1362,7 @@
         "writing-tools"
       ],
       "pushedAt": "2026-12-13T07:49:04Z",
-      "updatedAt": "2026-12-15T19:35:34Z",
+      "updatedAt": "2026-12-16T11:38:42Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1371,7 +1371,7 @@
         "skills/humanizer/SKILL.md"
       ],
       "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:51.854Z"
+      "verifiedAt": "2026-12-16T11:48:51.235Z"
     },
     {
       "id": 1032808806,
@@ -1380,9 +1380,9 @@
       "repoName": "strix",
       "url": "https://github.com/usestrix/strix",
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
-      "stars": 80584,
-      "forks": 9408,
-      "openIssues": 744,
+      "stars": 80683,
+      "forks": 9425,
+      "openIssues": 746,
       "language": "Python",
       "topics": [
         "agents",
@@ -1406,8 +1406,8 @@
         "security",
         "security-automation"
       ],
-      "pushedAt": "2026-12-15T06:55:33Z",
-      "updatedAt": "2026-12-15T19:36:11Z",
+      "pushedAt": "2026-12-16T04:55:41Z",
+      "updatedAt": "2026-12-16T11:32:25Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1423,7 +1423,7 @@
         "skills/web-app-penetration-testing/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:51.988Z"
+      "verifiedAt": "2026-12-16T11:48:51.293Z"
     },
     {
       "id": 274495425,
@@ -1432,17 +1432,17 @@
       "repoName": "remotion",
       "url": "https://github.com/remotion-dev/remotion",
       "description": "🎥      Make videos programmatically with React",
-      "stars": 79669,
-      "forks": 6976,
-      "openIssues": 218,
+      "stars": 79784,
+      "forks": 6992,
+      "openIssues": 244,
       "language": "TypeScript",
       "topics": [
         "javascript",
         "react",
         "video"
       ],
-      "pushedAt": "2026-12-15T19:32:57Z",
-      "updatedAt": "2026-12-15T19:11:11Z",
+      "pushedAt": "2026-12-16T11:20:00Z",
+      "updatedAt": "2026-12-16T11:46:16Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1461,7 +1461,7 @@
         ".agents/skills/deprecate-api/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:52.296Z"
+      "verifiedAt": "2026-12-16T11:48:51.559Z"
     },
     {
       "id": 1131513930,
@@ -1470,9 +1470,9 @@
       "repoName": "daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 77376,
-      "forks": 60040,
-      "openIssues": 47,
+      "stars": 77406,
+      "forks": 60055,
+      "openIssues": 51,
       "language": "Python",
       "topics": [
         "a-stock",
@@ -1484,7 +1484,7 @@
         "quantitative-trading"
       ],
       "pushedAt": "2026-12-13T15:44:59Z",
-      "updatedAt": "2026-12-15T16:52:55Z",
+      "updatedAt": "2026-12-16T11:33:46Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1499,7 +1499,7 @@
         "plugin/skills/stock_analyzer/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:52.113Z"
+      "verifiedAt": "2026-12-16T11:48:51.444Z"
     },
     {
       "id": 1185389803,
@@ -1508,9 +1508,9 @@
       "repoName": "ai-job-search",
       "url": "https://github.com/ai-job-search-dev/ai-job-search",
       "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
-      "stars": 76134,
-      "forks": 24031,
-      "openIssues": 30,
+      "stars": 76254,
+      "forks": 24053,
+      "openIssues": 9,
       "language": "Python",
       "topics": [
         "ai",
@@ -1526,8 +1526,8 @@
         "latex",
         "resume"
       ],
-      "pushedAt": "2026-12-14T06:05:02Z",
-      "updatedAt": "2026-12-15T19:30:53Z",
+      "pushedAt": "2026-12-16T05:49:06Z",
+      "updatedAt": "2026-12-16T11:38:12Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "master",
@@ -1537,7 +1537,7 @@
         ".claude/skills/upskill/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:52.147Z"
+      "verifiedAt": "2026-12-16T11:48:51.479Z"
     },
     {
       "id": 107111421,
@@ -1546,7 +1546,7 @@
       "repoName": "Front-End-Checklist",
       "url": "https://github.com/thedaviddias/Front-End-Checklist",
       "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
-      "stars": 75022,
+      "stars": 75027,
       "forks": 6768,
       "openIssues": 27,
       "language": "MDX",
@@ -1568,7 +1568,7 @@
         "web-development"
       ],
       "pushedAt": "2026-12-06T02:09:53Z",
-      "updatedAt": "2026-12-15T18:54:50Z",
+      "updatedAt": "2026-12-16T11:12:43Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1587,7 +1587,7 @@
         "skills/ai-content/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:52.305Z"
+      "verifiedAt": "2026-12-16T11:48:51.525Z"
     },
     {
       "id": 1176011916,
@@ -1596,13 +1596,13 @@
       "repoName": "CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "stars": 73845,
-      "forks": 6800,
-      "openIssues": 437,
+      "stars": 74039,
+      "forks": 6818,
+      "openIssues": 440,
       "language": "Python",
       "topics": [],
       "pushedAt": "2026-11-20T10:05:15Z",
-      "updatedAt": "2026-12-15T19:38:32Z",
+      "updatedAt": "2026-12-16T11:47:04Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1621,7 +1621,7 @@
         "cloudcompare/agent-harness/cli_anything/cloudcompare/skills/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:52.221Z"
+      "verifiedAt": "2026-12-16T11:48:51.568Z"
     },
     {
       "id": 1222917575,
@@ -1630,13 +1630,13 @@
       "repoName": "hallmark",
       "url": "https://github.com/Nutlope/hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "stars": 70546,
-      "forks": 4022,
-      "openIssues": 91,
+      "stars": 70707,
+      "forks": 4028,
+      "openIssues": 92,
       "language": "CSS",
       "topics": [],
       "pushedAt": "2026-11-11T11:56:16Z",
-      "updatedAt": "2026-12-15T19:37:49Z",
+      "updatedAt": "2026-12-16T11:45:42Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1644,56 +1644,7 @@
         "skills/hallmark/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:52.309Z"
-    },
-    {
-      "id": 656099147,
-      "fullName": "mem0ai/mem0",
-      "owner": "mem0ai",
-      "repoName": "mem0",
-      "url": "https://github.com/mem0ai/mem0",
-      "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-      "stars": 70530,
-      "forks": 8436,
-      "openIssues": 1193,
-      "language": "Python",
-      "topics": [
-        "agentic-memory",
-        "agentic-memory-system",
-        "agents",
-        "ai",
-        "ai-agents",
-        "chatgpt",
-        "genai",
-        "llm",
-        "long-term-memory",
-        "memory",
-        "memory-management",
-        "python",
-        "rag",
-        "state-management"
-      ],
-      "pushedAt": "2026-12-11T12:50:25Z",
-      "updatedAt": "2026-12-15T19:16:26Z",
-      "archived": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "skillFiles": [
-        "integrations/antigravity-plugin/skills/forget/SKILL.md",
-        "integrations/antigravity-plugin/skills/pause/SKILL.md",
-        "integrations/antigravity-plugin/skills/remember/SKILL.md",
-        "integrations/antigravity-plugin/skills/resume/SKILL.md",
-        "integrations/antigravity-plugin/skills/search/SKILL.md",
-        "integrations/antigravity-plugin/skills/status/SKILL.md",
-        "integrations/claude-code-plugin/skills/forget/SKILL.md",
-        "integrations/claude-code-plugin/skills/pause/SKILL.md",
-        "integrations/claude-code-plugin/skills/remember/SKILL.md",
-        "integrations/claude-code-plugin/skills/resume/SKILL.md",
-        "integrations/claude-code-plugin/skills/search/SKILL.md",
-        "integrations/claude-code-plugin/skills/status/SKILL.md"
-      ],
-      "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:52.365Z"
+      "verifiedAt": "2026-12-16T11:48:51.673Z"
     },
     {
       "id": 1087192965,
@@ -1702,9 +1653,9 @@
       "repoName": "claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 70271,
-      "forks": 6956,
-      "openIssues": 58,
+      "stars": 70667,
+      "forks": 6989,
+      "openIssues": 59,
       "language": "HTML",
       "topics": [
         "agentic-ai",
@@ -1728,8 +1679,8 @@
         "pakistani-developer",
         "vibe-coding"
       ],
-      "pushedAt": "2026-12-15T06:33:14Z",
-      "updatedAt": "2026-12-15T19:36:02Z",
+      "pushedAt": "2026-12-16T06:33:30Z",
+      "updatedAt": "2026-12-16T11:43:59Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1745,7 +1696,56 @@
         "agent-teams/.claude/skills/time-svg-creator/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:52.362Z"
+      "verifiedAt": "2026-12-16T11:48:51.699Z"
+    },
+    {
+      "id": 656099147,
+      "fullName": "mem0ai/mem0",
+      "owner": "mem0ai",
+      "repoName": "mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+      "stars": 70574,
+      "forks": 8445,
+      "openIssues": 1195,
+      "language": "Python",
+      "topics": [
+        "agentic-memory",
+        "agentic-memory-system",
+        "agents",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "genai",
+        "llm",
+        "long-term-memory",
+        "memory",
+        "memory-management",
+        "python",
+        "rag",
+        "state-management"
+      ],
+      "pushedAt": "2026-12-16T11:30:24Z",
+      "updatedAt": "2026-12-16T11:44:59Z",
+      "archived": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "skillFiles": [
+        "integrations/antigravity-plugin/skills/forget/SKILL.md",
+        "integrations/antigravity-plugin/skills/pause/SKILL.md",
+        "integrations/antigravity-plugin/skills/remember/SKILL.md",
+        "integrations/antigravity-plugin/skills/resume/SKILL.md",
+        "integrations/antigravity-plugin/skills/search/SKILL.md",
+        "integrations/antigravity-plugin/skills/status/SKILL.md",
+        "integrations/claude-code-plugin/skills/forget/SKILL.md",
+        "integrations/claude-code-plugin/skills/pause/SKILL.md",
+        "integrations/claude-code-plugin/skills/remember/SKILL.md",
+        "integrations/claude-code-plugin/skills/resume/SKILL.md",
+        "integrations/claude-code-plugin/skills/search/SKILL.md",
+        "integrations/claude-code-plugin/skills/status/SKILL.md"
+      ],
+      "readmeRelevance": 75,
+      "verifiedAt": "2026-12-16T11:48:51.781Z"
     },
     {
       "id": 1238120057,
@@ -1754,8 +1754,8 @@
       "repoName": "i-have-adhd",
       "url": "https://github.com/ayghri/i-have-adhd",
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "stars": 66610,
-      "forks": 3933,
+      "stars": 66714,
+      "forks": 3940,
       "openIssues": 46,
       "language": "Python",
       "topics": [
@@ -1767,7 +1767,7 @@
         "productivity"
       ],
       "pushedAt": "2026-12-10T06:09:59Z",
-      "updatedAt": "2026-12-15T19:35:44Z",
+      "updatedAt": "2026-12-16T11:37:39Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1776,7 +1776,7 @@
         "skills/i-have-adhd/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:52.421Z"
+      "verifiedAt": "2026-12-16T11:48:51.808Z"
     },
     {
       "id": 1135212071,
@@ -1785,9 +1785,9 @@
       "repoName": "marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "stars": 66509,
-      "forks": 9940,
-      "openIssues": 35,
+      "stars": 66649,
+      "forks": 9956,
+      "openIssues": 40,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1811,8 +1811,8 @@
         "seo",
         "skill-md"
       ],
-      "pushedAt": "2026-12-14T19:10:48Z",
-      "updatedAt": "2026-12-15T19:34:06Z",
+      "pushedAt": "2026-12-16T00:16:16Z",
+      "updatedAt": "2026-12-16T11:43:57Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1831,7 +1831,7 @@
         "skills/competitor-profiling/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:52.549Z"
+      "verifiedAt": "2026-12-16T11:48:51.792Z"
     },
     {
       "id": 1183325896,
@@ -1840,8 +1840,8 @@
       "repoName": "skills",
       "url": "https://github.com/emilkowalski/skills",
       "description": "Skills for Designers and Engineers.",
-      "stars": 65606,
-      "forks": 3966,
+      "stars": 65884,
+      "forks": 3992,
       "openIssues": 6,
       "language": "Markdown",
       "topics": [
@@ -1853,7 +1853,7 @@
         "design-engineering"
       ],
       "pushedAt": "2026-12-13T12:40:03Z",
-      "updatedAt": "2026-12-15T19:37:25Z",
+      "updatedAt": "2026-12-16T11:48:24Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1872,7 +1872,7 @@
         "skills/fix-layout-shift/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:52.522Z"
+      "verifiedAt": "2026-12-16T11:48:51.894Z"
     },
     {
       "id": 1141782198,
@@ -1881,9 +1881,9 @@
       "repoName": "voicebox",
       "url": "https://github.com/jamiepine/voicebox",
       "description": "The open-source AI voice studio. Clone, dictate, create.",
-      "stars": 62949,
-      "forks": 8004,
-      "openIssues": 522,
+      "stars": 62992,
+      "forks": 8007,
+      "openIssues": 521,
       "language": "Python",
       "topics": [
         "ai",
@@ -1895,8 +1895,8 @@
         "voice-clone",
         "whisper"
       ],
-      "pushedAt": "2026-12-15T01:06:34Z",
-      "updatedAt": "2026-12-15T19:36:48Z",
+      "pushedAt": "2026-12-16T05:30:15Z",
+      "updatedAt": "2026-12-16T11:35:18Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1907,7 +1907,7 @@
         ".agents/skills/triage-prs/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:52.588Z"
+      "verifiedAt": "2026-12-16T11:48:51.931Z"
     },
     {
       "id": 104337773,
@@ -1916,8 +1916,8 @@
       "repoName": "chinese-independent-developer",
       "url": "https://github.com/1c7/chinese-independent-developer",
       "description": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
-      "stars": 62736,
-      "forks": 5722,
+      "stars": 62742,
+      "forks": 5729,
       "openIssues": 1,
       "language": "",
       "topics": [
@@ -1925,8 +1925,8 @@
         "indie",
         "indie-developer"
       ],
-      "pushedAt": "2026-12-15T16:41:59Z",
-      "updatedAt": "2026-12-15T19:07:41Z",
+      "pushedAt": "2026-12-16T10:34:24Z",
+      "updatedAt": "2026-12-16T11:42:17Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "master",
@@ -1934,7 +1934,7 @@
         ".claude/skills/chinese-indie-dev/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:52.562Z"
+      "verifiedAt": "2026-12-16T11:48:51.930Z"
     },
     {
       "id": 1079456184,
@@ -1943,8 +1943,8 @@
       "repoName": "scientific-agent-skills",
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
-      "stars": 60650,
-      "forks": 5274,
+      "stars": 60708,
+      "forks": 5277,
       "openIssues": 108,
       "language": "Python",
       "topics": [
@@ -1967,7 +1967,7 @@
         "scientific-visualization"
       ],
       "pushedAt": "2026-12-14T09:21:10Z",
-      "updatedAt": "2026-12-15T19:36:29Z",
+      "updatedAt": "2026-12-16T11:47:25Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -1986,7 +1986,7 @@
         "skills/bgpt-paper-search/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:52.838Z"
+      "verifiedAt": "2026-12-16T11:48:52.210Z"
     },
     {
       "id": 1133707766,
@@ -1995,13 +1995,13 @@
       "repoName": "multica",
       "url": "https://github.com/multica-ai/multica",
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-      "stars": 60557,
-      "forks": 7954,
-      "openIssues": 2460,
+      "stars": 60648,
+      "forks": 7973,
+      "openIssues": 2428,
       "language": "Go",
       "topics": [],
-      "pushedAt": "2026-12-15T16:42:30Z",
-      "updatedAt": "2026-12-15T19:20:25Z",
+      "pushedAt": "2026-12-16T11:26:55Z",
+      "updatedAt": "2026-12-16T11:38:00Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2009,7 +2009,7 @@
         ".agents/skills/multica-icons/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:52.999Z"
+      "verifiedAt": "2026-12-16T11:48:52.319Z"
     },
     {
       "id": 1241960226,
@@ -2018,9 +2018,9 @@
       "repoName": "open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "stars": 59459,
+      "stars": 59505,
       "forks": 4705,
-      "openIssues": 316,
+      "openIssues": 315,
       "language": "Go",
       "topics": [
         "agent",
@@ -2030,8 +2030,8 @@
         "harness",
         "repository-level-context"
       ],
-      "pushedAt": "2026-12-15T13:07:14Z",
-      "updatedAt": "2026-12-15T19:17:33Z",
+      "pushedAt": "2026-12-16T10:43:03Z",
+      "updatedAt": "2026-12-16T11:39:54Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2044,54 +2044,7 @@
         "skills/open-code-review/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:52.930Z"
-    },
-    {
-      "id": 180190854,
-      "fullName": "appwrite/appwrite",
-      "owner": "appwrite",
-      "repoName": "appwrite",
-      "url": "https://github.com/appwrite/appwrite",
-      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-      "stars": 58940,
-      "forks": 5930,
-      "openIssues": 494,
-      "language": "TypeScript",
-      "topics": [
-        "android",
-        "appwrite",
-        "backend",
-        "backend-as-a-service",
-        "docker",
-        "firebase",
-        "firewall",
-        "flutter",
-        "hosting",
-        "ios",
-        "javascript",
-        "nextjs",
-        "react",
-        "react-native",
-        "reactnative",
-        "self-hosted",
-        "selfhosted",
-        "supabase",
-        "swift",
-        "web"
-      ],
-      "pushedAt": "2026-12-15T19:36:01Z",
-      "updatedAt": "2026-12-15T17:55:42Z",
-      "archived": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "skillFiles": [
-        "apps/console/.cursor/skills/auditing-seo/SKILL.md",
-        "apps/console/.cursor/skills/create-announcement/SKILL.md",
-        "apps/console/.cursor/skills/reviewing-blogs/SKILL.md",
-        "apps/console/.cursor/skills/writing-blogs/SKILL.md"
-      ],
-      "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:54.597Z"
+      "verifiedAt": "2026-12-16T11:48:52.373Z"
     },
     {
       "id": 1126947080,
@@ -2100,8 +2053,8 @@
       "repoName": "obsidian-skills",
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "stars": 58920,
-      "forks": 4091,
+      "stars": 59004,
+      "forks": 4100,
       "openIssues": 0,
       "language": "Shell",
       "topics": [
@@ -2127,7 +2080,7 @@
         "skills"
       ],
       "pushedAt": "2026-12-14T17:54:00Z",
-      "updatedAt": "2026-12-15T19:36:17Z",
+      "updatedAt": "2026-12-16T11:43:43Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2141,7 +2094,54 @@
         "plugins/obsidian/skills/obsidian-markdown/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:53.032Z"
+      "verifiedAt": "2026-12-16T11:48:52.370Z"
+    },
+    {
+      "id": 180190854,
+      "fullName": "appwrite/appwrite",
+      "owner": "appwrite",
+      "repoName": "appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "stars": 58956,
+      "forks": 5929,
+      "openIssues": 503,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "appwrite",
+        "backend",
+        "backend-as-a-service",
+        "docker",
+        "firebase",
+        "firewall",
+        "flutter",
+        "hosting",
+        "ios",
+        "javascript",
+        "nextjs",
+        "react",
+        "react-native",
+        "reactnative",
+        "self-hosted",
+        "selfhosted",
+        "supabase",
+        "swift",
+        "web"
+      ],
+      "pushedAt": "2026-12-16T11:47:34Z",
+      "updatedAt": "2026-12-16T11:14:46Z",
+      "archived": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "skillFiles": [
+        "apps/console/.cursor/skills/auditing-seo/SKILL.md",
+        "apps/console/.cursor/skills/create-announcement/SKILL.md",
+        "apps/console/.cursor/skills/reviewing-blogs/SKILL.md",
+        "apps/console/.cursor/skills/writing-blogs/SKILL.md"
+      ],
+      "readmeRelevance": 75,
+      "verifiedAt": "2026-12-16T11:48:53.002Z"
     },
     {
       "id": 1219596233,
@@ -2150,8 +2150,8 @@
       "repoName": "nature-skills",
       "url": "https://github.com/Yuan1z0825/nature-skills",
       "description": "符合nature论文学术表达和科研绘图的Skill",
-      "stars": 57302,
-      "forks": 2937,
+      "stars": 57372,
+      "forks": 2940,
       "openIssues": 2,
       "language": "Python",
       "topics": [
@@ -2159,8 +2159,8 @@
         "nature",
         "nature-skills"
       ],
-      "pushedAt": "2026-12-13T02:30:36Z",
-      "updatedAt": "2026-12-15T19:14:39Z",
+      "pushedAt": "2026-12-16T02:22:29Z",
+      "updatedAt": "2026-12-16T11:42:46Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2179,7 +2179,7 @@
         "skills/nature-paper-xray/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:53.074Z"
+      "verifiedAt": "2026-12-16T11:48:52.433Z"
     },
     {
       "id": 965615190,
@@ -2188,9 +2188,9 @@
       "repoName": "BMAD-METHOD",
       "url": "https://github.com/bmad-code-org/BMAD-METHOD",
       "description": "Breakthrough Method for Agile Ai Driven Development",
-      "stars": 56755,
-      "forks": 6272,
-      "openIssues": 32,
+      "stars": 56826,
+      "forks": 6274,
+      "openIssues": 31,
       "language": "Python",
       "topics": [
         "agile",
@@ -2199,8 +2199,8 @@
         "sdlc",
         "spec-driven-development"
       ],
-      "pushedAt": "2026-12-15T07:18:01Z",
-      "updatedAt": "2026-12-15T18:30:33Z",
+      "pushedAt": "2026-12-16T08:22:21Z",
+      "updatedAt": "2026-12-16T11:44:29Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2219,7 +2219,7 @@
         "skills/core-tools/bmod-core-tools/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:53.160Z"
+      "verifiedAt": "2026-12-16T11:48:52.527Z"
     },
     {
       "id": 1193909050,
@@ -2228,9 +2228,9 @@
       "repoName": "herdr",
       "url": "https://github.com/herdrdev/herdr",
       "description": "the runtime your coding agents live on",
-      "stars": 55554,
-      "forks": 4465,
-      "openIssues": 598,
+      "stars": 55622,
+      "forks": 4472,
+      "openIssues": 601,
       "language": "Rust",
       "topics": [
         "agent",
@@ -2253,7 +2253,7 @@
         "workspace-manager"
       ],
       "pushedAt": "2026-12-05T21:06:12Z",
-      "updatedAt": "2026-12-15T19:20:23Z",
+      "updatedAt": "2026-12-16T11:00:09Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "master",
@@ -2265,7 +2265,7 @@
         "vendor/libghostty-vt/.agents/skills/writing-commit-messages/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:53.310Z"
+      "verifiedAt": "2026-12-16T11:48:52.614Z"
     },
     {
       "id": 805155266,
@@ -2274,9 +2274,9 @@
       "repoName": "cherry-studio",
       "url": "https://github.com/CherryHQ/cherry-studio",
       "description": "Your AI workspace for models, agents, and productivity.",
-      "stars": 54451,
-      "forks": 5389,
-      "openIssues": 3837,
+      "stars": 54469,
+      "forks": 5396,
+      "openIssues": 3914,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -2293,8 +2293,8 @@
         "ollama",
         "rag"
       ],
-      "pushedAt": "2026-12-15T19:31:01Z",
-      "updatedAt": "2026-12-15T15:58:48Z",
+      "pushedAt": "2026-12-16T11:46:53Z",
+      "updatedAt": "2026-12-16T11:42:45Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2313,7 +2313,7 @@
         ".agents/skills/gh-stack/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:53.612Z"
+      "verifiedAt": "2026-12-16T11:48:52.935Z"
     },
     {
       "id": 1100776768,
@@ -2322,17 +2322,17 @@
       "repoName": "claude-plugins-official",
       "url": "https://github.com/anthropics/claude-plugins-official",
       "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-      "stars": 49940,
-      "forks": 5311,
-      "openIssues": 1369,
+      "stars": 49991,
+      "forks": 5314,
+      "openIssues": 1373,
       "language": "Python",
       "topics": [
         "claude-code",
         "mcp",
         "skills"
       ],
-      "pushedAt": "2026-12-15T19:35:16Z",
-      "updatedAt": "2026-12-15T19:36:36Z",
+      "pushedAt": "2026-12-16T07:08:30Z",
+      "updatedAt": "2026-12-16T11:45:27Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2351,7 +2351,7 @@
         "plugins/champion-kit/skills/patterns/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:53.578Z"
+      "verifiedAt": "2026-12-16T11:48:52.827Z"
     },
     {
       "id": 1031059905,
@@ -2360,13 +2360,13 @@
       "repoName": "GitNexus",
       "url": "https://github.com/abhigyanpatwari/GitNexus",
       "description": "GitNexus: The Zero-Server Code Intelligence Engine ",
-      "stars": 49176,
+      "stars": 49183,
       "forks": 5491,
-      "openIssues": 357,
+      "openIssues": 355,
       "language": "TypeScript",
       "topics": [],
-      "pushedAt": "2026-12-15T19:27:54Z",
-      "updatedAt": "2026-12-15T19:36:51Z",
+      "pushedAt": "2026-12-16T11:13:44Z",
+      "updatedAt": "2026-12-16T11:21:15Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2385,7 +2385,7 @@
         ".claude/skills/gitnexus/gitnexus-pdg-query/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:53.878Z"
+      "verifiedAt": "2026-12-16T11:48:53.213Z"
     },
     {
       "id": 600596928,
@@ -2394,9 +2394,9 @@
       "repoName": "LibreChat",
       "url": "https://github.com/LibreChat-AI/LibreChat",
       "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-      "stars": 48248,
-      "forks": 9962,
-      "openIssues": 1063,
+      "stars": 48272,
+      "forks": 9968,
+      "openIssues": 1072,
       "language": "TypeScript",
       "topics": [
         "agentic-ai",
@@ -2420,8 +2420,8 @@
         "self-hosted",
         "skills"
       ],
-      "pushedAt": "2026-12-15T19:39:38Z",
-      "updatedAt": "2026-12-15T19:18:40Z",
+      "pushedAt": "2026-12-16T11:36:23Z",
+      "updatedAt": "2026-12-16T11:19:32Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2430,7 +2430,7 @@
         ".claude/skills/improve-codebase-architecture/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:53.767Z"
+      "verifiedAt": "2026-12-16T11:48:53.053Z"
     },
     {
       "id": 192925833,
@@ -2440,7 +2440,7 @@
       "url": "https://github.com/prisma/orm",
       "description": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
       "stars": 47824,
-      "forks": 2629,
+      "forks": 2631,
       "openIssues": 2794,
       "language": "TypeScript",
       "topics": [
@@ -2465,8 +2465,8 @@
         "sqlserver",
         "typescript"
       ],
-      "pushedAt": "2026-12-15T18:41:03Z",
-      "updatedAt": "2026-12-15T16:47:01Z",
+      "pushedAt": "2026-12-16T11:32:37Z",
+      "updatedAt": "2026-12-16T09:07:09Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2474,7 +2474,7 @@
         "skills/prisma-8/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:54.149Z"
+      "verifiedAt": "2026-12-16T11:48:53.434Z"
     },
     {
       "id": 212613049,
@@ -2483,9 +2483,9 @@
       "repoName": "cli",
       "url": "https://github.com/cli/cli",
       "description": "GitHub’s official command line tool",
-      "stars": 47567,
-      "forks": 9519,
-      "openIssues": 1179,
+      "stars": 47576,
+      "forks": 9525,
+      "openIssues": 1176,
       "language": "Go",
       "topics": [
         "cli",
@@ -2493,8 +2493,8 @@
         "github-api-v4",
         "golang"
       ],
-      "pushedAt": "2026-12-15T19:13:14Z",
-      "updatedAt": "2026-12-15T19:05:17Z",
+      "pushedAt": "2026-12-16T03:12:33Z",
+      "updatedAt": "2026-12-16T11:48:29Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "trunk",
@@ -2513,7 +2513,7 @@
         ".github/skills/repo-hillclimb/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:53.840Z"
+      "verifiedAt": "2026-12-16T11:48:53.127Z"
     },
     {
       "id": 34302698,
@@ -2522,9 +2522,9 @@
       "repoName": "serverless",
       "url": "https://github.com/serverless/serverless",
       "description": "⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services.",
-      "stars": 46934,
-      "forks": 5704,
-      "openIssues": 1211,
+      "stars": 46935,
+      "forks": 5705,
+      "openIssues": 1205,
       "language": "JavaScript",
       "topics": [
         "aws",
@@ -2537,8 +2537,8 @@
         "serverless-architectures",
         "serverless-framework"
       ],
-      "pushedAt": "2026-12-15T19:35:07Z",
-      "updatedAt": "2026-12-15T05:29:23Z",
+      "pushedAt": "2026-12-16T11:15:32Z",
+      "updatedAt": "2026-12-16T10:18:26Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2550,7 +2550,7 @@
         "skills/serverless-upgrade/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:53.983Z"
+      "verifiedAt": "2026-12-16T11:48:53.297Z"
     },
     {
       "id": 249995750,
@@ -2559,9 +2559,9 @@
       "repoName": "reactive-resume",
       "url": "https://github.com/reactive-resume/reactive-resume",
       "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
-      "stars": 46635,
-      "forks": 5032,
-      "openIssues": 98,
+      "stars": 46655,
+      "forks": 5034,
+      "openIssues": 100,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -2576,7 +2576,7 @@
         "typescript"
       ],
       "pushedAt": "2026-12-13T00:46:49Z",
-      "updatedAt": "2026-12-15T19:20:23Z",
+      "updatedAt": "2026-12-16T11:27:05Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2585,7 +2585,7 @@
         ".agents/skills/release/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:54.311Z"
+      "verifiedAt": "2026-12-16T11:48:53.780Z"
     },
     {
       "id": 1237819660,
@@ -2594,13 +2594,13 @@
       "repoName": "reverse-skill",
       "url": "https://github.com/zhaoxuya520/reverse-skill",
       "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
-      "stars": 46417,
-      "forks": 7002,
-      "openIssues": 107,
+      "stars": 46471,
+      "forks": 7016,
+      "openIssues": 109,
       "language": "PowerShell",
       "topics": [],
       "pushedAt": "2026-11-14T13:59:55Z",
-      "updatedAt": "2026-12-15T18:04:16Z",
+      "updatedAt": "2026-12-16T11:33:18Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2619,7 +2619,7 @@
         "skills/code-audit/SKILL.md"
       ],
       "readmeRelevance": 85,
-      "verifiedAt": "2026-12-15T19:39:54.102Z"
+      "verifiedAt": "2026-12-16T11:48:53.359Z"
     },
     {
       "id": 3214406,
@@ -2628,9 +2628,9 @@
       "repoName": "meteor",
       "url": "https://github.com/meteor/meteor",
       "description": "Meteor, the JavaScript App Platform",
-      "stars": 44777,
+      "stars": 44778,
       "forks": 5286,
-      "openIssues": 451,
+      "openIssues": 453,
       "language": "JavaScript",
       "topics": [
         "build-system",
@@ -2647,8 +2647,8 @@
         "rpc",
         "zero-configuration"
       ],
-      "pushedAt": "2026-12-15T17:13:05Z",
-      "updatedAt": "2026-12-15T09:29:46Z",
+      "pushedAt": "2026-12-16T00:52:41Z",
+      "updatedAt": "2026-12-16T10:10:44Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "devel",
@@ -2667,7 +2667,7 @@
         ".github/skills/self-testing/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:54.481Z"
+      "verifiedAt": "2026-12-16T11:48:53.661Z"
     },
     {
       "id": 1134543109,
@@ -2676,13 +2676,13 @@
       "repoName": "skills",
       "url": "https://github.com/vercel-labs/skills",
       "description": "The open agent skills tool - npx skills",
-      "stars": 43802,
-      "forks": 3934,
-      "openIssues": 828,
+      "stars": 43878,
+      "forks": 3942,
+      "openIssues": 838,
       "language": "TypeScript",
       "topics": [],
-      "pushedAt": "2026-12-15T10:31:32Z",
-      "updatedAt": "2026-12-15T19:35:50Z",
+      "pushedAt": "2026-12-16T04:44:06Z",
+      "updatedAt": "2026-12-16T11:16:22Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2694,7 +2694,7 @@
         "skills/find-skills/SKILL.md"
       ],
       "readmeRelevance": 85,
-      "verifiedAt": "2026-12-15T19:39:54.319Z"
+      "verifiedAt": "2026-12-16T11:48:53.518Z"
     },
     {
       "id": 1025856648,
@@ -2703,9 +2703,9 @@
       "repoName": "agents",
       "url": "https://github.com/wshobson/agents",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-      "stars": 43651,
-      "forks": 4622,
-      "openIssues": 10,
+      "stars": 43795,
+      "forks": 4636,
+      "openIssues": 11,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -2730,7 +2730,7 @@
         "subagents"
       ],
       "pushedAt": "2026-12-14T17:34:46Z",
-      "updatedAt": "2026-12-15T19:39:46Z",
+      "updatedAt": "2026-12-16T11:39:19Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2749,7 +2749,7 @@
         "plugins/backend-development/skills/architecture-patterns/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:54.404Z"
+      "verifiedAt": "2026-12-16T11:48:53.653Z"
     },
     {
       "id": 488641606,
@@ -2758,9 +2758,9 @@
       "repoName": "agno",
       "url": "https://github.com/agno-agi/agno",
       "description": "The self-managing agent platform",
-      "stars": 43513,
-      "forks": 6453,
-      "openIssues": 2111,
+      "stars": 43524,
+      "forks": 6460,
+      "openIssues": 2114,
       "language": "Python",
       "topics": [
         "agents",
@@ -2769,8 +2769,8 @@
         "developer-tools",
         "python"
       ],
-      "pushedAt": "2026-12-15T16:26:18Z",
-      "updatedAt": "2026-12-15T18:30:52Z",
+      "pushedAt": "2026-12-16T11:33:59Z",
+      "updatedAt": "2026-12-16T10:31:54Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2784,7 +2784,7 @@
         "libs/agno/agno/company/skills/summary/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:54.626Z"
+      "verifiedAt": "2026-12-16T11:48:53.819Z"
     },
     {
       "id": 1155965274,
@@ -2793,9 +2793,9 @@
       "repoName": "Claude-Code-Game-Studios",
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-      "stars": 43319,
-      "forks": 5725,
-      "openIssues": 101,
+      "stars": 43403,
+      "forks": 5738,
+      "openIssues": 102,
       "language": "Shell",
       "topics": [
         "ai-agents",
@@ -2812,7 +2812,7 @@
         "unreal-engine"
       ],
       "pushedAt": "2026-11-09T23:33:14Z",
-      "updatedAt": "2026-12-15T19:28:45Z",
+      "updatedAt": "2026-12-16T11:32:33Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2831,7 +2831,7 @@
         ".claude/skills/code-review/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:54.536Z"
+      "verifiedAt": "2026-12-16T11:48:53.689Z"
     },
     {
       "id": 1165056385,
@@ -2840,13 +2840,13 @@
       "repoName": "financial-services",
       "url": "https://github.com/anthropics/financial-services",
       "description": "",
-      "stars": 41878,
-      "forks": 5874,
-      "openIssues": 240,
+      "stars": 41910,
+      "forks": 5879,
+      "openIssues": 242,
       "language": "Python",
       "topics": [],
       "pushedAt": "2026-11-30T17:11:37Z",
-      "updatedAt": "2026-12-15T19:37:53Z",
+      "updatedAt": "2026-12-16T11:29:27Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -2865,184 +2865,7 @@
         "plugins/agent-plugins/kyc-screener/skills/kyc-doc-parse/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:54.632Z"
-    },
-    {
-      "id": 1130809465,
-      "fullName": "Yeachan-Heo/oh-my-claudecode",
-      "owner": "Yeachan-Heo",
-      "repoName": "oh-my-claudecode",
-      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
-      "description": "Teams-first Multi-agent orchestration for Claude Code",
-      "stars": 41364,
-      "forks": 3684,
-      "openIssues": 55,
-      "language": "TypeScript",
-      "topics": [
-        "agentic-coding",
-        "ai-agents",
-        "automation",
-        "claude",
-        "claude-code",
-        "multi-agent-systems",
-        "oh-my-opencode",
-        "opencode",
-        "parallel-execution",
-        "vibe-coding"
-      ],
-      "pushedAt": "2026-12-15T19:10:14Z",
-      "updatedAt": "2026-12-15T19:22:01Z",
-      "archived": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "skillFiles": [
-        "skills/agent-doc-discipline/SKILL.md",
-        "skills/ai-slop-cleaner/SKILL.md",
-        "skills/architect/SKILL.md",
-        "skills/architecture-survey/SKILL.md",
-        "skills/arena/SKILL.md",
-        "skills/ask-navigator/SKILL.md",
-        "skills/ask/SKILL.md",
-        "skills/autopilot/SKILL.md",
-        "skills/autoresearch/SKILL.md",
-        "skills/babysit/SKILL.md",
-        "skills/benchmark-checklist/SKILL.md",
-        "skills/blast-radius/SKILL.md"
-      ],
-      "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:54.864Z"
-    },
-    {
-      "id": 1125856365,
-      "fullName": "can1357/oh-my-pi",
-      "owner": "can1357",
-      "repoName": "oh-my-pi",
-      "url": "https://github.com/can1357/oh-my-pi",
-      "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
-      "stars": 41206,
-      "forks": 4897,
-      "openIssues": 1652,
-      "language": "TypeScript",
-      "topics": [
-        "ai-agent",
-        "ai-coding-agent",
-        "anthropic",
-        "bun",
-        "claude",
-        "cli",
-        "coding-assistant",
-        "llm",
-        "mcp",
-        "multi-provider",
-        "openai",
-        "rust",
-        "terminal",
-        "tui",
-        "typescript"
-      ],
-      "pushedAt": "2026-12-15T19:17:41Z",
-      "updatedAt": "2026-12-15T19:13:33Z",
-      "archived": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "skillFiles": [
-        ".omp/skills/semantic-compression/SKILL.md",
-        ".omp/skills/system-prompts/SKILL.md",
-        ".omp/skills/tool-prompt-optimization/SKILL.md"
-      ],
-      "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:55.031Z"
-    },
-    {
-      "id": 1180745961,
-      "fullName": "JCodesMore/ai-website-cloner-template",
-      "owner": "JCodesMore",
-      "repoName": "ai-website-cloner-template",
-      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
-      "description": "Clone any website with one command using AI coding agents",
-      "stars": 41152,
-      "forks": 6060,
-      "openIssues": 10,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "ai-tools",
-        "automation",
-        "boilerplate",
-        "claude",
-        "claude-code",
-        "clone",
-        "developer-tools",
-        "nextjs",
-        "react",
-        "reverse-engineering",
-        "shadcn-ui",
-        "skills",
-        "tailwindcss",
-        "template",
-        "typescript",
-        "web-scraping",
-        "website-clone"
-      ],
-      "pushedAt": "2026-12-14T07:41:08Z",
-      "updatedAt": "2026-12-15T19:36:06Z",
-      "archived": false,
-      "fork": false,
-      "defaultBranch": "master",
-      "skillFiles": [
-        ".agents/skills/clone-website/SKILL.md"
-      ],
-      "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:54.809Z"
-    },
-    {
-      "id": 9393759,
-      "fullName": "phaserjs/phaser",
-      "owner": "phaserjs",
-      "repoName": "phaser",
-      "url": "https://github.com/phaserjs/phaser",
-      "description": "Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.",
-      "stars": 41066,
-      "forks": 7225,
-      "openIssues": 13,
-      "language": "JavaScript",
-      "topics": [
-        "canvas",
-        "discord-activities",
-        "facebook-instant-games",
-        "game-development",
-        "game-frameworks",
-        "gamedev",
-        "html5-game-development",
-        "javascript",
-        "phaser",
-        "phaser-development",
-        "phaserjs",
-        "webgl",
-        "youtube-playables"
-      ],
-      "pushedAt": "2026-12-10T16:40:27Z",
-      "updatedAt": "2026-12-15T17:50:39Z",
-      "archived": false,
-      "fork": false,
-      "defaultBranch": "master",
-      "skillFiles": [
-        "skills/actions-and-utilities/SKILL.md",
-        "skills/animations/SKILL.md",
-        "skills/audio-and-sound/SKILL.md",
-        "skills/cameras/SKILL.md",
-        "skills/curves-and-paths/SKILL.md",
-        "skills/custom-rendering/SKILL.md",
-        "skills/data-manager/SKILL.md",
-        "skills/events-system/SKILL.md",
-        "skills/filters-and-postfx/SKILL.md",
-        "skills/game-object-components/SKILL.md",
-        "skills/game-setup-and-config/SKILL.md",
-        "skills/geometry-and-math/SKILL.md"
-      ],
-      "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:54.902Z"
+      "verifiedAt": "2026-12-16T11:48:53.876Z"
     },
     {
       "id": 1164477708,
@@ -3051,8 +2874,8 @@
       "repoName": "context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "stars": 41054,
-      "forks": 2718,
+      "stars": 41561,
+      "forks": 2763,
       "openIssues": 51,
       "language": "JavaScript",
       "topics": [
@@ -3077,8 +2900,8 @@
         "skills",
         "zed-extension"
       ],
-      "pushedAt": "2026-12-15T19:18:14Z",
-      "updatedAt": "2026-12-15T19:37:49Z",
+      "pushedAt": "2026-12-16T07:06:36Z",
+      "updatedAt": "2026-12-16T11:47:25Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3097,7 +2920,184 @@
         "skills/ctx-stats/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:54.870Z"
+      "verifiedAt": "2026-12-16T11:48:53.901Z"
+    },
+    {
+      "id": 1130809465,
+      "fullName": "Yeachan-Heo/oh-my-claudecode",
+      "owner": "Yeachan-Heo",
+      "repoName": "oh-my-claudecode",
+      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+      "description": "Teams-first Multi-agent orchestration for Claude Code",
+      "stars": 41372,
+      "forks": 3688,
+      "openIssues": 44,
+      "language": "TypeScript",
+      "topics": [
+        "agentic-coding",
+        "ai-agents",
+        "automation",
+        "claude",
+        "claude-code",
+        "multi-agent-systems",
+        "oh-my-opencode",
+        "opencode",
+        "parallel-execution",
+        "vibe-coding"
+      ],
+      "pushedAt": "2026-12-16T10:28:15Z",
+      "updatedAt": "2026-12-16T11:14:54Z",
+      "archived": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "skillFiles": [
+        "skills/agent-doc-discipline/SKILL.md",
+        "skills/ai-slop-cleaner/SKILL.md",
+        "skills/architect/SKILL.md",
+        "skills/architecture-survey/SKILL.md",
+        "skills/arena/SKILL.md",
+        "skills/ask-navigator/SKILL.md",
+        "skills/ask/SKILL.md",
+        "skills/autopilot/SKILL.md",
+        "skills/autoresearch/SKILL.md",
+        "skills/babysit/SKILL.md",
+        "skills/benchmark-checklist/SKILL.md",
+        "skills/blast-radius/SKILL.md"
+      ],
+      "readmeRelevance": 55,
+      "verifiedAt": "2026-12-16T11:48:54.127Z"
+    },
+    {
+      "id": 1125856365,
+      "fullName": "can1357/oh-my-pi",
+      "owner": "can1357",
+      "repoName": "oh-my-pi",
+      "url": "https://github.com/can1357/oh-my-pi",
+      "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+      "stars": 41241,
+      "forks": 4913,
+      "openIssues": 1802,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-coding-agent",
+        "anthropic",
+        "bun",
+        "claude",
+        "cli",
+        "coding-assistant",
+        "llm",
+        "mcp",
+        "multi-provider",
+        "openai",
+        "rust",
+        "terminal",
+        "tui",
+        "typescript"
+      ],
+      "pushedAt": "2026-12-16T11:25:02Z",
+      "updatedAt": "2026-12-16T10:01:41Z",
+      "archived": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "skillFiles": [
+        ".omp/skills/semantic-compression/SKILL.md",
+        ".omp/skills/system-prompts/SKILL.md",
+        ".omp/skills/tool-prompt-optimization/SKILL.md"
+      ],
+      "readmeRelevance": 75,
+      "verifiedAt": "2026-12-16T11:48:54.235Z"
+    },
+    {
+      "id": 1180745961,
+      "fullName": "JCodesMore/ai-website-cloner-template",
+      "owner": "JCodesMore",
+      "repoName": "ai-website-cloner-template",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "description": "Clone any website with one command using AI coding agents",
+      "stars": 41180,
+      "forks": 6063,
+      "openIssues": 10,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-tools",
+        "automation",
+        "boilerplate",
+        "claude",
+        "claude-code",
+        "clone",
+        "developer-tools",
+        "nextjs",
+        "react",
+        "reverse-engineering",
+        "shadcn-ui",
+        "skills",
+        "tailwindcss",
+        "template",
+        "typescript",
+        "web-scraping",
+        "website-clone"
+      ],
+      "pushedAt": "2026-12-16T07:24:48Z",
+      "updatedAt": "2026-12-16T11:40:31Z",
+      "archived": false,
+      "fork": false,
+      "defaultBranch": "master",
+      "skillFiles": [
+        ".agents/skills/clone-website/SKILL.md"
+      ],
+      "readmeRelevance": 75,
+      "verifiedAt": "2026-12-16T11:48:53.995Z"
+    },
+    {
+      "id": 9393759,
+      "fullName": "phaserjs/phaser",
+      "owner": "phaserjs",
+      "repoName": "phaser",
+      "url": "https://github.com/phaserjs/phaser",
+      "description": "Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.",
+      "stars": 41075,
+      "forks": 7227,
+      "openIssues": 17,
+      "language": "JavaScript",
+      "topics": [
+        "canvas",
+        "discord-activities",
+        "facebook-instant-games",
+        "game-development",
+        "game-frameworks",
+        "gamedev",
+        "html5-game-development",
+        "javascript",
+        "phaser",
+        "phaser-development",
+        "phaserjs",
+        "webgl",
+        "youtube-playables"
+      ],
+      "pushedAt": "2026-12-10T16:40:27Z",
+      "updatedAt": "2026-12-16T11:16:33Z",
+      "archived": false,
+      "fork": false,
+      "defaultBranch": "master",
+      "skillFiles": [
+        "skills/actions-and-utilities/SKILL.md",
+        "skills/animations/SKILL.md",
+        "skills/audio-and-sound/SKILL.md",
+        "skills/cameras/SKILL.md",
+        "skills/curves-and-paths/SKILL.md",
+        "skills/custom-rendering/SKILL.md",
+        "skills/data-manager/SKILL.md",
+        "skills/events-system/SKILL.md",
+        "skills/filters-and-postfx/SKILL.md",
+        "skills/game-object-components/SKILL.md",
+        "skills/game-setup-and-config/SKILL.md",
+        "skills/geometry-and-math/SKILL.md"
+      ],
+      "readmeRelevance": 55,
+      "verifiedAt": "2026-12-16T11:48:54.140Z"
     },
     {
       "id": 1201730379,
@@ -3106,9 +3106,9 @@
       "repoName": "nuwa-skill",
       "url": "https://github.com/alchaincyf/nuwa-skill",
       "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
-      "stars": 40519,
-      "forks": 5102,
-      "openIssues": 7,
+      "stars": 40574,
+      "forks": 5106,
+      "openIssues": 8,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -3133,7 +3133,7 @@
         "skills"
       ],
       "pushedAt": "2026-12-10T21:48:40Z",
-      "updatedAt": "2026-12-15T19:21:09Z",
+      "updatedAt": "2026-12-16T11:42:54Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3141,7 +3141,7 @@
         "SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:54.935Z"
+      "verifiedAt": "2026-12-16T11:48:54.110Z"
     },
     {
       "id": 1226123343,
@@ -3150,8 +3150,8 @@
       "repoName": "book-to-skill",
       "url": "https://github.com/virgiliojr94/book-to-skill",
       "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
-      "stars": 40390,
-      "forks": 4339,
+      "stars": 40439,
+      "forks": 4346,
       "openIssues": 34,
       "language": "Python",
       "topics": [
@@ -3170,7 +3170,7 @@
         "study-tools"
       ],
       "pushedAt": "2026-12-13T21:21:54Z",
-      "updatedAt": "2026-12-15T19:29:41Z",
+      "updatedAt": "2026-12-16T11:44:34Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "master",
@@ -3178,7 +3178,7 @@
         "SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:54.989Z"
+      "verifiedAt": "2026-12-16T11:48:54.130Z"
     },
     {
       "id": 1198306812,
@@ -3187,8 +3187,8 @@
       "repoName": "Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "stars": 40097,
-      "forks": 6507,
+      "stars": 40111,
+      "forks": 6508,
       "openIssues": 30,
       "language": "Python",
       "topics": [
@@ -3203,8 +3203,8 @@
         "quantitative-finance",
         "trading"
       ],
-      "pushedAt": "2026-12-15T12:56:19Z",
-      "updatedAt": "2026-12-15T19:37:11Z",
+      "pushedAt": "2026-12-16T11:27:27Z",
+      "updatedAt": "2026-12-16T11:24:25Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3223,7 +3223,7 @@
         "agent/src/skills/commodity-analysis/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:55.115Z"
+      "verifiedAt": "2026-12-16T11:48:54.214Z"
     },
     {
       "id": 1024118326,
@@ -3232,9 +3232,9 @@
       "repoName": "WeKnora",
       "url": "https://github.com/Tencent/WeKnora",
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-      "stars": 39526,
-      "forks": 5651,
-      "openIssues": 1658,
+      "stars": 39560,
+      "forks": 5664,
+      "openIssues": 1663,
       "language": "Go",
       "topics": [
         "agent",
@@ -3258,8 +3258,8 @@
         "vector-search",
         "wiki"
       ],
-      "pushedAt": "2026-12-14T12:22:24Z",
-      "updatedAt": "2026-12-15T19:21:16Z",
+      "pushedAt": "2026-12-16T11:24:09Z",
+      "updatedAt": "2026-12-16T11:16:59Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3268,7 +3268,7 @@
         "cli/skills/weknora-shared/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:55.200Z"
+      "verifiedAt": "2026-12-16T11:48:54.362Z"
     },
     {
       "id": 145464445,
@@ -3277,9 +3277,9 @@
       "repoName": "tiptap",
       "url": "https://github.com/ueberdosis/tiptap",
       "description": "The headless rich text editor framework for web artisans.",
-      "stars": 39310,
-      "forks": 3246,
-      "openIssues": 916,
+      "stars": 39316,
+      "forks": 3247,
+      "openIssues": 922,
       "language": "TypeScript",
       "topics": [
         "editor",
@@ -3294,8 +3294,8 @@
         "wysiwyg",
         "wysiwyg-editor"
       ],
-      "pushedAt": "2026-12-15T18:36:57Z",
-      "updatedAt": "2026-12-15T18:08:20Z",
+      "pushedAt": "2026-12-16T11:47:37Z",
+      "updatedAt": "2026-12-16T11:08:00Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3307,7 +3307,58 @@
         ".agents/skills/unslop/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:55.139Z"
+      "verifiedAt": "2026-12-16T11:48:54.375Z"
+    },
+    {
+      "id": 1229774092,
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "owner": "elementalsouls",
+      "repoName": "Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars": 38847,
+      "forks": 3622,
+      "openIssues": 12,
+      "language": "Python",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "pushedAt": "2026-12-16T04:28:22Z",
+      "updatedAt": "2026-12-16T11:46:54Z",
+      "archived": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "skillFiles": [
+        "skills/apk-redteam-pipeline/SKILL.md",
+        "skills/bb-local-toolkit/SKILL.md",
+        "skills/bb-methodology/SKILL.md",
+        "skills/bug-bounty/SKILL.md",
+        "skills/bugcrowd-reporting/SKILL.md",
+        "skills/cloud-iam-deep/SKILL.md",
+        "skills/enterprise-vpn-attack/SKILL.md",
+        "skills/evidence-hygiene/SKILL.md",
+        "skills/exploit-completion/SKILL.md",
+        "skills/exploit-research/SKILL.md",
+        "skills/grill-me/SKILL.md",
+        "skills/hunt-api-misconfig/SKILL.md"
+      ],
+      "readmeRelevance": 90,
+      "verifiedAt": "2026-12-16T11:48:54.347Z"
     },
     {
       "id": 642497346,
@@ -3316,9 +3367,9 @@
       "repoName": "langfuse",
       "url": "https://github.com/langfuse/langfuse",
       "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-      "stars": 38652,
-      "forks": 4474,
-      "openIssues": 1347,
+      "stars": 38694,
+      "forks": 4482,
+      "openIssues": 1359,
       "language": "TypeScript",
       "topics": [
         "ai-gateway",
@@ -3342,8 +3393,8 @@
         "prompt-management",
         "self-hosted"
       ],
-      "pushedAt": "2026-12-15T19:22:04Z",
-      "updatedAt": "2026-12-15T19:29:26Z",
+      "pushedAt": "2026-12-16T11:47:40Z",
+      "updatedAt": "2026-12-16T11:22:25Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3362,58 +3413,7 @@
         ".agents/skills/debug-issue-with-datadog/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:55.361Z"
-    },
-    {
-      "id": 1229774092,
-      "fullName": "elementalsouls/Claude-BugHunter",
-      "owner": "elementalsouls",
-      "repoName": "Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "stars": 38634,
-      "forks": 3605,
-      "openIssues": 14,
-      "language": "Python",
-      "topics": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "ethical-hacking",
-        "hackerone",
-        "offensive-security",
-        "pentesting",
-        "red-team",
-        "security-tools",
-        "web-security"
-      ],
-      "pushedAt": "2026-12-15T08:36:40Z",
-      "updatedAt": "2026-12-15T19:39:34Z",
-      "archived": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "skillFiles": [
-        "skills/apk-redteam-pipeline/SKILL.md",
-        "skills/bb-local-toolkit/SKILL.md",
-        "skills/bb-methodology/SKILL.md",
-        "skills/bug-bounty/SKILL.md",
-        "skills/bugcrowd-reporting/SKILL.md",
-        "skills/cloud-iam-deep/SKILL.md",
-        "skills/enterprise-vpn-attack/SKILL.md",
-        "skills/evidence-hygiene/SKILL.md",
-        "skills/exploit-completion/SKILL.md",
-        "skills/hunt-api-misconfig/SKILL.md",
-        "skills/hunt-aspnet/SKILL.md",
-        "skills/hunt-ato/SKILL.md"
-      ],
-      "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:55.179Z"
+      "verifiedAt": "2026-12-16T11:48:54.610Z"
     },
     {
       "id": 1166506614,
@@ -3422,9 +3422,9 @@
       "repoName": "Anthropic-Cybersecurity-Skills",
       "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
       "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
-      "stars": 37609,
-      "forks": 4615,
-      "openIssues": 85,
+      "stars": 37634,
+      "forks": 4619,
+      "openIssues": 86,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -3449,7 +3449,7 @@
         "threat-intelligence"
       ],
       "pushedAt": "2026-12-10T04:50:04Z",
-      "updatedAt": "2026-12-15T19:24:33Z",
+      "updatedAt": "2026-12-16T09:57:07Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3468,7 +3468,7 @@
         "skills/analyzing-campaign-attribution-evidence/SKILL.md"
       ],
       "readmeRelevance": 65,
-      "verifiedAt": "2026-12-15T19:39:55.374Z"
+      "verifiedAt": "2026-12-16T11:48:54.621Z"
     },
     {
       "id": 130884470,
@@ -3477,7 +3477,7 @@
       "repoName": "solid",
       "url": "https://github.com/solidjs/solid",
       "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-      "stars": 37106,
+      "stars": 37109,
       "forks": 1240,
       "openIssues": 71,
       "language": "TypeScript",
@@ -3491,8 +3491,8 @@
         "reactive",
         "solid"
       ],
-      "pushedAt": "2026-12-15T18:45:13Z",
-      "updatedAt": "2026-12-15T16:54:54Z",
+      "pushedAt": "2026-12-16T05:21:13Z",
+      "updatedAt": "2026-12-16T07:51:20Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3503,7 +3503,7 @@
         "packages/web/skills/server-components/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:55.405Z"
+      "verifiedAt": "2026-12-16T11:48:54.517Z"
     },
     {
       "id": 1112540808,
@@ -3512,13 +3512,13 @@
       "repoName": "agent-skills",
       "url": "https://github.com/vercel-labs/agent-skills",
       "description": "Vercel's official collection of agent skills",
-      "stars": 35976,
-      "forks": 3157,
+      "stars": 35993,
+      "forks": 3158,
       "openIssues": 218,
       "language": "JavaScript",
       "topics": [],
       "pushedAt": "2026-12-11T12:34:38Z",
-      "updatedAt": "2026-12-15T19:02:41Z",
+      "updatedAt": "2026-12-16T11:29:48Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3534,7 +3534,7 @@
         "skills/writing-guidelines/SKILL.md"
       ],
       "readmeRelevance": 65,
-      "verifiedAt": "2026-12-15T19:39:55.390Z"
+      "verifiedAt": "2026-12-16T11:48:54.568Z"
     },
     {
       "id": 1013480284,
@@ -3543,9 +3543,9 @@
       "repoName": "claude-code-templates",
       "url": "https://github.com/davila7/claude-code-templates",
       "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
-      "stars": 35028,
-      "forks": 4378,
-      "openIssues": 814,
+      "stars": 35045,
+      "forks": 4388,
+      "openIssues": 823,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -3559,8 +3559,8 @@
         "mcp",
         "registry"
       ],
-      "pushedAt": "2026-12-15T19:36:00Z",
-      "updatedAt": "2026-12-15T19:38:27Z",
+      "pushedAt": "2026-12-16T03:13:56Z",
+      "updatedAt": "2026-12-16T10:25:59Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3579,7 +3579,7 @@
         "cli-tool/components/skills/ai-research/agent-tool-builder/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:55.613Z"
+      "verifiedAt": "2026-12-16T11:48:54.765Z"
     },
     {
       "id": 1143767804,
@@ -3588,8 +3588,8 @@
       "repoName": "frontend-slides",
       "url": "https://github.com/zarazhangrui/frontend-slides",
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
-      "stars": 34552,
-      "forks": 2613,
+      "stars": 34590,
+      "forks": 2615,
       "openIssues": 73,
       "language": "JavaScript",
       "topics": [
@@ -3605,7 +3605,7 @@
         "vibe-coding"
       ],
       "pushedAt": "2026-06-23T20:08:19Z",
-      "updatedAt": "2026-12-15T18:52:07Z",
+      "updatedAt": "2026-12-16T11:40:42Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3614,7 +3614,7 @@
         "plugins/frontend-slides/skills/frontend-slides/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:55.581Z"
+      "verifiedAt": "2026-12-16T11:48:54.587Z"
     },
     {
       "id": 1182212878,
@@ -3623,9 +3623,9 @@
       "repoName": "OfficeCLI",
       "url": "https://github.com/iOfficeAI/OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "stars": 34064,
-      "forks": 2344,
-      "openIssues": 150,
+      "stars": 34076,
+      "forks": 2342,
+      "openIssues": 151,
       "language": "C#",
       "topics": [
         "agent",
@@ -3644,7 +3644,7 @@
         "xlsx"
       ],
       "pushedAt": "2026-12-14T16:30:11Z",
-      "updatedAt": "2026-12-15T19:34:40Z",
+      "updatedAt": "2026-12-16T11:35:39Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3663,7 +3663,7 @@
         "skills/officecli/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:55.624Z"
+      "verifiedAt": "2026-12-16T11:48:54.750Z"
     },
     {
       "id": 679343504,
@@ -3672,9 +3672,9 @@
       "repoName": "cognee",
       "url": "https://github.com/topoteretes/cognee",
       "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
-      "stars": 34016,
-      "forks": 3612,
-      "openIssues": 584,
+      "stars": 34039,
+      "forks": 3617,
+      "openIssues": 591,
       "language": "Python",
       "topics": [
         "agent-memory",
@@ -3697,8 +3697,8 @@
         "open-source",
         "vector-database"
       ],
-      "pushedAt": "2026-12-15T19:39:18Z",
-      "updatedAt": "2026-12-15T19:17:33Z",
+      "pushedAt": "2026-12-16T11:33:34Z",
+      "updatedAt": "2026-12-16T11:36:35Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3717,7 +3717,7 @@
         ".agents/skills/cognee-performance/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:55.721Z"
+      "verifiedAt": "2026-12-16T11:48:54.871Z"
     },
     {
       "id": 1181982220,
@@ -3726,9 +3726,9 @@
       "repoName": "OpenCLI",
       "url": "https://github.com/jackwener/OpenCLI",
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "stars": 33496,
-      "forks": 3271,
-      "openIssues": 261,
+      "stars": 33531,
+      "forks": 3273,
+      "openIssues": 180,
       "language": "JavaScript",
       "topics": [
         "agent-browser",
@@ -3748,8 +3748,8 @@
         "playwright",
         "web-automation"
       ],
-      "pushedAt": "2026-12-15T16:18:20Z",
-      "updatedAt": "2026-12-15T18:36:18Z",
+      "pushedAt": "2026-12-16T11:44:13Z",
+      "updatedAt": "2026-12-16T11:26:17Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3761,7 +3761,7 @@
         "skills/smart-search/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:55.653Z"
+      "verifiedAt": "2026-12-16T11:48:54.811Z"
     },
     {
       "id": 49122742,
@@ -3791,8 +3791,8 @@
         "wxjava",
         "wxpay"
       ],
-      "pushedAt": "2026-12-11T04:59:29Z",
-      "updatedAt": "2026-12-15T13:14:59Z",
+      "pushedAt": "2026-12-16T02:29:05Z",
+      "updatedAt": "2026-12-16T08:32:00Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "develop",
@@ -3804,7 +3804,7 @@
         "skills/wxjava-upgrade-guide/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:55.732Z"
+      "verifiedAt": "2026-12-16T11:48:55.032Z"
     },
     {
       "id": 1171026502,
@@ -3813,8 +3813,8 @@
       "repoName": "cli",
       "url": "https://github.com/googleworkspace/cli",
       "description": " Community CLI for Google Workspace APIs.",
-      "stars": 32788,
-      "forks": 2045,
+      "stars": 32794,
+      "forks": 2048,
       "openIssues": 139,
       "language": "Rust",
       "topics": [
@@ -3836,7 +3836,7 @@
         "rust"
       ],
       "pushedAt": "2026-12-15T16:08:39Z",
-      "updatedAt": "2026-12-15T18:50:51Z",
+      "updatedAt": "2026-12-16T11:19:15Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3855,7 +3855,7 @@
         "skills/gws-events-renew/SKILL.md"
       ],
       "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:55.655Z"
+      "verifiedAt": "2026-12-16T11:48:54.854Z"
     },
     {
       "id": 1208221543,
@@ -3864,13 +3864,13 @@
       "repoName": "video-use",
       "url": "https://github.com/browser-use/video-use",
       "description": "Edit videos with coding agents",
-      "stars": 32392,
-      "forks": 3724,
+      "stars": 32417,
+      "forks": 3727,
       "openIssues": 168,
       "language": "Python",
       "topics": [],
       "pushedAt": "2026-10-08T22:17:01Z",
-      "updatedAt": "2026-12-15T19:14:03Z",
+      "updatedAt": "2026-12-16T09:59:11Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3879,7 +3879,7 @@
         "skills/manim-video/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:55.748Z"
+      "verifiedAt": "2026-12-16T11:48:54.837Z"
     },
     {
       "id": 1215145625,
@@ -3888,8 +3888,8 @@
       "repoName": "huashu-design",
       "url": "https://github.com/alchaincyf/huashu-design",
       "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-      "stars": 32337,
-      "forks": 3370,
+      "stars": 32387,
+      "forks": 3372,
       "openIssues": 2,
       "language": "HTML",
       "topics": [
@@ -3915,7 +3915,7 @@
         "ui-design"
       ],
       "pushedAt": "2026-12-10T21:48:38Z",
-      "updatedAt": "2026-12-15T19:17:12Z",
+      "updatedAt": "2026-12-16T11:19:59Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "master",
@@ -3923,7 +3923,7 @@
         "SKILL.md"
       ],
       "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:55.816Z"
+      "verifiedAt": "2026-12-16T11:48:54.864Z"
     },
     {
       "id": 1410124849,
@@ -3932,8 +3932,8 @@
       "repoName": "anatomy",
       "url": "https://github.com/wheresryan22/anatomy",
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "stars": 31558,
-      "forks": 2724,
+      "stars": 31620,
+      "forks": 2727,
       "openIssues": 76,
       "language": "JavaScript",
       "topics": [
@@ -3943,7 +3943,7 @@
         "vizualization"
       ],
       "pushedAt": "2026-10-18T20:20:24Z",
-      "updatedAt": "2026-12-15T19:11:58Z",
+      "updatedAt": "2026-12-16T11:37:17Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3951,7 +3951,7 @@
         "SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:55.842Z"
+      "verifiedAt": "2026-12-16T11:48:54.978Z"
     },
     {
       "id": 1008713177,
@@ -3960,7 +3960,7 @@
       "repoName": "qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
       "description": "An open-source AI coding agent that lives in your terminal.",
-      "stars": 31398,
+      "stars": 31409,
       "forks": 3645,
       "openIssues": 2660,
       "language": "TypeScript",
@@ -3978,8 +3978,8 @@
         "terminal",
         "typescript"
       ],
-      "pushedAt": "2026-12-15T19:22:33Z",
-      "updatedAt": "2026-12-15T18:02:29Z",
+      "pushedAt": "2026-12-16T11:46:45Z",
+      "updatedAt": "2026-12-16T10:23:34Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -3998,7 +3998,7 @@
         ".qwen/skills/feat-dev/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:56.263Z"
+      "verifiedAt": "2026-12-16T11:48:55.424Z"
     },
     {
       "id": 1219042200,
@@ -4007,8 +4007,8 @@
       "repoName": "guizang-ppt-skill",
       "url": "https://github.com/op7418/guizang-ppt-skill",
       "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
-      "stars": 31365,
-      "forks": 2140,
+      "stars": 31387,
+      "forks": 2142,
       "openIssues": 54,
       "language": "HTML",
       "topics": [
@@ -4025,7 +4025,7 @@
         "web-ppt"
       ],
       "pushedAt": "2026-10-30T12:45:28Z",
-      "updatedAt": "2026-12-15T19:36:01Z",
+      "updatedAt": "2026-12-16T11:01:23Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4033,7 +4033,7 @@
         "SKILL.md"
       ],
       "readmeRelevance": 65,
-      "verifiedAt": "2026-12-15T19:39:55.860Z"
+      "verifiedAt": "2026-12-16T11:48:55.034Z"
     },
     {
       "id": 1079084637,
@@ -4042,9 +4042,9 @@
       "repoName": "claude-skills",
       "url": "https://github.com/alirezarezvani/claude-skills",
       "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
-      "stars": 31316,
-      "forks": 4271,
-      "openIssues": 22,
+      "stars": 31339,
+      "forks": 4275,
+      "openIssues": 23,
       "language": "Python",
       "topics": [
         "agent-plugins",
@@ -4069,7 +4069,7 @@
         "prompt-engineering"
       ],
       "pushedAt": "2026-12-05T05:05:04Z",
-      "updatedAt": "2026-12-15T19:35:27Z",
+      "updatedAt": "2026-12-16T11:32:26Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4088,7 +4088,7 @@
         ".gemini/skills/cs-demand-gen-specialist/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:56.011Z"
+      "verifiedAt": "2026-12-16T11:48:55.208Z"
     },
     {
       "id": 1331135699,
@@ -4097,8 +4097,8 @@
       "repoName": "watermarks-remover",
       "url": "https://github.com/guillaumemeyer/watermarks-remover",
       "description": "A privacy-first app that strips AI watermarks from content you own.",
-      "stars": 30601,
-      "forks": 3388,
+      "stars": 30645,
+      "forks": 3392,
       "openIssues": 47,
       "language": "Python",
       "topics": [
@@ -4119,7 +4119,7 @@
         "watermarks"
       ],
       "pushedAt": "2026-12-14T20:24:35Z",
-      "updatedAt": "2026-12-15T19:35:59Z",
+      "updatedAt": "2026-12-16T11:25:22Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4128,7 +4128,7 @@
         "skills/remove-ai-marks/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:55.931Z"
+      "verifiedAt": "2026-12-16T11:48:55.110Z"
     },
     {
       "id": 1149707767,
@@ -4138,12 +4138,12 @@
       "url": "https://github.com/sipeed/picoclaw",
       "description": "Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity",
       "stars": 30219,
-      "forks": 4351,
-      "openIssues": 35,
+      "forks": 4352,
+      "openIssues": 36,
       "language": "Go",
       "topics": [],
       "pushedAt": "2026-11-26T17:15:31Z",
-      "updatedAt": "2026-12-15T17:48:39Z",
+      "updatedAt": "2026-12-16T07:21:07Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4158,7 +4158,7 @@
         "workspace/skills/weather/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:55.971Z"
+      "verifiedAt": "2026-12-16T11:48:55.212Z"
     },
     {
       "id": 1389011744,
@@ -4167,8 +4167,8 @@
       "repoName": "lemo-opuscar",
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "stars": 30007,
-      "forks": 3978,
+      "stars": 30184,
+      "forks": 4018,
       "openIssues": 3,
       "language": "JavaScript",
       "topics": [
@@ -4194,7 +4194,7 @@
         "webgl"
       ],
       "pushedAt": "2026-11-26T09:48:06Z",
-      "updatedAt": "2026-12-15T19:38:33Z",
+      "updatedAt": "2026-12-16T11:46:07Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4202,7 +4202,7 @@
         "plugin/skills/lemo-opuscar/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:56.049Z"
+      "verifiedAt": "2026-12-16T11:48:55.142Z"
     },
     {
       "id": 828119367,
@@ -4211,9 +4211,9 @@
       "repoName": "repomix",
       "url": "https://github.com/yamadashy/repomix",
       "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
-      "stars": 29931,
-      "forks": 1697,
-      "openIssues": 190,
+      "stars": 29949,
+      "forks": 1700,
+      "openIssues": 193,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -4238,7 +4238,7 @@
         "typescript"
       ],
       "pushedAt": "2026-12-15T16:37:30Z",
-      "updatedAt": "2026-12-15T19:19:15Z",
+      "updatedAt": "2026-12-16T11:30:18Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4251,7 +4251,7 @@
         "website/.claude/skills/website-maintainer/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:56.055Z"
+      "verifiedAt": "2026-12-16T11:48:55.226Z"
     },
     {
       "id": 1187630119,
@@ -4260,9 +4260,9 @@
       "repoName": "SkillSpector",
       "url": "https://github.com/NVIDIA/SkillSpector",
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-      "stars": 29785,
-      "forks": 2716,
-      "openIssues": 296,
+      "stars": 29844,
+      "forks": 2722,
+      "openIssues": 301,
       "language": "Python",
       "topics": [
         "agent-security",
@@ -4277,8 +4277,8 @@
         "security-workflow",
         "supply-chain-security"
       ],
-      "pushedAt": "2026-12-15T18:21:46Z",
-      "updatedAt": "2026-12-15T19:12:50Z",
+      "pushedAt": "2026-12-15T23:02:05Z",
+      "updatedAt": "2026-12-16T11:45:34Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4286,7 +4286,7 @@
         "skills/skill-inspector/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:56.077Z"
+      "verifiedAt": "2026-12-16T11:48:55.273Z"
     },
     {
       "id": 937970237,
@@ -4295,9 +4295,9 @@
       "repoName": "AiToEarn",
       "url": "https://github.com/yikart/AiToEarn",
       "description": "Let's use AI to Earn!",
-      "stars": 29352,
-      "forks": 5083,
-      "openIssues": 3,
+      "stars": 29485,
+      "forks": 5104,
+      "openIssues": 4,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -4318,7 +4318,7 @@
         "xiaohongshu"
       ],
       "pushedAt": "2026-12-14T09:12:44Z",
-      "updatedAt": "2026-12-15T19:36:03Z",
+      "updatedAt": "2026-12-16T11:42:19Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4337,7 +4337,39 @@
         "project/aitoearn-backend/.agents/skills/triage/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:56.142Z"
+      "verifiedAt": "2026-12-16T11:48:55.297Z"
+    },
+    {
+      "id": 1481116531,
+      "fullName": "wrong-nebula/sculta",
+      "owner": "wrong-nebula",
+      "repoName": "sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars": 29243,
+      "forks": 2238,
+      "openIssues": 273,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "pushedAt": "2026-12-14T15:15:39Z",
+      "updatedAt": "2026-12-16T11:48:12Z",
+      "archived": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "skillFiles": [
+        "SKILL.md"
+      ],
+      "readmeRelevance": 55,
+      "verifiedAt": "2026-12-16T11:48:55.346Z"
     },
     {
       "id": 1170266927,
@@ -4346,8 +4378,8 @@
       "repoName": "pm-skills",
       "url": "https://github.com/phuryn/pm-skills",
       "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
-      "stars": 28779,
-      "forks": 2902,
+      "stars": 28790,
+      "forks": 2904,
       "openIssues": 55,
       "language": "",
       "topics": [
@@ -4360,7 +4392,7 @@
         "product-management"
       ],
       "pushedAt": "2026-11-08T23:10:04Z",
-      "updatedAt": "2026-12-15T18:50:43Z",
+      "updatedAt": "2026-12-16T11:43:48Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4379,7 +4411,7 @@
         "pm-execution/skills/live-qa/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:56.145Z"
+      "verifiedAt": "2026-12-16T11:48:55.357Z"
     },
     {
       "id": 1127110039,
@@ -4388,8 +4420,8 @@
       "repoName": "planning-with-files",
       "url": "https://github.com/OthmanAdi/planning-with-files",
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
-      "stars": 28594,
-      "forks": 2362,
+      "stars": 28613,
+      "forks": 2364,
       "openIssues": 9,
       "language": "Shell",
       "topics": [
@@ -4415,7 +4447,7 @@
         "session-recovery"
       ],
       "pushedAt": "2026-12-15T15:24:29Z",
-      "updatedAt": "2026-12-15T18:42:01Z",
+      "updatedAt": "2026-12-16T11:26:33Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "master",
@@ -4434,7 +4466,7 @@
         ".pi/skills/planning-with-files/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:56.190Z"
+      "verifiedAt": "2026-12-16T11:48:55.442Z"
     },
     {
       "id": 1133207146,
@@ -4443,8 +4475,8 @@
       "repoName": "baoyu-skills",
       "url": "https://github.com/JimLiu/baoyu-skills",
       "description": "",
-      "stars": 28442,
-      "forks": 3075,
+      "stars": 28457,
+      "forks": 3077,
       "openIssues": 8,
       "language": "TypeScript",
       "topics": [
@@ -4454,7 +4486,7 @@
         "openclaw-skills"
       ],
       "pushedAt": "2026-11-20T05:47:41Z",
-      "updatedAt": "2026-12-15T17:56:35Z",
+      "updatedAt": "2026-12-16T11:08:50Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4473,39 +4505,7 @@
         "skills/baoyu-infographic/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:56.276Z"
-    },
-    {
-      "id": 1481116531,
-      "fullName": "wrong-nebula/sculta",
-      "owner": "wrong-nebula",
-      "repoName": "sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "stars": 28051,
-      "forks": 2169,
-      "openIssues": 267,
-      "language": "Rust",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "pushedAt": "2026-12-14T15:15:39Z",
-      "updatedAt": "2026-12-15T19:38:23Z",
-      "archived": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "skillFiles": [
-        "SKILL.md"
-      ],
-      "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:56.274Z"
+      "verifiedAt": "2026-12-16T11:48:55.447Z"
     },
     {
       "id": 1212503250,
@@ -4514,9 +4514,9 @@
       "repoName": "ego-lite",
       "url": "https://github.com/citrolabs/ego-lite",
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
-      "stars": 28050,
-      "forks": 1574,
-      "openIssues": 392,
+      "stars": 28183,
+      "forks": 1588,
+      "openIssues": 399,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -4530,8 +4530,8 @@
         "skills",
         "skills-sh"
       ],
-      "pushedAt": "2026-12-15T12:17:03Z",
-      "updatedAt": "2026-12-15T19:38:18Z",
+      "pushedAt": "2026-12-16T10:31:45Z",
+      "updatedAt": "2026-12-16T11:41:31Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4541,7 +4541,7 @@
         "skills/ego-browser/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:56.320Z"
+      "verifiedAt": "2026-12-16T11:48:55.482Z"
     },
     {
       "id": 377163326,
@@ -4550,9 +4550,9 @@
       "repoName": "UniGetUI",
       "url": "https://github.com/Devolutions/UniGetUI",
       "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
-      "stars": 27779,
+      "stars": 27790,
       "forks": 1020,
-      "openIssues": 277,
+      "openIssues": 276,
       "language": "C#",
       "topics": [
         "chocolatey",
@@ -4568,8 +4568,8 @@
         "windows-11",
         "winget"
       ],
-      "pushedAt": "2026-12-15T18:37:44Z",
-      "updatedAt": "2026-12-15T19:00:01Z",
+      "pushedAt": "2026-12-16T08:54:35Z",
+      "updatedAt": "2026-12-16T10:44:57Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4582,56 +4582,7 @@
         ".agents/skills/translation-status/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:56.390Z"
-    },
-    {
-      "id": 1368596582,
-      "fullName": "google/elephant-goldfish-model",
-      "owner": "google",
-      "repoName": "elephant-goldfish-model",
-      "url": "https://github.com/google/elephant-goldfish-model",
-      "description": "Open-source plugin for designing and reviewing software with agents",
-      "stars": 27268,
-      "forks": 2034,
-      "openIssues": 125,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "codex-plugin",
-        "coding-agents",
-        "context-engineering",
-        "developer-tools",
-        "gemini",
-        "llm",
-        "multi-agent",
-        "prompt-engineering",
-        "spec-driven-development"
-      ],
-      "pushedAt": "2026-12-15T14:37:12Z",
-      "updatedAt": "2026-12-15T19:27:53Z",
-      "archived": false,
-      "fork": false,
-      "defaultBranch": "main",
-      "skillFiles": [
-        "openai/skills/egm-in-chat/SKILL.md",
-        "skills/egm-bootstrap/SKILL.md",
-        "skills/egm-brainstorm/SKILL.md",
-        "skills/egm-draft/SKILL.md",
-        "skills/egm-drift-report/SKILL.md",
-        "skills/egm-lite/SKILL.md",
-        "skills/egm-resolve/SKILL.md",
-        "skills/egm-review-loop/SKILL.md",
-        "skills/egm-review/SKILL.md",
-        "skills/egm/SKILL.md"
-      ],
-      "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:56.356Z"
+      "verifiedAt": "2026-12-16T11:48:55.592Z"
     },
     {
       "id": 1305663861,
@@ -4640,8 +4591,8 @@
       "repoName": "video-shotcraft",
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
-      "stars": 27254,
-      "forks": 2449,
+      "stars": 27378,
+      "forks": 2462,
       "openIssues": 4,
       "language": "TypeScript",
       "topics": [
@@ -4661,7 +4612,7 @@
         "video-production"
       ],
       "pushedAt": "2026-12-14T07:24:28Z",
-      "updatedAt": "2026-12-15T19:37:01Z",
+      "updatedAt": "2026-12-16T11:47:22Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4669,7 +4620,56 @@
         "SKILL.md"
       ],
       "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:56.412Z"
+      "verifiedAt": "2026-12-16T11:48:55.578Z"
+    },
+    {
+      "id": 1368596582,
+      "fullName": "google/elephant-goldfish-model",
+      "owner": "google",
+      "repoName": "elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "stars": 27344,
+      "forks": 2044,
+      "openIssues": 126,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "codex-plugin",
+        "coding-agents",
+        "context-engineering",
+        "developer-tools",
+        "gemini",
+        "llm",
+        "multi-agent",
+        "prompt-engineering",
+        "spec-driven-development"
+      ],
+      "pushedAt": "2026-12-16T04:43:48Z",
+      "updatedAt": "2026-12-16T11:28:55Z",
+      "archived": false,
+      "fork": false,
+      "defaultBranch": "main",
+      "skillFiles": [
+        "openai/skills/egm-in-chat/SKILL.md",
+        "skills/egm-bootstrap/SKILL.md",
+        "skills/egm-brainstorm/SKILL.md",
+        "skills/egm-draft/SKILL.md",
+        "skills/egm-drift-report/SKILL.md",
+        "skills/egm-lite/SKILL.md",
+        "skills/egm-resolve/SKILL.md",
+        "skills/egm-review-loop/SKILL.md",
+        "skills/egm-review/SKILL.md",
+        "skills/egm/SKILL.md"
+      ],
+      "readmeRelevance": 100,
+      "verifiedAt": "2026-12-16T11:48:55.590Z"
     },
     {
       "id": 1195828337,
@@ -4678,7 +4678,7 @@
       "repoName": "distilly",
       "url": "https://github.com/titanwings/distilly",
       "description": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.",
-      "stars": 27178,
+      "stars": 27196,
       "forks": 2305,
       "openIssues": 74,
       "language": "Python",
@@ -4704,7 +4704,7 @@
         "personal-agent"
       ],
       "pushedAt": "2026-10-13T05:57:17Z",
-      "updatedAt": "2026-12-15T16:08:26Z",
+      "updatedAt": "2026-12-16T11:35:22Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "dot-skill",
@@ -4712,7 +4712,7 @@
         "SKILL.md"
       ],
       "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:56.478Z"
+      "verifiedAt": "2026-12-16T11:48:55.627Z"
     },
     {
       "id": 1073224021,
@@ -4721,8 +4721,8 @@
       "repoName": "compound-engineering-plugin",
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
       "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
-      "stars": 26461,
-      "forks": 2031,
+      "stars": 26465,
+      "forks": 2032,
       "openIssues": 92,
       "language": "TypeScript",
       "topics": [
@@ -4730,7 +4730,7 @@
         "engineering"
       ],
       "pushedAt": "2026-12-15T16:47:10Z",
-      "updatedAt": "2026-12-15T19:19:14Z",
+      "updatedAt": "2026-12-16T07:32:25Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4749,7 +4749,7 @@
         "skills/ce-doc-review/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:56.536Z"
+      "verifiedAt": "2026-12-16T11:48:55.702Z"
     },
     {
       "id": 1077819522,
@@ -4758,8 +4758,8 @@
       "repoName": "editor",
       "url": "https://github.com/pascalorg/editor",
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
-      "stars": 26240,
-      "forks": 3282,
+      "stars": 26253,
+      "forks": 3287,
       "openIssues": 71,
       "language": "TypeScript",
       "topics": [
@@ -4785,7 +4785,7 @@
         "webgpu"
       ],
       "pushedAt": "2026-12-15T09:52:58Z",
-      "updatedAt": "2026-12-15T14:58:47Z",
+      "updatedAt": "2026-12-16T11:19:02Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4796,7 +4796,7 @@
         "skills/pascal-3d/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:56.646Z"
+      "verifiedAt": "2026-12-16T11:48:55.806Z"
     },
     {
       "id": 1137212306,
@@ -4805,13 +4805,13 @@
       "repoName": "Humanizer-zh",
       "url": "https://github.com/op7418/Humanizer-zh",
       "description": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
-      "stars": 25028,
-      "forks": 1528,
+      "stars": 25072,
+      "forks": 1529,
       "openIssues": 35,
       "language": "Python",
       "topics": [],
       "pushedAt": "2026-09-23T02:24:28Z",
-      "updatedAt": "2026-12-15T18:41:07Z",
+      "updatedAt": "2026-12-16T11:26:12Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4819,7 +4819,7 @@
         "SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:56.593Z"
+      "verifiedAt": "2026-12-16T11:48:55.812Z"
     },
     {
       "id": 1133911335,
@@ -4828,9 +4828,9 @@
       "repoName": "openwork",
       "url": "https://github.com/different-ai/openwork",
       "description": "The open-source alternative to Claude Cowork (powered by opencode)",
-      "stars": 24787,
+      "stars": 24794,
       "forks": 2540,
-      "openIssues": 452,
+      "openIssues": 469,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -4848,8 +4848,8 @@
         "opencode",
         "self-hosted"
       ],
-      "pushedAt": "2026-12-15T19:01:04Z",
-      "updatedAt": "2026-12-15T19:35:44Z",
+      "pushedAt": "2026-12-16T09:48:43Z",
+      "updatedAt": "2026-12-16T11:06:10Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "dev",
@@ -4865,7 +4865,7 @@
         ".opencode/skills/write-a-spec/SKILL.md"
       ],
       "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:56.879Z"
+      "verifiedAt": "2026-12-16T11:48:56.052Z"
     },
     {
       "id": 1271560627,
@@ -4874,8 +4874,8 @@
       "repoName": "brag",
       "url": "https://github.com/latent-spaces/brag",
       "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
-      "stars": 24280,
-      "forks": 1906,
+      "stars": 24312,
+      "forks": 1907,
       "openIssues": 9,
       "language": "Python",
       "topics": [
@@ -4887,7 +4887,7 @@
         "video-generation"
       ],
       "pushedAt": "2026-11-15T17:07:46Z",
-      "updatedAt": "2026-12-15T19:33:26Z",
+      "updatedAt": "2026-12-16T11:25:13Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4896,7 +4896,7 @@
         "skills/brag/SKILL.md"
       ],
       "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:56.765Z"
+      "verifiedAt": "2026-12-16T11:48:55.914Z"
     },
     {
       "id": 1219644159,
@@ -4905,13 +4905,13 @@
       "repoName": "claude-video",
       "url": "https://github.com/bradautomates/claude-video",
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
-      "stars": 23701,
-      "forks": 2593,
-      "openIssues": 237,
+      "stars": 23748,
+      "forks": 2602,
+      "openIssues": 238,
       "language": "Python",
       "topics": [],
       "pushedAt": "2026-09-25T01:25:54Z",
-      "updatedAt": "2026-12-15T19:04:32Z",
+      "updatedAt": "2026-12-16T11:19:29Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4919,7 +4919,7 @@
         "skills/watch/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:56.786Z"
+      "verifiedAt": "2026-12-16T11:48:56.009Z"
     },
     {
       "id": 1081891045,
@@ -4928,13 +4928,13 @@
       "repoName": "AI-Trader",
       "url": "https://github.com/HKUDS/AI-Trader",
       "description": "\"AI-Trader: 100% Fully-Automated Agent-Native Trading\"  ",
-      "stars": 23603,
-      "forks": 3528,
-      "openIssues": 67,
+      "stars": 23631,
+      "forks": 3535,
+      "openIssues": 66,
       "language": "Python",
       "topics": [],
-      "pushedAt": "2026-12-15T04:39:11Z",
-      "updatedAt": "2026-12-15T19:31:34Z",
+      "pushedAt": "2026-12-16T02:41:17Z",
+      "updatedAt": "2026-12-16T11:43:23Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -4947,41 +4947,41 @@
         "skills/tradesync/SKILL.md"
       ],
       "readmeRelevance": 55,
-      "verifiedAt": "2026-12-15T19:39:56.793Z"
+      "verifiedAt": "2026-12-16T11:48:56.028Z"
     },
     {
-      "id": 1117874367,
-      "fullName": "2025Emma/vibe-coding-cn",
-      "owner": "2025Emma",
-      "repoName": "vibe-coding-cn",
-      "url": "https://github.com/2025Emma/vibe-coding-cn",
-      "description": "",
-      "stars": 23269,
-      "forks": 2429,
-      "openIssues": 10,
+      "id": 1301140808,
+      "fullName": "img2threejs/img2threejs",
+      "owner": "img2threejs",
+      "repoName": "img2threejs",
+      "url": "https://github.com/img2threejs/img2threejs",
+      "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
+      "stars": 23279,
+      "forks": 1978,
+      "openIssues": 131,
       "language": "Python",
-      "topics": [],
-      "pushedAt": "2025-12-17T00:11:18Z",
-      "updatedAt": "2026-12-15T18:24:26Z",
+      "topics": [
+        "3d",
+        "ai-agents",
+        "claude-code",
+        "computer-graphics",
+        "generative",
+        "image-to-3d",
+        "procedural-generation",
+        "threejs",
+        "typescript",
+        "webgl"
+      ],
+      "pushedAt": "2026-12-16T09:50:18Z",
+      "updatedAt": "2026-12-16T11:41:44Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
       "skillFiles": [
-        "i18n/en/skills/ccxt/SKILL.md",
-        "i18n/en/skills/claude-code-guide/SKILL.md",
-        "i18n/en/skills/claude-cookbooks/SKILL.md",
-        "i18n/en/skills/claude-skills/SKILL.md",
-        "i18n/en/skills/coingecko/SKILL.md",
-        "i18n/en/skills/cryptofeed/SKILL.md",
-        "i18n/en/skills/hummingbot/SKILL.md",
-        "i18n/en/skills/polymarket/SKILL.md",
-        "i18n/en/skills/postgresql/SKILL.md",
-        "i18n/en/skills/proxychains/SKILL.md",
-        "i18n/en/skills/snapdom/SKILL.md",
-        "i18n/en/skills/telegram-dev/SKILL.md"
+        "SKILL.md"
       ],
-      "readmeRelevance": 75,
-      "verifiedAt": "2026-12-15T19:39:56.947Z"
+      "readmeRelevance": 55,
+      "verifiedAt": "2026-12-16T11:48:56.073Z"
     },
     {
       "id": 83050680,
@@ -4990,9 +4990,9 @@
       "repoName": "theia",
       "url": "https://github.com/eclipse-theia/theia",
       "description": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE.",
-      "stars": 21831,
-      "forks": 2962,
-      "openIssues": 1515,
+      "stars": 21837,
+      "forks": 2963,
+      "openIssues": 1519,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -5012,8 +5012,8 @@
         "model-context-protocol",
         "typescript"
       ],
-      "pushedAt": "2026-12-15T18:44:44Z",
-      "updatedAt": "2026-12-15T16:26:43Z",
+      "pushedAt": "2026-12-16T09:25:26Z",
+      "updatedAt": "2026-12-16T09:26:50Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "master",
@@ -5022,7 +5022,7 @@
         ".agents/skills/update-dependency/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:57.100Z"
+      "verifiedAt": "2026-12-16T11:48:56.373Z"
     },
     {
       "id": 1235403234,
@@ -5031,9 +5031,9 @@
       "repoName": "openmotion",
       "url": "https://github.com/nexu-io/openmotion",
       "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
-      "stars": 19970,
-      "forks": 2001,
-      "openIssues": 173,
+      "stars": 20033,
+      "forks": 2005,
+      "openIssues": 174,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -5057,8 +5057,8 @@
         "video-editing",
         "video-generation"
       ],
-      "pushedAt": "2026-12-15T15:39:08Z",
-      "updatedAt": "2026-12-15T19:29:52Z",
+      "pushedAt": "2026-12-16T09:24:45Z",
+      "updatedAt": "2026-12-16T11:27:41Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -5077,7 +5077,7 @@
         "library/design/skills/algorithmic-art/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:57.264Z"
+      "verifiedAt": "2026-12-16T11:48:56.457Z"
     },
     {
       "id": 1232669890,
@@ -5086,9 +5086,9 @@
       "repoName": "SkillOpt",
       "url": "https://github.com/microsoft/SkillOpt",
       "description": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
-      "stars": 19969,
-      "forks": 1894,
-      "openIssues": 123,
+      "stars": 20002,
+      "forks": 1895,
+      "openIssues": 125,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -5099,8 +5099,8 @@
         "self-evolving-agents",
         "skill-learning"
       ],
-      "pushedAt": "2026-12-15T02:10:34Z",
-      "updatedAt": "2026-12-15T17:49:34Z",
+      "pushedAt": "2026-12-16T02:11:35Z",
+      "updatedAt": "2026-12-16T11:36:57Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -5111,7 +5111,7 @@
         "plugins/dsh/skills/skillopt-sleep/SKILL.md"
       ],
       "readmeRelevance": 95,
-      "verifiedAt": "2026-12-15T19:39:56.997Z"
+      "verifiedAt": "2026-12-16T11:48:56.164Z"
     },
     {
       "id": 1438661890,
@@ -5120,9 +5120,9 @@
       "repoName": "rea-video",
       "url": "https://github.com/JuneYaooo/rea-video",
       "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "stars": 19349,
-      "forks": 2755,
-      "openIssues": 6,
+      "stars": 19517,
+      "forks": 2769,
+      "openIssues": 7,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -5144,8 +5144,8 @@
         "videomd",
         "vlm"
       ],
-      "pushedAt": "2026-12-15T16:10:33Z",
-      "updatedAt": "2026-12-15T19:22:02Z",
+      "pushedAt": "2026-12-16T04:57:35Z",
+      "updatedAt": "2026-12-16T11:39:28Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -5153,7 +5153,7 @@
         "skills/rea-video/SKILL.md"
       ],
       "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:57.018Z"
+      "verifiedAt": "2026-12-16T11:48:56.163Z"
     },
     {
       "id": 727109010,
@@ -5162,8 +5162,8 @@
       "repoName": "social-auto-upload",
       "url": "https://github.com/dreammis/social-auto-upload",
       "description": "自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili",
-      "stars": 17560,
-      "forks": 2975,
+      "stars": 17572,
+      "forks": 2978,
       "openIssues": 106,
       "language": "Python",
       "topics": [
@@ -5175,7 +5175,7 @@
         "youtube"
       ],
       "pushedAt": "2026-11-27T03:07:43Z",
-      "updatedAt": "2026-12-15T18:33:01Z",
+      "updatedAt": "2026-12-16T11:20:53Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -5194,7 +5194,7 @@
         "skills/tencent-upload/SKILL.md"
       ],
       "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:56.999Z"
+      "verifiedAt": "2026-12-16T11:48:56.264Z"
     },
     {
       "id": 1203670949,
@@ -5203,8 +5203,8 @@
       "repoName": "claude-obsidian",
       "url": "https://github.com/AgriciDaniel/claude-obsidian",
       "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.",
-      "stars": 17166,
-      "forks": 1676,
+      "stars": 17171,
+      "forks": 1677,
       "openIssues": 35,
       "language": "Python",
       "topics": [
@@ -5230,7 +5230,7 @@
         "second-brain"
       ],
       "pushedAt": "2026-12-13T12:46:36Z",
-      "updatedAt": "2026-12-15T19:39:19Z",
+      "updatedAt": "2026-12-16T09:16:32Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -5249,59 +5249,7 @@
         "skills/wiki-mode/SKILL.md"
       ],
       "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:57.102Z"
-    },
-    {
-      "id": 130430977,
-      "fullName": "kubesphere/kubesphere",
-      "owner": "kubesphere",
-      "repoName": "kubesphere",
-      "url": "https://github.com/kubesphere/kubesphere",
-      "description": "The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️",
-      "stars": 17103,
-      "forks": 2747,
-      "openIssues": 353,
-      "language": "Go",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "cloud-native",
-        "cncf",
-        "devops",
-        "ebpf",
-        "hacktoberfest",
-        "kubernetes",
-        "kubesphere",
-        "llm",
-        "multi-cluster",
-        "multi-tenancy",
-        "observability",
-        "servicemesh",
-        "skills",
-        "skills-sh",
-        "skillsmp"
-      ],
-      "pushedAt": "2026-07-15T01:14:39Z",
-      "updatedAt": "2026-12-15T18:54:50Z",
-      "archived": false,
-      "fork": false,
-      "defaultBranch": "master",
-      "skillFiles": [
-        "skills/frontend-forge-fe-operations/SKILL.md",
-        "skills/frontend-forge-fi-operations/SKILL.md",
-        "skills/frontend-integration-yaml/SKILL.md",
-        "skills/kubeeye/SKILL.md",
-        "skills/kubesphere-cluster-management/SKILL.md",
-        "skills/kubesphere-core/SKILL.md",
-        "skills/kubesphere-devops-argocd/SKILL.md",
-        "skills/kubesphere-devops-credentials/SKILL.md",
-        "skills/kubesphere-devops-jenkins/SKILL.md",
-        "skills/kubesphere-devops-overview/SKILL.md",
-        "skills/kubesphere-devops-pipeline/SKILL.md",
-        "skills/kubesphere-devops-tenant/SKILL.md"
-      ],
-      "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:57.618Z"
+      "verifiedAt": "2026-12-16T11:48:56.284Z"
     },
     {
       "id": 1356077516,
@@ -5310,9 +5258,9 @@
       "repoName": "ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "stars": 16963,
-      "forks": 1291,
-      "openIssues": 18,
+      "stars": 17114,
+      "forks": 1301,
+      "openIssues": 23,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -5337,7 +5285,7 @@
         "whisper"
       ],
       "pushedAt": "2026-12-12T12:51:23Z",
-      "updatedAt": "2026-12-15T19:39:26Z",
+      "updatedAt": "2026-12-16T11:32:20Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -5356,7 +5304,59 @@
         ".claude/skills/mcp-server-design/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:57.174Z"
+      "verifiedAt": "2026-12-16T11:48:56.268Z"
+    },
+    {
+      "id": 130430977,
+      "fullName": "kubesphere/kubesphere",
+      "owner": "kubesphere",
+      "repoName": "kubesphere",
+      "url": "https://github.com/kubesphere/kubesphere",
+      "description": "The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️",
+      "stars": 17106,
+      "forks": 2748,
+      "openIssues": 354,
+      "language": "Go",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "cloud-native",
+        "cncf",
+        "devops",
+        "ebpf",
+        "hacktoberfest",
+        "kubernetes",
+        "kubesphere",
+        "llm",
+        "multi-cluster",
+        "multi-tenancy",
+        "observability",
+        "servicemesh",
+        "skills",
+        "skills-sh",
+        "skillsmp"
+      ],
+      "pushedAt": "2026-07-15T01:14:39Z",
+      "updatedAt": "2026-12-16T08:27:20Z",
+      "archived": false,
+      "fork": false,
+      "defaultBranch": "master",
+      "skillFiles": [
+        "skills/frontend-forge-fe-operations/SKILL.md",
+        "skills/frontend-forge-fi-operations/SKILL.md",
+        "skills/frontend-integration-yaml/SKILL.md",
+        "skills/kubeeye/SKILL.md",
+        "skills/kubesphere-cluster-management/SKILL.md",
+        "skills/kubesphere-core/SKILL.md",
+        "skills/kubesphere-devops-argocd/SKILL.md",
+        "skills/kubesphere-devops-credentials/SKILL.md",
+        "skills/kubesphere-devops-jenkins/SKILL.md",
+        "skills/kubesphere-devops-overview/SKILL.md",
+        "skills/kubesphere-devops-pipeline/SKILL.md",
+        "skills/kubesphere-devops-tenant/SKILL.md"
+      ],
+      "readmeRelevance": 90,
+      "verifiedAt": "2026-12-16T11:48:56.712Z"
     },
     {
       "id": 1459971684,
@@ -5365,9 +5365,9 @@
       "repoName": "rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "stars": 16895,
-      "forks": 1438,
-      "openIssues": 4,
+      "stars": 16994,
+      "forks": 1437,
+      "openIssues": 108,
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -5391,8 +5391,8 @@
         "rust",
         "typescript"
       ],
-      "pushedAt": "2026-12-15T19:35:51Z",
-      "updatedAt": "2026-12-15T19:38:15Z",
+      "pushedAt": "2026-12-16T10:53:58Z",
+      "updatedAt": "2026-12-16T11:40:36Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -5402,7 +5402,7 @@
         "skills/rust-anything/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:57.277Z"
+      "verifiedAt": "2026-12-16T11:48:56.425Z"
     },
     {
       "id": 904490600,
@@ -5411,9 +5411,9 @@
       "repoName": "OpenCreator",
       "url": "https://github.com/krillinai/OpenCreator",
       "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
-      "stars": 15095,
+      "stars": 15102,
       "forks": 1730,
-      "openIssues": 52,
+      "openIssues": 54,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -5430,7 +5430,7 @@
         "video-translation"
       ],
       "pushedAt": "2026-12-15T11:40:29Z",
-      "updatedAt": "2026-12-15T19:37:43Z",
+      "updatedAt": "2026-12-16T11:31:56Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "master",
@@ -5448,7 +5448,7 @@
         "skills/krillinai-tts/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:57.565Z"
+      "verifiedAt": "2026-12-16T11:48:56.551Z"
     },
     {
       "id": 1439372976,
@@ -5457,8 +5457,8 @@
       "repoName": "pixelfx",
       "url": "https://github.com/patch-gg/pixelfx",
       "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-      "stars": 12934,
-      "forks": 1605,
+      "stars": 13007,
+      "forks": 1615,
       "openIssues": 26,
       "language": "JavaScript",
       "topics": [
@@ -5472,7 +5472,7 @@
         "vfx"
       ],
       "pushedAt": "2026-11-13T08:43:39Z",
-      "updatedAt": "2026-12-15T19:34:47Z",
+      "updatedAt": "2026-12-16T11:38:37Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -5480,7 +5480,7 @@
         "skills/pixelfx/SKILL.md"
       ],
       "readmeRelevance": 90,
-      "verifiedAt": "2026-12-15T19:39:57.409Z"
+      "verifiedAt": "2026-12-16T11:48:56.589Z"
     },
     {
       "id": 1216173720,
@@ -5489,7 +5489,7 @@
       "repoName": "Kami",
       "url": "https://github.com/tw93/Kami",
       "description": "👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.",
-      "stars": 12837,
+      "stars": 12843,
       "forks": 599,
       "openIssues": 0,
       "language": "HTML",
@@ -5504,7 +5504,7 @@
         "typesetting"
       ],
       "pushedAt": "2026-12-05T05:45:28Z",
-      "updatedAt": "2026-12-15T16:54:00Z",
+      "updatedAt": "2026-12-16T09:08:29Z",
       "archived": false,
       "fork": false,
       "defaultBranch": "main",
@@ -5513,7 +5513,7 @@
         "skills/kami/SKILL.md"
       ],
       "readmeRelevance": 100,
-      "verifiedAt": "2026-12-15T19:39:57.542Z"
+      "verifiedAt": "2026-12-16T11:48:56.654Z"
     }
   ]
 }
