@@ -3,9 +3,26 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-15T20:25:47+00:00",
-  "count": 83,
+  "synced_at": "2026-12-16T12:32:45+00:00",
+  "count": 84,
   "articles": [
+    {
+      "id": "anthropic-scaling-agents",
+      "date": "2026-12-15",
+      "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
+      "summary": "The Anthropic Institute统计了3月到10月内部智能体团队的工作：同一时刻约43,000个智能体在运行，员工约5,300人。报告提出团队扩展因子，衡量团队变大后能快多少，并提醒工作量增长不等于能力同步增长。",
+      "original_url": "https://www.anthropic.com/institute/scaling-agents",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-scaling-agents",
+      "tags": [
+        "Anthropic",
+        "AI agents",
+        "multi-agent",
+        "AI research",
+        "scientific discovery"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "simonw-astra-video-3d",
       "date": "2026-12-13",
