@@ -3,9 +3,26 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-16T12:32:45+00:00",
-  "count": 84,
+  "synced_at": "2026-12-17T07:23:44+00:00",
+  "count": 85,
   "articles": [
+    {
+      "id": "breen-shakespeare-1593-debt",
+      "date": "2026-12-16",
+      "title": "直接搜「Shakespeare」找不到，Fable 放宽拼写后，在 1593 年诉讼里找到了莎士比亚",
+      "summary": "历史学家 Benjamin Breen 借助 Glyph Machina 档案库和 Claude Fable 5.2，找到一份 1593 年起诉莎士比亚欠债 40 英镑的诉讼，同案被告里有 Richard Burbage。多位专家确认了身份认定，作者也说明 1594 年的另一件案子已有学者独立发现。",
+      "original_url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "xnews_url": "https://xnews.qiaomu.ai/a/breen-shakespeare-1593-debt",
+      "tags": [
+        "AI for science",
+        "historical research",
+        "Claude",
+        "archives",
+        "Shakespeare"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "anthropic-scaling-agents",
       "date": "2026-12-15",
