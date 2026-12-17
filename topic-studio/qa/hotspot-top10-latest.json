@@ -1,114 +1,46 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-16T12:54:44+00:00",
-  "generated_at": "2026-12-16T12:54:48.881Z",
+  "source_synced_at": "2026-12-17T07:48:56+00:00",
+  "generated_at": "2026-12-17T07:49:01.455Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 187,
+  "available_sources": 191,
   "recommendations": [
     {
       "rank": 1,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 95,
+      "id": "models",
+      "name": "大模型新能力与评测真相",
+      "score": 94,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 15,
-        "readerFit": 19,
+        "observableDiscussion": 18,
+        "readerFit": 15,
         "sourceTrace": 10
       },
-      "evidenceCount": 70,
+      "evidenceCount": 54,
       "channels": [
-        "XNews",
+        "AI Radar",
         "Hacker News",
-        "AI Radar"
+        "XNews"
       ],
       "exampleSources": [
         {
-          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
-          "url": "https://www.anthropic.com/institute/scaling-agents",
-          "source": "XNews",
-          "published": "2026-12-15T00:00:00.000Z"
+          "title": "前AI研究人员指控OpenAI和Anthropic为保持竞争力而放宽安全标准",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+          "source": "TechCrunch AI",
+          "published": "2026-12-17T00:21:58.000Z"
         },
         {
-          "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-          "url": "https://news.ycombinator.com/item?id=50891739",
+          "title": "Tokenfold – Fit more relevant context into your LLM's token budget",
+          "url": "https://github.com/snchimata/tokenfold",
           "source": "Hacker News",
-          "published": "2026-12-14T15:50:47.000Z"
+          "published": "2026-12-17T02:36:35.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 94,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 24,
-        "observableDiscussion": 12,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 16,
-      "channels": [
-        "Hacker News",
-        "AI Radar",
-        "GitHub Search",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
-          "url": "https://github.com/hubnx/video",
-          "source": "Hacker News",
-          "published": "2026-12-15T19:41:30.000Z"
-        },
-        {
-          "title": "sthbryan/design-atlas",
-          "url": "https://github.com/sthbryan/design-atlas",
-          "source": "GitHub Skills",
-          "published": "2026-12-04T10:16:43.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 93,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 24,
-        "observableDiscussion": 11,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 9,
-      "channels": [
-        "Hacker News",
-        "GitHub Search",
-        "XNews",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "A company big enough for an HR department is big enough for a cybersecurity team",
-          "url": "https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html",
-          "source": "Hacker News",
-          "published": "2026-12-15T18:06:18.000Z"
-        },
-        {
-          "title": "Sasha-xdd/llm-jailbreak-hub",
-          "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
-          "source": "GitHub public repositories",
-          "published": "2026-12-09T21:57:01.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "id": "skills",
       "name": "Skill 与 AI 工具技能化",
       "score": 91,
@@ -119,7 +51,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 16,
+      "evidenceCount": 15,
       "channels": [
         "AI Radar",
         "GitHub Search",
@@ -127,32 +59,229 @@
       ],
       "exampleSources": [
         {
-          "title": "zzzf1ame/paper-check-skills",
-          "url": "https://github.com/zzzf1ame/paper-check-skills",
+          "title": "qomob/madbrief-mcp",
+          "url": "https://github.com/qomob/madbrief-mcp",
           "source": "GitHub Skills",
-          "published": "2026-12-15T14:42:12.000Z"
+          "published": "2026-12-17T02:06:50.000Z"
         },
         {
-          "title": "mvanhorn/last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
+          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+          "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+          "source": "NVIDIA Developer",
+          "published": "2026-12-16T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 91,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 12,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 14,
+      "channels": [
+        "AI Radar",
+        "Hacker News",
+        "GitHub Search"
+      ],
+      "exampleSources": [
+        {
+          "title": "P-Image-2对比Qwen-Image 3.0：深入解析2.1的内部机制",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Pd0FIaEg4TXRKeUNXR2ExNlhSUHRzRVFQQ1VkQ1NuRXVscEU5VzFseUUyZFQ0U3ZZT2cwYzNFWVZDMUpjRmJXQjRKWk5helU5M3d6UnlmWkUzeHJLdEdKaFFsMUgxSl8xUmZKMTQ2dlpaUQ?oc=5",
+          "source": "Google News China AI",
+          "published": "2026-12-16T21:52:05.000Z"
+        },
+        {
+          "title": "alchaincyf/huashu-design",
+          "url": "https://github.com/alchaincyf/huashu-design",
           "source": "GitHub Skills",
-          "published": "2026-12-15T16:10:20.000Z"
+          "published": "2026-12-17T02:25:11.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 90,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 11,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 12,
+      "channels": [
+        "AI Radar",
+        "GitHub Search",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "专注智能体安全的网络安全初创公司Cyera融资10亿美元",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+          "source": "TechCrunch AI",
+          "published": "2026-12-16T19:13:34.000Z"
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "source": "Google AI Blog",
+          "published": "2026-12-16T16:00:00.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
-      "score": 85,
+      "id": "enterprise",
+      "name": "AI 进入传统企业与专业行业",
+      "score": 88,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 5,
+        "channelCoverage": 18,
+        "observableDiscussion": 11,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 48,
+      "evidenceCount": 4,
+      "channels": [
+        "Hacker News",
+        "AI Radar",
+        "GitHub Search"
+      ],
+      "exampleSources": [
+        {
+          "title": "AI agent working a dozen retail shops, Many Popped in US, Australia, and Europe",
+          "url": "https://www.lupovis.io/blog/ai-agent-authorised-pentest-retail-shops",
+          "source": "Hacker News",
+          "published": "2026-12-16T17:02:02.000Z"
+        },
+        {
+          "title": "前AI研究人员指控OpenAI和Anthropic为保持竞争力而放宽安全标准",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+          "source": "TechCrunch AI",
+          "published": "2026-12-17T00:21:58.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "robotics",
+      "name": "具身智能与机器人走向现实",
+      "score": 85,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 17,
+        "observableDiscussion": 13,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 6,
+      "channels": [
+        "AI Radar",
+        "GitHub Search"
+      ],
+      "exampleSources": [
+        {
+          "title": "具身智能爆发，国产算力能否撑起机器人的“虚拟训练场”？",
+          "url": "https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E",
+          "source": "InfoQ 中文",
+          "published": "2026-12-16T10:16:31.000Z"
+        },
+        {
+          "title": "具身/AIR周报｜银河通用补齐自研本体，DeepSeek加码具身智能",
+          "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
+          "source": "雷峰网·人工智能",
+          "published": "2026-12-16T09:52:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "education",
+      "name": "普通人的 AI 学习方法",
+      "score": 85,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 20,
+        "observableDiscussion": 6,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 6,
+      "channels": [
+        "Hacker News",
+        "XNews",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Ask HN: Do I need to teach my kids to read?",
+          "url": "https://news.ycombinator.com/item?id=50927198",
+          "source": "Hacker News",
+          "published": "2026-12-16T22:26:18.000Z"
+        },
+        {
+          "title": "Ask HN: How can I trust an LLM \"tutor\" to teach me?",
+          "url": "https://news.ycombinator.com/item?id=50923992",
+          "source": "Hacker News",
+          "published": "2026-12-16T18:46:01.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 84,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 4,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 7,
+      "channels": [
+        "Hacker News",
+        "XNews",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test",
+          "url": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test",
+          "source": "Hacker News",
+          "published": "2026-12-17T01:34:50.000Z"
+        },
+        {
+          "title": "Vigilo: Cert-EU's open-source AI penetration testing too",
+          "url": "https://github.com/certeu/vigilo",
+          "source": "Hacker News",
+          "published": "2026-12-16T07:32:09.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 2,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 56,
       "channels": [
         "Hacker News",
         "XNews",
@@ -166,94 +295,28 @@
           "published": "2026-12-15T02:49:46.000Z"
         },
         {
-          "title": "Codex skill for Claude Code: how to use both AI coding agents together",
-          "url": "https://properpath.ai/resources/codex-skill-for-claude-code",
-          "source": "Hacker News",
-          "published": "2026-12-13T05:24:49.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 83,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 3,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 10,
-      "channels": [
-        "XNews",
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "不给提示时，智能体代码审查从21个历史逻辑漏洞里找出了11个",
-          "url": "https://www.anthropic.com/research/finding-logic-bugs",
+          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
+          "url": "https://www.anthropic.com/research/social-science-rct",
           "source": "XNews",
-          "published": "2026-12-02T00:00:00.000Z"
-        },
-        {
-          "title": "LambdaTest/embody",
-          "url": "https://github.com/LambdaTest/embody",
-          "source": "GitHub Skills",
-          "published": "2026-12-15T12:19:02.000Z"
+          "published": "2026-12-07T00:00:00.000Z"
         }
       ]
     },
     {
-      "rank": 7,
-      "id": "robotics",
-      "name": "具身智能与机器人走向现实",
-      "score": 83,
+      "rank": 10,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 78,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 15,
-        "observableDiscussion": 13,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 4,
-      "channels": [
-        "AI Radar",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
-          "url": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
-          "source": "雷峰网·人工智能",
-          "published": "2026-12-15T09:32:00.000Z"
-        },
-        {
-          "title": "AI taught robots to think. Now they need to learn to move.",
-          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
-          "source": "MIT Technology Review AI",
-          "published": "2026-12-15T08:24:23.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 5,
+        "observableDiscussion": 4,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 31,
+      "evidenceCount": 38,
       "channels": [
-        "Hacker News",
-        "AI Radar"
+        "Hacker News"
       ],
       "exampleSources": [
         {
@@ -267,71 +330,6 @@
           "url": "https://github.com/koihq/koi",
           "source": "Hacker News",
           "published": "2026-12-15T12:46:22.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "research",
-      "name": "AI 科研与可验证发现",
-      "score": 81,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 5,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 15,
-      "channels": [
-        "XNews",
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
-          "url": "https://www.anthropic.com/research/social-science-rct",
-          "source": "XNews",
-          "published": "2026-12-07T00:00:00.000Z"
-        },
-        {
-          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
-          "url": "https://www.anthropic.com/institute/scaling-agents",
-          "source": "XNews",
-          "published": "2026-12-15T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 78,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 2,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 10,
-      "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "据报道英伟达暂停向中国出货 AI 芯片",
-          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
-          "source": "TechCrunch AI",
-          "published": "2026-12-15T15:11:14.000Z"
-        },
-        {
-          "title": "NVIDIA Nemotron 3.5 Decision 为 AI 智能体带来快速、准确的决策",
-          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
-          "source": "NVIDIA Developer",
-          "published": "2026-12-15T16:00:00.000Z"
         }
       ]
     }
