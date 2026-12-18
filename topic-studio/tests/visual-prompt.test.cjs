@@ -30,8 +30,8 @@ for(const platform of ["chatgpt","claude","gemini","deepseek","other"]){
  const full=engine.build(topic,{platform});
  assert.equal(full.mode,"production");
  assert.equal(full.platform,platform);
- const expectedExtras=["publish_manifest.json","images/brand/davylab-editorial-masthead-v1.png","06_公众号静态备用版.html","07_动态装帧配置.json","images/motion/cover_01.jpg","images/motion/cover_02.jpg","images/motion/cover_03.jpg"];
- assert.equal(full.manifest.length,17);assert.equal(new Set(full.manifest).size,17);for(const f of engine.manifest)assert(full.manifest.includes(f));for(const f of expectedExtras)assert(full.manifest.some(x=>x.endsWith("/"+f)),f);assert(full.text.includes("Editorial DNA V4"));assert(full.text.includes("animateTransform"));assert(full.text.includes("bc54a4534bd9b1f8ca2fb40b649db630991fd0086f5bcb119ae6bf55f0e84239"));assert.ok(full.manifest.some(x=>x.endsWith("05_公众号内联同步版.html")));assert.ok(full.manifest.some(x=>x.endsWith("_sync_payload.json")));
+ const expectedExtras=["publish_manifest.json","images/brand/A-masthead.png","06_公众号静态备用版.html","07_动态装帧配置.json","images/motion/cover_01.jpg","images/motion/cover_02.jpg","images/motion/cover_03.jpg"];
+ assert.equal(full.manifest.length,17);assert.equal(new Set(full.manifest).size,17);for(const f of engine.manifest)assert(full.manifest.includes(f));for(const f of expectedExtras)assert(full.manifest.some(x=>x.endsWith("/"+f)),f);assert(full.text.includes("Editorial DNA V4"));assert(full.text.includes("animateTransform"));assert(full.text.includes("5aad3b6182c101e1f73a1b94f4c9f07378d2b5ccd88c82675b78cd023c7ec6a7"));assert.ok(full.manifest.some(x=>x.endsWith("05_公众号内联同步版.html")));assert.ok(full.manifest.some(x=>x.endsWith("_sync_payload.json")));
  for(const fragment of [
   "Vibe Coding 爆火","2200字","没有编程基础的 AI 学习者","第一人称学习者","选题最后更新",
   "极简产品风","#F6F8FB","#264769","#55A7C4","#17212C",
@@ -51,10 +51,10 @@ const themes=[["科技 AI 模型开发","future","stagger"],["财经企业财报
 for(const [title,id,effect] of themes){for(const platform of Object.keys(engine.PLATFORMS)){const x=engine.build({title,wordCount:10000},{platform});assert.equal(engine.resolveMotionEditorial({title}).theme.id,id);assert(x.text.includes('"effect":"'+effect+'"'));assert(x.text.includes("10000 中文字"));assert.equal(x.manifest.length,17);}
 const m=engine.build(topic,{motionTheme:id});assert(m.text.includes('"effect":"'+effect+'"'));}
 const staticResult=engine.build(topic,{motionTheme:"static"});
-assert.equal(staticResult.manifest.length,12);for(const f of engine.manifest)assert(staticResult.manifest.includes(f));assert(staticResult.manifest.some(x=>x.endsWith("/images/brand/davylab-editorial-masthead-v1.png")));assert(staticResult.text.includes("Editorial DNA V4"));assert(!staticResult.text.includes("【INKORA 动态装帧 Skill"));assert(!staticResult.manifest.some(x=>x.includes("/motion/")));
+assert.equal(staticResult.manifest.length,12);for(const f of engine.manifest)assert(staticResult.manifest.includes(f));assert(staticResult.manifest.some(x=>x.endsWith("/images/brand/A-masthead.png")));assert(staticResult.text.includes("Editorial DNA V4"));assert(!staticResult.text.includes("【INKORA 动态装帧 Skill"));assert(!staticResult.manifest.some(x=>x.includes("/motion/")));
 for(const mode of ["planning","finance"]){assert(!engine.build(topic,{mode}).text.includes("Editorial DNA V4"));}
 assert.equal((html.match(/id="motionEditorialStyle"/g)||[]).length,1);
-const asset=fs.readFileSync(path.join(__dirname,"..","brand","davylab-editorial-masthead-v1.png"));assert.equal(require("node:crypto").createHash("sha256").update(asset).digest("hex"),"bc54a4534bd9b1f8ca2fb40b649db630991fd0086f5bcb119ae6bf55f0e84239");
+const asset=fs.readFileSync(path.join(__dirname,"..","brand","current","5aad3b6182c101e1f73a1b94f4c9f07378d2b5ccd88c82675b78cd023c7ec6a7.png"));assert.equal(require("node:crypto").createHash("sha256").update(asset).digest("hex"),"5aad3b6182c101e1f73a1b94f4c9f07378d2b5ccd88c82675b78cd023c7ec6a7");
 console.log("PASS Editorial DNA V4: exact 17/12 manifests, all six themes, five platforms, immutable masthead, isolated modes");
 const defaultResult=engine.build(topic);
 assert.equal(defaultResult.mode,"production");
@@ -253,3 +253,5 @@ require("./meridian-discovery.test.cjs");
 
 // Dual research: strict visual contract and legacy article compatibility.
 require("./visual-research.test.cjs");
+
+require("./brand-current.cjs");
