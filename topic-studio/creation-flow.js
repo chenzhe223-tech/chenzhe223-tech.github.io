@@ -91,6 +91,7 @@ function hint(){
 }
 $('topicTitle').addEventListener('input',hint);col.onchange=hint;
 function actionLabel(){
+ $('noteFormRow').style.setProperty('display',fmt.value==='贴图'?'flex':'none','important');
  $('ifStart').textContent=fmt.value==='贴图'?'保存并复制指令':'立即开始制作'
 }
 fmt.onchange=()=>{actionLabel();options('topicColumn',fmt.value);hint()};
@@ -119,7 +120,44 @@ function overview(t){
 overview();
 
 
-function onePrompt(t){
+// Note destinations are independent of article production and video settings.
+const noteProfiles={
+ chatgpt:{name:'ChatGPT',hint:'在对话中逐张制作，优先下载完整 ZIP。',run:'使用当前对话可用的联网检索与图像创建工具。先完成第一张成图，把它作为系列参考，随后逐张生成。局部错误优先编辑原图。精确文字、数据图表用文件工具叠排校对，不让图像模型猜数字。若有文件执行环境，将真实图片写入文件，检查解码和尺寸，解压复核后提供可点击的下载链接。'},
+ gemini:{name:'Gemini',hint:'使用参考图保持画风，优先交付原尺寸图片。',run:'在 Gemini 中先检索并交叉核实来源。将首张成图与用户参考图作为后续图像的视觉参照。每次只生成当前一页，描述主体、镜头、留白区域、光线与中文短句；逐页沿用同一角色特征、构图网格和色板。用图像编辑修正局部文字。输出原尺寸图片，不交付聊天截图。没有文件打包工具时，直接随回复按页附原图并列出对应编号、标题、配文与出处。'},
+ antigravity:{name:'Antigravity',local:true,hint:'在授权工作区生成、渲染和验收，再将成品 ZIP 放入 Inbox。',run:'作为工作区制作任务直接执行。仅在本次任务独立目录创建 assets、pages、dist；先检查已授权的图像工具、浏览器与本地字体。用可用生图工具逐页制作素材，将中文、图表与品牌原件作为独立图层，通过 HTML/CSS 或 SVG 在 1080×1440 画布逐页渲染 PNG。检查字体加载、溢出、空图、尺寸、重复页和清单顺序，目视复查并只重渲染有误页。交付 dist 成品及真实路径，源代码和执行计划不能替代图片。不修改宿主项目，不提交仓库。'},
+ claude:{name:'Claude',hint:'优先用已连接生图工具，精确图表用可控排版。',run:'先核实当前 Claude 会话可用的文件创建、代码执行与图像工具。需要摄影或绘画时，优先调用已连接的生图工具或使用作者提供的真实素材。信息图、对比图和文字页用 SVG/HTML 排版，数据图表按核实值绘制，检查中文字体后逐页渲染 PNG 并交付下载文件。不能把 Artifact 预览或 SVG 源码称作 PNG。若指定画面依赖不可用的生图工具，保留已完成页，并仅为缺页附可交给生图平台的逐张指令与所缺素材，不擅自改画风。'},
+ workbuddy:{name:'WorkBuddy',local:true,hint:'调用已授权的技能批量制图，验收后仅交付本地文件。',run:'作为 WorkBuddy 本地办公任务执行。读取本次选题附件和授权目录中的指定素材，调用已启用的检索、生图、排版及文件处理技能。先在独立临时目录制作首图，再按统一模板批量生成独立页面；逐一打开图片核对内容、字号、编号与顺序，失败页单独重试。用本地文件操作整理成品并回读 ZIP，报告文件数与实际路径。不要调用公众号发布技能或操作微信后台。'},
+ deepseek:{name:'DeepSeek',hint:'核实数据并按页制作，缺少图像工具时列明未完成项。',run:'先按事实、证据和不确定项整理，每页绑定可核对的出处。若当前环境提供图像工具，逐页调用并交付实际成图；可执行代码时对数据图和信息图使用确定性排版并导出独立 PNG。纯文本环境请直接给出可移交的逐页完整画面说明、准确中文文案、数据来源和配文，明确标注图片未生成，不能伪造附件。'},
+ other:{name:'其他平台',hint:'按当前平台实际可用的工具制作与交付。',run:'识别本次会话实际提供的检索、图像生成、图像编辑和文件导出能力。可直接生图则按序逐张执行，可渲染则用确定性排版制作精确图表；仅对无法完成的部分给出具体缺项与逐页移交资料。'}
+};
+const noteKey='inkora.note.destination.v1';
+let destination='chatgpt';
+try{const saved=localStorage.getItem(noteKey);if(Object.hasOwn(noteProfiles,saved))destination=saved}catch{}
+function chooser(id){
+ return '<label class="noteDestination">贴图平台 <select id="'+id+'" data-destination>'+Object.entries(noteProfiles).map(([k,v])=>'<option value="'+k+'"'+(k===destination?' selected':'')+'>'+v.name+'</option>').join('')+'</select></label>'
+}
+function setDestination(key){
+ if(!Object.hasOwn(noteProfiles,key))return;
+ destination=key;try{localStorage.setItem(noteKey,key)}catch{}
+ document.querySelectorAll('[data-destination]').forEach(e=>e.value=key);
+ actionLabel()
+}
+style.textContent+='.noteDestination{display:inline-flex!important;align-items:center;gap:8px;max-width:100%;font-size:13px;color:#40516b}.noteDestination select{width:auto!important;max-width:100%;min-width:115px;padding:7px 10px;border-radius:8px;border:1px solid #d6dce6;background:white;color:#1c2a40}#ifOverview .ifBar{gap:8px;display:flex;align-items:center;flex-wrap:wrap}#ifLook,#ifFull{box-sizing:border-box}#noteDestRow{margin:4px 0 10px}#noteDestRow small{color:#64738a}';
+$('libraryFilters').insertAdjacentHTML('afterend','<div class="ifBar" id="noteDestRow">'+chooser('notePool')+'</div>');
+$('ifPurpose').parentElement.insertAdjacentHTML('afterend','<div class="field full" id="noteFormRow">'+chooser('noteForm')+'</div>');
+$('noteForm').onchange=e=>setDestination(e.target.value);
+$('notePool').onchange=e=>{
+ setDestination(e.target.value);
+ if($('noteQuick')&&activeNote)quick(activeNote,false)
+};
+let activeNote=null;
+function delivery(profile,name){
+ const local='在有写入权限的 Windows 环境中，将校验后的 '+name+' 放入 D:\\DAVYLAB_Sync\\Inbox，避免同名覆盖。目录未授权或系统不匹配时，仅保存至已授权的输出目录并报告位置。不要虚报本地写入。';
+ return profile.local?local:'如支持附件与压缩，提供可下载的 '+name+'。不能打包时优先逐张交付实际图片和可直接复制的发布文案，不要求用户手工导入脚本。'
+}
+
+function onePrompt(t,target=destination){
+ const profile=noteProfiles[Object.hasOwn(noteProfiles,target)?target:'other'];
  const c=match(t.column,t.format),series=c?.alias[0]||t.column;
  const [size,style]=defaults[series]||[6,'按主题决定视觉风格，清晰留白，统一版式'];
  const old=read('inkora.desk.v1.'+t.id+'.贴图',{}),contract=t.visualResearch?.contract;
@@ -131,7 +169,9 @@ function onePrompt(t){
  const b=InkBrand.resolve(topic);
  const name='INKORA-note-'+String(t.id).replace(/[^a-z0-9_-]/ig,'').slice(0,48)+'.zip';
  const text=[
+ '【'+profile.name+' · 微信小绿书成品任务】',
  '请直接制作并交付微信小绿书成品。事实核查、分析、策划、逐页制作和验收由你一次完成，不要停在方案或脚本，不要求我逐步确认。禁止上传或发布。',
+ profile.run,
  '主题：'+t.title,'合集：'+(c?.name||t.column||none)+' ｜ 目的：'+(t.purpose||'解读'),
  ...[t.angle,t.summary,t.sourceUrl,t.sourceTitle,t.notes,t.targetAudience,old.facts].filter((v,i,a)=>v&&a.indexOf(v)===i),
  '总数 '+count+' 张，含所需封面和尾页。竖版 3:4，1080×1440，逐张独立 PNG，按 01.png 起连续编号，禁止拼图。风格：'+look,
@@ -142,22 +182,32 @@ function onePrompt(t){
  '先查可靠原始来源，标出时间、口径及出处。区分事实与判断，不虚构经历。每页一个重点，逐页核实文字、画面与顺序。文末披露 AI 协助。财经内容注明不构成投资建议。',
  InkBrand.instruction(topic,'贴图'),
  '只给首图叠加一次对应原版 D 标，逐张核对成品。无法取得原标时留出右下角空白并声明 brandApplied=false，本地助手补标。图片实际交付与 ZIP 内保持一致。',
- '交付全部独立图片和一个可下载的 '+name+'，压缩包根目录包含图片、sources.md 和 inkora.json。以下为字段示例，按实际内容填写，不能使用占位文案。',
+ delivery(profile,name),
+ '可生成文件时按 INKORA Sync 规范打包，压缩包根目录包含全部图片、sources.md 和 inkora.json。以下为字段示例，按实际内容填写，不能使用占位文案。',
  JSON.stringify({type:'note',topicId:t.id,title:'标题不超过20字',caption:'配文及话题合计不超过1000字',brandPlan:b.plan,brandApplied:false,images:Array.from({length:Math.min(count,20)},(_,i)=>String(i+1).padStart(2,'0')+'.png')}),
  '示例最多列出 20 个文件名，实际清单须列全。仅在叠加过真实品牌原标时将 brandApplied 改为 true。无需返回中间 JSON 或让我导入脚本。文件缺失、事实无法确认时如实指出，禁止虚报完成。'
  ].filter(Boolean).join('\n');
  return {text,count,look,b}
 }
-async function quick(t){
+async function quick(t,copy=true){
+ activeNote=t;
+ const profile=noteProfiles[destination];
+ const detailsOpen=$('ifDetails')?.open;
+ const prefs=$('ifPrefs'),keep=prefs&&!prefs.hidden&&prefs.dataset.note===String(t.id);
+ const prior=keep?[$('ifNum').value,$('ifLook').value]:null;
  panel.classList.add('ifOverview');
  const {text,count,look,b}=onePrompt(t);
  const root=$('ifOverview');
- root.innerHTML='<h2>'+safe(t.title)+'</h2><p>'+safe(t.column||none)+' · '+count+' 张 · '+b.plan+' V'+b.version+'</p><div class="ifBar"><button type="button" class="btn primary" id="ifCopyAll">复制制作指令</button>'+btn('ifOptions','调整数量与风格')+'</div><p id="ifCopied" role="status"></p><div hidden id="ifPrefs"><label>总张数（含封面与尾页）<input style="width:80px" type="number" id="ifNum" min="1" value="'+count+'"></label><textarea id="ifLook" style="width:100%"></textarea>'+btn('ifApply','更新并复制')+'</div><details id="ifDetails"><summary>查看完整指令</summary><textarea id="ifFull" readonly style="width:100%;height:270px"></textarea></details><p>将指令粘贴到 ChatGPT，完成后下载 ZIP。INKORA Sync 自动接收，等待你点击上传草稿。</p><p><a href="http://127.0.0.1:17659/" target="_blank" rel="noopener noreferrer">打开本地助手 · 上传草稿 ↗</a></p>';
- $('ifFull').value=text;$('ifLook').value=look;
- on('ifCopyAll',()=>quick(t));on('ifOptions',()=>{$('ifPrefs').hidden=!$('ifPrefs').hidden});
+ root.innerHTML='<h2>'+safe(t.title)+'</h2><p>'+safe(t.column||none)+' · '+count+' 张 · '+b.plan+' V'+b.version+'</p><div class="ifBar">'+chooser('noteQuick')+'<button type="button" class="btn primary" id="ifCopyAll">复制 '+profile.name+' 指令</button>'+btn('ifOptions','调整数量与风格')+'</div><p id="ifCopied" role="status"></p><div hidden id="ifPrefs"><label>总张数（含封面与尾页）<input style="width:80px" type="number" id="ifNum" min="1" value="'+count+'"></label><textarea id="ifLook" style="width:100%"></textarea>'+btn('ifApply','更新并复制')+'</div><details id="ifDetails"><summary>查看完整指令</summary><textarea id="ifFull" readonly style="width:100%;height:270px"></textarea></details><p>'+profile.hint+'</p><p><a href="http://127.0.0.1:17659/" target="_blank" rel="noopener noreferrer">打开本地助手 · 上传草稿 ↗</a></p>';
+ $('ifFull').value=text;$('ifLook').value=look;$('ifPrefs').dataset.note=String(t.id);
+ if(prior){$('ifPrefs').hidden=false;$('ifNum').value=prior[0];$('ifLook').value=prior[1]}
+ if(detailsOpen)$('ifDetails').open=true;
+ $('noteQuick').onchange=e=>{setDestination(e.target.value);quick(t,false)};
+ on('ifCopyAll',()=>{if(!$('ifPrefs').hidden)return $('ifApply').click();quick(t)});on('ifOptions',()=>{$('ifPrefs').hidden=!$('ifPrefs').hidden});
  on('ifApply',()=>{const n=Number($('ifNum').value);if(!Number.isInteger(n)||n<1||!Number.isSafeInteger(n))return toast('请填写正整数');localStorage.setItem('inkora.quick.'+t.id,JSON.stringify({count:n,style:$('ifLook').value.trim()}));quick(t)});
  const note=$('ifCopied');
- try{await navigator.clipboard.writeText(text);note.textContent='已复制 · 粘贴到 ChatGPT 即可';toast('完整制作指令已复制')}
+ if(!copy){note.textContent='已切换至 '+profile.name+'，请点击复制更新剪贴板';return}
+ try{await navigator.clipboard.writeText(text);if(!note.isConnected)return;note.textContent='已复制 · 粘贴到 '+profile.name+' 即可';toast('已复制 '+profile.name+' 制作指令')}
  catch{if(!note.isConnected)return;$('ifDetails').open=true;$('ifFull').select();note.textContent='浏览器未允许复制，请复制下方已选中的指令';root.scrollIntoView({block:'center'})}
 }
 function start(t,initial=0){
