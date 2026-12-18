@@ -10,7 +10,7 @@ version: 1.0.0
 
 ## 1. 生产者：固定素材角色及版式
 - 唯一消息封面：`images/00_封面.jpg`，JPEG，900×383，角色 `message_cover`。只用于消息卡片，禁止以首图、比例、文件排序自动猜封面。不得使用正文刊头/Logo/hero/动态帧作封面。
-- 唯一固定刊头：`images/brand/davylab-editorial-masthead-v1.png`，2048×302，SHA-256 `bc54a4534bd9b1f8ca2fb40b649db630991fd0086f5bcb119ae6bf55f0e84239`，原图地址 https://chenzhe223-tech.github.io/topic-studio/brand/davylab-editorial-masthead-v1.png 。仅正文根 section 的第一个子元素 img。不可改色、重绘、裁切或用来获取封面 media_id。
+- 每篇使用一个已核对的刊头。按 [现行索引](https://github.com/chenzhe223-tech/davylab-brand-system/blob/main/BRAND-CURRENT.json) 选择方案，清单写入字符串 brandPlan 和 brandVersion。A（AI 学习、实验与开发）用 3.0、images/brand/A-masthead.png、2048×302。B（财经、新闻、人文、旅行）用 4.1、images/brand/B-masthead.png、2048×512。必须校验对应原始 PNG 的 SHA-256，作为根 section 第一个 img，仅出现一次。若品牌源变更，先更新受信任的离线校验清单，再交付。
 - 正文主视觉角色 `hero_inline`（可选，使用独立正文图），正文其他图片 `body_image`，动态帧 `motion_frame`。动态封面是内封而不是消息封面；每种素材明确定义路径、角色、真实尺寸和 SHA-256。封面文件不能重复用作正文首图；不得用内容相同的文件冒充独立角色。生成者检查真实视觉内容（文件名/尺寸/哈希不能证明语义正确）。
 - `05_公众号内联同步版.html` 是唯一动态或静态主发布源；如已有 `06_公众号静态备用版.html`，仅经作者同意才允许选择备用版，且完整正文、刊头、底色与角色约束保持一致。禁止从 Markdown、02 浏览器预览或 `body.innerText` 二次拼装。
 - 全文单一根 `<section style="width:100%;max-width:100%;margin:0;padding:0;box-sizing:border-box;background-color:#F1F3F5;">`，实际颜色按已选主题替换。根容器满占微信原生可用宽度；不增加额外白色外卡片、margin、max-width 像素限宽、负边距或 viewport 越界技巧。微信客户端默认留白不能由本文保证消除。

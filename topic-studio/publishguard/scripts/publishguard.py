@@ -13,8 +13,12 @@ from PIL import Image
 
 SCHEMA = 'inkora.publishguard/v1'
 COVER = 'images/00_封面.jpg'
-MASTHEAD = 'images/brand/davylab-editorial-masthead-v1.png'
-BRAND_SHA = 'bc54a4534bd9b1f8ca2fb40b649db630991fd0086f5bcb119ae6bf55f0e84239'
+# Trusted originals from DAVYLAB BRAND-CURRENT.json and AB-ORIGINALS.json.
+# Never trust an article's own hashes as the authority for its masthead.
+BRAND_PINS = {
+    'A': ('3.0', '5aad3b6182c101e1f73a1b94f4c9f07378d2b5ccd88c82675b78cd023c7ec6a7', (2048,302)),
+    'B': ('4.1', '8723587f5e942d45ff3e3df7d41b5d8c812fd5d30506ef63adec78be6d10ba79', (2048,512)),
+}
 HTML = '05_公众号内联同步版.html'
 PAYLOAD = '_sync_payload.json'
 VOID = {'area','br','col','hr','img','input','meta','wbr'}
@@ -114,14 +118,14 @@ def walk(n):
     yield n
     for c in children(n):yield from walk(c)
 
-def layout_check(parser,paper,pad,assets,check_unused=True):
+def layout_check(parser,paper,pad,assets,masthead,check_unused=True):
     roots=children(parser.doc);need(len(roots)==1 and roots[0].tag=='section' and not any(isinstance(x,str) and x.strip() for x in parser.doc.children),'必须仅一个根 section')
     r=roots[0];s=r.styles
     for k,v in {'width':'100%','max-width':'100%','box-sizing':'border-box'}.items():need(s.get(k)==v,'根容器必须 '+k+':'+v)
     need(s.get('margin') in ('0','0px') and s.get('padding') in ('0','0px') and lr(s,'margin')==(0,0) and lr(s,'padding')==(0,0),'根容器必须显式 margin:0;padding:0')
     need(s.get('background-color','').lower()==paper.lower() and 'background' not in s,'根纸面背景丢失或被覆盖')
-    cs=children(r);need(cs and cs[0].tag=='img' and cs[0].attrs.get('src')==MASTHEAD,'刊头必须是根容器首张独立图')
-    need(parser.refs.count(MASTHEAD)==1,'固定刊头必须恰好出现一次')
+    cs=children(r);need(cs and cs[0].tag=='img' and cs[0].attrs.get('src')==masthead,'刊头必须是根容器首张独立图')
+    need(parser.refs.count(masthead)==1,'固定刊头必须恰好出现一次')
     need(COVER not in parser.refs,'消息封面不可作为正文图片引用')
     for a in parser.refs:need(a in assets,'未登记或非本地素材: '+a)
     need(not any(isinstance(x,str) and x.strip() for x in r.children),'根容器文字必须位于直接子文字section')
@@ -150,10 +154,15 @@ def layout_check(parser,paper,pad,assets,check_unused=True):
 
 def package(root, static=False):
     root=root.resolve();m=read_json(local(root,'publish_manifest.json'))
+    plan=m.get('brandPlan')
+    need(plan in ('A','B'),'请声明当前 brandPlan A/B')
+    version,brand_hash,brand_size=BRAND_PINS[plan]
+    need(m.get('brandVersion')==version,'品牌版本不在本地受信任清单中，请核对现行规范')
+    masthead='images/brand/'+plan+'-masthead.png'
     for name in ('01_公众号完整成稿.md','02_公众号排版预览.html','03_使用说明.txt','04_事实核查与来源.md'):
         need(local(root,name).stat().st_size>0,'交付文件为空: '+name)
     need(m.get('schema')==SCHEMA and m.get('publishMode')=='draft_only' and isinstance(m.get('articleId'),str) and m['articleId'].strip(),'清单 schema / articleId / draft_only 错误')
-    need(m.get('htmlSource')==HTML and m.get('payload')==PAYLOAD and m.get('cover')==COVER and m.get('masthead')==MASTHEAD,'清单角色绑定不符')
+    need(m.get('htmlSource')==HTML and m.get('payload')==PAYLOAD and m.get('cover')==COVER and m.get('masthead')==masthead,'清单角色绑定不符')
     lay=m.get('layout',{});paper=lay.get('paper','');pad=lay.get('horizontalPaddingPx')
     need(isinstance(paper,str) and HEX.fullmatch(paper) and type(pad) is int and 12<=pad<=16,'纸面或内边距必须合法')
     assets={};hashes=set();roles={'message_cover','masthead_brand','hero_inline','body_image','motion_frame'}
@@ -166,20 +175,20 @@ def package(root, static=False):
         with Image.open(f) as im:
             im.load();need(list(im.size)==[a.get('width'),a.get('height')],'真实尺寸不符: '+p)
             if role=='message_cover':need(p==COVER and im.format=='JPEG' and im.size==(900,383),'消息封面角色/格式/尺寸错误')
-            if role=='masthead_brand':need(p==MASTHEAD and h==BRAND_SHA and im.format=='PNG' and im.size==(2048,302),'固定刊头资产错误')
+            if role=='masthead_brand':need(p==masthead and h==brand_hash and im.format=='PNG' and im.size==brand_size,'固定刊头资产错误')
         assets[p]=a
-    need(assets.get(COVER,{}).get('role')=='message_cover' and assets.get(MASTHEAD,{}).get('role')=='masthead_brand','缺少固定角色')
+    need(assets.get(COVER,{}).get('role')=='message_cover' and assets.get(masthead,{}).get('role')=='masthead_brand','缺少固定角色')
     need(sum(a['role']=='message_cover' for a in assets.values())==1 and sum(a['role']=='masthead_brand' for a in assets.values())==1,'封面或刊头角色不唯一')
     for i in range(1,4):need(assets.get(f'images/{i:02d}_正文配图.jpg',{}).get('role') in {'hero_inline','body_image'},'缺少真实正文图 '+str(i))
     main=local(root,HTML).read_text(encoding='utf-8');p=read_json(local(root,PAYLOAD))
     need(p.get('schema')=='inkora.wechat.handoff/v1' and p.get('action')=='prepare_wechat_draft_only' and p.get('approvalStatus')=='draft' and p.get('requiresAuthorApproval') is True and p.get('wechatDraftVerified') is False and p.get('published') is False,'交接状态错误')
     need(p.get('contentHtml')==main and p.get('publishManifest')=='publish_manifest.json','05 与 payload 不一致或清单未绑定')
     need(isinstance(p.get('title'),str) and p['title'].strip() and isinstance(p.get('author'),str) and p['author'].strip(),'标题/作者缺失')
-    layout_check(Parser(main),paper,pad,assets)
+    layout_check(Parser(main),paper,pad,assets,masthead)
     has_motion=any(a['role']=='motion_frame' for a in assets.values())
     if has_motion:
         for i in range(1,4):need(assets.get(f'images/motion/cover_{i:02d}.jpg',{}).get('role')=='motion_frame','动态内封帧缺失')
-        sf=local(root,'06_公众号静态备用版.html').read_text(encoding='utf-8');layout_check(Parser(sf),paper,pad,assets,False)
+        sf=local(root,'06_公众号静态备用版.html').read_text(encoding='utf-8');layout_check(Parser(sf),paper,pad,assets,masthead,False)
         def readable(n):return '' if n.tag=='svg' else ''.join(x if isinstance(x,str) else readable(x) for x in n.children)
         need(re.sub(r'\s+','',readable(Parser(main).doc))==re.sub(r'\s+','',readable(Parser(sf).doc)),'动态与静态普通正文不一致')
         need(not re.search(r'<(?:animate|animatetransform|set)\b',sf,re.I),'静态备用版仍包含动态元素')

@@ -8,7 +8,7 @@
   if(root)root.DAVYLABProductionPrompt=api;
 })(typeof window!=="undefined"?window:null,function(){
 "use strict";
-const VERSION="2.1.0-dual-research-visual-v1";
+const VERSION="2.2.0-brand-ab";
 const PLATFORMS=Object.freeze({
  chatgpt:{label:"ChatGPT",note:"根据本对话实际提供的搜索、图像生成、文件写入与压缩工具逐一验证；Chat 模式和 Work 模式能力可能不同。",link:"https://chatgpt.com/"},
  claude:{label:"Claude",note:"检查当前 Claude 会话是否实际具备网页研究、图像生成与文件/ZIP 输出工具；不要把文字描述的图片当作生成成功。",link:"https://claude.ai/"},
@@ -96,12 +96,11 @@ function resolveMotionEditorial(topic={},options={}){
  const config={schema:'davylab.visual-dna-motion/v1',effect:theme.effect,durationMs:theme.effect==='orbit'?4000:1800,intensityPercent:65,distancePx:24,direction:directed?'up':'not-applicable',easing:theme.effect==='orbit'?'cubic-bezier(0.65,0,0.35,1)':'cubic-bezier(0.22,1,0.36,1)',playback:'once',globalTokens:{speed:1,staggerMs:90,reducedMotion:false},accessibility:{respectsPrefersReducedMotion:true,reducedMotionBehavior:'skip non-essential motion and keep final state visible'}};
  return {enabled:true,requested,theme,config,reason:explicit?'作者选择':saved?'继承已保存文章主题':series&&guess(series)?'系列题材匹配':'选题关键词匹配'};
 }
-const editorialBrandAsset=Object.freeze({url:'https://chenzhe223-tech.github.io/topic-studio/brand/davylab-editorial-masthead-v1.png',path:'images/brand/davylab-editorial-masthead-v1.png',sha256:'bc54a4534bd9b1f8ca2fb40b649db630991fd0086f5bcb119ae6bf55f0e84239',width:2048,height:302});
-const editorialBrandManifest='DAVYLAB_文章主题_公众号素材包/'+editorialBrandAsset.path;
-function editorialDNA(topic,options,mode){if(mode!=='production')return [];return [
+const branding=typeof window!=='undefined'?window.InkBrand:require('./brand-current.js');
+function editorialDNA(topic,options,mode){const editorialBrandAsset=branding.resolve(topic).masthead;if(mode!=='production')return [];return [
  '【INKORA Editorial DNA V4｜全局装帧强制规范｜静态和动态共同适用】',
  '本节优先于旧 Skill 的50px内边距、旧主题默认宽留白及默认两端对齐；作者当次明确指定的颜色、字体与内容规则优先；发布保真及素材角色不得绕过。',
- '固定品牌刊头：全篇第一视觉模块，使用作者已选定的几何 D 字标原图，左侧 DAVYLAB，右侧 EDITORIAL JOURNAL 与 把想法，做成能用的工具。保持原始图形、字体、比例和颜色；不重绘、不重新生图、不用文字近似替代、不变形。资产地址 '+editorialBrandAsset.url+'；下载原始PNG至 '+editorialBrandAsset.path+'，尺寸2048×302；SHA-256='+editorialBrandAsset.sha256+'。校验哈希；若网络不可用则使用作者提供的相同资产；无法取得原图时标记品牌资产缺失，不伪造刊头，不标记 COMPLETE。',
+ '固定品牌刊头：全篇第一视觉模块，使用本方案原始刊头，不替换字标和文案。保持原始图形、字体、比例和颜色；不重绘、不重新生图、不用文字近似替代、不变形。资产地址 '+editorialBrandAsset.url+'；下载原始PNG至 '+editorialBrandAsset.path+'，尺寸'+editorialBrandAsset.size.join('×')+'；SHA-256='+editorialBrandAsset.hash+'。校验哈希；若网络不可用则使用作者提供的相同资产；无法取得原图时标记品牌资产缺失，不伪造刊头，不标记 COMPLETE。',
  '刊头必须为宽100%、高度auto、display:block的单张固定图，单独占满微信可用版心；只出现一次。与下方主图间隔6–8px。栏目/日期作为次级元数据，不重复堆叠品牌名或口号。',
  '全局版心：文章根 section width:100%;max-width:100%;margin:0;padding:0;box-sizing:border-box。微信原生留白不重复加宽。根容器覆盖可用内容宽度至少98%；普通正文只允许一层12–16px水平内边距（默认14px，320–430px保持可读）；禁止20/50px旧默认、重复容器外边距及卡片二次压缩。满版图/刊头/章节视觉直接放在根容器下，不继承正文左右内边距；同一阅读轴对齐。',
  '纸面默认#F1F3F5，品牌色#101B32与#C9A465，正文#182235；选定的六款主题可替换纸面和内容强调色；作者已保存的合法色值优先。全文一个连续纸面，根section与承担文字的直接子section显式声明同一实际background-color（内联style）；标题、导语、正文、日期、章节共享背景，图片满版或内嵌；局部背景使用内联样式，不叠加水平内边距。不要堆叠圆角卡片或绿色随机品牌条。',
@@ -110,21 +109,21 @@ function editorialDNA(topic,options,mode){if(mode!=='production')return [];retur
  '交付与验收：所有正式文章预览、05内联版、动态模式06静态备用版及Markdown均引用同一真实刊头PNG；相对路径可离线加载，WorkBuddy发布前替换为真实微信素材URL。将固定刊头纳入素材清单及_sync_payload.json的assetMap；不能用臆造URL或data URI冒充微信素材。320/375/390/430px实际预览检查品牌一致、宽度占比、每一层水平留白、无横向溢出、文字裁切、图片失效；结果写入03使用说明。仅浏览器通过不等于微信草稿通过。'
  ];}
 const publishGuardManifest='DAVYLAB_文章主题_公众号素材包/publish_manifest.json';
-function publishGuard(topic,options,mode){
+function publishGuard(topic,options,mode){const b=branding.resolve(topic);
  if(mode!=='production')return [];
  const r=resolveMotionEditorial(topic,options),saved=String(topic.articleLayoutPlan?.background||''),paper=topic.articleLayoutPlan?.version===1&&/^#[0-9a-f]{6}$/i.test(saved)?saved.toUpperCase():r.enabled?r.theme.paper:'#F1F3F5';
  return [
  '【INKORA PublishGuard v1.0｜发布保真强制规则｜静态与动态共同适用】',
  '本节约束生产者与实际发布者；不授权任何上传或发表。必须先制作并验收真实本地素材包，作者明确批准该篇稿件及草稿上传后，才能交 WorkBuddy / Antigravity 执行草稿同步；禁止自动发表或群发。',
- '角色锁定：唯一消息封面 images/00_封面.jpg（JPEG 900×383，message_cover），仅用于消息卡片 thumb_media_id，正文不得引用该文件。固定刊头 images/brand/davylab-editorial-masthead-v1.png（2048×302，masthead_brand；使用上文固定SHA-256原图）只能作为根section第一子元素img，宽100%、高度auto、display:block、出现一次。正文主视觉可用独立01图（hero_inline），其余正文图为body_image，动态帧为motion_frame。不得按第一张图、横幅比例、文件顺序或AI猜测选封面；不同角色的文件不得是同一内容或重复哈希；必须目视确认封面是文章主题图而非品牌刊头。',
+ '角色锁定：唯一消息封面 images/00_封面.jpg（JPEG 900×383，message_cover），仅用于消息卡片 thumb_media_id，正文不得引用该文件。固定刊头 '+b.masthead.path+'（'+b.masthead.size.join('×')+'，masthead_brand；使用上文固定SHA-256原图）只能作为根section第一子元素img，宽100%、高度auto、display:block、出现一次。正文主视觉可用独立01图（hero_inline），其余正文图为body_image，动态帧为motion_frame。不得按第一张图、横幅比例、文件顺序或AI猜测选封面；不同角色的文件不得是同一内容或重复哈希；必须目视确认封面是文章主题图而非品牌刊头。',
  '版心与底色：05是唯一主发布HTML；根section必须明确style="width:100%;max-width:100%;margin:0;padding:0;box-sizing:border-box;background-color:'+paper+';"。根占微信原生可用宽度≥98%，禁止额外外卡片、负margin、固定宽度与外层padding。刊头、满版主视觉、SVG内封直接占根版心。普通文字置于根的直接子section，显式background-color:'+paper+'，仅单层左右12–16px（默认14px，清单固定实际整数），其他层左右padding/margin为0；局部强调背景直接写内联style，保留已保存色值。禁止依赖body背景、class、外链CSS、全局style或JS；不得以白底替换已指定主题。微信客户端原生边距无法通过本文保证消除。',
- '发布清单：实际生成 publish_manifest.json，schema=inkora.publishguard/v1，articleId为该篇稳定ID，publishMode=draft_only，htmlSource=05_公众号内联同步版.html，payload=_sync_payload.json，cover=images/00_封面.jpg，masthead=images/brand/davylab-editorial-masthead-v1.png，layout={paper:"'+paper+'",horizontalPaddingPx:14}（按实际12–16px值），assets为所有实际图片的数组，每项含path、role、width、height、sha256；哈希/尺寸必须读取真实文件，禁止填占位。动态模式声明全部独立帧及静态备份，05中引用所有正文素材、06仅引用实际需要的静态图片，普通正文与05一致。_sync_payload.json继续采用原handoff/v1及draft等状态，新增publishManifest:"publish_manifest.json"，contentHtml与05逐字符一致（UTF-8/LF）。',
+ '发布清单：实际生成 publish_manifest.json，schema=inkora.publishguard/v1，articleId为该篇稳定ID，publishMode=draft_only，htmlSource=05_公众号内联同步版.html，payload=_sync_payload.json，cover=images/00_封面.jpg，brandPlan='+b.plan+'，brandVersion='+b.version+'，masthead='+b.masthead.path+'，layout={paper:"'+paper+'",horizontalPaddingPx:14}（按实际12–16px值），assets为所有实际图片的数组，每项含path、role、width、height、sha256；哈希/尺寸必须读取真实文件，禁止填占位。动态模式声明全部独立帧及静态备份，05中引用所有正文素材、06仅引用实际需要的静态图片，普通正文与05一致。_sync_payload.json继续采用原handoff/v1及draft等状态，新增publishManifest:"publish_manifest.json"，contentHtml与05逐字符一致（UTF-8/LF）。',
  '实际门禁工具：完整Skill及脚本位于 https://github.com/chenzhe223-tech/chenzhe223-tech.github.io/tree/main/topic-studio/publishguard 。生成阶段可运行 python scripts/publishguard.py check <文章包目录>；不可用时执行真实等价核验并标明自动门禁未验证。检查清单、封面、品牌哈希、图片引用、正文和动态/静态版、内联背景与单层留白，失败BLOCKED；PACKAGE_PASS仅代表本地包通过，并非草稿上传。',
  '发布者必须读取SKILL.md及实际publish_manifest.json，获得作者对具体稿件的明确批准，再分别上传唯一消息封面取得真实media_id、正文素材取得真实微信CDN URL；写入真实upload_receipt.json，schema=inkora.publishguard.upload/v1、articleId一致、assets各含path/role/sha256及mediaId（仅封面）或url（正文）。运行 prepare <文章包目录> --receipt <真实回执> --approval-ref <批准记录> --output <私有目录>；仅将真实图片地址替换进05（含SVG href及CSS url），不从Markdown、02或innerText二次生成、清洗style、剥离section、重新选择封面或改变背景。仅用输出draft_request.json中的articles调用真实草稿接口；脚本本身不上传。若工具只能重组富文本或不能保留原样式，INCOMPLETE并停止，不允许白底降级。静态备用版必须经作者明确同意才可使用。',
  '草稿上传后通过真实接口回读同一草稿，整理draftId、contentHtml、thumbMediaId，运行 verify <准备目录> --readback <真实回读.json> --expected-draft-id <上传实际返回ID>。回读需保持封面media_id、正文结构、文字、内联颜色和资源引用；不以请求体冒充响应。再在微信手机预览看消息封面、刊头位置、纸面、版心、图片及动态效果；留实际截图和时间。任何差异INCOMPLETE，未经真实手机验收不能标记最终显示通过。浏览器320/375/390/430px验收仅本地证据，不能代替微信客户端。正式发表始终由作者手动执行。'
  ];
 }
-function productionManifest(topic,options={}){return resolveMotionEditorial(topic,options).enabled?[...manifest,editorialBrandManifest,...motionExtraManifest,publishGuardManifest]:[...manifest,editorialBrandManifest,publishGuardManifest]}
+function productionManifest(topic,options={}){const editorialBrandManifest="DAVYLAB_文章主题_公众号素材包/"+branding.resolve(topic).masthead.path;return resolveMotionEditorial(topic,options).enabled?[...manifest,editorialBrandManifest,...motionExtraManifest,publishGuardManifest]:[...manifest,editorialBrandManifest,publishGuardManifest]}
 function motionProductionSkill(topic,options={},mode='production'){
  if(mode!=='production')return [];
  const r=resolveMotionEditorial(topic,options);
@@ -260,7 +259,7 @@ function build(topic,options={}){
  if(topic.researchTrack==="visual"||topic.visualResearch?.version===1||options.mode==="visual"){
   if(!visualEngine)return {mode:"visual",platform:options.platform||"chatgpt",manifest:[],deliverables:[],capabilityRequirements:[],text:"BLOCKED｜视觉引擎未加载；禁止回退文章或财经模板"};
   const task=topic.visualResearch;if(!task?.reviewed||!task.contract||!task.plan)return visualEngine.blocked("缺少已确认的成果契约和完整脚本",options.platform);
-  try{return visualEngine.production(task.contract,task.plan,options.platform||"chatgpt")}catch(e){return visualEngine.blocked(e.message,options.platform)}
+  try{return visualEngine.production(task.contract,task.plan,options.platform||"chatgpt",topic)}catch(e){return visualEngine.blocked(e.message,options.platform)}
  }
  const mode=options.mode==="finance"?"finance":options.mode==="planning"?"planning":"production";
  const needs=mode==="planning"?planningRequired:required;
@@ -268,7 +267,7 @@ function build(topic,options={}){
  const id=Object.hasOwn(PLATFORMS,options.platform)?options.platform:"chatgpt";
  const p=PLATFORMS[id];
  const title=v(topic.title||topic.angle||"未命名选题");
- const metadata=[
+ const metadata=[branding.instruction(topic,mode==="finance"?"贴图":"文章"),
  "【已确认选题】"+title,
  "【切入观点】"+v(topic.angle||topic.why||topic.summary||"待补充"),
  "【现有摘要】"+v(topic.summary||"待补充"),

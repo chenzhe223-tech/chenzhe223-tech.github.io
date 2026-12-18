@@ -200,7 +200,7 @@ function spec(){
  capture();const c=choices[index];if(!c)return"";
  const t=topic();
  return [
- "# DAVYLAB · 文章配图视觉制作规范（草稿）","",
+ "# DAVYLAB · 文章配图视觉制作规范（草稿）",InkBrand.instruction(t||{title:theme()},"文章"),
  "文章主题："+theme(),"栏目："+(t?.column||"未关联"),"状态：draft（待审核）；未生成实际图片。",
  "方向来源："+(c.source==="ai"?"AI 提出风格描述；配色/参数由规则映射并可自定义":"DAVYLAB 主题规则推荐"),
  "","## 整体视觉","风格："+c.name,"背景："+hex(c.background,"#FFF8E8"),"主色："+hex(c.primary,"#FFD640"),"点缀色："+hex(c.accent,"#6E96FF"),"文字色："+hex(c.text,"#141414"),
@@ -235,7 +235,7 @@ async function ai(){
  loading=true;const btn=el("vdAiMatch");btn.disabled=true;btn.textContent="分析中…";
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),45000);
  try{
-  const adjustment="围绕这一篇已确定的文章，只提供三个差异明显的视觉配图方向，不另起选题。每个方案必须填写 title（风格名）、shortLabel（短名称）、angle（色彩和气质及选择原因）、visual（插画或摄影类型、构图、字体、纹理、主体物、易犯错误）。避免空泛表达，只说明可执行的视觉设计。";
+  const adjustment=InkBrand.instruction(topic()||{title:theme()},"文章")+"围绕这一篇已确定的文章，只提供三个差异明显的视觉配图方向，不另起选题。每个方案必须填写 title（风格名）、shortLabel（短名称）、angle（色彩和气质及选择原因）、visual（插画或摄影类型、构图、字体、纹理、主体物、易犯错误）。避免空泛表达，只说明可执行的视觉设计。";
   const r=await fetch(NIANBOX_API+"/ai/topic-directions",{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+nianboxToken},body:JSON.stringify({input:"DAVYLAB 公众号文章主题："+theme()+"\n核心内容："+context().slice(0,1800),adjustment}),signal:controller.signal});
   let data={};try{data=await r.json()}catch{}
   if(!r.ok||data.configured===false)throw Error(data.message||data.error||("AI 服务 HTTP "+r.status));

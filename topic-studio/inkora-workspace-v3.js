@@ -20,9 +20,26 @@ function open(){if(document.documentElement.dataset.inkoraTheme!=="inkora"||dlg.
 $("inkoraCommandOpen").addEventListener("click",open);$("inkoraCommandClose").addEventListener("click",()=>dlg.close());$("inkoraCommandQuery").addEventListener("input",results);
 document.addEventListener("keydown",e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"&&document.documentElement.dataset.inkoraTheme==="inkora"){e.preventDefault();if(dlg.open)dlg.close();else open()}});
 $("inkoraCommandQuery").addEventListener("keydown",e=>{if(!actions.length)return;if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();selected=(selected+(e.key==="ArrowDown"?1:-1)+actions.length)%actions.length;$("inkoraCommandResults").children[selected]?.scrollIntoView({block:"nearest"})}if(e.key==="Enter"){e.preventDefault();const a=actions[selected];dlg.close();a.run()}});
-let coverUrl="";$("inkoraCoverFile").addEventListener("change",()=>{const f=$("inkoraCoverFile").files?.[0];if(coverUrl)URL.revokeObjectURL(coverUrl);coverUrl="";$("inkoraShareCover").hidden=true;$("inkoraCropGuide").hidden=true;$("inkoraCropToggle").checked=false;$("inkoraCropToggle").disabled=true;if(!f||!/^image\/(?:png|jpeg|webp)$/.test(f.type))return;coverUrl=URL.createObjectURL(f);const im=$("inkoraShareImage");im.onload=()=>{$("inkoraShareCover").hidden=false;$("inkoraCropToggle").disabled=false;const ratio=im.naturalWidth/im.naturalHeight;$("inkoraShareCover").style.aspectRatio=String(ratio);const guide=$("inkoraCropGuide");guide.style.height=ratio>=1?"100%":"auto";guide.style.width=ratio>=1?"auto":"100%"};im.onerror=()=>{$("inkoraShareCover").hidden=true;$("inkoraHandoffStatus").textContent="图片无法解码，请重新选择有效封面。"};im.src=coverUrl});
+let coverUrl="",coverResult=null,revision=0,coverOwner="";
+$("inkoraMarkMode").innerHTML=InkBrand.controls;
+async function previewCover(){
+ const id=++revision,f=$("inkoraCoverFile").files?.[0];coverResult=null;if(coverUrl)URL.revokeObjectURL(coverUrl);coverUrl="";$("inkoraShareCover").hidden=true;$("inkoraCropGuide").hidden=true;$("inkoraCropToggle").checked=false;$("inkoraCropToggle").disabled=true;if(!f||!/^image\/(?:png|jpeg|webp)$/.test(f.type))return;const draft=window.DAVYLABArticleTheme.getDraft(),b=window.DAVYLABArticleTheme.currentBrand();
+ coverOwner=draft.topicId;
+ try{const result=await InkBrand.cover(f,b,$("inkoraMarkMode").value,true);if(id!==revision)return;coverResult={...result,b};coverUrl=URL.createObjectURL(result.blob);$("inkoraHandoffStatus").textContent="请检查封面右下标识与分享裁切。"}catch(e){$("inkoraHandoffStatus").textContent=e.message;return}const im=$("inkoraShareImage");im.onload=()=>{$("inkoraShareCover").hidden=false;$("inkoraCropToggle").disabled=false;const ratio=im.naturalWidth/im.naturalHeight;$("inkoraShareCover").style.aspectRatio=String(ratio);const guide=$("inkoraCropGuide");guide.style.height=ratio>=1?"100%":"auto";guide.style.width=ratio>=1?"auto":"100%"};im.onerror=()=>{$("inkoraShareCover").hidden=true;$("inkoraHandoffStatus").textContent="图片无法解码，请重新选择有效封面。"};im.src=coverUrl}
+$("inkoraCoverFile").addEventListener("change",previewCover);
+$("inkoraMarkMode").addEventListener("change",previewCover);
+new MutationObserver(()=>{
+ if(!$("inkoraCoverFile").files.length)return;
+ const editor=window.DAVYLABArticleTheme;
+ if(coverOwner!==editor.getDraft().topicId){$("inkoraCoverFile").value="";previewCover()}
+ else if(coverResult&&editor.currentBrand().light.hash!==coverResult.b.light.hash)previewCover()
+}).observe($("atPreview"),{childList:true});
 $("inkoraCropToggle").addEventListener("change",()=>{$("inkoraCropGuide").hidden=!$("inkoraCropToggle").checked});
-$("inkoraSealDraft").addEventListener("click",()=>{const info=$("inkoraHandoffStatus");try{const d=window.DAVYLABArticleTheme.getDraft(),h=handoff(d);if(!confirm("生成本地草稿交接包？不代表作者批准或已上传微信公众号。"))return;const bytes=zip(h.files),url=URL.createObjectURL(new Blob([bytes],{type:"application/zip"}));const a=document.createElement("a");a.href=url;a.download="INKORA_"+d.title.replace(/[\\/:*?"<>|]/g,"_").slice(0,70)+"_草稿交接.zip";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);$("inkoraSeal").hidden=false;info.textContent="已请求下载本地编辑交接包。缺少完整素材与发布清单，PublishGuard暂不可上传；请从选题池生成完整素材包。"}catch(e){info.textContent=e.message||"交接包未生成"}});
+$("inkoraSealDraft").addEventListener("click",async()=>{const info=$("inkoraHandoffStatus");try{const editor=window.DAVYLABArticleTheme,d=editor.getDraft(true),b=editor.currentBrand(),h=handoff(d),selected=coverResult;
+if($("inkoraCoverFile").files.length&&(!selected||selected.b.light.hash!==b.light.hash||coverOwner!==d.topicId))throw Error("封面尚未通过校验，请重新导入");
+if(!confirm("生成本地草稿交接包？不代表作者批准或已上传微信公众号。"))return;await InkBrand.pack(h.files,b,"文章",selected?.selected);
+ if(selected)h.files["images/00_封面.jpg"]=new Uint8Array(await selected.blob.arrayBuffer());
+ const bytes=zip(h.files),url=URL.createObjectURL(new Blob([bytes],{type:"application/zip"}));const a=document.createElement("a");a.href=url;a.download="INKORA_"+d.title.replace(/[\\/:*?"<>|]/g,"_").slice(0,70)+"_草稿交接.zip";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);$("inkoraSeal").hidden=false;info.textContent="已请求下载本地编辑交接包。缺少完整素材与发布清单，PublishGuard暂不可上传；请从选题池生成完整素材包。"}catch(e){info.textContent=e.message||"交接包未生成"}});
 }
 return{crc32,zip,handoff,attach};
 });if(typeof window!=="undefined")window.INKORAWorkspace.attach();
