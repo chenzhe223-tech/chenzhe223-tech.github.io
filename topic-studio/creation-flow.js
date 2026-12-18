@@ -184,7 +184,8 @@ function onePrompt(t,target=destination){
  '只给首图叠加一次对应原版 D 标，逐张核对成品。无法取得原标时留出右下角空白并声明 brandApplied=false，本地助手补标。图片实际交付与 ZIP 内保持一致。',
  delivery(profile,name),
  '可生成文件时按 INKORA Sync 规范打包，压缩包根目录包含全部图片、sources.md 和 inkora.json。以下为字段示例，按实际内容填写，不能使用占位文案。',
- JSON.stringify({type:'note',topicId:t.id,title:'标题不超过20字',caption:'配文及话题合计不超过1000字',brandPlan:b.plan,brandApplied:false,images:Array.from({length:Math.min(count,20)},(_,i)=>String(i+1).padStart(2,'0')+'.png')}),
+ '仅全部制作并自检通过才写 final。修改同一期成品时在已知版本上递增 revision，未知从 1 开始，保留 topicId 与期号。生产指令、草稿和其他平台素材不得混入。',
+ JSON.stringify({target:'wechat_oa',deliveryStatus:'final',revision:1,count,collection:c?.name||t.column||'',issue:old.issue||'',type:'note',topicId:t.id,title:'标题不超过20字',caption:'配文及话题合计不超过1000字',brandPlan:b.plan,brandApplied:false,images:Array.from({length:Math.min(count,20)},(_,i)=>String(i+1).padStart(2,'0')+'.png')}),
  '示例最多列出 20 个文件名，实际清单须列全。仅在叠加过真实品牌原标时将 brandApplied 改为 true。无需返回中间 JSON 或让我导入脚本。文件缺失、事实无法确认时如实指出，禁止虚报完成。'
  ].filter(Boolean).join('\n');
  return {text,count,look,b}

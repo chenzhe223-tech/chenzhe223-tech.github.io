@@ -45,16 +45,15 @@ function parse(files,label){
  const paths=[...files.keys()].sort(names);
  const find=re=>paths.find(x=>re.test(p.posix.basename(x))),get=x=>files.get(x)?.toString('utf8').replace(/^\uFEFF/,'').trim()||'';
  const json=x=>x?JSON.parse(get(x)):{},m=json(find(/^inkora\.json$/i)),payload=json(find(/^_sync_payload\.json$/)),plan=json(find(/^plan\.json$/))?.draft||{};
- const article=find(/^05_.*\.html?$/i)||find(/\.html?$/i);
+ const article=m.html||find(/^05_.*\.html?$/i)||find(/\.html?$/i);
  const pics=paths.filter(x=>img.test(x)&&!/(^|\/)(?:brand|motion|__MACOSX)\//i.test(x));
  const doc=article||find(/^(?!.*(?:source|来源|说明|核查|配文|caption|draft|readme)).*\.(md|txt)$/i);
  const kind=m.type==='note'?'note':m.type==='article'||article||payload.contentHtml||(!pics.length&&doc)||doc&&/正文|文章|article/i.test(doc)?'article':'note';
  const list=[],ids=new Map();
  function resolve(name){
  name=String(name).replaceAll('\\','/').replace(/^\.\//,'');
- let matches=paths.filter(x=>x===name||x.endsWith('/'+name));
- if(!matches.length)matches=paths.filter(x=>p.posix.basename(x)===p.posix.basename(name));
- need(name&&!name.includes('://')&&matches.length===1&&img.test(matches[0]),'图片缺失或路径不明确：'+name.slice(0,90));return matches[0]
+ const matches=paths.filter(x=>x===name);
+ need(name&&!name.includes('://')&&matches.length===1&&img.test(matches[0]),'图片缺失或相对路径不一致');return matches[0]
  }
  function add(name){
  const key=resolve(name);if(ids.has(key))return ids.get(key);
@@ -76,7 +75,7 @@ function parse(files,label){
  const cover=m.cover||find(/^(?:00[_-]?)?(?:封面|cover).*\.(?:png|jpe?g)$/i);if(cover)j.cover=add(cover);
  j.html=documentHtml(payload.contentHtml||/\.html?$/i.test(file)?source:marked.parse(source),add);
  need(j.html.trim(),'文章内容为空');if(/<svg|<video|<iframe/i.test(source))j.warnings.push('含动态或嵌入内容，仅保留静态版，请核对');
- for(const x of pics)add(x);
+ if(!m.html)for(const x of pics)add(x);
  if(j.cover>=0&&j.html.includes('data-index="'+j.cover+'"'))throw Error('消息封面不可插入正文');
  if(j.cover>=0&&(list[j.cover].width!==900||list[j.cover].height!==383))j.warnings.push('消息封面尺寸不是 900×383')
  }

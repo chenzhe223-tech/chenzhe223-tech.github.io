@@ -33,6 +33,7 @@ function buildPlanningContent(){
  ];
 }
 const manifest=[
+ "DAVYLAB_文章主题_公众号素材包/inkora.json",
  "DAVYLAB_文章主题_公众号素材包/01_公众号完整成稿.md",
  "DAVYLAB_文章主题_公众号素材包/02_公众号排版预览.html",
  "DAVYLAB_文章主题_公众号素材包/03_使用说明.txt",
@@ -306,6 +307,7 @@ function build(topic,options={}){
  };
  const production=[
  "本地交付：完整制作后交付名为 INKORA-article-"+String(topic.id||"draft").replace(/[^a-z0-9_-]/ig,"").slice(0,48)+".zip 的单个压缩包。保留以下全部内部文件名、相对路径、草稿清单及校验要求。品牌封面由制作端完成，仅使用对应原标。不得上传或发布。",
+ "仅在完整制作并核验后，在 publish_manifest.json 同目录额外生成 inkora.json。正式标题须与 _sync_payload.json 的 title 完全一致。修改同一期成品时在已知版本上递增 revision，未知从 1 开始。只用相对于清单的图片路径。制作完成仍保持 approvalStatus=draft。清单字段："+JSON.stringify({target:"wechat_oa",type:"article",topicId:topic.id||topic.title,collection:topic.column||"",issue:topic.issue||"",revision:1,deliveryStatus:"final",title:"填写与交接文件一致的正式标题",html:"05_公众号内联同步版.html",cover:"images/00_封面.jpg"}),
  "","【交付目标｜必须实际执行】",
  "完成事实研究 → 文章创作 → 真实生图 → 图文排版 → 素材打包 → QA 验收 → ZIP 下载。除非关键能力缺失，直接执行完整流程，不要停在图片规划或询问是否继续。",
  "1. 事实研究：优先找一手资料，保留每项关键主张的原始 URL、发布时间、核对结论。区分已核实／作者判断／未核实；不得伪造来源。无法联网则标记研究能力缺口。",
@@ -316,7 +318,7 @@ function build(topic,options={}){
  ...activeManifest.map(x=>"  "+x),
  "03_使用说明.txt 记录图片尺寸、相对路径、公众号粘贴方法、已完成/待确认项和版权注意；04_事实核查与来源.md 逐条列出核对结果、证据链接与未核实事项。05_公众号内联同步版.html 必须是与实际成稿一致的可粘贴 HTML 片段，样式全部写入行内 style，禁止 class、外部 CSS、脚本和浮层；图片真实引用本地素材并由 WorkBuddy 上传后替换微信可用地址。_sync_payload.json 必须为有效 JSON，含 schema=inkora.wechat.handoff/v1、product=INKORA、brand=DAVYLAB、title、author、contentHtml（与05正文逐字一致）、action=prepare_wechat_draft_only、approvalStatus=draft、requiresAuthorApproval=true、wechatDraftVerified=false、published=false；不能把私有草稿公开或伪造同步回执。不得把图片提示词或文件清单当作实际文件。",
  "6. 质量验收必须由真实文件检查而非口头自评：Markdown 文章完整；观点与标题一致；来源可追溯；至少 4 张独立真实内容图片及固定品牌刊头均可解码且尺寸满足要求；文字与保存风格符合；HTML 本地打开无资源 404，已保存文章排版配置在实际 HTML 内落实并逐项核验；05 内联 HTML 和 JSON 内容一致且无外部样式或脚本；ZIP 真正存在、可解压并包含全部要求文件、无空文件。",
- "7. 实际压缩上述根目录为 DAVYLAB_文章主题_公众号素材包.zip，解压复核后返回当前环境可点击的真实下载链接。绝不捏造 sandbox 路径、平台下载链接或上传成功状态。",
+ "7. 按前述 INKORA-article- 文件名实际压缩上述根目录，解压复核后返回当前环境可点击的真实下载链接。绝不捏造 sandbox 路径、平台下载链接或上传成功状态。",
  "【验收状态】只有所有核心项 PASS（含 PublishGuard 本地素材角色、版式与真实发布清单）且 ZIP 已验证可下载，才能标注素材生产 COMPLETE；这不是发布通过；缺工具或某环节失败标记 BLOCKED / INCOMPLETE，准确列出缺口和已产生的文件，不能将任务转为仅策划并冒称完成。",
  "【执行顺序】优先直接制作和验收；按当前会话实际能力选择合法工具。若研究、生图、创建文件或压缩能力缺失，应说明缺哪一项、不能交付完整素材包，并仅交付真实已经完成的部分。"
  ];
