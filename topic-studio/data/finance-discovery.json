@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "source": "DAVYLAB official public feeds and openly available media RSS",
-  "checked_at": "2026-12-18T07:45:08+00:00",
+  "checked_at": "2026-12-18T08:07:05+00:00",
   "count": 150,
-  "latest_published_at": "2026-12-18T07:30:18+00:00",
-  "china_count": 95,
+  "latest_published_at": "2026-12-18T08:02:38+00:00",
+  "china_count": 96,
   "rank_method": "finance-priority-v1",
   "rank_weights": {
     "timeliness": 25,
@@ -90,12 +90,12 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 100,
+        "timeliness": 94,
         "readability": 84,
         "value": 83,
         "heat": 81,
         "appeal": 90,
-        "total": 88,
+        "total": 87,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
@@ -104,36 +104,6 @@
         ]
       },
       "priority_rank": 1
-    },
-    {
-      "id": "fin-13d9f0860f52df3404",
-      "title": "12月18日央行开展2465亿元隔夜逆回购操作",
-      "summary": "中新网12月18日电 据中国人民银行网站消息，2026年12月18日中国人民银行以固定利率、数量招标方式开展了2465亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750789.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-18T01:45:19+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 83,
-        "heat": 74,
-        "appeal": 71,
-        "total": 84,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 2
     },
     {
       "id": "fin-1d7febad920d7f4592",
@@ -163,7 +133,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 3
+      "priority_rank": 2
     },
     {
       "id": "fin-e0bf3a148ae3f4a318",
@@ -193,7 +163,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 4
+      "priority_rank": 3
     },
     {
       "id": "fin-eb83a61167b21ed502",
@@ -216,6 +186,36 @@
         "heat": 55,
         "appeal": 90,
         "total": 83,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 4
+    },
+    {
+      "id": "fin-13d9f0860f52df3404",
+      "title": "12月18日央行开展2465亿元隔夜逆回购操作",
+      "summary": "中新网12月18日电 据中国人民银行网站消息，2026年12月18日中国人民银行以固定利率、数量招标方式开展了2465亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750789.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-18T01:45:19+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 94,
+        "readability": 84,
+        "value": 83,
+        "heat": 74,
+        "appeal": 71,
+        "total": 82,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
@@ -316,36 +316,6 @@
       "priority_rank": 8
     },
     {
-      "id": "fin-114bf0ec37cd4890f2",
-      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-      "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
-      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-17T19:53:03+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 94,
-        "readability": 84,
-        "value": 67,
-        "heat": 81,
-        "appeal": 68,
-        "total": 79,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 9
-    },
-    {
       "id": "fin-d9267e0b7344609033",
       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
       "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
@@ -373,7 +343,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 10
+      "priority_rank": 9
     },
     {
       "id": "fin-01d7d8f06154d411eb",
@@ -403,7 +373,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 11
+      "priority_rank": 10
     },
     {
       "id": "fin-8bf0848d2ea5ae958b",
@@ -433,7 +403,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 12
+      "priority_rank": 11
     },
     {
       "id": "fin-8180dba282188de889",
@@ -463,16 +433,16 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 13
+      "priority_rank": 12
     },
     {
-      "id": "fin-1f8b32d8b9e5f448fb",
-      "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-      "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "id": "fin-114bf0ec37cd4890f2",
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
+      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
       "source": "CNBC · 全球新闻分析",
       "category": "全球市场",
-      "published_at": "2026-12-17T19:47:04+00:00",
+      "published_at": "2026-12-17T19:53:03+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "全球",
@@ -480,20 +450,20 @@
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 94,
+        "timeliness": 88,
         "readability": 84,
-        "value": 60,
-        "heat": 67,
-        "appeal": 83,
-        "total": 77,
+        "value": 67,
+        "heat": 81,
+        "appeal": 68,
+        "total": 78,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
-          "一般财经或行业信息",
-          "标题出现数字，需核实口径"
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 14
+      "priority_rank": 13
     },
     {
       "id": "fin-e15a32bd58c60ca5c2",
@@ -523,7 +493,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 15
+      "priority_rank": 14
     },
     {
       "id": "fin-cc8d65cf179bdd6fa2",
@@ -553,7 +523,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 16
+      "priority_rank": 15
     },
     {
       "id": "fin-83a9c43f9765c6f7f7",
@@ -583,7 +553,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 17
+      "priority_rank": 16
     },
     {
       "id": "fin-f964a2bd3ca77c1c90",
@@ -613,7 +583,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 18
+      "priority_rank": 17
     },
     {
       "id": "fin-ceb877c72173319116",
@@ -643,7 +613,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 19
+      "priority_rank": 18
     },
     {
       "id": "fin-bf47bc030aaed107fe",
@@ -673,7 +643,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 20
+      "priority_rank": 19
     },
     {
       "id": "fin-8c9ddc6c697bd0b30b",
@@ -703,7 +673,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 21
+      "priority_rank": 20
     },
     {
       "id": "fin-5097376dcd5ac67b5f",
@@ -733,7 +703,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 22
+      "priority_rank": 21
     },
     {
       "id": "fin-79f893873d92c0b77c",
@@ -763,7 +733,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 23
+      "priority_rank": 22
     },
     {
       "id": "fin-795935e6459df83fe5",
@@ -793,7 +763,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 24
+      "priority_rank": 23
     },
     {
       "id": "fin-036983ecebf0364e12",
@@ -823,7 +793,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 25
+      "priority_rank": 24
     },
     {
       "id": "fin-0adf597ec51f4164ef",
@@ -853,37 +823,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 26
-    },
-    {
-      "id": "fin-155dc1d7f24ec4c6ab",
-      "title": "A股开盘：超4600只个股飘红，三大指数集体高开",
-      "summary": "A股开盘：超4600只个股飘红，三大指数集体高开；通信设备、半导体、电子元器件上涨；餐饮旅游、煤炭、银行等下跌",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750800.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-18T01:48:43+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 92,
-        "value": 60,
-        "heat": 60,
-        "appeal": 64,
-        "total": 75,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "一般财经或行业信息",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 27
+      "priority_rank": 25
     },
     {
       "id": "fin-b94ccd3f49e331b4b3",
@@ -913,7 +853,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 28
+      "priority_rank": 26
     },
     {
       "id": "fin-a3555edbdec027310c",
@@ -943,7 +883,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 29
+      "priority_rank": 27
     },
     {
       "id": "fin-7686ddc1fa209b1074",
@@ -973,7 +913,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 30
+      "priority_rank": 28
     },
     {
       "id": "fin-23760f7e1088786b8a",
@@ -1003,7 +943,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 31
+      "priority_rank": 29
     },
     {
       "id": "fin-e8727b5d0410dd8ed7",
@@ -1033,7 +973,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 32
+      "priority_rank": 30
     },
     {
       "id": "fin-ca0e526de9f9d6b04e",
@@ -1063,7 +1003,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 33
+      "priority_rank": 31
     },
     {
       "id": "fin-068d50bdc6cfe5dbb8",
@@ -1093,7 +1033,37 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 34
+      "priority_rank": 32
+    },
+    {
+      "id": "fin-1f8b32d8b9e5f448fb",
+      "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+      "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-17T19:47:04+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 60,
+        "heat": 67,
+        "appeal": 83,
+        "total": 75,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 33
     },
     {
       "id": "fin-bfa39291013322db28",
@@ -1121,6 +1091,36 @@
           "近24小时新线索",
           "涉及财经政策或经营指标",
           "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 34
+    },
+    {
+      "id": "fin-155dc1d7f24ec4c6ab",
+      "title": "A股开盘：超4600只个股飘红，三大指数集体高开",
+      "summary": "A股开盘：超4600只个股飘红，三大指数集体高开；通信设备、半导体、电子元器件上涨；餐饮旅游、煤炭、银行等下跌",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750800.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-18T01:48:43+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 94,
+        "readability": 92,
+        "value": 60,
+        "heat": 60,
+        "appeal": 64,
+        "total": 74,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
         ]
       },
       "priority_rank": 35
@@ -1726,36 +1726,6 @@
       "priority_rank": 55
     },
     {
-      "id": "fin-19b8b07bc66fafe37a",
-      "title": "The China mega-bridge set to break 5 world records just passed a milestone",
-      "summary": "China has passed a major construction milestone on the Shiziyang Bridge in southern Guangdong province – a structure reportedly set to break five engineering records – as authorities expand transport links acro",
-      "url": "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
-      "source": "南华早报 · 中国经济",
-      "category": "中国经济",
-      "published_at": "2026-12-16T08:05:02+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 84,
-        "value": 60,
-        "heat": 57,
-        "appeal": 83,
-        "total": 70,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "一般财经或行业信息",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 56
-    },
-    {
       "id": "fin-b9f7a92488c4443499",
       "title": "中国生物制造产业总规模突破1.25万亿元",
       "summary": "中新社北京12月16日电 (记者 刘亮)记者16日从中国工信部获悉，中国生物制造产业规模近年来持续发展壮大，截至目前，全国生物制造产业总规模突破1.25万亿元(人民币，下同)。",
@@ -1783,7 +1753,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 57
+      "priority_rank": 56
     },
     {
       "id": "fin-e31a26177cfd606583",
@@ -1813,7 +1783,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 58
+      "priority_rank": 57
     },
     {
       "id": "fin-5649afe7422121c79a",
@@ -1843,7 +1813,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 59
+      "priority_rank": 58
     },
     {
       "id": "fin-d7c3c07179cd2963ff",
@@ -1873,7 +1843,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 60
+      "priority_rank": 59
     },
     {
       "id": "fin-def00afbb3ce7e5584",
@@ -1903,7 +1873,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 61
+      "priority_rank": 60
     },
     {
       "id": "fin-ca3b8f317b81f057cd",
@@ -1933,7 +1903,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 62
+      "priority_rank": 61
     },
     {
       "id": "fin-737873eab63222799a",
@@ -1963,7 +1933,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 63
+      "priority_rank": 62
     },
     {
       "id": "fin-665243f28c4203002c",
@@ -1993,7 +1963,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 64
+      "priority_rank": 63
     },
     {
       "id": "fin-edbf6f20d452957bbc",
@@ -2023,7 +1993,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 65
+      "priority_rank": 64
     },
     {
       "id": "fin-24220cfe432d4457ff",
@@ -2053,7 +2023,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 66
+      "priority_rank": 65
     },
     {
       "id": "fin-10c789dba82b257333",
@@ -2083,7 +2053,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 67
+      "priority_rank": 66
     },
     {
       "id": "fin-0e6527a467731c8db6",
@@ -2113,7 +2083,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 68
+      "priority_rank": 67
     },
     {
       "id": "fin-513e327c49b6187aa6",
@@ -2143,7 +2113,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 69
+      "priority_rank": 68
     },
     {
       "id": "fin-a356de813fa43ade26",
@@ -2173,7 +2143,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 70
+      "priority_rank": 69
     },
     {
       "id": "fin-9a9335864cf40eb83e",
@@ -2203,7 +2173,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 71
+      "priority_rank": 70
     },
     {
       "id": "fin-92345e189c65bdeae3",
@@ -2233,7 +2203,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 72
+      "priority_rank": 71
     },
     {
       "id": "fin-2708777ab1d15db371",
@@ -2263,7 +2233,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 73
+      "priority_rank": 72
     },
     {
       "id": "fin-0a213dc197e8557f45",
@@ -2293,7 +2263,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 74
+      "priority_rank": 73
     },
     {
       "id": "fin-0fb3002859fea4c952",
@@ -2323,7 +2293,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 75
+      "priority_rank": 74
     },
     {
       "id": "fin-d77175e8edb6ee9b79",
@@ -2353,7 +2323,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 76
+      "priority_rank": 75
     },
     {
       "id": "fin-e17bd30c8e9b6ae8cb",
@@ -2363,6 +2333,36 @@
       "source": "中国新闻网 · 财经新闻",
       "category": "中国财经",
       "published_at": "2026-12-18T06:00:43+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 92,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 76
+    },
+    {
+      "id": "fin-77096ec8ddb7bba359",
+      "title": "（友城故事）巴西坎皮纳斯与中国福州结好卅年：“把了解彼此的窗口开得更大”",
+      "summary": "中新社巴西坎皮纳斯12月17日电 (记者 林春茵)“30周年最好的纪念方式，是把了解彼此的窗口开得更大。”巴西圣保罗亚洲文化中心总裁方三京16日在巴西坎皮纳斯说。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751010.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-18T07:48:47+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "中国",
@@ -2806,6 +2806,36 @@
       "priority_rank": 91
     },
     {
+      "id": "fin-19b8b07bc66fafe37a",
+      "title": "The China mega-bridge set to break 5 world records just passed a milestone",
+      "summary": "China has passed a major construction milestone on the Shiziyang Bridge in southern Guangdong province – a structure reportedly set to break five engineering records – as authorities expand transport links acro",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378296/china-mega-bridge-set-break-5-world-records-just-passed-milestone",
+      "source": "南华早报 · 中国经济",
+      "category": "中国经济",
+      "published_at": "2026-12-16T08:05:02+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 65,
+        "readability": 84,
+        "value": 60,
+        "heat": 57,
+        "appeal": 83,
+        "total": 68,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "历史线索，请核对时效",
+          "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 92
+    },
+    {
       "id": "fin-bf15e67ad3ff70d147",
       "title": "深耕架构与工艺 中国空调制造书写出新“美的”",
       "summary": "看一台制造产品的技术水平，外行最容易盯住参数表，内行更看重底层架构。参数可以靠堆料逐项追赶，架构却决定了产品怎么组织内部能力、怎么应对复杂多变的真实需求。",
@@ -2833,7 +2863,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 92
+      "priority_rank": 93
     },
     {
       "id": "fin-91e63ded3ffc6b9a15",
@@ -2863,7 +2893,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 93
+      "priority_rank": 94
     },
     {
       "id": "fin-7fc762c4835a1d426b",
@@ -2893,7 +2923,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 94
+      "priority_rank": 95
     },
     {
       "id": "fin-cf60e040b313f2e463",
@@ -2923,7 +2953,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 95
+      "priority_rank": 96
     },
     {
       "id": "fin-4ad2df749b00d6fc45",
@@ -2953,7 +2983,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 96
+      "priority_rank": 97
     },
     {
       "id": "fin-ac9bc1e6a76d9f7969",
@@ -2983,7 +3013,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 97
+      "priority_rank": 98
     },
     {
       "id": "fin-5a43c4bfa5e6813d85",
@@ -3013,7 +3043,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 98
+      "priority_rank": 99
     },
     {
       "id": "fin-31c233cfe8cf0645ba",
@@ -3043,7 +3073,37 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 99
+      "priority_rank": 100
+    },
+    {
+      "id": "fin-c59d611205abced161",
+      "title": "中国加快建立健全人形机器人产业标准体系",
+      "summary": "中新社北京12月18日电 (记者 刘亮)中国工信部等多部门18日对外发布的《国家人形机器人产业标准体系建设指南(2026版)》，提出将着力建立健全人形机器人产业标准体系。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751029.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-18T08:02:38+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 100,
+        "readability": 84,
+        "value": 44,
+        "heat": 60,
+        "appeal": 42,
+        "total": 67,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "一般财经或行业信息",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 101
     },
     {
       "id": "fin-e62a07fa3c0a074aab",
@@ -3073,7 +3133,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 100
+      "priority_rank": 102
     },
     {
       "id": "fin-1908d4b44d849fd546",
@@ -3103,7 +3163,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 101
+      "priority_rank": 103
     },
     {
       "id": "fin-716d09a45ee6134544",
@@ -3133,7 +3193,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 102
+      "priority_rank": 104
     },
     {
       "id": "fin-8d643536a591aba645",
@@ -3163,7 +3223,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 103
+      "priority_rank": 105
     },
     {
       "id": "fin-2593cb20180816232c",
@@ -3193,7 +3253,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 104
+      "priority_rank": 106
     },
     {
       "id": "fin-0101d20bbd67abd11e",
@@ -3223,7 +3283,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 105
+      "priority_rank": 107
     },
     {
       "id": "fin-421c060b39a36521e2",
@@ -3253,7 +3313,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 106
+      "priority_rank": 108
     },
     {
       "id": "fin-8a78a9e47e35bbabc0",
@@ -3283,7 +3343,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 107
+      "priority_rank": 109
     },
     {
       "id": "fin-b40effada6377c597f",
@@ -3313,7 +3373,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 108
+      "priority_rank": 110
     },
     {
       "id": "fin-a1a34906f8b35b4fcb",
@@ -3343,7 +3403,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 109
+      "priority_rank": 111
     },
     {
       "id": "fin-baf804015f39ea53bd",
@@ -3373,7 +3433,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 110
+      "priority_rank": 112
     },
     {
       "id": "fin-ced30e7937a0ebe147",
@@ -3403,37 +3463,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 111
-    },
-    {
-      "id": "fin-df74ad2e0936f0ca4b",
-      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-18T01:48:52+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 44,
-        "heat": 41,
-        "appeal": 61,
-        "total": 66,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "一般财经或行业信息",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 112
+      "priority_rank": 113
     },
     {
       "id": "fin-49a9b00cfe10263086",
@@ -3463,7 +3493,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 113
+      "priority_rank": 114
     },
     {
       "id": "fin-3f03a119532bcd772f",
@@ -3493,7 +3523,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 114
+      "priority_rank": 115
     },
     {
       "id": "fin-1c186776980674c942",
@@ -3523,7 +3553,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 115
+      "priority_rank": 116
     },
     {
       "id": "fin-d476e56e3d777272da",
@@ -3553,7 +3583,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 116
+      "priority_rank": 117
     },
     {
       "id": "fin-e99ca97b1d9d733812",
@@ -3583,7 +3613,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 117
+      "priority_rank": 118
     },
     {
       "id": "fin-5d6958c43d03c0f24e",
@@ -3613,7 +3643,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 118
+      "priority_rank": 119
     },
     {
       "id": "fin-f1cdc7bc697dbc22a1",
@@ -3643,7 +3673,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 119
+      "priority_rank": 120
     },
     {
       "id": "fin-6c001552befe237f3a",
@@ -3673,7 +3703,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 120
+      "priority_rank": 121
     },
     {
       "id": "fin-4a55fbee58f532e382",
@@ -3703,7 +3733,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 121
+      "priority_rank": 122
     },
     {
       "id": "fin-8a7e530631e15f682e",
@@ -3733,7 +3763,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 122
+      "priority_rank": 123
     },
     {
       "id": "fin-ad434f1bc86de6332e",
@@ -3763,7 +3793,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 123
+      "priority_rank": 124
     },
     {
       "id": "fin-8218bc9ab132358d43",
@@ -3793,7 +3823,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 124
+      "priority_rank": 125
     },
     {
       "id": "fin-468c01fa574b2376a4",
@@ -3823,7 +3853,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 125
+      "priority_rank": 126
     },
     {
       "id": "fin-313070152a6ff4c0ea",
@@ -3853,7 +3883,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 126
+      "priority_rank": 127
     },
     {
       "id": "fin-d0fc08ea1cef69d477",
@@ -3883,7 +3913,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 127
+      "priority_rank": 128
     },
     {
       "id": "fin-1bafc28fe84f1b8237",
@@ -3913,7 +3943,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 128
+      "priority_rank": 129
     },
     {
       "id": "fin-8c5882fa6b5a42331d",
@@ -3943,7 +3973,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 129
+      "priority_rank": 130
     },
     {
       "id": "fin-8242888bf8b1d53562",
@@ -3973,7 +4003,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 130
+      "priority_rank": 131
     },
     {
       "id": "fin-ebb4a07504f98badd0",
@@ -4003,7 +4033,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 131
+      "priority_rank": 132
     },
     {
       "id": "fin-6a8552fa0c05f6abb5",
@@ -4033,7 +4063,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 132
+      "priority_rank": 133
     },
     {
       "id": "fin-f4c61c45fc828b4d6e",
@@ -4063,7 +4093,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 133
+      "priority_rank": 134
     },
     {
       "id": "fin-c5f37b65588a901081",
@@ -4093,7 +4123,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 134
+      "priority_rank": 135
     },
     {
       "id": "fin-eb979dcb6613df428f",
@@ -4123,7 +4153,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 135
+      "priority_rank": 136
     },
     {
       "id": "fin-7a33946bacf1c0de0e",
@@ -4153,7 +4183,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 136
+      "priority_rank": 137
     },
     {
       "id": "fin-74ad93148c5f623b73",
@@ -4183,7 +4213,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 137
+      "priority_rank": 138
     },
     {
       "id": "fin-1096da1fa835bb0e44",
@@ -4213,7 +4243,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 138
+      "priority_rank": 139
     },
     {
       "id": "fin-1bf44f3855af86b5e8",
@@ -4243,7 +4273,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 139
+      "priority_rank": 140
     },
     {
       "id": "fin-67260b239735520072",
@@ -4273,37 +4303,37 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 140
+      "priority_rank": 141
     },
     {
-      "id": "fin-520c2c896756abb177",
-      "title": "（经济观察）G20峰会折射全球经济治理新动向",
-      "summary": "中新社北京12月17日电 题：G20峰会折射全球经济治理新动向",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750332.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-17T08:01:07+00:00",
+      "id": "fin-df74ad2e0936f0ca4b",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "source": "CNBC · 全球新闻分析",
+      "category": "全球市场",
+      "published_at": "2026-12-18T01:48:52+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
       "language": "source_original",
       "content_type": "finance",
       "score": {
-        "timeliness": 88,
+        "timeliness": 94,
         "readability": 84,
-        "value": 50,
-        "heat": 34,
-        "appeal": 64,
+        "value": 44,
+        "heat": 41,
+        "appeal": 61,
         "total": 64,
         "basis": "editorial_heuristic_not_audience_metrics",
         "reasons": [
           "近24小时新线索",
           "一般财经或行业信息",
-          "标题出现数字，需核实口径"
+          "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 141
+      "priority_rank": 142
     },
     {
       "id": "fin-ac2771e9b9a12f83af",
@@ -4333,7 +4363,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 142
+      "priority_rank": 143
     },
     {
       "id": "fin-ff0efa3cb82d96abc3",
@@ -4363,7 +4393,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 143
+      "priority_rank": 144
     },
     {
       "id": "fin-7baff129c9c16774fd",
@@ -4393,7 +4423,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 144
+      "priority_rank": 145
     },
     {
       "id": "fin-e4540973e5ef12d020",
@@ -4423,7 +4453,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 145
+      "priority_rank": 146
     },
     {
       "id": "fin-e42dfcf522be536939",
@@ -4453,7 +4483,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 146
+      "priority_rank": 147
     },
     {
       "id": "fin-1f7ccaf55dab410945",
@@ -4483,7 +4513,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 147
+      "priority_rank": 148
     },
     {
       "id": "fin-7d4011b146dc0553e5",
@@ -4513,7 +4543,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 148
+      "priority_rank": 149
     },
     {
       "id": "fin-547d28676a28041531",
@@ -4540,36 +4570,6 @@
         "reasons": [
           "近24小时新线索",
           "一般财经或行业信息",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 149
-    },
-    {
-      "id": "fin-e21534c8fb04ad1f4b",
-      "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
-      "summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
-      "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-      "source": "CNBC · 全球新闻分析",
-      "category": "全球市场",
-      "published_at": "2026-12-16T19:40:34+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 76,
-        "readability": 92,
-        "value": 67,
-        "heat": 38,
-        "appeal": 49,
-        "total": 64,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "历史线索，请核对时效",
-          "涉及财经政策或经营指标",
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
