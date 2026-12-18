@@ -19,7 +19,7 @@ function eligible(date,type){const delta=dayNumber(date)-dayNumber(config.anchor
 function generateSlots(horizon=config.horizon){const start=dayNumber(today()),slots=[];for(let k=0;k<horizon;k++){const d=dayString(start+k);if(eligible(d,"article"))slots.push({date:d,type:"article"});if(eligible(d,"poster"))slots.push({date:d,type:"poster"})}return slots}
 function occupied(date,type,exceptId){return topics.some(t=>t.id!==exceptId && t.plannedDate===date && typeOf(t)===type)}
 function nextFree(type,exceptId){const first=dayNumber(today());for(let i=0;i<120;i++){const d=dayString(first+i);if(eligible(d,type)&&!occupied(d,type,exceptId))return d}return""}
-function pickColumn(){const recent=topics.filter(t=>COLUMNS.includes(t.column)).slice().sort((a,b)=>String(b.createdAt||"").localeCompare(String(a.createdAt||""))).slice(0,20);const counts=new Map(COLUMNS.map(c=>[c,recent.filter(t=>t.column===c).length]));const least=Math.min(...counts.values());let choices=COLUMNS.filter(c=>counts.get(c)<=least+1);if(recent.length&&choices.length>1)choices=choices.filter(c=>c!==recent[0].column);return choices[Math.floor(Math.random()*choices.length)]||COLUMNS[0]}
+function pickColumn(){return "未分类"}
 const originalSave=saveTopics,knownIds=new Set(topics.map(t=>t.id));
 saveTopics=function(){
  for(const t of topics){
@@ -27,7 +27,7 @@ saveTopics=function(){
   knownIds.add(t.id);
   const fresh=Number.isFinite(Date.parse(t.createdAt))&&Math.abs(Date.now()-Date.parse(t.createdAt))<120000;
   if(!fresh)continue; // imported history is not silently changed
-  if(t.origin!=="manual"&&t.origin!=="schedule-suggested"&&!t.columnAssignedAt){if(t.column)t.originalColumn=t.column;t.column=pickColumn();t.columnAssignedAt=new Date().toISOString();t.columnAssignmentMethod="balanced-random"}
+  if(t.origin!=="manual"&&t.origin!=="schedule-suggested"&&!t.columnAssignedAt){if(!t.column)t.column=pickColumn();t.columnAssignedAt=new Date().toISOString();t.columnAssignmentMethod="source-or-unassigned"}
   if(t.origin==="manual"&&!t.columnAssignedAt){t.columnAssignedAt=new Date().toISOString();t.columnAssignmentMethod="creation-selection"}
   const type=typeOf(t);
   if(config.autoAssign && !t.plannedDate && type && t.status!=="published"){
@@ -37,8 +37,6 @@ saveTopics=function(){
  }
  originalSave();
 };
-const originalOpenDialog=openDialog;
-openDialog=function(t){originalOpenDialog(t);if(!t){const col=document.getElementById("topicColumn");if(col)col.value=pickColumn()}};
 const ARTICLE_IDEAS=[
  ["把 AI 当作学习搭档：从一个实际问题开始","一句话解释、实用提示词与核验清单"],
  ["AI 帮普通人解决什么问题？列出五个可验证场景","强调可复现，不夸大实际效果"],
@@ -102,7 +100,7 @@ function fillPlan(){
 function acceptSuggestion(date,type,idea){
  if(occupied(date,type)){toast("这个日期已有同类选题，请刷新排期");renderSmartSchedule();return}
  const column=pickColumn();
- topics.unshift({id:uid(),title:idea.title,angle:idea.angle,summary:idea.angle,sourceTitle:idea.from,sourceUrl:idea.sourceUrl||"",sourceName:idea.sourceUrl?"AI Radar":"DAVYLAB 编辑建议",column,format:type==="article"?"文章":"贴图",status:"inbox",plannedDate:date,createdAt:new Date().toISOString(),origin:"schedule-suggested",columnAssignedAt:new Date().toISOString(),columnAssignmentMethod:"balanced-random",scheduleSource:"suggestion",factCheckStatus:"待核实",scores:{reader:3,timely:3,practical:3,distinct:3,brand:4}});
+ topics.unshift({id:uid(),title:idea.title,angle:idea.angle,summary:idea.angle,sourceTitle:idea.from,sourceUrl:idea.sourceUrl||"",sourceName:idea.sourceUrl?"AI Radar":"DAVYLAB 编辑建议",column,format:type==="article"?"文章":"贴图",status:"inbox",plannedDate:date,createdAt:new Date().toISOString(),origin:"schedule-suggested",columnAssignedAt:new Date().toISOString(),columnAssignmentMethod:"source-or-unassigned",scheduleSource:"suggestion",factCheckStatus:"待核实",scores:{reader:3,timely:3,practical:3,distinct:3,brand:4}});
  saveTopics();toast("建议已加入选题池，仍需核实并审核");
 }
 function renderSmartSchedule(){
