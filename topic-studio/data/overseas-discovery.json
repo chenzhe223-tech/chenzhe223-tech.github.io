@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-18T02:36:59+00:00",
+  "checked_at": "2026-12-18T06:45:11+00:00",
   "count": 100,
   "articles": [
     {
@@ -14,6 +14,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-bfb1dfb3f52ab1a91d",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "",
+      "date": "2026-12-18",
+      "original_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -83,19 +96,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-2a314de7e8671607f3",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "summary": "",
-      "date": "2026-12-17",
-      "original_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-26040c66e29ca44492",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "summary": "",
@@ -140,6 +140,19 @@
       "summary": "",
       "date": "2026-12-17",
       "original_url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-2a314de7e8671607f3",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary": "",
+      "date": "2026-12-17",
+      "original_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
@@ -1288,19 +1301,6 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-8fdf28f61edc302e53",
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that t",
-      "date": "2026-12-01",
-      "original_url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     }
