@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-18T07:44:54+00:00",
+  "checked_at": "2026-12-18T08:06:42+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-e80cb4a54bf6eb104d",
+      "title": "Quoting Hang Xu",
+      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead o",
+      "date": "2026-12-18",
+      "original_url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-b08a8c21b977119f13",
+      "title": "llm-openai-via-codex 0.1a1",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to you",
+      "date": "2026-12-18",
+      "original_url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-ac56995a57c51b97e9",
       "title": "Quoting Gilad Edelman",
@@ -590,32 +616,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-636c24a29654ccb3ab",
-      "title": "Quoting Claude Model 4",
-      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. ",
-      "date": "2026-12-10",
-      "original_url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-24e0f6616006568a8f",
-      "title": "PSF Fundraiser campaign for 2026",
-      "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cris",
-      "date": "2026-12-10",
-      "original_url": "https://simonwillison.net/2026/Dec/10/donate/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-21e50d90d7ee5b056a",
       "title": "Update on the May 2026 GitHub security incident",
       "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub ",
@@ -690,6 +690,32 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-636c24a29654ccb3ab",
+      "title": "Quoting Claude Model 4",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. ",
+      "date": "2026-12-10",
+      "original_url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-24e0f6616006568a8f",
+      "title": "PSF Fundraiser campaign for 2026",
+      "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cris",
+      "date": "2026-12-10",
+      "original_url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1275,32 +1301,6 @@
       "source_kind": "independent_original",
       "tags": [
         "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-e08fbd48b04ee7ac04",
-      "title": "datasette 1.0a47",
-      "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can ",
-      "date": "2026-12-02",
-      "original_url": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-b63be8ae138dbd99f7",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "summary": "",
-      "date": "2026-12-02",
-      "original_url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     }
