@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "DAVYLAB official public feeds and openly available media RSS",
-  "checked_at": "2026-12-18T07:37:07+00:00",
+  "checked_at": "2026-12-18T07:45:08+00:00",
   "count": 150,
   "latest_published_at": "2026-12-18T07:30:18+00:00",
   "china_count": 95,
@@ -316,36 +316,6 @@
       "priority_rank": 8
     },
     {
-      "id": "fin-e15a32bd58c60ca5c2",
-      "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
-      "summary": "中新网12月18日电 据工信部网站消息，12月18日，工业和信息化部、中央网信办、国家发展改革委、民政部、交通运输部、文化和旅游部、国家卫生健康委、市场监管总局、国家数据局九部门印发《国家人形机器人产业标准体系建设指南(2026版)》。",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750785.shtml",
-      "source": "中国新闻网 · 财经新闻",
-      "category": "中国财经",
-      "published_at": "2026-12-18T01:45:03+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "中国",
-      "region_basis": "china_scope_feed",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 100,
-        "readability": 84,
-        "value": 83,
-        "heat": 48,
-        "appeal": 71,
-        "total": 79,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "标题出现数字，需核实口径"
-        ]
-      },
-      "priority_rank": 9
-    },
-    {
       "id": "fin-114bf0ec37cd4890f2",
       "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
       "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
@@ -373,7 +343,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 10
+      "priority_rank": 9
     },
     {
       "id": "fin-d9267e0b7344609033",
@@ -403,7 +373,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 11
+      "priority_rank": 10
     },
     {
       "id": "fin-01d7d8f06154d411eb",
@@ -433,7 +403,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 12
+      "priority_rank": 11
     },
     {
       "id": "fin-8bf0848d2ea5ae958b",
@@ -463,7 +433,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 13
+      "priority_rank": 12
     },
     {
       "id": "fin-8180dba282188de889",
@@ -493,7 +463,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 14
+      "priority_rank": 13
     },
     {
       "id": "fin-1f8b32d8b9e5f448fb",
@@ -520,6 +490,36 @@
         "reasons": [
           "近24小时新线索",
           "一般财经或行业信息",
+          "标题出现数字，需核实口径"
+        ]
+      },
+      "priority_rank": 14
+    },
+    {
+      "id": "fin-e15a32bd58c60ca5c2",
+      "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+      "summary": "中新网12月18日电 据工信部网站消息，12月18日，工业和信息化部、中央网信办、国家发展改革委、民政部、交通运输部、文化和旅游部、国家卫生健康委、市场监管总局、国家数据局九部门印发《国家人形机器人产业标准体系建设指南(2026版)》。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750785.shtml",
+      "source": "中国新闻网 · 财经新闻",
+      "category": "中国财经",
+      "published_at": "2026-12-18T01:45:03+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "中国",
+      "region_basis": "china_scope_feed",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 94,
+        "readability": 84,
+        "value": 83,
+        "heat": 48,
+        "appeal": 71,
+        "total": 77,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
           "标题出现数字，需核实口径"
         ]
       },
@@ -1036,36 +1036,6 @@
       "priority_rank": 32
     },
     {
-      "id": "fin-e830457bd19be21da3",
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "source": "CNBC · 全球财经报道",
-      "category": "企业与市场",
-      "published_at": "2026-12-17T19:40:59+00:00",
-      "verification": "media_report_metadata_not_independently_verified",
-      "source_type": "media_report",
-      "region": "全球",
-      "region_basis": "source_or_topic_not_china",
-      "language": "source_original",
-      "content_type": "finance",
-      "score": {
-        "timeliness": 94,
-        "readability": 84,
-        "value": 67,
-        "heat": 74,
-        "appeal": 49,
-        "total": 75,
-        "basis": "editorial_heuristic_not_audience_metrics",
-        "reasons": [
-          "近24小时新线索",
-          "涉及财经政策或经营指标",
-          "缺少标题数字，不等于缺乏新闻价值"
-        ]
-      },
-      "priority_rank": 33
-    },
-    {
       "id": "fin-ca0e526de9f9d6b04e",
       "title": "从绿色转型到AI治理，在沪外企ESG有何新意？",
       "summary": "中新网上海12月17日电 (李佳佳 尹家俊)从人工智能辅助节能减排，到汽车生产废溶剂的循环利用，再到乡村教育与生物多样性保护，可持续发展正在融入外商投资企业在华经营的更多环节。与此同时，如何让这些实践更加透明、可衡量、可追踪，也成为它们面临的新课题。",
@@ -1093,7 +1063,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 34
+      "priority_rank": 33
     },
     {
       "id": "fin-068d50bdc6cfe5dbb8",
@@ -1123,7 +1093,7 @@
           "标题出现数字，需核实口径"
         ]
       },
-      "priority_rank": 35
+      "priority_rank": 34
     },
     {
       "id": "fin-bfa39291013322db28",
@@ -1153,7 +1123,7 @@
           "缺少标题数字，不等于缺乏新闻价值"
         ]
       },
-      "priority_rank": 36
+      "priority_rank": 35
     },
     {
       "id": "fin-19d7932753b9a95cfe",
@@ -1163,6 +1133,36 @@
       "source": "CNBC · 全球新闻分析",
       "category": "全球市场",
       "published_at": "2026-12-17T15:09:51+00:00",
+      "verification": "media_report_metadata_not_independently_verified",
+      "source_type": "media_report",
+      "region": "全球",
+      "region_basis": "source_or_topic_not_china",
+      "language": "source_original",
+      "content_type": "finance",
+      "score": {
+        "timeliness": 88,
+        "readability": 84,
+        "value": 67,
+        "heat": 74,
+        "appeal": 49,
+        "total": 74,
+        "basis": "editorial_heuristic_not_audience_metrics",
+        "reasons": [
+          "近24小时新线索",
+          "涉及财经政策或经营指标",
+          "缺少标题数字，不等于缺乏新闻价值"
+        ]
+      },
+      "priority_rank": 36
+    },
+    {
+      "id": "fin-e830457bd19be21da3",
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "source": "CNBC · 全球财经报道",
+      "category": "企业与市场",
+      "published_at": "2026-12-17T19:40:59+00:00",
       "verification": "media_report_metadata_not_independently_verified",
       "source_type": "media_report",
       "region": "全球",
