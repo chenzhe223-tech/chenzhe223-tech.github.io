@@ -74,12 +74,12 @@ const fmt=$('topicFormat'),col=$('topicColumn'),dlg=$('topicDialog'),grid=fmt.pa
 grid.insertBefore(fmt.parentElement,col.parentElement);
 for(const id of ['topicStatus','topicDate','topicSource','topicWordCount'])$(id).parentElement.classList.add('ifAdv');
 $('scReader').closest('.scoregrid').parentElement.classList.add('ifAdv');
-col.parentElement.insertAdjacentHTML('afterend','<div class="field full"><div class="ifBar">'+btn('ifNew','＋ 新合集')+'<span id="ifHint"></span></div><label for="ifPurpose">创作目的</label><select id="ifPurpose"><option>科普</option><option>识别</option><option>对比</option><option>解读</option><option>记录</option><option>自定义</option></select></div>');
+
 grid.querySelector('.ifAdv').insertAdjacentHTML('beforebegin','<div class="field full">'+btn('ifAdvanced','高级设置 ▸')+'</div>');
 grid.insertBefore($('topicWhy').parentElement,$('ifAdvanced').parentElement);
 dlg.querySelector('[for=topicWhy]').textContent='补充要求 / 核心角度';
 dlg.querySelector('[type=submit]').textContent='保存至选题池';
-insert(dlg.querySelector('.modalfoot'),'<button class="btn" type="submit" id="ifStart">立即开始制作</button>');
+
 on('ifAdvanced',()=>{$('ifAdvanced').textContent=dlg.classList.toggle('advanced')?'收起设置 ▴':'高级设置 ▸'});
 on('ifNew',()=>{const c=create(fmt.value);if(c)col.value=c.name});
 function hint(){

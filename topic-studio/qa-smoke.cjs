@@ -194,6 +194,7 @@ async function main() {
     // Each selected topic has its own article draft; source notes are never silently promoted to article text.
     const topicRecords=await page.evaluate(()=>topics.map(t=>({id:String(t.id),title:t.title,source:t.angle||t.summary||""})));
     const originalTopicStore=await page.evaluate(()=>localStorage.getItem("davylab-topic-studio-v1"));
+    await page.locator('#topicList [data-flow-more]').first().click();
     await page.locator('#topicList button[data-a="article-theme"]').first().click();
     await page.locator("#section-article-theme.active").waitFor();
     assert.equal(await page.locator("#atTopic").inputValue(),topicRecords[0].id);
@@ -593,7 +594,7 @@ async function main() {
     assert.equal(await page.locator("#promptAssetStatus").innerText(),"素材生产未确认");
     assert.equal(await page.locator("#promptQaStatus").innerText(),"素材验收未通过");
     await page.locator("#promptBox").fill("A 独立手动修订的生产指令");
-    await page.locator('[data-prompt-mode="planning"]').click();
+    await page.locator("#promptMode").selectOption("planning");
     assert.equal(await page.locator("#promptMode").inputValue(),"planning","B mode is selected");
     assert.equal(await page.locator("#generatePrompt").innerText(),"生成策划指令");
     const planningInstruction=await page.locator("#promptBox").inputValue();
@@ -605,9 +606,9 @@ async function main() {
     assert.ok((await page.locator("#promptManifestPreview").innerText()).includes("风险提示"),"B switches deliverable preview");
     await page.locator("#promptDeliverables summary").click();
     await page.locator("#promptBox").fill("B 独立手动修订的策划指令");
-    await page.locator('[data-prompt-mode="production"]').click();
+    await page.locator("#promptMode").selectOption("production");
     assert.equal(await page.locator("#promptBox").inputValue(),"A 独立手动修订的生产指令","A draft survives mode switch");
-    await page.locator('[data-prompt-mode="planning"]').click();
+    await page.locator("#promptMode").selectOption("planning");
     assert.equal(await page.locator("#promptBox").inputValue(),"B 独立手动修订的策划指令","B draft survives mode switch");
     assert.equal(await page.evaluate(()=>localStorage.getItem("davylab-topic-studio-v1")),topicDataBeforeModeSwitch,"mode changes must not modify saved topics");
     await page.locator("#generatePrompt").click();
@@ -622,7 +623,7 @@ async function main() {
       expected:window.DAVYLABProductionPrompt.build(topics.find(t=>t.id===promptTopicId),{mode:"planning"}).text.slice(-150)
     }));
     assert.ok(refreshedPlanning.includes("【B｜内容策划模式｜独立交付标准】"),"generate button refreshes B template; diag="+JSON.stringify(promptState)+"; prompt="+refreshedPlanning.slice(-250));
-    await page.locator('[data-prompt-mode="production"]').click();
+    await page.locator("#promptMode").selectOption("production");
     await page.locator("#generatePrompt").click();
     assert.ok((await page.locator("#promptBox").inputValue()).includes("ZIP 真正存在"),"regeneration retains full P0 production contract");
     assert.equal(await page.locator("#promptAssetStatus").innerText(),"素材生产未确认","generation must not claim external images/ZIP exist");
@@ -632,10 +633,10 @@ async function main() {
       const dims=await page.evaluate(()=>({
         viewport:innerWidth,
         overflow:document.documentElement.scrollWidth-innerWidth,
-        modeCards:[...document.querySelectorAll(".prompt-mode-card")].map(el=>({width:el.getBoundingClientRect().width,left:el.getBoundingClientRect().left,right:el.getBoundingClientRect().right}))
+        modeCards:[...document.querySelectorAll("#promptMode, #promptPlatform")].map(el=>({width:el.getBoundingClientRect().width,left:el.getBoundingClientRect().left,right:el.getBoundingClientRect().right}))
       }));
       assert.ok(dims.overflow<=2,`dual-mode UI horizontal overflow at ${width}: ${JSON.stringify(dims)}`);
-      assert.ok(dims.modeCards.every(x=>x.width>=100 && x.left>=-1 && x.right<=width+2),`dual-mode choices clipped at ${width}: ${JSON.stringify(dims)}`);
+      assert.ok(dims.modeCards.every(x=>x.width>=100 && x.left>=-1 && x.right<=width+2),`production selectors clipped at ${width}: ${JSON.stringify(dims)}`);
     }
     await page.setViewportSize({width:1440,height:900});
     
