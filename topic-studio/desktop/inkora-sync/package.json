@@ -1,0 +1,23 @@
+{
+  "name": "inkora-sync",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node test.cjs"
+  },
+  "keywords": [],
+  "author": "DAVYLAB",
+  "type": "commonjs",
+  "dependencies": {
+    "iconv-lite": "^0.7.3",
+    "jpeg-js": "^0.4.4",
+    "marked": "^18.4.2",
+    "playwright-core": "^1.66.1",
+    "pngjs": "^7.0.0",
+    "sanitize-html": "^2.19.0",
+    "yauzl": "^3.4.0"
+  },
+  "private": true
+}

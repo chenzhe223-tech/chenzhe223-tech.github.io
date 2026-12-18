@@ -113,7 +113,7 @@ style.textContent+=`#section-library .library-prompt-panel.ifOverview>:not(#ifOv
 panel.insertAdjacentHTML('afterbegin','<div id="ifOverview"></div>');
 function overview(t){
  panel.classList.add('ifOverview');
- $('ifOverview').innerHTML='<h2>'+(t?safe(t.title):'创作工作台')+'</h2><p>'+(t?safe(t.format+' · '+(t.column||none)):'从选题卡片开始制作，自动沿用内容形式和合集。')+'</p>'+(t?btn('ifResume','继续制作'):'')+'<div class="ifRow"><b>微信小绿书</b> 一条指令完成研究、策划、制作与交付</div><div class="ifRow"><b>文章</b> 研究、撰稿、杂志排版</div><div class="ifRow"><b>视频</b> 分镜、口播、成片验收</div><p>下载成品 ZIP 后，由 INKORA Sync 在本机接收。仅保存微信草稿。</p>';
+ $('ifOverview').innerHTML='<h2>'+(t?safe(t.title):'创作工作台')+'</h2><p>'+(t?safe(t.format+' · '+(t.column||none)):'从选题卡片开始制作，自动沿用内容形式和合集。')+'</p>'+(t?btn('ifResume','继续制作'):'')+'<div class="ifRow"><b>微信小绿书</b> 一条指令完成研究、策划、制作与交付</div><div class="ifRow"><b>文章</b> 研究、撰稿、杂志排版</div><div class="ifRow"><b>视频</b> 分镜、口播、成片验收</div><p>下载成品 ZIP 后，由 INKORA Sync 在本机接收。仅保存微信草稿。</p><p><a href="http://127.0.0.1:17659/" target="_blank" rel="noopener noreferrer">打开本地助手 ↗</a> · 请先启动 Start.cmd</p>';
  if(t)on('ifResume',()=>{const current=topics.find(q=>q.id===t.id);if(current)start(current);else overview()})
 }
 overview();
@@ -152,7 +152,7 @@ async function quick(t){
  panel.classList.add('ifOverview');
  const {text,count,look,b}=onePrompt(t);
  const root=$('ifOverview');
- root.innerHTML='<h2>'+safe(t.title)+'</h2><p>'+safe(t.column||none)+' · '+count+' 张 · '+b.plan+' V'+b.version+'</p><div class="ifBar"><button type="button" class="btn primary" id="ifCopyAll">复制制作指令</button>'+btn('ifOptions','调整数量与风格')+'</div><p id="ifCopied" role="status"></p><div hidden id="ifPrefs"><label>总张数（含封面与尾页）<input style="width:80px" type="number" id="ifNum" min="1" value="'+count+'"></label><textarea id="ifLook" style="width:100%"></textarea>'+btn('ifApply','更新并复制')+'</div><details id="ifDetails"><summary>查看完整指令</summary><textarea id="ifFull" readonly style="width:100%;height:270px"></textarea></details><p>将指令粘贴到 ChatGPT，完成后下载 ZIP。INKORA Sync 自动接收，等待你点击上传草稿。</p>';
+ root.innerHTML='<h2>'+safe(t.title)+'</h2><p>'+safe(t.column||none)+' · '+count+' 张 · '+b.plan+' V'+b.version+'</p><div class="ifBar"><button type="button" class="btn primary" id="ifCopyAll">复制制作指令</button>'+btn('ifOptions','调整数量与风格')+'</div><p id="ifCopied" role="status"></p><div hidden id="ifPrefs"><label>总张数（含封面与尾页）<input style="width:80px" type="number" id="ifNum" min="1" value="'+count+'"></label><textarea id="ifLook" style="width:100%"></textarea>'+btn('ifApply','更新并复制')+'</div><details id="ifDetails"><summary>查看完整指令</summary><textarea id="ifFull" readonly style="width:100%;height:270px"></textarea></details><p>将指令粘贴到 ChatGPT，完成后下载 ZIP。INKORA Sync 自动接收，等待你点击上传草稿。</p><p><a href="http://127.0.0.1:17659/" target="_blank" rel="noopener noreferrer">打开本地助手 · 上传草稿 ↗</a></p>';
  $('ifFull').value=text;$('ifLook').value=look;
  on('ifCopyAll',()=>quick(t));on('ifOptions',()=>{$('ifPrefs').hidden=!$('ifPrefs').hidden});
  on('ifApply',()=>{const n=Number($('ifNum').value);if(!Number.isInteger(n)||n<1||!Number.isSafeInteger(n))return toast('请填写正整数');localStorage.setItem('inkora.quick.'+t.id,JSON.stringify({count:n,style:$('ifLook').value.trim()}));quick(t)});
