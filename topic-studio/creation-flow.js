@@ -90,11 +90,14 @@ function hint(){
  $('ifHint').replaceChildren();if(candidate&&col.value===none){insert($('ifHint'),btn('ifPick','推荐 · '+safe(candidate.name)));on('ifPick',()=>{col.value=candidate.name;hint()})}
 }
 $('topicTitle').addEventListener('input',hint);col.onchange=hint;
-fmt.onchange=()=>{options('topicColumn',fmt.value);hint()};
+function actionLabel(){
+ $('ifStart').textContent=fmt.value==='贴图'?'保存并复制指令':'立即开始制作'
+}
+fmt.onchange=()=>{actionLabel();options('topicColumn',fmt.value);hint()};
 function prepare(t){
  dlg.classList.remove('advanced');$('ifAdvanced').textContent='高级设置 ▸';
  $('ifBrand').value=t?.brandPlan||'';if(!t)fmt.value='贴图';
- options('topicColumn',fmt.value,t?.column||none,true);$('ifPurpose').value=t?.purpose||'科普';hint();
+ actionLabel();options('topicColumn',fmt.value,t?.column||none,true);$('ifPurpose').value=t?.purpose||'科普';hint();
 }
 $('topicList').addEventListener('click',e=>{
  const b=e.target.closest('[data-flow-more]');if(!b)return;
@@ -110,12 +113,55 @@ style.textContent+=`#section-library .library-prompt-panel.ifOverview>:not(#ifOv
 panel.insertAdjacentHTML('afterbegin','<div id="ifOverview"></div>');
 function overview(t){
  panel.classList.add('ifOverview');
- $('ifOverview').innerHTML='<h2>'+(t?safe(t.title):'创作工作台')+'</h2><p>'+(t?safe(t.format+' · '+(t.column||none)):'从选题卡片开始制作，自动沿用内容形式和合集。')+'</p>'+(t?btn('ifResume','继续制作'):'')+'<div class="ifRow"><b>微信小绿书</b> 逐页脚本、单图返工、验收打包</div><div class="ifRow"><b>文章</b> 研究、撰稿、杂志排版</div><div class="ifRow"><b>视频</b> 分镜、口播、成片验收</div><p>制作指令交给目标 AI 执行。草稿与附件不会自动发布。</p>';
+ $('ifOverview').innerHTML='<h2>'+(t?safe(t.title):'创作工作台')+'</h2><p>'+(t?safe(t.format+' · '+(t.column||none)):'从选题卡片开始制作，自动沿用内容形式和合集。')+'</p>'+(t?btn('ifResume','继续制作'):'')+'<div class="ifRow"><b>微信小绿书</b> 一条指令完成研究、策划、制作与交付</div><div class="ifRow"><b>文章</b> 研究、撰稿、杂志排版</div><div class="ifRow"><b>视频</b> 分镜、口播、成片验收</div><p>下载成品 ZIP 后，由 INKORA Sync 在本机接收。仅保存微信草稿。</p>';
  if(t)on('ifResume',()=>{const current=topics.find(q=>q.id===t.id);if(current)start(current);else overview()})
 }
 overview();
 
+
+function onePrompt(t){
+ const c=match(t.column,t.format),series=c?.alias[0]||t.column;
+ const [size,style]=defaults[series]||[6,'按主题决定视觉风格，清晰留白，统一版式'];
+ const old=read('inkora.desk.v1.'+t.id+'.贴图',{}),contract=t.visualResearch?.contract;
+ const cfg=read('inkora.quick.'+t.id,{});
+ const requested=Number((String(t.angle||"")+" "+t.title).match(/(?:总共|共计|共|制作|生成|^|[，。\s])\s*([1-9]\d?)\s*张/)?.[1]);
+ const count=Number(cfg.count||requested||contract?.count||old.pages?.length||c?.template?.size||size)||size;
+ const look=cfg.style||contract?.style||old.style||c?.template?.style||style;
+ const topic={...t,column:series,brandPlan:t.brandPlan||c?.template?.brandPlan};
+ const b=InkBrand.resolve(topic);
+ const name='INKORA-note-'+String(t.id).replace(/[^a-z0-9_-]/ig,'').slice(0,48)+'.zip';
+ const text=[
+ '请直接制作并交付微信小绿书成品。事实核查、分析、策划、逐页制作和验收由你一次完成，不要停在方案或脚本，不要求我逐步确认。禁止上传或发布。',
+ '主题：'+t.title,'合集：'+(c?.name||t.column||none)+' ｜ 目的：'+(t.purpose||'解读'),
+ ...[t.angle,t.summary,t.sourceUrl,t.sourceTitle,t.notes,t.targetAudience,old.facts].filter((v,i,a)=>v&&a.indexOf(v)===i),
+ '总数 '+count+' 张，含所需封面和尾页。竖版 3:4，1080×1440，逐张独立 PNG，按 01.png 起连续编号，禁止拼图。风格：'+look,
+ old.issue?'期号提示（需核准）：'+old.issue:'',
+ contract?'保留原始创作目标和全部约束：'+JSON.stringify({...contract,count,style:look}):'',
+ t.visualResearch?.plan?'已确认的策划：'+JSON.stringify(t.visualResearch.plan):'',
+ old.pages?.some(p=>p.text)?'已有脚本参考：'+JSON.stringify(old.pages.map(p=>p.text)):'',
+ '先查可靠原始来源，标出时间、口径及出处。区分事实与判断，不虚构经历。每页一个重点，逐页核实文字、画面与顺序。文末披露 AI 协助。财经内容注明不构成投资建议。',
+ InkBrand.instruction(topic,'贴图'),
+ '只给首图叠加一次对应原版 D 标，逐张核对成品。无法取得原标时留出右下角空白并声明 brandApplied=false，本地助手补标。图片实际交付与 ZIP 内保持一致。',
+ '交付全部独立图片和一个可下载的 '+name+'，压缩包根目录包含图片、sources.md 和 inkora.json。以下为字段示例，按实际内容填写，不能使用占位文案。',
+ JSON.stringify({type:'note',topicId:t.id,title:'标题不超过20字',caption:'配文及话题合计不超过1000字',brandPlan:b.plan,brandApplied:false,images:Array.from({length:Math.min(count,20)},(_,i)=>String(i+1).padStart(2,'0')+'.png')}),
+ '示例最多列出 20 个文件名，实际清单须列全。仅在叠加过真实品牌原标时将 brandApplied 改为 true。无需返回中间 JSON 或让我导入脚本。文件缺失、事实无法确认时如实指出，禁止虚报完成。'
+ ].filter(Boolean).join('\n');
+ return {text,count,look,b}
+}
+async function quick(t){
+ panel.classList.add('ifOverview');
+ const {text,count,look,b}=onePrompt(t);
+ const root=$('ifOverview');
+ root.innerHTML='<h2>'+safe(t.title)+'</h2><p>'+safe(t.column||none)+' · '+count+' 张 · '+b.plan+' V'+b.version+'</p><div class="ifBar"><button type="button" class="btn primary" id="ifCopyAll">复制制作指令</button>'+btn('ifOptions','调整数量与风格')+'</div><p id="ifCopied" role="status"></p><div hidden id="ifPrefs"><label>总张数（含封面与尾页）<input style="width:80px" type="number" id="ifNum" min="1" value="'+count+'"></label><textarea id="ifLook" style="width:100%"></textarea>'+btn('ifApply','更新并复制')+'</div><details id="ifDetails"><summary>查看完整指令</summary><textarea id="ifFull" readonly style="width:100%;height:270px"></textarea></details><p>将指令粘贴到 ChatGPT，完成后下载 ZIP。INKORA Sync 自动接收，等待你点击上传草稿。</p>';
+ $('ifFull').value=text;$('ifLook').value=look;
+ on('ifCopyAll',()=>quick(t));on('ifOptions',()=>{$('ifPrefs').hidden=!$('ifPrefs').hidden});
+ on('ifApply',()=>{const n=Number($('ifNum').value);if(!Number.isInteger(n)||n<1||!Number.isSafeInteger(n))return toast('请填写正整数');localStorage.setItem('inkora.quick.'+t.id,JSON.stringify({count:n,style:$('ifLook').value.trim()}));quick(t)});
+ const note=$('ifCopied');
+ try{await navigator.clipboard.writeText(text);note.textContent='已复制 · 粘贴到 ChatGPT 即可';toast('完整制作指令已复制')}
+ catch{if(!note.isConnected)return;$('ifDetails').open=true;$('ifFull').select();note.textContent='浏览器未允许复制，请复制下方已选中的指令';root.scrollIntoView({block:'center'})}
+}
 function start(t,initial=0){
+ if(t.format==="贴图")return quick(t);
  if(!special(t)){changeSection('library');showPrompt(t);$('promptBox').scrollIntoView({block:'center'});return}
  overview(t);
  const video=t.format==='视频',c=match(t.column,t.format),x=stats.get(c),k='inkora.desk.v1.'+t.id;
@@ -257,7 +303,7 @@ function start(t,initial=0){
  }
  save();draw();desk.showModal()
 }
-window.InkFlow={prepare,start,published,refresh,special,article,brandFor(t){
+window.InkFlow={onePrompt,prepare,start,published,refresh,special,article,brandFor(t){
  const c=match(t.column,t.format||'文章');return c?.template?.brandPlan
 }};
 refresh();

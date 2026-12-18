@@ -8,7 +8,7 @@
   if(root)root.DAVYLABProductionPrompt=api;
 })(typeof window!=="undefined"?window:null,function(){
 "use strict";
-const VERSION="2.2.0-brand-ab";
+const VERSION="2.3.0-local-delivery";
 const PLATFORMS=Object.freeze({
  chatgpt:{label:"ChatGPT",note:"根据本对话实际提供的搜索、图像生成、文件写入与压缩工具逐一验证；Chat 模式和 Work 模式能力可能不同。",link:"https://chatgpt.com/"},
  claude:{label:"Claude",note:"检查当前 Claude 会话是否实际具备网页研究、图像生成与文件/ZIP 输出工具；不要把文字描述的图片当作生成成功。",link:"https://claude.ai/"},
@@ -305,6 +305,7 @@ function build(topic,options={}){
   text:[...intro,...buildPlanningContent()].join("\n")
  };
  const production=[
+ "本地交付：完整制作后交付名为 INKORA-article-"+String(topic.id||"draft").replace(/[^a-z0-9_-]/ig,"").slice(0,48)+".zip 的单个压缩包。保留以下全部内部文件名、相对路径、草稿清单及校验要求。品牌封面由制作端完成，仅使用对应原标。不得上传或发布。",
  "","【交付目标｜必须实际执行】",
  "完成事实研究 → 文章创作 → 真实生图 → 图文排版 → 素材打包 → QA 验收 → ZIP 下载。除非关键能力缺失，直接执行完整流程，不要停在图片规划或询问是否继续。",
  "1. 事实研究：优先找一手资料，保留每项关键主张的原始 URL、发布时间、核对结论。区分已核实／作者判断／未核实；不得伪造来源。无法联网则标记研究能力缺口。",
