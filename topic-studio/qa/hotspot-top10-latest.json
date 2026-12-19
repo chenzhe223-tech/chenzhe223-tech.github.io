@@ -1,13 +1,46 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-18T07:17:26+00:00",
-  "generated_at": "2026-12-18T07:17:30.922Z",
+  "source_synced_at": "2026-12-19T07:01:11+00:00",
+  "generated_at": "2026-12-19T07:01:23.394Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 180,
+  "available_sources": 191,
   "recommendations": [
     {
       "rank": 1,
+      "id": "models",
+      "name": "大模型新能力与评测真相",
+      "score": 94,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 18,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 60,
+      "channels": [
+        "AI Radar",
+        "Hacker News",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "Anthropic 希望科学家验证 Claude 的数千项生物学“发现”",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "source": "The Verge AI",
+          "published": "2026-12-18T13:00:03.000Z"
+        },
+        {
+          "title": "llm-openai-via-codex 0.1a1 发布",
+          "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+          "source": "Simon Willison",
+          "published": "2026-12-18T07:10:13.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "id": "safety",
       "name": "AI 安全、隐私与可靠性",
       "score": 93,
@@ -18,30 +51,30 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 13,
+      "evidenceCount": 7,
       "channels": [
-        "AI Radar",
         "GitHub Search",
         "Hacker News",
-        "XNews"
+        "XNews",
+        "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "前沿实验室未向用户安全测试开放 AI 聊天机器人",
-          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
-          "source": "TechCrunch AI",
-          "published": "2026-12-17T15:21:16.000Z"
+          "title": "Sasha-xdd/llm-jailbreak-hub",
+          "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+          "source": "GitHub public repositories",
+          "published": "2026-12-09T21:57:01.000Z"
         },
         {
-          "title": "Perplexity AI 发布 Guardian 1 Decider：面向安全检测的决策模型",
-          "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model",
-          "source": "MarkTechPost",
-          "published": "2026-12-17T05:25:14.000Z"
+          "title": "VHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+          "url": "https://arxiv.org/abs/2612.20556",
+          "source": "Hacker News",
+          "published": "2026-12-18T12:32:43.000Z"
         }
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "skills",
       "name": "Skill 与 AI 工具技能化",
       "score": 91,
@@ -52,7 +85,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 17,
+      "evidenceCount": 18,
       "channels": [
         "AI Radar",
         "GitHub Search",
@@ -60,21 +93,21 @@
       ],
       "exampleSources": [
         {
-          "title": "sickn33/agentic-awesome-skills",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "title": "KKKKhazix/khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills",
           "source": "GitHub Skills",
-          "published": "2026-12-17T15:40:50.000Z"
+          "published": "2026-12-18T15:57:38.000Z"
         },
         {
-          "title": "Leonxlnx/taste-skill",
-          "url": "https://github.com/Leonxlnx/taste-skill",
+          "title": "melih-unsal/nightskill",
+          "url": "https://github.com/melih-unsal/nightskill",
           "source": "GitHub Skills",
-          "published": "2026-12-17T16:41:00.000Z"
+          "published": "2026-12-18T14:46:09.000Z"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "content",
       "name": "AI 创作、内容和视觉表达",
       "score": 91,
@@ -85,126 +118,29 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 15,
+      "evidenceCount": 14,
       "channels": [
-        "Hacker News",
         "AI Radar",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: VDWT: a block-free wavelet video codec that is designed for hw accel",
-          "url": "https://github.com/niko3x/vdwt",
-          "source": "Hacker News",
-          "published": "2026-12-17T18:06:30.000Z"
-        },
-        {
-          "title": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
-          "url": "https://github.com/hubnx/video",
-          "source": "Hacker News",
-          "published": "2026-12-15T19:41:30.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "models",
-      "name": "大模型新能力与评测真相",
-      "score": 89,
-      "editorial_breakdown": {
-        "freshness": 28,
-        "channelCoverage": 18,
-        "observableDiscussion": 18,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 52,
-      "channels": [
-        "XNews",
+        "GitHub Search",
         "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "数千个 Claude 智能体两个月挖出数万条生物学线索，Anthropic 拿出 1 亿美元请全球实验室做验证",
-          "url": "https://www.anthropic.com/conjectures",
-          "source": "XNews",
-          "published": "2026-12-17T00:00:00.000Z"
+          "title": "Vincentwei1021/video-shotcraft",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "source": "GitHub Skills",
+          "published": "2026-12-18T16:14:00.000Z"
         },
         {
-          "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-          "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-          "source": "Hacker News",
-          "published": "2026-12-16T16:53:55.000Z"
+          "title": "gmidave/ai-motion-studio",
+          "url": "https://github.com/gmidave/ai-motion-studio",
+          "source": "GitHub public repositories",
+          "published": "2026-12-17T21:32:42.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "id": "robotics",
-      "name": "具身智能与机器人走向现实",
-      "score": 87,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 19,
-        "observableDiscussion": 13,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 5,
-      "channels": [
-        "Hacker News",
-        "AI Radar",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "How well can AI label robot video? 7 VLMs on a robotics benchmark",
-          "url": "https://meg.camp/writing/robot-video-labeling",
-          "source": "Hacker News",
-          "published": "2026-12-17T16:38:27.000Z"
-        },
-        {
-          "title": "前沿实验室未向用户安全测试开放 AI 聊天机器人",
-          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
-          "source": "TechCrunch AI",
-          "published": "2026-12-17T15:21:16.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "enterprise",
-      "name": "AI 进入传统企业与专业行业",
-      "score": 87,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 15,
-        "observableDiscussion": 13,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 4,
-      "channels": [
-        "AI Radar",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "Modernizing enterprise infrastructure for AI",
-          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
-          "source": "MIT Technology Review AI",
-          "published": "2026-12-16T13:30:00.000Z"
-        },
-        {
-          "title": "Perplexity 发布 Hydra 1 Flash：321B 开放权重研究模型",
-          "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model",
-          "source": "MarkTechPost",
-          "published": "2026-12-17T14:14:33.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "id": "verification",
       "name": "AI 可验证工程与质量验收",
       "score": 85,
@@ -217,27 +153,27 @@
       },
       "evidenceCount": 9,
       "channels": [
-        "AI Radar",
         "Hacker News",
-        "XNews"
+        "XNews",
+        "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "Mistyrain520/k6auto-public",
-          "url": "https://github.com/Mistyrain520/k6auto-public",
-          "source": "GitHub Skills",
-          "published": "2026-12-15T12:52:23.000Z"
+          "title": "Claude Code is killing the Clean Code star",
+          "url": "https://news.ycombinator.com/item?id=50957745",
+          "source": "Hacker News",
+          "published": "2026-12-18T21:42:52.000Z"
         },
         {
-          "title": "前沿实验室未向用户安全测试开放 AI 聊天机器人",
-          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
-          "source": "TechCrunch AI",
-          "published": "2026-12-17T15:21:16.000Z"
+          "title": "Testing the limits of inference scaling for research mathematics",
+          "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+          "source": "Hacker News",
+          "published": "2026-12-18T19:00:15.000Z"
         }
       ]
     },
     {
-      "rank": 8,
+      "rank": 6,
       "id": "agent-workflows",
       "name": "智能体进入真实工作流",
       "score": 84,
@@ -248,7 +184,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 58,
+      "evidenceCount": 64,
       "channels": [
         "XNews",
         "Hacker News",
@@ -270,22 +206,22 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "coding",
       "name": "AI 编程与真实应用交付",
-      "score": 83,
+      "score": 84,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 3,
+        "observableDiscussion": 4,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 48,
+      "evidenceCount": 52,
       "channels": [
         "XNews",
-        "Hacker News",
-        "AI Radar"
+        "AI Radar",
+        "Hacker News"
       ],
       "exampleSources": [
         {
@@ -295,41 +231,107 @@
           "published": "2026-12-07T00:00:00.000Z"
         },
         {
-          "title": "Show HN: VDWT: a block-free wavelet video codec that is designed for hw accel",
-          "url": "https://github.com/niko3x/vdwt",
+          "title": "离开 Kilo Code？开发者正在转向的 5 个 AI 编程智能体",
+          "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to",
+          "source": "MarkTechPost",
+          "published": "2026-12-18T11:58:44.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 5,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 43,
+      "channels": [
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
+          "url": "https://github.com/mmajoris/firma",
           "source": "Hacker News",
-          "published": "2026-12-17T18:06:30.000Z"
+          "published": "2026-12-18T14:22:32.000Z"
+        },
+        {
+          "title": "GitHub Copilot Fusion 如何选择模型，以及 Copilot Day 的其他问答",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+          "source": "GitHub Blog",
+          "published": "2026-12-17T23:34:10.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 3,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 9,
+      "channels": [
+        "XNews",
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "source": "XNews",
+          "published": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+          "source": "Hacker News",
+          "published": "2026-12-18T21:21:26.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 81,
+      "id": "memory",
+      "name": "Agent 记忆、检索和知识管理",
+      "score": 79,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 15,
-        "observableDiscussion": 7,
+        "channelCoverage": 18,
+        "observableDiscussion": 2,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 38,
+      "evidenceCount": 9,
       "channels": [
-        "Hacker News"
+        "Hacker News",
+        "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "Eric Raymond on Using AI in Open Source Projects",
-          "url": "https://twitter.com/esrtweet/status/2133715280073244967",
+          "title": "Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs",
+          "url": "https://cdxengine.com/fold_en",
           "source": "Hacker News",
-          "published": "2026-12-18T05:19:07.000Z"
+          "published": "2026-12-19T06:57:03.000Z"
         },
         {
-          "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
-          "url": "https://hemanth1999k.github.io/ai-code-review",
+          "title": "AI Memory is not a real problem – it's commoditized",
+          "url": "https://www.reddit.com/r/AI_Agents/comments/1ylkgd3/ai_memory_is_not_a_real_problem_its_commoditized",
           "source": "Hacker News",
-          "published": "2026-12-18T02:37:38.000Z"
+          "published": "2026-12-18T19:43:58.000Z"
         }
       ]
     }
