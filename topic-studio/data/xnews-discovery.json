@@ -3,9 +3,43 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-18T08:06:42+00:00",
-  "count": 86,
+  "synced_at": "2026-12-19T06:27:39+00:00",
+  "count": 88,
   "articles": [
+    {
+      "id": "openai-human-oversight-ai-research",
+      "date": "2026-12-18",
+      "title": "OpenAI突击抽考94名自家研究员：最关键的智能体决策，人类只答对51%",
+      "summary": "4月到11月，Codex在OpenAI内部做出的研究设计决策增长了16倍，但近一半决策没在最终回复里告知研究员。在重要性打满分的题目上，研究员正确率只有51%，且自信程度与实际得分毫无统计相关性。",
+      "original_url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "xnews_url": "https://xnews.qiaomu.ai/a/openai-human-oversight-ai-research",
+      "tags": [
+        "OpenAI",
+        "Codex",
+        "AI agents",
+        "human oversight",
+        "AI research"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "openai-etched-faster-inference",
+      "date": "2026-12-18",
+      "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
+      "summary": "OpenAI与芯片创企Etched合作展示，仅凭架构与编程文档，模型从零写出Kimi-K3 Gated MLA算子并在28小时内逼近97%屋顶线，还将工程师优化过的DeepSeek-V3.1解码速度最高提速116%。",
+      "original_url": "https://openai.com/index/faster-inference-with-etched/",
+      "xnews_url": "https://xnews.qiaomu.ai/a/openai-etched-faster-inference",
+      "tags": [
+        "OpenAI",
+        "Etched",
+        "AI hardware",
+        "kernel optimization",
+        "inference"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "anthropic-claude-conjectures",
       "date": "2026-12-17",
