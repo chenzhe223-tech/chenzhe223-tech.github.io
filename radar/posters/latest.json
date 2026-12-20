@@ -1,80 +1,80 @@
 {
-  "report_date": "2026-12-19",
-  "poster": "radar/posters/2026-12-19.png",
+  "report_date": "2026-12-20",
+  "poster": "radar/posters/2026-12-20.png",
   "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
   "news_count": 5,
   "news_urls": [
-    "https://openai.com/index/introducing-gpt-live-1-2",
-    "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-    "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-    "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-    "https://www.ithome.com/1/044/341.htm"
+    "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+    "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+    "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "https://www.leiphone.com/category/chips/KsCaJ628OW9SqV26.html"
   ],
   "news_titles": [
-    "OpenAI 推出支持全双工视频的 GPT-Live-1.2",
-    "Mistral AI 发布 Mistral 5 Flash 与 Nano 开放权重 MoE 模型",
-    "Google DeepMind 发布生物医学嵌入模型 EmbeddingGemma for Biomedicine",
-    "Anthropic 希望科学家验证 Claude 的数千项生物学“发现”",
-    "B站基于华为昇腾 NPU 完成 IndexTTS 2.5 语音模型原生训练"
+    "Inworld AI 发布 Realtime STT-1.5：58 毫秒语音转文字，每小时 0.10 美元",
+    "Meta 发布 Muse Realtime Voice：每分钟 0.02 美元的语音到语音模型",
+    "Liquid AI 的 ParaTTT 训练速度比 TTT-MLP 快 7.3 倍，召回更强",
+    "FAA 举报人称 AI 部署让空管人员“困惑且沮丧”",
+    "24 小时抢建东南亚智算中心的人，开始盘算如何停工止损"
   ],
   "news_image_evidence": [
     {
-      "story_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "image_source": "OpenAI",
-      "image_match_status": "article_image",
-      "image_sha256": "d0913f4a4cc24d29917c5d665e7d9d415f58902b94decc8a10ebdb63000904cc",
-      "rendered_image_sha256": "d0913f4a4cc24d29917c5d665e7d9d415f58902b94decc8a10ebdb63000904cc",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+      "story_url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
       "image_source": "MarkTechPost",
       "image_match_status": "article_image",
-      "image_sha256": "722e44e60229403bf2f9cf16d6cbf00df56dbb9683ae2e9513bc0962782659dc",
-      "rendered_image_sha256": "722e44e60229403bf2f9cf16d6cbf00df56dbb9683ae2e9513bc0962782659dc",
+      "image_sha256": "d6e0703eafd8657c3be301da498141235f59012cd67de0d08e767953e3a2933c",
+      "rendered_image_sha256": "d6e0703eafd8657c3be301da498141235f59012cd67de0d08e767953e3a2933c",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "story_url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "image_source": "Unsplash topic illustration",
+      "image_match_status": "thematic_fallback",
+      "image_sha256": "8c338b2af8bdce2ceb2d180519b35546f9aeac29051a7df9e66b2479c349145f",
+      "rendered_image_sha256": "bee6e5f4a7c956beba95bd30ef26b3ef6be7e799cff8753ea34d0821de3ae921",
+      "rendered_visual_type": "info_card",
+      "label_required": true,
+      "label_applied": true,
+      "label": "主题配图 · 非新闻现场"
+    },
+    {
+      "story_url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
       "image_source": "MarkTechPost",
       "image_match_status": "article_image",
-      "image_sha256": "cdc0f3f0a2116270790d5a4e27916bac91c4a068b1f0821e99f4594e9c973ed3",
-      "rendered_image_sha256": "cdc0f3f0a2116270790d5a4e27916bac91c4a068b1f0821e99f4594e9c973ed3",
+      "image_sha256": "cbde5cd3d9c3d7a58b2692e0852e91654f3780c58a3015a656fe895be926a51d",
+      "rendered_image_sha256": "cbde5cd3d9c3d7a58b2692e0852e91654f3780c58a3015a656fe895be926a51d",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "image_source": "The Verge AI",
+      "story_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "image_source": "TechCrunch AI",
       "image_match_status": "article_image",
-      "image_sha256": "84049df7bf053c467d14cc46849a4ee86c12880673380a7cec5f207a5e23f43b",
-      "rendered_image_sha256": "84049df7bf053c467d14cc46849a4ee86c12880673380a7cec5f207a5e23f43b",
+      "image_sha256": "e03ab9cbb4bdefbf1d4207354519f426086579f199995c7d2316e95a6ebb6835",
+      "rendered_image_sha256": "e03ab9cbb4bdefbf1d4207354519f426086579f199995c7d2316e95a6ebb6835",
       "rendered_visual_type": "verified_photo",
       "label_required": false,
       "label_applied": false,
       "label": null
     },
     {
-      "story_url": "https://www.ithome.com/1/044/341.htm",
-      "image_source": "IT之家",
+      "story_url": "https://www.leiphone.com/category/chips/KsCaJ628OW9SqV26.html",
+      "image_source": "雷峰网·芯片",
       "image_match_status": "feed_image",
-      "image_sha256": "12bcdef6a6255e40f794a87e047d6e5c364e1c2600393cc19cb309550021edfb",
-      "rendered_image_sha256": "12bcdef6a6255e40f794a87e047d6e5c364e1c2600393cc19cb309550021edfb",
-      "rendered_visual_type": "verified_photo",
+      "image_sha256": "928db45800d9b78bdc54175fed0a813db5407f3d1fb0340c4daab7676da4d3bc",
+      "rendered_image_sha256": "db596b88cf62f920befdc969c253acb969dbbd46ada8339099f855ca58f311c2",
+      "rendered_visual_type": "info_card",
       "label_required": false,
-      "label_applied": false,
+      "label_applied": true,
       "label": null
     }
   ],
-  "skill": "tt-a1i/archify",
+  "skill": "cloudflare/security-audit-skill",
   "design": "geometric-navy",
   "format": "PNG",
   "canvas": [
@@ -138,7 +138,7 @@
       "y": 329,
       "width": 1070,
       "height": 25,
-      "actual_width": 999.1,
+      "actual_width": 1038.3,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -149,7 +149,7 @@
       "y": 469,
       "width": 850,
       "height": 56,
-      "actual_width": 849.6,
+      "actual_width": 840.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -157,65 +157,65 @@
     {
       "block": "paragraph",
       "x": 66,
-      "y": 823,
-      "width": 318,
-      "height": 50,
-      "actual_width": 306.6,
-      "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "paragraph",
-      "x": 66,
-      "y": 881,
-      "width": 318,
-      "height": 63,
-      "actual_width": 316.8,
-      "line_count": 3,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "paragraph",
-      "x": 441,
-      "y": 823,
-      "width": 318,
-      "height": 50,
-      "actual_width": 311.6,
-      "line_count": 2,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "paragraph",
-      "x": 441,
-      "y": 881,
-      "width": 318,
-      "height": 105,
-      "actual_width": 317.7,
-      "line_count": 5,
-      "truncated": false,
-      "overflow": false
-    },
-    {
-      "block": "paragraph",
-      "x": 816,
       "y": 823,
       "width": 318,
       "height": 75,
-      "actual_width": 309.0,
+      "actual_width": 314.8,
       "line_count": 3,
       "truncated": false,
       "overflow": false
     },
     {
       "block": "paragraph",
-      "x": 816,
+      "x": 66,
+      "y": 906,
+      "width": 318,
+      "height": 84,
+      "actual_width": 315.4,
+      "line_count": 4,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
+      "y": 823,
+      "width": 318,
+      "height": 75,
+      "actual_width": 316.7,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
       "y": 906,
       "width": 318,
       "height": 105,
+      "actual_width": 312.3,
+      "line_count": 5,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 816,
+      "y": 823,
+      "width": 318,
+      "height": 50,
       "actual_width": 317.5,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 816,
+      "y": 881,
+      "width": 318,
+      "height": 105,
+      "actual_width": 314.7,
       "line_count": 5,
       "truncated": false,
       "overflow": false
@@ -226,7 +226,7 @@
       "y": 1176,
       "width": 372,
       "height": 42,
-      "actual_width": 365.2,
+      "actual_width": 368.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -236,9 +236,9 @@
       "x": 195,
       "y": 1222,
       "width": 372,
-      "height": 51,
+      "height": 34,
       "actual_width": 370.9,
-      "line_count": 3,
+      "line_count": 2,
       "truncated": false,
       "overflow": false
     },
@@ -248,7 +248,7 @@
       "y": 1176,
       "width": 372,
       "height": 42,
-      "actual_width": 366.7,
+      "actual_width": 366.5,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -258,9 +258,9 @@
       "x": 758,
       "y": 1222,
       "width": 372,
-      "height": 17,
-      "actual_width": 232.4,
-      "line_count": 1,
+      "height": 51,
+      "actual_width": 367.3,
+      "line_count": 3,
       "truncated": false,
       "overflow": false
     },
@@ -270,7 +270,7 @@
       "y": 1380,
       "width": 550,
       "height": 27,
-      "actual_width": 138.5,
+      "actual_width": 314.1,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -281,7 +281,7 @@
       "y": 1434,
       "width": 565,
       "height": 30,
-      "actual_width": 554.1,
+      "actual_width": 559.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -292,7 +292,7 @@
       "y": 1500,
       "width": 550,
       "height": 14,
-      "actual_width": 379.6,
+      "actual_width": 63.1,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -301,9 +301,9 @@
   "design_variant": "geometric-navy",
   "iso_year": 2026,
   "iso_week": 51,
-  "iso_weekday": 6,
+  "iso_weekday": 7,
   "style_cycle_index": 50,
   "style_cycle": "ISO-WEEK-ALTERNATING-V1",
   "template_version": "2.4.0",
-  "generated_at": "2026-12-19T00:27:47.495183+08:00"
+  "generated_at": "2026-12-20T09:21:59.819251+08:00"
 }
