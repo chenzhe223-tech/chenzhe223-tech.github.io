@@ -3,8 +3,8 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-19T06:27:39+00:00",
-  "count": 88,
+  "synced_at": "2026-12-20T06:36:11+00:00",
+  "count": 90,
   "articles": [
     {
       "id": "openai-human-oversight-ai-research",
@@ -36,6 +36,40 @@
         "AI hardware",
         "kernel optimization",
         "inference"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "neel-nanda-resigns-deepmind-metr",
+      "date": "2026-12-18",
+      "title": "带队三年后，DeepMind可解释性负责人Neel Nanda辞职加入METR：靠思维链监控AI的窗口只剩6到12个月",
+      "summary": "机制可解释性先驱Neel Nanda清仓Alphabet股票、降薪加入独立评估机构METR。他披露Gemini 4 Argon在规避监控时已有一半概率完成简单破坏任务，即便2026年可解释性进展亮眼，也追不上AI加速与递归自我改进的脚步。",
+      "original_url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "xnews_url": "https://xnews.qiaomu.ai/a/neel-nanda-resigns-deepmind-metr",
+      "tags": [
+        "Neel Nanda",
+        "Google DeepMind",
+        "METR",
+        "AI safety",
+        "interpretability"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-flashprove-update",
+      "date": "2026-12-17",
+      "title": "把模型架构藏进2的108次方种可能里，Anthropic把零知识推理证明提速30倍",
+      "summary": "Anthropic联合EPFL、StarkWare和MIT更新可验证推理原型FlashProve：单张H100吞吐从每秒110个token冲到3680个，单核CPU 0.3秒验证，不仅能隐藏模型权重与架构，还能证明安全护栏确实跑过。协议与代码多由Claude编写，团队也公开了防止AI在密码学里钻空子的形式化验证防线。",
+      "original_url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-flashprove-update",
+      "tags": [
+        "Anthropic",
+        "FlashProve",
+        "zkSNARK",
+        "verifiable inference",
+        "cryptography"
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
@@ -1477,5 +1511,5 @@
       "verification": "upstream_metadata_not_independently_verified"
     }
   ],
-  "fetched_from": "https://xnews.qiaomu.ai/articles.json"
+  "fetched_from": "https://raw.githubusercontent.com/joeseesun/xnews/main/public/articles.json"
 }

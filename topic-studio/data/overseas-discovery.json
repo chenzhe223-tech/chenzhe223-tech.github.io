@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-19T06:27:39+00:00",
+  "checked_at": "2026-12-20T06:36:11+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-09f4f39bbaa4d32cc9",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and h",
+      "date": "2026-12-19",
+      "original_url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-c67c8d9b0a496c7d00",
+      "title": "Quoting Maciej Cegłowski",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely",
+      "date": "2026-12-19",
+      "original_url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-33c5e0af4795b598ac",
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -603,19 +629,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-921bd3f501f17f11b2",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your da",
-      "date": "2026-12-11",
-      "original_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-3b891474f1ec041d53",
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "summary": "",
@@ -638,6 +651,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-921bd3f501f17f11b2",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your da",
+      "date": "2026-12-11",
+      "original_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1277,32 +1303,6 @@
         "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-be1b86c481c302c682",
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many ",
-      "date": "2026-12-03",
-      "original_url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-6244588b32d4dc9c3d",
-      "title": "datasette-graphql 3.1a0",
-      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables tha",
-      "date": "2026-12-03",
-      "original_url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
     }
   ],
   "sources": [
@@ -1319,7 +1319,7 @@
     {
       "source": "Hugging Face 博客",
       "status": "ok",
-      "count": 36
+      "count": 34
     }
   ],
   "note": "Original public metadata only; NOT XNews translated articles."
