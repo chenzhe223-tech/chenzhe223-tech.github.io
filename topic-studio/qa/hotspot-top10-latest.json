@@ -1,46 +1,80 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-19T07:01:11+00:00",
-  "generated_at": "2026-12-19T07:01:23.394Z",
+  "source_synced_at": "2026-12-20T07:08:00+00:00",
+  "generated_at": "2026-12-20T07:08:04.836Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 191,
+  "available_sources": 195,
   "recommendations": [
     {
       "rank": 1,
-      "id": "models",
-      "name": "大模型新能力与评测真相",
-      "score": 94,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 96,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 18,
-        "readerFit": 15,
+        "channelCoverage": 24,
+        "observableDiscussion": 14,
+        "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 60,
+      "evidenceCount": 12,
       "channels": [
+        "GitHub Search",
         "AI Radar",
         "Hacker News",
         "XNews"
       ],
       "exampleSources": [
         {
-          "title": "Anthropic 希望科学家验证 Claude 的数千项生物学“发现”",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-          "source": "The Verge AI",
-          "published": "2026-12-18T13:00:03.000Z"
+          "title": "gmidave/ai-motion-studio",
+          "url": "https://github.com/gmidave/ai-motion-studio",
+          "source": "GitHub public repositories",
+          "published": "2026-12-17T21:32:42.000Z"
         },
         {
-          "title": "llm-openai-via-codex 0.1a1 发布",
-          "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
-          "source": "Simon Willison",
-          "published": "2026-12-18T07:10:13.000Z"
+          "title": "julian-dev0/design-sense",
+          "url": "https://github.com/julian-dev0/design-sense",
+          "source": "GitHub Skills",
+          "published": "2026-12-16T09:47:37.000Z"
         }
       ]
     },
     {
       "rank": 2,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 94,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 15,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 10,
+      "channels": [
+        "AI Radar",
+        "XNews",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "Nvidia 董事会被告知明年需就芯片走私公开作证",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+          "source": "TechCrunch AI",
+          "published": "2026-12-17T17:42:57.000Z"
+        },
+        {
+          "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "source": "XNews",
+          "published": "2026-12-18T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "id": "safety",
       "name": "AI 安全、隐私与可靠性",
       "score": 93,
@@ -51,30 +85,62 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 7,
+      "evidenceCount": 11,
       "channels": [
+        "AI Radar",
         "GitHub Search",
         "Hacker News",
-        "XNews",
-        "AI Radar"
+        "XNews"
       ],
       "exampleSources": [
         {
-          "title": "Sasha-xdd/llm-jailbreak-hub",
-          "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
-          "source": "GitHub public repositories",
-          "published": "2026-12-09T21:57:01.000Z"
+          "title": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "source": "GitHub Skills",
+          "published": "2026-12-20T01:08:44.000Z"
         },
         {
-          "title": "VHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
-          "url": "https://arxiv.org/abs/2612.20556",
-          "source": "Hacker News",
-          "published": "2026-12-18T12:32:43.000Z"
+          "title": "a16z 明星投资人 Martin Casado 谈为何不必恐惧 AI 安全末日",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+          "source": "TechCrunch AI",
+          "published": "2026-12-18T23:43:27.000Z"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 91,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 14,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 39,
+      "channels": [
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
+          "url": "https://github.com/mmajoris/firma",
+          "source": "Hacker News",
+          "published": "2026-12-18T14:22:32.000Z"
+        },
+        {
+          "title": "借力中国开源模型，法国 AI 独苗叫板 DeepSeek",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TT1dnQVVib2x2ZnVRcFlicG84ajUxSGx3VzhSM3plTDMxRnpOdWdSNnhoMUhlTnhvdDJ0bzQ0dEVNdjdGZm1YZ1JwZERlQ2hacXZGejJJSExuRTZUM3hQTTlwUXB5TTM5Q3dySV83Vmg?oc=5",
+          "source": "Google News China AI",
+          "published": "2026-12-19T12:25:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "id": "skills",
       "name": "Skill 与 AI 工具技能化",
       "score": 91,
@@ -93,89 +159,23 @@
       ],
       "exampleSources": [
         {
-          "title": "KKKKhazix/khazix-skills",
-          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "title": "touchine-ojo/OJO-Design-Skills",
+          "url": "https://github.com/touchine-ojo/OJO-Design-Skills",
           "source": "GitHub Skills",
-          "published": "2026-12-18T15:57:38.000Z"
+          "published": "2026-12-17T09:15:05.000Z"
         },
         {
-          "title": "melih-unsal/nightskill",
-          "url": "https://github.com/melih-unsal/nightskill",
+          "title": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
           "source": "GitHub Skills",
-          "published": "2026-12-18T14:46:09.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 91,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 12,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 14,
-      "channels": [
-        "AI Radar",
-        "GitHub Search",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "Vincentwei1021/video-shotcraft",
-          "url": "https://github.com/Vincentwei1021/video-shotcraft",
-          "source": "GitHub Skills",
-          "published": "2026-12-18T16:14:00.000Z"
-        },
-        {
-          "title": "gmidave/ai-motion-studio",
-          "url": "https://github.com/gmidave/ai-motion-studio",
-          "source": "GitHub public repositories",
-          "published": "2026-12-17T21:32:42.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 85,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 5,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 9,
-      "channels": [
-        "Hacker News",
-        "XNews",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "Claude Code is killing the Clean Code star",
-          "url": "https://news.ycombinator.com/item?id=50957745",
-          "source": "Hacker News",
-          "published": "2026-12-18T21:42:52.000Z"
-        },
-        {
-          "title": "Testing the limits of inference scaling for research mathematics",
-          "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
-          "source": "Hacker News",
-          "published": "2026-12-18T19:00:15.000Z"
+          "published": "2026-12-20T01:08:44.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
       "score": 84,
       "editorial_breakdown": {
         "freshness": 30,
@@ -184,11 +184,44 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 64,
+      "evidenceCount": 54,
+      "channels": [
+        "AI Radar",
+        "XNews",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "coder 是什么？AI 编程时代 Mac 本地部署 Qwen Coder 与 KH Coder 辨析",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wUHZnVFBEc0FtZUd4ZWtkNERLcG1vcXk1dXZxS3R3Q2JFSTlWVGMtUThzSENLdndDbFNXSW9TSUU1TWlIQzZpWTdhOXU4bGRBd1AtNmMxbGVVOVA0bnBZ?oc=5",
+          "source": "Google News China AI",
+          "published": "2026-12-19T11:03:27.000Z"
+        },
+        {
+          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "source": "XNews",
+          "published": "2026-12-07T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 83,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 3,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 71,
       "channels": [
         "XNews",
-        "Hacker News",
-        "AI Radar"
+        "AI Radar",
+        "Hacker News"
       ],
       "exampleSources": [
         {
@@ -206,105 +239,40 @@
       ]
     },
     {
-      "rank": 7,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
-      "score": 84,
+      "rank": 8,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 83,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 4,
+        "observableDiscussion": 3,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 52,
-      "channels": [
-        "XNews",
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
-          "url": "https://www.anthropic.com/research/social-science-rct",
-          "source": "XNews",
-          "published": "2026-12-07T00:00:00.000Z"
-        },
-        {
-          "title": "离开 Kilo Code？开发者正在转向的 5 个 AI 编程智能体",
-          "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to",
-          "source": "MarkTechPost",
-          "published": "2026-12-18T11:58:44.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 5,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 43,
+      "evidenceCount": 7,
       "channels": [
         "Hacker News",
+        "XNews",
         "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
-          "url": "https://github.com/mmajoris/firma",
+          "title": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
+          "url": "https://veriline.org",
           "source": "Hacker News",
-          "published": "2026-12-18T14:22:32.000Z"
+          "published": "2026-12-19T20:13:15.000Z"
         },
         {
-          "title": "GitHub Copilot Fusion 如何选择模型，以及 Copilot Day 的其他问答",
-          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-          "source": "GitHub Blog",
-          "published": "2026-12-17T23:34:10.000Z"
+          "title": "Show HN: Chicane, a proxy that answers AI pentest agents with fake secrets",
+          "url": "https://github.com/manifold-security/chicane",
+          "source": "Hacker News",
+          "published": "2026-12-19T17:37:37.000Z"
         }
       ]
     },
     {
       "rank": 9,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 3,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 9,
-      "channels": [
-        "XNews",
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
-          "url": "https://openai.com/index/faster-inference-with-etched",
-          "source": "XNews",
-          "published": "2026-12-18T00:00:00.000Z"
-        },
-        {
-          "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-          "source": "Hacker News",
-          "published": "2026-12-18T21:21:26.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "id": "memory",
       "name": "Agent 记忆、检索和知识管理",
       "score": 79,
@@ -315,23 +283,56 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 9,
+      "evidenceCount": 7,
       "channels": [
         "Hacker News",
         "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs",
-          "url": "https://cdxengine.com/fold_en",
+          "title": "Why AI Memory Should Keep Agent History Instead of Summarizing It Away",
+          "url": "https://memgraph.com/blog/why-ai-memory-should-keep-agent-history",
           "source": "Hacker News",
-          "published": "2026-12-19T06:57:03.000Z"
+          "published": "2026-12-19T22:07:20.000Z"
         },
         {
-          "title": "AI Memory is not a real problem – it's commoditized",
-          "url": "https://www.reddit.com/r/AI_Agents/comments/1ylkgd3/ai_memory_is_not_a_real_problem_its_commoditized",
+          "title": "Show HN: An offline AI archive that fits into your storage space",
+          "url": "https://so.verne.sh",
           "source": "Hacker News",
-          "published": "2026-12-18T19:43:58.000Z"
+          "published": "2026-12-18T15:19:45.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "research",
+      "name": "AI 科研与可验证发现",
+      "score": 77,
+      "editorial_breakdown": {
+        "freshness": 28,
+        "channelCoverage": 21,
+        "observableDiscussion": 3,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 16,
+      "channels": [
+        "Hacker News",
+        "XNews",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Paper2Agent: Research papers transformed into AI-driven scientific agents",
+          "url": "https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024",
+          "source": "Hacker News",
+          "published": "2026-12-19T14:39:22.000Z"
+        },
+        {
+          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "source": "XNews",
+          "published": "2026-12-07T00:00:00.000Z"
         }
       ]
     }
