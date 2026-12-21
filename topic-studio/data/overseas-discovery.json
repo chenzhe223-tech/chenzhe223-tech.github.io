@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-20T06:36:11+00:00",
+  "checked_at": "2026-12-21T07:22:19+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-e006ff0f05c8082c61",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until ",
+      "date": "2026-12-20",
+      "original_url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-09f4f39bbaa4d32cc9",
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -1284,19 +1297,6 @@
       "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly an",
       "date": "2026-12-04",
       "original_url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-3b30c8abc8c2eb383a",
-      "title": "November sponsors-only newsletter",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineer",
-      "date": "2026-12-04",
-      "original_url": "https://simonwillison.net/2026/Dec/4/november/",
       "source": "Simon Willison 技术观点",
       "source_kind": "independent_original",
       "tags": [
