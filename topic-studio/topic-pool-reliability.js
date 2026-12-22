@@ -6,6 +6,7 @@
 const by=id=>document.getElementById(id);
 const original=function(v){try{const u=new URL(String(v||""),location.href);return u.protocol==="https:"||u.protocol==="http:"?u.origin+u.pathname.replace(/\/$/,"")+u.search:""}catch{return""}};
 function reset(){
+ if(by("evFilter"))by("evFilter").value="";
  if(typeof libraryStatus!=="undefined")libraryStatus="all";
  const query=by("searchTopics"),type=by("formatFilter");
  if(query)query.value="";
