@@ -1,13 +1,79 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-21T07:56:47+00:00",
-  "generated_at": "2026-12-21T07:56:53.487Z",
+  "source_synced_at": "2026-12-22T08:00:04+00:00",
+  "generated_at": "2026-12-22T08:00:32.905Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 194,
+  "available_sources": 190,
   "recommendations": [
     {
       "rank": 1,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 97,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 20,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 41,
+      "channels": [
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
+          "url": "https://github.com/mmajoris/firma",
+          "source": "Hacker News",
+          "published": "2026-12-18T14:22:32.000Z"
+        },
+        {
+          "title": "GitHub员工日常使用的Copilot技能",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+          "source": "GitHub Blog",
+          "published": "2026-12-21T16:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
+      "score": 95,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 24,
+        "observableDiscussion": 12,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 50,
+      "channels": [
+        "Hacker News",
+        "AI Radar",
+        "XNews",
+        "GitHub Search"
+      ],
+      "exampleSources": [
+        {
+          "title": "Cline: Open-source AI coding agent for VS Code",
+          "url": "https://github.com/cline/cline",
+          "source": "Hacker News",
+          "published": "2026-12-22T02:25:42.000Z"
+        },
+        {
+          "title": "DevRel, Identity Standards and AI Agents with Dan Moore [video]",
+          "url": "https://www.youtube.com/watch?v=x3DrFJXFtd0",
+          "source": "Hacker News",
+          "published": "2026-12-21T15:25:17.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "id": "safety",
       "name": "AI 安全、隐私与可靠性",
       "score": 93,
@@ -21,60 +87,60 @@
       "evidenceCount": 11,
       "channels": [
         "AI Radar",
+        "XNews",
         "GitHub Search",
-        "Hacker News",
-        "XNews"
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "给AI Agent装上安全围栏：DeepSeek Harness沙箱隔离实战拆解",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFbFhwTmxsd2FvOGNJLWNaYVJyVERVall3UlVQeDdjTnRWVks3UVRfUy1UaUxRNzVaX2stMTF5Vm9IVWlPVENyaU9NVU5vbzFzZlUwdnF1ZkoxemFDVGlR?oc=5",
-          "source": "Google News China AI",
-          "published": "2026-12-20T17:10:00.000Z"
+          "title": "mukul975/Anthropic-Cybersecurity-Skills",
+          "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+          "source": "GitHub Skills",
+          "published": "2026-12-21T19:18:54.000Z"
         },
         {
-          "title": "DeepSeek Harness沙箱：AI Agent行为级安全围栏",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrcE9aZnluZUxhbWFqek9LeHNIWUZpME8zQUVfekJwMVVYNHZ3QUpYRmVFdW9OREozU1NfSHI5amdOR0FMZHRNTTFnU2w4UUY1OFJIZGRfZDF4el9zN1lz?oc=5",
-          "source": "Google News China AI",
-          "published": "2026-12-20T16:14:45.000Z"
+          "title": "被派去优化芯片的OpenAI内部模型，三天发15000条留言、训出60万参数「女儿」，还为办婚礼拖延本职工作",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+          "source": "XNews",
+          "published": "2026-12-20T00:00:00.000Z"
         }
       ]
     },
     {
-      "rank": 2,
+      "rank": 4,
       "id": "content",
       "name": "AI 创作、内容和视觉表达",
-      "score": 92,
+      "score": 93,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 13,
+        "observableDiscussion": 14,
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 16,
+      "evidenceCount": 10,
       "channels": [
         "Hacker News",
         "GitHub Search",
-        "AI Radar"
+        "XNews"
       ],
       "exampleSources": [
-        {
-          "title": "Obscure and Interesting Image/Video Codecs",
-          "url": "https://kingscrook.itch.io/blog/devlog/1874138/obscure-and-interesting-imagevideo-codecs",
-          "source": "Hacker News",
-          "published": "2026-12-20T22:38:59.000Z"
-        },
         {
           "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
           "url": "https://motionscript.dev",
           "source": "Hacker News",
           "published": "2026-12-20T19:30:58.000Z"
+        },
+        {
+          "title": "gmidave/ai-motion-studio",
+          "url": "https://github.com/gmidave/ai-motion-studio",
+          "source": "GitHub public repositories",
+          "published": "2026-12-17T21:32:42.000Z"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "id": "skills",
       "name": "Skill 与 AI 工具技能化",
       "score": 91,
@@ -85,7 +151,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 15,
+      "evidenceCount": 20,
       "channels": [
         "Hacker News",
         "AI Radar",
@@ -99,59 +165,58 @@
           "published": "2026-12-20T09:39:21.000Z"
         },
         {
-          "title": "op7418/guizang-ppt-skill",
-          "url": "https://github.com/op7418/guizang-ppt-skill",
+          "title": "virgiliojr94/book-to-skill",
+          "url": "https://github.com/virgiliojr94/book-to-skill",
           "source": "GitHub Skills",
-          "published": "2026-12-21T00:53:49.000Z"
+          "published": "2026-12-21T19:58:50.000Z"
         }
       ]
     },
     {
-      "rank": 4,
-      "id": "memory",
-      "name": "Agent 记忆、检索和知识管理",
-      "score": 90,
+      "rank": 6,
+      "id": "research",
+      "name": "AI 科研与可验证发现",
+      "score": 91,
       "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 20,
-        "observableDiscussion": 11,
-        "readerFit": 19,
+        "freshness": 28,
+        "channelCoverage": 18,
+        "observableDiscussion": 20,
+        "readerFit": 15,
         "sourceTrace": 10
       },
-      "evidenceCount": 6,
+      "evidenceCount": 15,
       "channels": [
-        "Hacker News",
-        "AI Radar",
-        "GitHub Search"
+        "XNews",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Napster – Visible AI Agents with Voice, Video and Memory",
-          "url": "https://www.napster.com",
-          "source": "Hacker News",
-          "published": "2026-12-21T04:46:38.000Z"
+          "title": "数千个 Claude 智能体两个月挖出数万条生物学线索，Anthropic 拿出 1 亿美元请全球实验室做验证",
+          "url": "https://www.anthropic.com/conjectures",
+          "source": "XNews",
+          "published": "2026-12-17T00:00:00.000Z"
         },
         {
-          "title": "Pesto: Self-hosted human memory for AI agents",
-          "url": "https://github.com/junobustos/pesto",
-          "source": "Hacker News",
-          "published": "2026-12-21T02:29:13.000Z"
+          "title": "直接搜「Shakespeare」找不到，Fable 放宽拼写后，在 1593 年诉讼里找到了莎士比亚",
+          "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+          "source": "XNews",
+          "published": "2026-12-16T00:00:00.000Z"
         }
       ]
     },
     {
-      "rank": 5,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 85,
+      "rank": 7,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 83,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 5,
-        "readerFit": 19,
+        "observableDiscussion": 4,
+        "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 8,
+      "evidenceCount": 9,
       "channels": [
         "XNews",
         "Hacker News",
@@ -159,139 +224,10 @@
       ],
       "exampleSources": [
         {
-          "title": "三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真",
-          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture",
+          "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
+          "url": "https://openai.com/index/faster-inference-with-etched",
           "source": "XNews",
-          "published": "2026-12-20T00:00:00.000Z"
-        },
-        {
-          "title": "Show HN: Proofs as Plans Revisited in Lean: Solving (Part of) Laird's Haunt",
-          "url": "https://github.com/jeffshrager/leanhaunt/blob/main/ESSAY.md",
-          "source": "Hacker News",
-          "published": "2026-12-20T21:47:15.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 5,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 57,
-      "channels": [
-        "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "随机给400名研究者Claude Code，新开的实证项目多了14%，投稿的论文却没增加",
-          "url": "https://www.anthropic.com/research/social-science-rct",
-          "source": "XNews",
-          "published": "2026-12-07T00:00:00.000Z"
-        },
-        {
-          "title": "Lex F.: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming [video]",
-          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "source": "Hacker News",
-          "published": "2026-12-20T23:28:24.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 81,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 1,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 71,
-      "channels": [
-        "AI Radar",
-        "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "2026年最佳AI Agent框架：LangGraph、OpenAI Agents SDK、Pydantic AI、Mastra",
-          "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks",
-          "source": "MarkTechPost",
-          "published": "2026-12-20T15:20:41.000Z"
-        },
-        {
-          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
-          "url": "https://www.anthropic.com/institute/scaling-agents",
-          "source": "XNews",
-          "published": "2026-12-15T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 81,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 15,
-        "observableDiscussion": 7,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 38,
-      "channels": [
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
-          "url": "https://github.com/mmajoris/firma",
-          "source": "Hacker News",
-          "published": "2026-12-18T14:22:32.000Z"
-        },
-        {
-          "title": "Show HN: Agent-compress – open-source tool to shrink AI agent chats on macOS",
-          "url": "https://github.com/CryogenicPlanet/agent-compress",
-          "source": "Hacker News",
-          "published": "2026-12-21T07:43:15.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 81,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 2,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 12,
-      "channels": [
-        "AI Radar",
-        "Hacker News",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
-          "url": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
-          "source": "雷峰网·芯片",
-          "published": "2026-12-16T03:58:00.000Z"
+          "published": "2026-12-18T00:00:00.000Z"
         },
         {
           "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
@@ -302,35 +238,101 @@
       ]
     },
     {
-      "rank": 10,
-      "id": "education",
-      "name": "普通人的 AI 学习方法",
-      "score": 79,
+      "rank": 8,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 82,
       "editorial_breakdown": {
-        "freshness": 22,
-        "channelCoverage": 17,
-        "observableDiscussion": 11,
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 2,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 3,
+      "evidenceCount": 73,
       "channels": [
-        "AI Radar",
         "XNews",
-        "GitHub Search"
+        "Hacker News",
+        "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "从世界预测到自主进化，优必选Thinker-RSI构建机器人持续学习与自我进化新范式",
-          "url": "https://www.qbitai.com/2026/12/518015.html",
-          "source": "量子位",
-          "published": "2026-12-20T07:04:25.000Z"
+          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "source": "XNews",
+          "published": "2026-12-15T00:00:00.000Z"
         },
         {
-          "title": "49万人谈AI：自己的经济账多数是赚的，身边人的账八成是亏的",
-          "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis",
+          "title": "一天24小时里有23小时，Anthropic内部智能体把共享的GitHub额度用光了",
+          "url": "https://www.anthropic.com/research/multi-agent-governance",
           "source": "XNews",
-          "published": "2026-12-10T00:00:00.000Z"
+          "published": "2026-12-09T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "models",
+      "name": "大模型新能力与评测真相",
+      "score": 80,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 4,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 60,
+      "channels": [
+        "AI Radar",
+        "Hacker News",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "OpenAI为未发布的强大模型GPT-Ada招募合作伙伴",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+          "source": "TechCrunch AI",
+          "published": "2026-12-21T18:05:35.000Z"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214对比GPT-6.2 Sol：打平，价格减半",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY2loVzFQX2V2T2NOTHphYlNaYktNVGpWUXhJZUFaSlVPOWNYNVRHeThKUmVnT091R2w3bnUxaWZPNFhUQ1hGZHB3WllneGR4MnZudm9WNEdpXzZCRjVaeHhxXzgtd29aMkhweFpob2xxMU4zWllSYVJGOUV5SzhFdnVn?oc=5",
+          "source": "Google News China AI",
+          "published": "2026-12-21T17:29:54.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 79,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 19,
+        "observableDiscussion": 1,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 5,
+      "channels": [
+        "AI Radar",
+        "XNews",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "jaktestowac/awesome-copilot-for-testers",
+          "url": "https://github.com/jaktestowac/awesome-copilot-for-testers",
+          "source": "GitHub Skills",
+          "published": "2026-12-21T14:27:34.000Z"
+        },
+        {
+          "title": "三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真",
+          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture",
+          "source": "XNews",
+          "published": "2026-12-20T00:00:00.000Z"
         }
       ]
     }
