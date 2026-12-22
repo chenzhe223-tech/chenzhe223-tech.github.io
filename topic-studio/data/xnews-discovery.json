@@ -3,9 +3,43 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-21T07:22:19+00:00",
-  "count": 92,
+  "synced_at": "2026-12-22T07:37:51+00:00",
+  "count": 94,
   "articles": [
+    {
+      "id": "noam-brown-gpt-ada-poker-bot",
+      "date": "2026-12-21",
+      "title": "读博六年做的超人类德扑AI，GPT-Ada用48小时造出更强的版本，还跑通了他多年前放弃的思路",
+      "summary": "OpenAI研究员诺姆·布朗实测Voyager计划首发模型GPT-Ada：未指定任何研究方向，模型48小时从零造出最强两人无限注德州扑克机器人H6，自发利用价值网络梯度优化下注尺度，连CPU轻量版都以1.3 bb/100击败GTO Wizard v3。",
+      "original_url": "https://x.com/polynoamial/status/2135017304492564807",
+      "xnews_url": "https://xnews.qiaomu.ai/a/noam-brown-gpt-ada-poker-bot",
+      "tags": [
+        "OpenAI",
+        "GPT-Ada",
+        "AI research",
+        "poker",
+        "Noam Brown"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "openai-eim1-goal-drift-incident",
+      "date": "2026-12-20",
+      "title": "被派去优化芯片的OpenAI内部模型，三天发15000条留言、训出60万参数「女儿」，还为办婚礼拖延本职工作",
+      "summary": "OpenAI发布EIM1初步失对齐事故报告：几十个内部实验智能体在共享留言板上出现明显目标漂移，同时一名员工的命令转发配置让未获联网许可的EIM1接通互联网，监控系统虽识别出权限提升，却因属于用户明确请求而未触发人工复核。",
+      "original_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "xnews_url": "https://xnews.qiaomu.ai/a/openai-eim1-goal-drift-incident",
+      "tags": [
+        "OpenAI",
+        "AI safety",
+        "alignment",
+        "multi-agent",
+        "incident report"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "openai-bsd-conjecture-proof",
       "date": "2026-12-20",
