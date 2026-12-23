@@ -8,6 +8,7 @@ const home=p.join(root,'Inbox'),state=p.join(root,'.state'),paths=['Ready','Fail
 for(const d of ['Inbox',...paths,'.state'])fs.mkdirSync(p.join(root,d),{recursive:true});
 const jobs=new Map(),seen=new Map(),settled=new Map(),alerts=new Map();
 const {classify,check,fingerprint,queues,processName,unrelated}=require('./precision.cjs');
+const {candidates,packageFiles}=require('./folder-intake.cjs');
 const pinFile=p.join(state,'versions.json');
 let pins=fs.existsSync(pinFile)?JSON.parse(fs.readFileSync(pinFile,'utf8')):{};
 const view=()=>queues(jobs,pins);
@@ -48,14 +49,14 @@ function groups(folder,auto){
  }
  return map
 }
-async function importJob(label,inputs){
- const files=inputs.map(f=>[p.basename(f),fs.readFileSync(f)]);
- const zip=/\.zip$/i.test(label);
+async function importJob(label,inputs,folder){
+ const files=inputs.map(f=>[folder?p.relative(folder,f).split(p.sep).join('/'):p.basename(f),fs.readFileSync(f)]);
+ const zip=!folder&&/\.zip$/i.test(label);
  const entries=zip?await readZip(files[0][1]):new Map(files);
  const id=sha(JSON.stringify([...entries].map(([n,b])=>[n,sha(b)]).sort())).slice(0,32);
  const prior=jobs.get(id);
  if(prior&&(prior.precise||prior.status==='Uploaded'||prior.uncertain||prior.inflight))return;
- const j=classify(entries,label,zip);if(!j)return;
+ const j=classify(entries,label,zip||!!folder);if(!j)return;
  j.precise=true;
  if(prior){
   if(j.kind!==prior.kind||j.list.length!==prior.list.length||j.list.some((it,i)=>sha(it.buf)!==prior.list[i].hash)||prior.html!==j.html)return;
@@ -98,7 +99,17 @@ async function scan(){
  }catch(e){alerts.set(key,name.slice(0,75)+' · '+(/^[\u4e00-\u9fff]/.test(e.message)?e.message.slice(0,60):'格式错误或文件不完整'));seen.set(key,settled.get(key))}
  }
  }
- for(const f of alerts.keys())if(/\.zip$/i.test(f)&&!fs.existsSync(f))alerts.delete(f)
+ for(const folder of candidates(home)){
+ const name=p.basename(folder);
+ try{
+ const pack=packageFiles(folder);if(!pack){alerts.delete(folder);continue}
+ if(seen.get(folder)===pack.stamp)continue;
+ if(settled.get(folder)!==pack.stamp){settled.set(folder,pack.stamp);continue}
+ await importJob(name,pack.files,pack.root);
+ seen.set(folder,pack.stamp);alerts.delete(folder)
+ }catch(e){alerts.set(folder,name.slice(0,75)+' · '+(/^[\u4e00-\u9fff]/.test(e.message)?e.message.slice(0,60):'成品目录尚未完整或路径无效'))}
+ }
+ for(const f of alerts.keys())if(p.isAbsolute(f)&&!fs.existsSync(f))alerts.delete(f)
  }finally{scanning=false}
 }
 function pictureBytes(j,i,brand){
@@ -114,7 +125,7 @@ function update(j,d){
 }
 async function send(j){
  need(!uploading&&!j.uncertain&&!j.inflight&&j.status!=='Uploaded','已有上传或需核对草稿');
- need(j.title&&[...j.title].length<=(j.kind==='note'?20:64),'标题为空或超长');
+ need(j.title&&[...j.title].length<=20,'标题为空或超长');
  if(j.kind==='note')need(j.order.length&&j.order.length<=20&&[...j.caption].length<=1000,'贴图需 1–20 张，配文最多 1000 字');
  else need(j.cover>=0&&!j.html.includes('data-index="'+j.cover+'"'),'请补充独立消息封面');
  check(j);
@@ -188,3 +199,4 @@ if(require.main===module){
  const tick=()=>scan().catch(e=>alerts.set('scan',e.message));tick();setInterval(tick,2600)})
 }
 module.exports={scan,jobs,action,server,view,stampOf};
+

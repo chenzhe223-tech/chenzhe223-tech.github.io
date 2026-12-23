@@ -36,6 +36,7 @@ function draw(){
  d.append(r);$('strip').append(d)
  })
 }
+const titleCount=()=>{$('titleCount').textContent=[...$('title').value.trim()].length+' / 20';};
 function choose(x){
  seq++;clearCover();$('body').replaceChildren();$('strip').replaceChildren();$('photo').close();$('photo').firstElementChild.removeAttribute('src');
  j=structuredClone(x);dirty=false;list();$('empty').hidden=!!j;$('edit').hidden=!j;if(!j)return;
@@ -43,7 +44,7 @@ function choose(x){
  $('verify').hidden=locked||!j.review;$('draft').hidden=locked||!!j.review;
  $('restore').hidden=!j.work||j.review||!(j.queue==='History'||j.reason?.startsWith('同一版本'));
  for(const id of ['save','draft','title','caption','add','cover','mark'])$(id).disabled=locked;
- $('more').hidden=!j.uncertain||j.inflight;$('title').value=j.title;$('caption').value=j.caption;$('badge').textContent=state(j);
+ $('more').hidden=!j.uncertain||j.inflight;$('title').value=j.title;titleCount();$('caption').value=j.caption;$('badge').textContent=state(j);
  $('mark').value=j.mark;$('info').textContent=[j.collection,j.issue,j.reason,!j.precise?'旧版未绑定记录，仅供核对。请重新导入成品包。':'',j.info,...j.warnings].filter(Boolean).join(' · ');$('kind').textContent=article?'公众号文章':'微信小绿书';
  $('note').hidden=article;$('article').hidden=!article;$('pics').textContent=article?'消息封面':j.order.length+' 张 · 首图为封面';
  if(article){
@@ -61,7 +62,7 @@ function listen(id,fn){
  $(id).onclick=async()=>{if(busy)return;busy=true;try{await fn()}catch(e){say(e.message);await refresh(true).catch(()=>{})}finally{busy=false}}
 }
 $('photo').onclick=()=>$('photo').close();$('filter').onchange=()=>{if(busy||dirty&&!confirm('放弃尚未保存的修改？')){$('filter').value=j?.queue||'Ready';return}say('');choose(visible()[0])};
-for(const k of ['caption','title','mark','cover'])$(k).oninput=()=>{dirty=true;j[k]=k==='cover'?+$(k).value:$(k).value;if(['mark','cover'].includes(k))draw()};
+for(const k of ['caption','title','mark','cover'])$(k).oninput=()=>{dirty=true;j[k]=k==='cover'?+$(k).value:$(k).value;if(k==='title')titleCount();if(['mark','cover'].includes(k))draw()};
 const edits=()=>({id:j.id,stamp:j.stamp,title:j.title,caption:j.caption,order:j.order,cover:j.cover,mark:j.mark});
 $('add').onchange=async e=>{
  const f=e.target.files[0];if(!f||busy)return;busy=true;try{
@@ -84,3 +85,4 @@ listen('draft',async()=>{
 });
 for(const id of ['found','absent'])listen(id,async()=>{await api('confirm',{id:j.id,found:id==='found'});await refresh(true);say('已记录人工核对结果')});
 refresh();setInterval(()=>{if(!busy)refresh().catch(()=>{})},3200)
+

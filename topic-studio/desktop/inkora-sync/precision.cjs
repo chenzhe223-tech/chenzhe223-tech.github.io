@@ -6,7 +6,7 @@ const unrelated=/抖音|视频号|小红书|bilibili|douyin|rednote/i;
 const prompt=/【交付目标｜必须实际执行】|【锁定视觉成果契约|_sync_payload\.json.{0,160}必须|禁止虚报完成|直接制作并交付微信小绿书|_production_(gemini|chatgpt|claude)|填写与交接文件一致的正式标题|标题不超过20字|配文及话题合计不超过1000字/i;
 const clean=x=>String(x??'').normalize('NFC').trim().replace(/\r\n?/g,'\n');
 function check(j){
- need(j.title.trim()&&[...j.title].length<=(j.kind==='note'?20:64),'标题为空或超长');
+ need(j.title.trim()&&[...j.title].length<=20,'标题为空或超长');
  need(!prompt.test([j.title,j.caption,j.html.replace(/<[^>]*>/g,'')].join(' ')),'疑似制作指令或未替换模板');
  if(j.kind==='note'){
   need(j.order.length>0&&j.order.length<=20&&j.caption.trim()&&[...j.caption].length<=1000,'请核对页数与配文');
@@ -115,3 +115,4 @@ function queues(jobs,pins){
  return rows
 }
 module.exports={classify,check,fingerprint,queues,processName,unrelated};
+

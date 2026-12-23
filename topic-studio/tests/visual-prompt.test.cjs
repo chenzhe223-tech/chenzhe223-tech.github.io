@@ -31,7 +31,7 @@ for(const platform of ["chatgpt","claude","gemini","deepseek","other"]){
  assert.equal(full.mode,"production");
  assert.equal(full.platform,platform);
  const expectedExtras=["publish_manifest.json","images/brand/A-masthead.png","06_公众号静态备用版.html","07_动态装帧配置.json","images/motion/cover_01.jpg","images/motion/cover_02.jpg","images/motion/cover_03.jpg"];
- assert.equal(full.manifest.length,17);assert.equal(new Set(full.manifest).size,17);for(const f of engine.manifest)assert(full.manifest.includes(f));for(const f of expectedExtras)assert(full.manifest.some(x=>x.endsWith("/"+f)),f);assert(full.text.includes("Editorial DNA V4"));assert(full.text.includes("animateTransform"));assert(full.text.includes("5aad3b6182c101e1f73a1b94f4c9f07378d2b5ccd88c82675b78cd023c7ec6a7"));assert.ok(full.manifest.some(x=>x.endsWith("05_公众号内联同步版.html")));assert.ok(full.manifest.some(x=>x.endsWith("_sync_payload.json")));
+ assert.equal(full.manifest.length,18);assert.equal(new Set(full.manifest).size,18);assert(full.manifest.some(x=>x.endsWith("/inkora.json")));for(const f of engine.manifest)assert(full.manifest.includes(f));for(const f of expectedExtras)assert(full.manifest.some(x=>x.endsWith("/"+f)),f);assert(full.text.includes("Editorial DNA V4"));assert(full.text.includes("animateTransform"));assert(full.text.includes("5aad3b6182c101e1f73a1b94f4c9f07378d2b5ccd88c82675b78cd023c7ec6a7"));assert.ok(full.manifest.some(x=>x.endsWith("05_公众号内联同步版.html")));assert.ok(full.manifest.some(x=>x.endsWith("_sync_payload.json")));
  for(const fragment of [
   "Vibe Coding 爆火","2200字","没有编程基础的 AI 学习者","第一人称学习者","选题最后更新",
   "极简产品风","#F6F8FB","#264769","#55A7C4","#17212C",
@@ -48,14 +48,14 @@ for(const platform of ["chatgpt","claude","gemini","deepseek","other"]){
 }
 // V4: verify six distinct themes, 5 target platforms and static fallback contract.
 const themes=[["科技 AI 模型开发","future","stagger"],["财经企业财报","capital","spring"],["文学散文","literary","fade-up"],["科学论文实验","science","orbit"],["城市旅行美食","voyage","blur"],["历史文明工业革命","chronicle","slide"]];
-for(const [title,id,effect] of themes){for(const platform of Object.keys(engine.PLATFORMS)){const x=engine.build({title,wordCount:10000},{platform});assert.equal(engine.resolveMotionEditorial({title}).theme.id,id);assert(x.text.includes('"effect":"'+effect+'"'));assert(x.text.includes("10000 中文字"));assert.equal(x.manifest.length,17);}
+for(const [title,id,effect] of themes){for(const platform of Object.keys(engine.PLATFORMS)){const x=engine.build({title,wordCount:10000},{platform});assert.equal(engine.resolveMotionEditorial({title}).theme.id,id);assert(x.text.includes('"effect":"'+effect+'"'));assert(x.text.includes("10000 中文字"));assert.equal(x.manifest.length,18);}
 const m=engine.build(topic,{motionTheme:id});assert(m.text.includes('"effect":"'+effect+'"'));}
 const staticResult=engine.build(topic,{motionTheme:"static"});
-assert.equal(staticResult.manifest.length,12);for(const f of engine.manifest)assert(staticResult.manifest.includes(f));assert(staticResult.manifest.some(x=>x.endsWith("/images/brand/A-masthead.png")));assert(staticResult.text.includes("Editorial DNA V4"));assert(!staticResult.text.includes("【INKORA 动态装帧 Skill"));assert(!staticResult.manifest.some(x=>x.includes("/motion/")));
+assert.equal(staticResult.manifest.length,13);assert(staticResult.manifest.some(x=>x.endsWith("/inkora.json")));for(const f of engine.manifest)assert(staticResult.manifest.includes(f));assert(staticResult.manifest.some(x=>x.endsWith("/images/brand/A-masthead.png")));assert(staticResult.text.includes("Editorial DNA V4"));assert(!staticResult.text.includes("【INKORA 动态装帧 Skill"));assert(!staticResult.manifest.some(x=>x.includes("/motion/")));
 for(const mode of ["planning","finance"]){assert(!engine.build(topic,{mode}).text.includes("Editorial DNA V4"));}
 assert.equal((html.match(/id="motionEditorialStyle"/g)||[]).length,1);
 const asset=fs.readFileSync(path.join(__dirname,"..","brand","current","5aad3b6182c101e1f73a1b94f4c9f07378d2b5ccd88c82675b78cd023c7ec6a7.png"));assert.equal(require("node:crypto").createHash("sha256").update(asset).digest("hex"),"5aad3b6182c101e1f73a1b94f4c9f07378d2b5ccd88c82675b78cd023c7ec6a7");
-console.log("PASS Editorial DNA V4: exact 17/12 manifests, all six themes, five platforms, immutable masthead, isolated modes");
+console.log("PASS Editorial DNA V4: exact 18/13 manifests, all six themes, five platforms, immutable masthead, isolated modes");
 const defaultResult=engine.build(topic);
 assert.equal(defaultResult.mode,"production");
 assert.equal(defaultResult.platform,"chatgpt");
@@ -246,7 +246,7 @@ require("./meridian-discovery.test.cjs");
 
 {
  const fixture={title:"PublishGuard测试",articleLayoutPlan:{version:1,theme:"technology",background:"#123456"}};
- for(const platform of Object.keys(engine.PLATFORMS))for(const motionTheme of ["static","future","capital","literary","science","voyage","chronicle"]){const x=engine.build(fixture,{mode:"production",platform,motionTheme});assert(x.manifest.some(f=>f.endsWith("/publish_manifest.json")));for(const phrase of ["INKORA PublishGuard v1.0","message_cover","masthead_brand","thumb_media_id","horizontalPaddingPx:14","background-color:#123456","--expected-draft-id","禁止自动发表或群发"])assert(x.text.includes(phrase),platform+" "+motionTheme+" "+phrase);assert.equal(x.manifest.length,motionTheme==="static"?12:17);}
+ for(const platform of Object.keys(engine.PLATFORMS))for(const motionTheme of ["static","future","capital","literary","science","voyage","chronicle"]){const x=engine.build(fixture,{mode:"production",platform,motionTheme});assert(x.manifest.some(f=>f.endsWith("/publish_manifest.json")));for(const phrase of ["INKORA PublishGuard v1.0","message_cover","masthead_brand","thumb_media_id","horizontalPaddingPx:14","background-color:#123456","--expected-draft-id","禁止自动发表或群发"])assert(x.text.includes(phrase),platform+" "+motionTheme+" "+phrase);assert.equal(x.manifest.length,motionTheme==="static"?13:18);}
  for(const mode of ["planning","finance"]) {const x=engine.build(fixture,{mode});assert(!x.text.includes("INKORA PublishGuard v1.0"));assert(!x.manifest.some(f=>f.endsWith("/publish_manifest.json")));}
  console.log("PASS PublishGuard production contract: five platforms, six dynamic themes, static, isolated A/B/C, custom paper retained");
 }
