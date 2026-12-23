@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-23T09:36:56+00:00",
+  "checked_at": "2026-12-23T10:32:34+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-772401b2d9abb155e7",
+      "title": "Quoting Boris Cherny",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t writt",
+      "date": "2026-12-23",
+      "original_url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-92c366383e30cea8a0",
       "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
@@ -590,19 +603,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-4f2db7d58c6615c998",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tag",
-      "date": "2026-12-15",
-      "original_url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-e1430ad15c8a9c939c",
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on c",
@@ -664,6 +664,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-4f2db7d58c6615c998",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tag",
+      "date": "2026-12-15",
+      "original_url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1288,19 +1301,6 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-3c8e42a7c31f40c772",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette e",
-      "date": "2026-12-07",
-      "original_url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     }
