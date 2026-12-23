@@ -1,127 +1,62 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-22T08:00:04+00:00",
-  "generated_at": "2026-12-22T08:00:32.905Z",
+  "source_synced_at": "2026-12-23T07:54:09+00:00",
+  "generated_at": "2026-12-23T07:54:13.580Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 190,
+  "available_sources": 183,
   "recommendations": [
     {
       "rank": 1,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 97,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 20,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 41,
-      "channels": [
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
-          "url": "https://github.com/mmajoris/firma",
-          "source": "Hacker News",
-          "published": "2026-12-18T14:22:32.000Z"
-        },
-        {
-          "title": "GitHub员工日常使用的Copilot技能",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-          "source": "GitHub Blog",
-          "published": "2026-12-21T16:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "id": "coding",
       "name": "AI 编程与真实应用交付",
-      "score": 95,
+      "score": 96,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 24,
-        "observableDiscussion": 12,
+        "observableDiscussion": 13,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 50,
+      "evidenceCount": 45,
       "channels": [
+        "XNews",
         "Hacker News",
         "AI Radar",
-        "XNews",
         "GitHub Search"
       ],
       "exampleSources": [
+        {
+          "title": "Claude Code创始人鲍里斯·切尔尼：软件奇点已至，写代码比做规划更快了",
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+          "source": "XNews",
+          "published": "2026-12-21T00:00:00.000Z"
+        },
         {
           "title": "Cline: Open-source AI coding agent for VS Code",
           "url": "https://github.com/cline/cline",
           "source": "Hacker News",
           "published": "2026-12-22T02:25:42.000Z"
-        },
-        {
-          "title": "DevRel, Identity Standards and AI Agents with Dan Moore [video]",
-          "url": "https://www.youtube.com/watch?v=x3DrFJXFtd0",
-          "source": "Hacker News",
-          "published": "2026-12-21T15:25:17.000Z"
         }
       ]
     },
     {
-      "rank": 3,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 93,
+      "rank": 2,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 96,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 24,
-        "observableDiscussion": 11,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 11,
-      "channels": [
-        "AI Radar",
-        "XNews",
-        "GitHub Search",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "mukul975/Anthropic-Cybersecurity-Skills",
-          "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-          "source": "GitHub Skills",
-          "published": "2026-12-21T19:18:54.000Z"
-        },
-        {
-          "title": "被派去优化芯片的OpenAI内部模型，三天发15000条留言、训出60万参数「女儿」，还为办婚礼拖延本职工作",
-          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
-          "source": "XNews",
-          "published": "2026-12-20T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 93,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
         "observableDiscussion": 14,
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 10,
+      "evidenceCount": 13,
       "channels": [
         "Hacker News",
         "GitHub Search",
+        "AI Radar",
         "XNews"
       ],
       "exampleSources": [
@@ -140,7 +75,41 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 93,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 24,
+        "observableDiscussion": 11,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 13,
+      "channels": [
+        "AI Radar",
+        "XNews",
+        "GitHub Search",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+          "source": "TechCrunch AI",
+          "published": "2026-12-21T21:35:40.000Z"
+        },
+        {
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "source": "OpenAI",
+          "published": "2026-12-21T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "id": "skills",
       "name": "Skill 与 AI 工具技能化",
       "score": 91,
@@ -151,7 +120,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 20,
+      "evidenceCount": 18,
       "channels": [
         "Hacker News",
         "AI Radar",
@@ -165,91 +134,26 @@
           "published": "2026-12-20T09:39:21.000Z"
         },
         {
-          "title": "virgiliojr94/book-to-skill",
-          "url": "https://github.com/virgiliojr94/book-to-skill",
+          "title": "diaomaonoble/practical-agent-skills",
+          "url": "https://github.com/diaomaonoble/practical-agent-skills",
           "source": "GitHub Skills",
-          "published": "2026-12-21T19:58:50.000Z"
+          "published": "2026-12-22T14:51:30.000Z"
         }
       ]
     },
     {
-      "rank": 6,
-      "id": "research",
-      "name": "AI 科研与可验证发现",
-      "score": 91,
-      "editorial_breakdown": {
-        "freshness": 28,
-        "channelCoverage": 18,
-        "observableDiscussion": 20,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 15,
-      "channels": [
-        "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "数千个 Claude 智能体两个月挖出数万条生物学线索，Anthropic 拿出 1 亿美元请全球实验室做验证",
-          "url": "https://www.anthropic.com/conjectures",
-          "source": "XNews",
-          "published": "2026-12-17T00:00:00.000Z"
-        },
-        {
-          "title": "直接搜「Shakespeare」找不到，Fable 放宽拼写后，在 1593 年诉讼里找到了莎士比亚",
-          "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
-          "source": "XNews",
-          "published": "2026-12-16T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 83,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 4,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 9,
-      "channels": [
-        "XNews",
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
-          "url": "https://openai.com/index/faster-inference-with-etched",
-          "source": "XNews",
-          "published": "2026-12-18T00:00:00.000Z"
-        },
-        {
-          "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-          "source": "Hacker News",
-          "published": "2026-12-18T21:21:26.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "id": "agent-workflows",
       "name": "智能体进入真实工作流",
-      "score": 82,
+      "score": 87,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 2,
+        "observableDiscussion": 7,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 73,
+      "evidenceCount": 58,
       "channels": [
         "XNews",
         "Hacker News",
@@ -271,51 +175,146 @@
       ]
     },
     {
-      "rank": 9,
-      "id": "models",
-      "name": "大模型新能力与评测真相",
-      "score": 80,
+      "rank": 6,
+      "id": "enterprise",
+      "name": "AI 进入传统企业与专业行业",
+      "score": 85,
       "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 4,
-        "readerFit": 15,
+        "freshness": 26,
+        "channelCoverage": 14,
+        "observableDiscussion": 16,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 60,
+      "evidenceCount": 3,
       "channels": [
         "AI Radar",
-        "Hacker News",
-        "XNews"
+        "GitHub Search"
       ],
       "exampleSources": [
         {
-          "title": "OpenAI为未发布的强大模型GPT-Ada招募合作伙伴",
-          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
-          "source": "TechCrunch AI",
-          "published": "2026-12-21T18:05:35.000Z"
+          "title": "OpenAI 在加拿大开设办公室",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "source": "OpenAI",
+          "published": "2026-12-22T00:00:00.000Z"
         },
         {
-          "title": "DeepSeek V4.1 Flash 1214对比GPT-6.2 Sol：打平，价格减半",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY2loVzFQX2V2T2NOTHphYlNaYktNVGpWUXhJZUFaSlVPOWNYNVRHeThKUmVnT091R2w3bnUxaWZPNFhUQ1hGZHB3WllneGR4MnZudm9WNEdpXzZCRjVaeHhxXzgtd29aMkhweFpob2xxMU4zWllSYVJGOUV5SzhFdnVn?oc=5",
-          "source": "Google News China AI",
-          "published": "2026-12-21T17:29:54.000Z"
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+          "source": "TechCrunch AI",
+          "published": "2026-12-21T21:35:40.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 83,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 6,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 29,
+      "channels": [
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "GPUWorks 开源版 v26.13.0 版本发布！",
+          "url": "https://www.oschina.net/news/504471",
+          "source": "开源中国",
+          "published": "2026-12-22T10:03:05.000Z"
+        },
+        {
+          "title": "Show HN: Shelp – open-source AI terminal assistant runs on CPU",
+          "url": "https://github.com/Kanai2003/shelp",
+          "source": "Hacker News",
+          "published": "2026-12-23T06:54:55.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 83,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 20,
+        "observableDiscussion": 4,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 6,
+      "channels": [
+        "XNews",
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真",
+          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture",
+          "source": "XNews",
+          "published": "2026-12-20T00:00:00.000Z"
+        },
+        {
+          "title": "Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses",
+          "url": "https://github.com/microsoft/tui-test",
+          "source": "Hacker News",
+          "published": "2026-12-22T15:12:38.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "memory",
+      "name": "Agent 记忆、检索和知识管理",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 11,
+        "observableDiscussion": 12,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 3,
+      "channels": [
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "Repository Intelligence – Architectural memory for AI coding agents",
+          "url": "https://github.com/shulabhb/repository_intelligence",
+          "source": "Hacker News",
+          "published": "2026-12-22T22:22:53.000Z"
+        },
+        {
+          "title": "Show HN: Engram – Markdown-native memory database for AI agents",
+          "url": "https://github.com/zezhuyu/Engram",
+          "source": "Hacker News",
+          "published": "2026-12-22T20:13:17.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 79,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 81,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 19,
-        "observableDiscussion": 1,
-        "readerFit": 19,
+        "channelCoverage": 21,
+        "observableDiscussion": 2,
+        "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 5,
+      "evidenceCount": 13,
       "channels": [
         "AI Radar",
         "XNews",
@@ -323,16 +322,16 @@
       ],
       "exampleSources": [
         {
-          "title": "jaktestowac/awesome-copilot-for-testers",
-          "url": "https://github.com/jaktestowac/awesome-copilot-for-testers",
-          "source": "GitHub Skills",
-          "published": "2026-12-21T14:27:34.000Z"
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "source": "The Verge AI",
+          "published": "2026-12-21T23:05:26.000Z"
         },
         {
-          "title": "三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真",
-          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture",
-          "source": "XNews",
-          "published": "2026-12-20T00:00:00.000Z"
+          "title": "GPUWorks 开源版 v26.13.0 版本发布！",
+          "url": "https://www.oschina.net/news/504471",
+          "source": "开源中国",
+          "published": "2026-12-22T10:03:05.000Z"
         }
       ]
     }
