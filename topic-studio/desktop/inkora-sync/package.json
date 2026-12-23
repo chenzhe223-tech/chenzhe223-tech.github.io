@@ -1,11 +1,12 @@
 {
   "name": "inkora-sync",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "",
   "main": "server.cjs",
   "scripts": {
     "start": "node server.cjs",
-    "test": "node test.cjs"
+    "test": "node folder-intake.test.cjs && node test.cjs",
+    "test:intake": "node folder-intake.test.cjs"
   },
   "keywords": [],
   "author": "DAVYLAB",
