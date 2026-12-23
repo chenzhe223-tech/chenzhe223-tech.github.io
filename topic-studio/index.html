@@ -1389,7 +1389,7 @@ body[data-layout-preset="editorial"] #section-discover>.ai-studio,body[data-layo
      <div class="field full"><button class="btn primary" type="submit">保存一条真实数据</button></div>
     </form>
     <div id="growthMetricSummary" class="growth-footnote">尚未录入增长数据。</div><div id="growthTrendChart" class="growth-trend"><div class="growth-empty">至少录入两条不同日期的订阅记录后，显示趋势图。</div></div>
-    <div id="growthMetricList" class="growth-list"><div class="growth-empty">每周至少记录一次订阅人数；发布文章后补充阅读与分享数据。</div></div>
+    <div id="growthMetricList" class="growth-list"><div class="growth-empty">暂无手工补充记录。</div></div>
    </div>
   </div>
  </div>
@@ -1857,6 +1857,7 @@ function safeNum(v){return v===null||v===undefined||v===""?"—":Number(v).toLoc
 function growthDate(v){if(!v)return"日期未填写";try{return new Intl.DateTimeFormat("zh-CN",{year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(v+"T00:00:00"))}catch{return v}}
 function escapeGrowth(v){return safe(v)}
 function renderGrowthTarget(){
+ queueMicrotask(()=>window.InkOps?.target());
  const t=growth.target,base=numOrBlank(t.baseline),latest=numOrBlank(t.latest),target=500;
  $("growthCurrent").textContent=latest===null?"—":safeNum(latest);
  $("growthRemaining").textContent=latest===null?"—":safeNum(Math.max(0,target-latest));
@@ -1902,7 +1903,7 @@ function renderPosterTasks(){
 
 function renderGrowthTrend(){
  const host=$("growthTrendChart");
- const items=growth.metrics.filter(x=>x.date&&x.followers!==null&&x.followers!==undefined&&x.followers!==""&&Number.isFinite(Number(x.followers))).slice().sort((a,b)=>(a.date||"").localeCompare(b.date||""));
+ const items=(window.InkOps?.data?window.InkOps.data.fans.map(x=>({date:x.date,followers:x.total})):growth.metrics).filter(x=>x.date&&x.followers!==null&&x.followers!==undefined&&x.followers!==""&&Number.isFinite(Number(x.followers))).slice().sort((a,b)=>(a.date||"").localeCompare(b.date||""));
  const points=items.slice(-14);
  if(points.length<2){host.innerHTML='<div class="growth-empty">至少录入两条不同日期的订阅记录后，显示最近 14 条记录趋势图。</div>';return}
  const ns="http://www.w3.org/2000/svg",w=640,h=205,left=46,right=16,top=18,bottom=34,plotW=w-left-right,plotH=h-top-bottom;
@@ -1922,9 +1923,10 @@ function renderGrowthTrend(){
  meta.append(a,b);host.appendChild(meta);
 }
 function renderMetrics(){
+ queueMicrotask(()=>window.InkOps?.summary());
  renderGrowthTrend();
  const el=$("growthMetricList"),items=growth.metrics.slice().sort((a,b)=>(b.date||"").localeCompare(a.date||""));
- if(!items.length){el.innerHTML='<div class="growth-empty">每周至少记录一次订阅人数；发布文章后补充阅读与分享数据。</div>';$("growthMetricSummary").textContent="尚未录入增长数据。";return}
+ if(!items.length){el.innerHTML='<div class="growth-empty">暂无手工补充记录。</div>';$("growthMetricSummary").textContent="尚未录入增长数据。";return}
  const validItems=items.filter(x=>x.followers!==null&&x.followers!==undefined&&x.followers!==""&&Number.isFinite(Number(x.followers)));
  if(!validItems.length){$("growthMetricSummary").textContent="记录 "+items.length+" 条；尚无有效订阅总人数用于计算区间变化。"}else{const latest=validItems[0],first=validItems[validItems.length-1],delta=Number(latest.followers)-Number(first.followers);$("growthMetricSummary").textContent="记录 "+items.length+" 条；最新有效订阅 "+safeNum(latest.followers)+"；记录期间订阅变化 "+(delta>=0?"+":"")+safeNum(delta)+"。"}
  el.innerHTML=items.slice(0,8).map(x=>'<article class="growth-item"><div class="growth-item-head"><div><h3>'+escapeGrowth(x.article||"订阅数据记录")+'</h3><p>'+escapeGrowth(growthDate(x.date))+'</p></div><span class="growth-badge">订阅 '+safeNum(x.followers)+'</span></div><div class="growth-item-meta"><span class="growth-badge">阅读 '+safeNum(x.reads)+'</span><span class="growth-badge">分享 '+safeNum(x.shares)+'</span><span class="growth-badge">净增 '+safeNum(x.newFollowers)+'</span></div><div class="growth-item-actions"><button class="btn small" data-metric-edit="'+escapeGrowth(x.id)+'">编辑记录</button><button class="btn small" data-metric-delete="'+escapeGrowth(x.id)+'">删除记录</button></div></article>').join("");
@@ -1954,8 +1956,8 @@ function renderGrowthActionPlan(){
  const validMetrics=growth.metrics.filter(x=>x.followers!==null&&x.followers!==undefined&&x.followers!==""&&Number.isFinite(Number(x.followers))&&x.date);
  const latestMetric=validMetrics.slice().sort((a,b)=>(b.date||"").localeCompare(a.date||""))[0];
  const recentMetric=validMetrics.some(x=>{const age=(new Date(today+"T00:00:00")-new Date(x.date+"T00:00:00"))/86400000;return age>=0&&age<=7});
- if(numOrBlank(growth.target.latest)===null)actions.push({level:"优先",title:"补录当前真实订阅人数",detail:"先建立增长目标的当前基线；请以公众号后台显示的数字为准。",target:"growthLatest"});
- if(!recentMetric)actions.push({level:"本周",title:"记录本周增长数据",detail:latestMetric?"最近一条有效订阅记录日期为 "+growthDate(latestMetric.date)+"；建议补录本周数据。":"目前还没有有效订阅人数记录，先录入一条真实数据。",target:"metricFollowers",kind:"metric"});
+ if(window.InkOps?.data?.current==null&&numOrBlank(growth.target.latest)===null)actions.push({level:"优先",title:"补录当前真实订阅人数",detail:"先建立增长目标的当前基线；请以公众号后台显示的数字为准。",target:"growthLatest"});
+ if(!recentMetric&&!window.InkOps?.data?.netDays)actions.push({level:"本周",title:"记录本周增长数据",detail:latestMetric?"最近一条有效订阅记录日期为 "+growthDate(latestMetric.date)+"；建议补录本周数据。":"目前还没有有效订阅人数记录，先录入一条真实数据。",target:"metricFollowers",kind:"metric"});
  const experimentsThisMonth=growth.experiments.filter(x=>(x.date||x.createdAt||"").slice(0,7)===month).length;
  if(experimentsThisMonth<3)actions.push({level:"本月",title:"补齐本月内容实验",detail:"本月已建立 "+experimentsThisMonth+" / 3 个实验，还需 "+(3-experimentsThisMonth)+" 个；选择不同角度进行验证。",target:"viralTitle",kind:"experiment"});
  const dueReviews=dueGrowthReviews();if(dueReviews.length)actions.push({level:"复盘",title:"完成到期的 7 / 30 日文章复盘",detail:"有 "+dueReviews.length+" 个复盘节点到期，优先检查《"+dueReviews[0].article.title+"》的第 "+dueReviews[0].checkpoint+" 日数据。",target:"reviewArticle",kind:"review"});
@@ -2323,4 +2325,4 @@ $("atExport").addEventListener("click",async()=>{if(!d.body.trim()){notice("请�
 hydrate();
 window.DAVYLABArticleTheme={themes,parse,article,checks,hex,ratio,openTopic,refreshTopics,refreshFromStorage:()=>{const stored=JSON.parse(localStorage.getItem(DRAFTS_KEY)||"null");if(!stored?.drafts)return;drafts=Object.fromEntries(Object.entries(stored.drafts).filter(([k])=>k==="free"||k.startsWith("topic:")).map(([k,v])=>[k,normalizeDraft(v)]));d=normalizeDraft(drafts[draftKey(activeTopic)]||seedTopic(activeTopic));hydrate()},currentBrand,getDraft:(local=false)=>({title:d.title,author:d.author,body:d.body,theme:d.theme,topicId:activeTopic,html:article(d,local?currentBrand().masthead.path:undefined),layout:makePlan(),checks:checks(d),status:findTopic(activeTopic)?.status||"draft"})};
 })();
-</script><button type="button" id="inkoraCommandOpen" aria-label="打开灵犀命令条"><span class="inkora-spark">✦</span>灵犀<kbd>⌘ / Ctrl K</kbd></button><dialog id="inkoraCommandDialog" aria-labelledby="inkoraCommandTitle"><div class="inkora-command-body"><div class="inkora-command-head"><strong id="inkoraCommandTitle">灵犀 · 快捷指令</strong><button type="button" class="btn small" id="inkoraCommandClose">关闭</button></div><input type="search" id="inkoraCommandQuery" placeholder="搜索功能或选题…" aria-label="搜索功能或选题"><div id="inkoraCommandResults" role="list"></div></div></dialog><script src="./content-continuity.js?v=20261127-continuity"></script><script src="./google-drive-sync.js?v=20261127-v1"></script><script src="./local-drive-sync.js?v=20261127-v1"></script><script src="./inkora-workspace-v3.js?v=p5a"></script><script src="./research-lab.js?v=decision1"></script><script src="./meridian-discovery.js?v=20261209-v1"></script><script src="./creation-flow.js?v=decision1"></script><script src="./editorial-decisions.js?v=20261223-1"></script></body></html>
+</script><button type="button" id="inkoraCommandOpen" aria-label="打开灵犀命令条"><span class="inkora-spark">✦</span>灵犀<kbd>⌘ / Ctrl K</kbd></button><dialog id="inkoraCommandDialog" aria-labelledby="inkoraCommandTitle"><div class="inkora-command-body"><div class="inkora-command-head"><strong id="inkoraCommandTitle">灵犀 · 快捷指令</strong><button type="button" class="btn small" id="inkoraCommandClose">关闭</button></div><input type="search" id="inkoraCommandQuery" placeholder="搜索功能或选题…" aria-label="搜索功能或选题"><div id="inkoraCommandResults" role="list"></div></div></dialog><script src="./content-continuity.js?v=20261127-continuity"></script><script src="./google-drive-sync.js?v=20261127-v1"></script><script src="./local-drive-sync.js?v=20261127-v1"></script><script src="./inkora-workspace-v3.js?v=p5a"></script><script src="./research-lab.js?v=decision1"></script><script src="./meridian-discovery.js?v=20261209-v1"></script><script src="./creation-flow.js?v=decision1"></script><script src="./editorial-decisions.js?v=20261223-1"></script><script src="./ops-readonly.js?v=20261223-1"></script></body></html>
