@@ -3,8 +3,8 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-22T09:54:19+00:00",
-  "count": 94,
+  "synced_at": "2026-12-23T07:22:24+00:00",
+  "count": 96,
   "articles": [
     {
       "id": "noam-brown-gpt-ada-poker-bot",
@@ -19,6 +19,38 @@
         "AI research",
         "poker",
         "Noam Brown"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "boris-cherny-software-singularity",
+      "date": "2026-12-21",
+      "title": "Claude Code创始人鲍里斯·切尔尼：软件奇点已至，写代码比做规划更快了",
+      "summary": "从1948年机器码到如今近100%代码由AI编写，Claude Code负责人用内部数据与踩坑经历解释，为什么团队已经放弃长期路线图，瓶颈正从代码转向想象力。",
+      "original_url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "xnews_url": "https://xnews.qiaomu.ai/a/boris-cherny-software-singularity",
+      "tags": [
+        "AI编程",
+        "软件工程",
+        "Anthropic",
+        "Claude Code"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-piloting-speed-limit",
+      "date": "2026-12-21",
+      "title": "Anthropic实测给AI自我改进「限速14天」：新模型能力研发用量压降98%，但漏洞藏在跨智能体数据流里",
+      "summary": "内部新前沿模型Model 8训完后，Anthropic强制它只做安全工作、两周内禁用在核心能力研发上。首份试点复盘公开了红线划法、违规案例，以及为什么事后还是放开了科研产出回流训练。",
+      "original_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-piloting-speed-limit",
+      "tags": [
+        "AI安全",
+        "Anthropic",
+        "递归自我改进",
+        "AI治理"
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
