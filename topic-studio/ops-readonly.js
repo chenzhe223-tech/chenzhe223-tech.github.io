@@ -1,7 +1,9 @@
 /* INKORA · DAVYLAB read-only operating snapshot. No credentials, storage writes or telemetry. */
 (()=>{
 'use strict';
-const endpoint='https://chenzhe223-tech.github.io/whimsy-box/api/v1/ops.json';
+// Only the owner's published site may overlay its account data. Forks and local workspaces retain manual growth records.
+if(location.origin!=='https://chenzhe223-tech.github.io'||!location.pathname.startsWith('/topic-studio/'))return;
+const endpoint='/whimsy-box/api/v1/ops.json';
 const num=Number.isFinite,fmt=n=>num(n)?n.toLocaleString('zh-CN'):'—',money=n=>num(n)?'¥'+n.toFixed(2):'—',signed=n=>num(n)?(n>0?'+':'')+n:'—';
 const day=ms=>new Date(ms+28800000).toISOString().slice(0,10),stamp=s=>new Date(Date.parse(s)+28800000).toISOString().slice(0,16).replace('T',' ');
 const sum=xs=>xs.length?xs.reduce((a,b)=>a+b,0):null;
