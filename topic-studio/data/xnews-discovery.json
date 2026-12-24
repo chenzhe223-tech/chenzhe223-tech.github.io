@@ -3,9 +3,43 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-23T10:32:34+00:00",
-  "count": 96,
+  "synced_at": "2026-12-24T07:30:13+00:00",
+  "count": 98,
   "articles": [
+    {
+      "id": "boris-cherny-how-i-use-claude-code",
+      "date": "2026-12-23",
+      "title": "Claude Code创始人最新12条用法：95%工作迁入Projects、全云端无人值守，自己已很少开命令行",
+      "summary": "鲍里斯·切尔尼公开2026年底最新Claude Code工作流：放弃多标签本地终端，全面切换云端与Auto Mode，用嵌套verify技能做端到端验收、定时例程清债、仓库内维护产品与安全原则文档，并把多数代码评审和性能优化交给Opus 5.6。",
+      "original_url": "https://x.com/bcherny/status/2135821781680509089",
+      "xnews_url": "https://xnews.qiaomu.ai/a/boris-cherny-how-i-use-claude-code",
+      "tags": [
+        "Anthropic",
+        "Claude Code",
+        "Boris Cherny",
+        "AI coding",
+        "developer workflow"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-claude-dark-matter-safdi",
+      "date": "2026-12-22",
+      "title": "伯克利物理教授用Claude造暗物质探测器：36万行代码把1亿美元预算砍半，也抓出模型偷偷加「12米天花板」的坑",
+      "summary": "物理学新视野奖得主本·萨夫迪详述借助Claude开发开源仿真包axionMultiPhysics、将CAL轴子暗物质探测器成本压降约一半的全过程：揭露「埋雷」抓出71/72个Bug、1万美元Token与10万CPU小时真实开销，以及模型隐形假设和科学实验不可替代的物理底线。",
+      "original_url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-claude-dark-matter-safdi",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI for Science",
+        "physics",
+        "dark matter"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "noam-brown-gpt-ada-poker-bot",
       "date": "2026-12-21",
