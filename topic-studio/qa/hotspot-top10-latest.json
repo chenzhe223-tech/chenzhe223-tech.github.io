@@ -1,42 +1,42 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-23T07:54:09+00:00",
-  "generated_at": "2026-12-23T07:54:13.580Z",
+  "source_synced_at": "2026-12-24T07:55:44+00:00",
+  "generated_at": "2026-12-24T07:55:48.359Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 183,
+  "available_sources": 191,
   "recommendations": [
     {
       "rank": 1,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
-      "score": 96,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 100,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 24,
-        "observableDiscussion": 13,
-        "readerFit": 19,
+        "observableDiscussion": 20,
+        "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 45,
+      "evidenceCount": 15,
       "channels": [
         "XNews",
-        "Hacker News",
         "AI Radar",
-        "GitHub Search"
+        "GitHub Search",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Claude Code创始人鲍里斯·切尔尼：软件奇点已至，写代码比做规划更快了",
-          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+          "title": "被派去优化芯片的OpenAI内部模型，三天发15000条留言、训出60万参数「女儿」，还为办婚礼拖延本职工作",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
           "source": "XNews",
-          "published": "2026-12-21T00:00:00.000Z"
+          "published": "2026-12-20T00:00:00.000Z"
         },
         {
-          "title": "Cline: Open-source AI coding agent for VS Code",
-          "url": "https://github.com/cline/cline",
-          "source": "Hacker News",
-          "published": "2026-12-22T02:25:42.000Z"
+          "title": "安全研究人员警告：Anthropic 的 AI 模型可能更善于规避监督",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "source": "The Verge AI",
+          "published": "2026-12-23T16:07:21.000Z"
         }
       ]
     },
@@ -52,19 +52,19 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 13,
+      "evidenceCount": 11,
       "channels": [
-        "Hacker News",
-        "GitHub Search",
         "AI Radar",
+        "GitHub Search",
+        "Hacker News",
         "XNews"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
-          "url": "https://motionscript.dev",
-          "source": "Hacker News",
-          "published": "2026-12-20T19:30:58.000Z"
+          "title": "Moddingflow/better-design",
+          "url": "https://github.com/Moddingflow/better-design",
+          "source": "GitHub Skills",
+          "published": "2026-12-23T10:20:52.000Z"
         },
         {
           "title": "gmidave/ai-motion-studio",
@@ -76,40 +76,74 @@
     },
     {
       "rank": 3,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 93,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 95,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 24,
-        "observableDiscussion": 11,
-        "readerFit": 18,
+        "observableDiscussion": 12,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 13,
+      "evidenceCount": 8,
       "channels": [
-        "AI Radar",
         "XNews",
-        "GitHub Search",
-        "Hacker News"
+        "AI Radar",
+        "Hacker News",
+        "GitHub Search"
       ],
       "exampleSources": [
         {
-          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
-          "source": "TechCrunch AI",
-          "published": "2026-12-21T21:35:40.000Z"
+          "title": "三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真",
+          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture",
+          "source": "XNews",
+          "published": "2026-12-20T00:00:00.000Z"
         },
         {
-          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "source": "OpenAI",
-          "published": "2026-12-21T00:00:00.000Z"
+          "title": "小米雷军拟入局芯片测试设备公司",
+          "url": "https://www.ithome.com/1/046/593.htm",
+          "source": "IT之家",
+          "published": "2026-12-23T15:05:46.000Z"
         }
       ]
     },
     {
       "rank": 4,
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
+      "score": 94,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 24,
+        "observableDiscussion": 11,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 51,
+      "channels": [
+        "XNews",
+        "Hacker News",
+        "AI Radar",
+        "GitHub Search"
+      ],
+      "exampleSources": [
+        {
+          "title": "Claude Code创始人最新12条用法：95%工作迁入Projects、全云端无人值守，自己已很少开命令行",
+          "url": "https://x.com/bcherny/status/2135821781680509089",
+          "source": "XNews",
+          "published": "2026-12-23T00:00:00.000Z"
+        },
+        {
+          "title": "Claude Code创始人鲍里斯·切尔尼：软件奇点已至，写代码比做规划更快了",
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+          "source": "XNews",
+          "published": "2026-12-21T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "id": "skills",
       "name": "Skill 与 AI 工具技能化",
       "score": 91,
@@ -120,137 +154,73 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 18,
+      "evidenceCount": 17,
       "channels": [
-        "Hacker News",
         "AI Radar",
-        "GitHub Search"
+        "GitHub Search",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "UpDive – Open-source Skydive-like AI desktop MCP plugin for Antigravity IDE",
-          "url": "https://github.com/DrCarmine/UpDive",
-          "source": "Hacker News",
-          "published": "2026-12-20T09:39:21.000Z"
-        },
-        {
-          "title": "diaomaonoble/practical-agent-skills",
-          "url": "https://github.com/diaomaonoble/practical-agent-skills",
+          "title": "rakadanda/agent-skills-collection",
+          "url": "https://github.com/rakadanda/agent-skills-collection",
           "source": "GitHub Skills",
-          "published": "2026-12-22T14:51:30.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 87,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 7,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 58,
-      "channels": [
-        "XNews",
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
-          "url": "https://www.anthropic.com/institute/scaling-agents",
-          "source": "XNews",
-          "published": "2026-12-15T00:00:00.000Z"
+          "published": "2026-12-11T08:52:47.000Z"
         },
         {
-          "title": "一天24小时里有23小时，Anthropic内部智能体把共享的GitHub额度用光了",
-          "url": "https://www.anthropic.com/research/multi-agent-governance",
-          "source": "XNews",
-          "published": "2026-12-09T00:00:00.000Z"
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "source": "GitHub Skills",
+          "published": "2026-12-23T17:53:58.000Z"
         }
       ]
     },
     {
       "rank": 6,
-      "id": "enterprise",
-      "name": "AI 进入传统企业与专业行业",
-      "score": 85,
+      "id": "education",
+      "name": "普通人的 AI 学习方法",
+      "score": 84,
       "editorial_breakdown": {
-        "freshness": 26,
-        "channelCoverage": 14,
-        "observableDiscussion": 16,
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 4,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 3,
+      "evidenceCount": 7,
       "channels": [
-        "AI Radar",
-        "GitHub Search"
+        "Hacker News",
+        "XNews",
+        "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "OpenAI 在加拿大开设办公室",
-          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-          "source": "OpenAI",
-          "published": "2026-12-22T00:00:00.000Z"
+          "title": "A lightweight LLM distilled from a local teacher model for constrained hardware",
+          "url": "https://github.com/MT25MB/Weightless",
+          "source": "Hacker News",
+          "published": "2026-12-24T02:11:56.000Z"
         },
         {
-          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
-          "source": "TechCrunch AI",
-          "published": "2026-12-21T21:35:40.000Z"
+          "title": "Ask HN: Best ways to use LLMs for self-education?",
+          "url": "https://news.ycombinator.com/item?id=51031968",
+          "source": "Hacker News",
+          "published": "2026-12-24T01:59:40.000Z"
         }
       ]
     },
     {
       "rank": 7,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 83,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 82,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 6,
-        "readerFit": 19,
+        "channelCoverage": 21,
+        "observableDiscussion": 3,
+        "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 29,
-      "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "GPUWorks 开源版 v26.13.0 版本发布！",
-          "url": "https://www.oschina.net/news/504471",
-          "source": "开源中国",
-          "published": "2026-12-22T10:03:05.000Z"
-        },
-        {
-          "title": "Show HN: Shelp – open-source AI terminal assistant runs on CPU",
-          "url": "https://github.com/Kanai2003/shelp",
-          "source": "Hacker News",
-          "published": "2026-12-23T06:54:55.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 83,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 20,
-        "observableDiscussion": 4,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 6,
+      "evidenceCount": 15,
       "channels": [
         "XNews",
         "Hacker News",
@@ -258,21 +228,21 @@
       ],
       "exampleSources": [
         {
-          "title": "三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真",
-          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture",
+          "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
+          "url": "https://openai.com/index/faster-inference-with-etched",
           "source": "XNews",
-          "published": "2026-12-20T00:00:00.000Z"
+          "published": "2026-12-18T00:00:00.000Z"
         },
         {
-          "title": "Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses",
-          "url": "https://github.com/microsoft/tui-test",
+          "title": "GPU prices > egress so move data to the compute",
+          "url": "https://uselimestone.ai",
           "source": "Hacker News",
-          "published": "2026-12-22T15:12:38.000Z"
+          "published": "2026-12-24T07:04:15.000Z"
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "memory",
       "name": "Agent 记忆、检索和知识管理",
       "score": 82,
@@ -289,49 +259,81 @@
       ],
       "exampleSources": [
         {
+          "title": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "Hacker News",
+          "published": "2026-12-24T05:03:53.000Z"
+        },
+        {
           "title": "Repository Intelligence – Architectural memory for AI coding agents",
           "url": "https://github.com/shulabhb/repository_intelligence",
           "source": "Hacker News",
           "published": "2026-12-22T22:22:53.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 81,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 1,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 57,
+      "channels": [
+        "XNews",
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "source": "XNews",
+          "published": "2026-12-15T00:00:00.000Z"
         },
         {
-          "title": "Show HN: Engram – Markdown-native memory database for AI agents",
-          "url": "https://github.com/zezhuyu/Engram",
+          "title": "Vulnerabilities in AI agents, MCP servers and agent tooling exploitable today",
+          "url": "https://vernolabs.ai/verno-index",
           "source": "Hacker News",
-          "published": "2026-12-22T20:13:17.000Z"
+          "published": "2026-12-23T21:15:28.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
       "score": 81,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 2,
-        "readerFit": 18,
+        "channelCoverage": 18,
+        "observableDiscussion": 4,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 13,
+      "evidenceCount": 29,
       "channels": [
         "AI Radar",
-        "XNews",
         "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Nvidia scandal propels Congress to crack down on chip exports",
-          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-          "source": "The Verge AI",
-          "published": "2026-12-21T23:05:26.000Z"
+          "title": "MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源",
+          "url": "https://www.oschina.net/news/504489",
+          "source": "开源中国",
+          "published": "2026-12-23T06:56:02.000Z"
         },
         {
-          "title": "GPUWorks 开源版 v26.13.0 版本发布！",
-          "url": "https://www.oschina.net/news/504471",
-          "source": "开源中国",
-          "published": "2026-12-22T10:03:05.000Z"
+          "title": "Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog",
+          "url": "https://github.com/Dayyoung/snshero-ep3",
+          "source": "Hacker News",
+          "published": "2026-12-24T00:47:33.000Z"
         }
       ]
     }
