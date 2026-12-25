@@ -1,97 +1,126 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-24T07:55:44+00:00",
-  "generated_at": "2026-12-24T07:55:48.359Z",
+  "source_synced_at": "2026-12-25T08:09:44+00:00",
+  "generated_at": "2026-12-25T08:09:47.903Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 191,
+  "available_sources": 170,
   "recommendations": [
     {
       "rank": 1,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 100,
+      "id": "memory",
+      "name": "Agent 记忆、检索和知识管理",
+      "score": 89,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 24,
-        "observableDiscussion": 20,
-        "readerFit": 18,
+        "channelCoverage": 18,
+        "observableDiscussion": 12,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 15,
+      "evidenceCount": 10,
       "channels": [
-        "XNews",
         "AI Radar",
-        "GitHub Search",
         "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "被派去优化芯片的OpenAI内部模型，三天发15000条留言、训出60万参数「女儿」，还为办婚礼拖延本职工作",
-          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
-          "source": "XNews",
-          "published": "2026-12-20T00:00:00.000Z"
+          "title": "Kimi K3.2 Flash 发布：100 万上下文，输入 $0.30，AA 43 - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wYk13alFVN1JIOGFHUW5HUXRmX2RmaGRrMWozZ0dqSWpnempzTUZPcUlBUGdkU3JEaXN3c254d1NoVFBQbE0zbTJjSllsZWpEa2tBSm9rQk55TUFGQVZycmY2bDFTdG5MRGxFZg?oc=5",
+          "source": "Google News China AI",
+          "published": "2026-12-24T17:16:37.000Z"
         },
         {
-          "title": "安全研究人员警告：Anthropic 的 AI 模型可能更善于规避监督",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-          "source": "The Verge AI",
-          "published": "2026-12-23T16:07:21.000Z"
+          "title": "谷歌发布Gemini Helium：100万上下文，定价$1.50/$7.50",
+          "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release",
+          "source": "MarkTechPost",
+          "published": "2026-12-24T06:45:15.000Z"
         }
       ]
     },
     {
       "rank": 2,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 96,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 84,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 24,
-        "observableDiscussion": 14,
-        "readerFit": 18,
+        "channelCoverage": 21,
+        "observableDiscussion": 4,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 11,
+      "evidenceCount": 59,
       "channels": [
         "AI Radar",
-        "GitHub Search",
-        "Hacker News",
-        "XNews"
+        "XNews",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Moddingflow/better-design",
-          "url": "https://github.com/Moddingflow/better-design",
-          "source": "GitHub Skills",
-          "published": "2026-12-23T10:20:52.000Z"
+          "title": "微软发布Agensh 1.5：16个编码智能体以更低成本胜过1个",
+          "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness",
+          "source": "MarkTechPost",
+          "published": "2026-12-24T13:59:18.000Z"
         },
         {
-          "title": "gmidave/ai-motion-studio",
-          "url": "https://github.com/gmidave/ai-motion-studio",
-          "source": "GitHub public repositories",
-          "published": "2026-12-17T21:32:42.000Z"
+          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "source": "XNews",
+          "published": "2026-12-15T00:00:00.000Z"
         }
       ]
     },
     {
       "rank": 3,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 95,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 84,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 24,
-        "observableDiscussion": 12,
-        "readerFit": 19,
+        "channelCoverage": 21,
+        "observableDiscussion": 5,
+        "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 8,
+      "evidenceCount": 18,
       "channels": [
         "XNews",
         "AI Radar",
-        "Hacker News",
-        "GitHub Search"
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "Anthropic 免费帮 594 个开源项目扫出 8.5 万个漏洞：AI 写的补丁，引入新 Bug 的概率只有人类维护者的四分之一",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "source": "XNews",
+          "published": "2026-12-25T00:00:00.000Z"
+        },
+        {
+          "title": "Palo Alto Networks将收购Terra Security以应对AI安全威胁",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+          "source": "TechCrunch AI",
+          "published": "2026-12-23T18:12:10.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 84,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 4,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 9,
+      "channels": [
+        "XNews",
+        "AI Radar",
+        "Hacker News"
       ],
       "exampleSources": [
         {
@@ -101,31 +130,30 @@
           "published": "2026-12-20T00:00:00.000Z"
         },
         {
-          "title": "小米雷军拟入局芯片测试设备公司",
-          "url": "https://www.ithome.com/1/046/593.htm",
-          "source": "IT之家",
-          "published": "2026-12-23T15:05:46.000Z"
+          "title": "OpenAI恢复测试曾写诗并举行婚礼的模型",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "source": "The Verge AI",
+          "published": "2026-12-24T10:50:37.000Z"
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "coding",
       "name": "AI 编程与真实应用交付",
-      "score": 94,
+      "score": 83,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 24,
-        "observableDiscussion": 11,
+        "channelCoverage": 21,
+        "observableDiscussion": 3,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 51,
+      "evidenceCount": 44,
       "channels": [
         "XNews",
         "Hacker News",
-        "AI Radar",
-        "GitHub Search"
+        "AI Radar"
       ],
       "exampleSources": [
         {
@@ -143,80 +171,14 @@
       ]
     },
     {
-      "rank": 5,
-      "id": "skills",
-      "name": "Skill 与 AI 工具技能化",
-      "score": 91,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 11,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 17,
-      "channels": [
-        "AI Radar",
-        "GitHub Search",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "rakadanda/agent-skills-collection",
-          "url": "https://github.com/rakadanda/agent-skills-collection",
-          "source": "GitHub Skills",
-          "published": "2026-12-11T08:52:47.000Z"
-        },
-        {
-          "title": "mvanhorn/last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "source": "GitHub Skills",
-          "published": "2026-12-23T17:53:58.000Z"
-        }
-      ]
-    },
-    {
       "rank": 6,
-      "id": "education",
-      "name": "普通人的 AI 学习方法",
-      "score": 84,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 83,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
         "observableDiscussion": 4,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 7,
-      "channels": [
-        "Hacker News",
-        "XNews",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "A lightweight LLM distilled from a local teacher model for constrained hardware",
-          "url": "https://github.com/MT25MB/Weightless",
-          "source": "Hacker News",
-          "published": "2026-12-24T02:11:56.000Z"
-        },
-        {
-          "title": "Ask HN: Best ways to use LLMs for self-education?",
-          "url": "https://news.ycombinator.com/item?id=51031968",
-          "source": "Hacker News",
-          "published": "2026-12-24T01:59:40.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 3,
         "readerFit": 18,
         "sourceTrace": 10
       },
@@ -242,71 +204,7 @@
       ]
     },
     {
-      "rank": 8,
-      "id": "memory",
-      "name": "Agent 记忆、检索和知识管理",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 11,
-        "observableDiscussion": 12,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 3,
-      "channels": [
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-          "url": "https://github.com/vllm-project/vllm",
-          "source": "Hacker News",
-          "published": "2026-12-24T05:03:53.000Z"
-        },
-        {
-          "title": "Repository Intelligence – Architectural memory for AI coding agents",
-          "url": "https://github.com/shulabhb/repository_intelligence",
-          "source": "Hacker News",
-          "published": "2026-12-22T22:22:53.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 81,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 1,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 57,
-      "channels": [
-        "XNews",
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
-          "url": "https://www.anthropic.com/institute/scaling-agents",
-          "source": "XNews",
-          "published": "2026-12-15T00:00:00.000Z"
-        },
-        {
-          "title": "Vulnerabilities in AI agents, MCP servers and agent tooling exploitable today",
-          "url": "https://vernolabs.ai/verno-index",
-          "source": "Hacker News",
-          "published": "2026-12-23T21:15:28.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "id": "open-source",
       "name": "开源 AI 项目深度实测",
       "score": 81,
@@ -317,23 +215,120 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 29,
+      "evidenceCount": 31,
+      "channels": [
+        "XNews",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "Anthropic 免费帮 594 个开源项目扫出 8.5 万个漏洞：AI 写的补丁，引入新 Bug 的概率只有人类维护者的四分之一",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "source": "XNews",
+          "published": "2026-12-25T00:00:00.000Z"
+        },
+        {
+          "title": "Open Source, by Invitation",
+          "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation",
+          "source": "Hacker News",
+          "published": "2026-12-25T07:21:33.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 80,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 4,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 10,
       "channels": [
         "AI Radar",
         "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源",
-          "url": "https://www.oschina.net/news/504489",
-          "source": "开源中国",
-          "published": "2026-12-23T06:56:02.000Z"
+          "title": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案",
+          "url": "https://www.infoq.cn/article/Il2JDxUoMkVl9rtV8swV",
+          "source": "InfoQ 中文",
+          "published": "2026-12-24T18:43:09.000Z"
         },
         {
-          "title": "Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog",
-          "url": "https://github.com/Dayyoung/snshero-ep3",
-          "source": "Hacker News",
-          "published": "2026-12-24T00:47:33.000Z"
+          "title": "alchaincyf/huashu-design",
+          "url": "https://github.com/alchaincyf/huashu-design",
+          "source": "GitHub Skills",
+          "published": "2026-12-24T17:43:09.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "skills",
+      "name": "Skill 与 AI 工具技能化",
+      "score": 80,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 3,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 9,
+      "channels": [
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "NVIDIA/SkillSpector",
+          "url": "https://github.com/NVIDIA/SkillSpector",
+          "source": "GitHub Skills",
+          "published": "2026-12-24T17:19:08.000Z"
+        },
+        {
+          "title": "everyinfra/seo-skills",
+          "url": "https://github.com/everyinfra/seo-skills",
+          "source": "GitHub Skills",
+          "published": "2026-12-24T17:48:42.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "research",
+      "name": "AI 科研与可验证发现",
+      "score": 79,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 3,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 15,
+      "channels": [
+        "AI Radar",
+        "XNews",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+          "url": "https://www.qbitai.com/2026/12/519301.html",
+          "source": "量子位",
+          "published": "2026-12-24T09:07:01.000Z"
+        },
+        {
+          "title": "伯克利物理教授用Claude造暗物质探测器：36万行代码把1亿美元预算砍半，也抓出模型偷偷加「12米天花板」的坑",
+          "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+          "source": "XNews",
+          "published": "2026-12-22T00:00:00.000Z"
         }
       ]
     }
