@@ -3,9 +3,44 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-24T07:30:13+00:00",
-  "count": 98,
+  "synced_at": "2026-12-25T07:44:36+00:00",
+  "count": 100,
   "articles": [
+    {
+      "id": "ethan-mollick-machines-built-in-sleep",
+      "date": "2026-12-25",
+      "title": "睡一觉醒来，Opus 5.6 帮沃顿教授造出黄铜齿轮大模型、8.7 万行纯代码电影和 5327 项职业测评",
+      "summary": "伊桑·莫利克实测 Claude Opus 5.6 与 GPT-6.3 Astra 一周后的完整复盘：从纯代码 49 分钟恐怖片、245GB 英国企业实证论文到覆盖 806 种职业的 O*NET 能力地图，以及为什么「AI 自己做判断」正在改写专家的护城河。",
+      "original_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "xnews_url": "https://xnews.qiaomu.ai/a/ethan-mollick-machines-built-in-sleep",
+      "tags": [
+        "Ethan Mollick",
+        "Claude Opus 5.6",
+        "GPT-6.3 Astra",
+        "AI Agents",
+        "未来工作"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-oss-scanner-results",
+      "date": "2026-12-25",
+      "title": "Anthropic 免费帮 594 个开源项目扫出 8.5 万个漏洞：AI 写的补丁，引入新 Bug 的概率只有人类维护者的四分之一",
+      "summary": "Anthropic 前沿红队（含 Nicholas Carlini）公开 OSS Scanner 上线两个月的真实账单：870 万美元 API 成本、21337 个已修复问题、99% 的高危真实率，以及一段人类专家曾认为「不可利用」的 OpenBSD 内核提权实测。",
+      "original_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-oss-scanner-results",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "OSS Scanner",
+        "开源安全",
+        "AI安全",
+        "漏洞修复"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "boris-cherny-how-i-use-claude-code",
       "date": "2026-12-23",
