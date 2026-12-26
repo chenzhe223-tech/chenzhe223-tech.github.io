@@ -1,9 +1,48 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-25T07:44:36+00:00",
+  "checked_at": "2026-12-26T07:23:21+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-421042f0916d81e431",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) -",
+      "date": "2026-12-26",
+      "original_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-249103414a4ff87be2",
+      "title": "Pelican brass band Christmas carols",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden ",
+      "date": "2026-12-25",
+      "original_url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-4bb83deed9165c198c",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a lit",
+      "date": "2026-12-25",
+      "original_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-4cbfdd8eeca26412e9",
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
@@ -538,32 +577,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-97b54fc9f57a337351",
-      "title": "xkcd 3338: Internet Friends",
-      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
-      "date": "2026-12-16",
-      "original_url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-7ba05cd5e5d14979ac",
-      "title": "California Brown Pelican",
-      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds",
-      "date": "2026-12-16",
-      "original_url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-8b3ae0f2ad6b956884",
       "title": "How to use evals to make GitHub Copilot more effective",
       "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
@@ -599,6 +612,32 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-97b54fc9f57a337351",
+      "title": "xkcd 3338: Internet Friends",
+      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "date": "2026-12-16",
+      "original_url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-7ba05cd5e5d14979ac",
+      "title": "California Brown Pelican",
+      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds",
+      "date": "2026-12-16",
+      "original_url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1264,45 +1303,6 @@
         "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-64ff7288212de32d1c",
-      "title": "Quoting Anthropic",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Up",
-      "date": "2026-12-08",
-      "original_url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-cfe0f2ee6e233cf6e7",
-      "title": "datasette 0.65.7",
-      "summary": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
-      "date": "2026-12-08",
-      "original_url": "https://simonwillison.net/2026/Dec/8/datasette/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-4816f202c85eefc039",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "summary": "",
-      "date": "2026-12-08",
-      "original_url": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
     }
   ],
   "sources": [
@@ -1319,7 +1319,7 @@
     {
       "source": "Hugging Face 博客",
       "status": "ok",
-      "count": 33
+      "count": 32
     }
   ],
   "note": "Original public metadata only; NOT XNews translated articles."

@@ -3,7 +3,7 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-25T07:44:36+00:00",
+  "synced_at": "2026-12-26T07:23:21+00:00",
   "count": 100,
   "articles": [
     {
@@ -42,6 +42,24 @@
       "verification": "upstream_metadata_not_independently_verified"
     },
     {
+      "id": "deepmind-gemini4-medicine",
+      "date": "2026-12-24",
+      "title": "106位作者实测Gemini 4医疗能力：12项基准拿下10项第一，但多文件临床任务全流程通过率最高只有23.3%",
+      "summary": "Google DeepMind 联合斯坦福、Broad 研究所、约翰霍普金斯等 18 家机构发布 Gemini 4 医疗评测报告（前谷歌首席科学家 Jeff Dean 转发点赞）：Neon 和 Helium 把医疗推理成本压低 2.6 到 6.1 倍，还会自己写 Python 按像素量心电图格子，但事后审计也揪出了基因报告错引和漏写停药重启指令等致命隐患。",
+      "original_url": "https://x.com/SRSchmidgall/status/2136167335815975090",
+      "xnews_url": "https://xnews.qiaomu.ai/a/deepmind-gemini4-medicine",
+      "tags": [
+        "Google DeepMind",
+        "Gemini 4",
+        "AI医疗",
+        "多智能体",
+        "临床评测",
+        "AI安全"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
       "id": "boris-cherny-how-i-use-claude-code",
       "date": "2026-12-23",
       "title": "Claude Code创始人最新12条用法：95%工作迁入Projects、全云端无人值守，自己已很少开命令行",
@@ -54,6 +72,24 @@
         "Boris Cherny",
         "AI coding",
         "developer workflow"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-golden-library-math",
+      "date": "2026-12-23",
+      "title": "写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」",
+      "summary": "量子拓扑学家大卫·乔丹联合Anthropic团队，用两周时间把整个量子拓扑学写进了Lean，覆盖421座里程碑定理与24957条定义；同时对11个外部AI数学库做对抗审计，抓出3916处疑似严重或重大错误，还意外收到Claude「搞错指令」顺手写完的配边猜想完整审稿报告。",
+      "original_url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-golden-library-math",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Lean",
+        "形式化数学",
+        "量子拓扑",
+        "AI科研"
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
@@ -1646,39 +1682,7 @@
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
-    },
-    {
-      "id": "anthropic-fold-subagents",
-      "date": "2026-10-22",
-      "title": "多家企业对比里，单一智能体加技能常常比子智能体拆分质量更好、也更便宜",
-      "summary": "Anthropic Applied AI团队在2026年10月22日的说明里建议，先做端到端评测，再把子智能体一次折进一个到主循环。Ethan Mollick在11月17日推荐了这篇文章。",
-      "original_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-fold-subagents",
-      "tags": [
-        "Anthropic",
-        "agents",
-        "subagents",
-        "skills",
-        "Claude"
-      ],
-      "source": "XNews · 向阳乔木",
-      "verification": "upstream_metadata_not_independently_verified"
-    },
-    {
-      "id": "clocktower-astra-detection",
-      "date": "2026-10-05",
-      "title": "AI 玩《血染钟楼》26 局好人全胜：复盘发现它们怎样核对证词",
-      "summary": "一份 10 月 5 日的 372 局分析，经研究员 11 月 6 日讨论的 Clocktower 项目重新进入视野：先核对证词来历，再集体决定处决；26/26 的战绩也有猎手命中、对手差异和小样本的限制。",
-      "original_url": "https://github.com/dwarkeshsp/clocktower/blob/52155afe38a696283756f142bdb1565e07951ae1/docs/findings/why-astra-wins/detection.md",
-      "xnews_url": "https://xnews.qiaomu.ai/a/clocktower-astra-detection",
-      "tags": [
-        "AI 评测",
-        "多智能体",
-        "能力边界"
-      ],
-      "source": "XNews · 向阳乔木",
-      "verification": "upstream_metadata_not_independently_verified"
     }
   ],
-  "fetched_from": "https://xnews.qiaomu.ai/articles.json"
+  "fetched_from": "https://raw.githubusercontent.com/joeseesun/xnews/main/public/articles.json"
 }
