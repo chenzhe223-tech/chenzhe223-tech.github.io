@@ -1,80 +1,80 @@
 {
-  "report_date": "2026-12-26",
-  "poster": "radar/posters/2026-12-26.png",
+  "report_date": "2026-12-27",
+  "poster": "radar/posters/2026-12-27.png",
   "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
   "news_count": 5,
   "news_urls": [
-    "https://www.ithome.com/1/047/790.htm",
-    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mYzRodmtqQUVFM2NaRXNreVRaYXRZOFpDYWZac1RVX0hvVkdOcmxWaGUyd0lCX2h2MUE3WFByLWlzNWI5RjI0eG1PVWdIZ09YTVdRTHNESXZHeUZaZFpaU1RKVV85UQ?oc=5",
-    "https://www.oschina.net/news/504505"
+    "https://www.ithome.com/1/048/119.htm",
+    "https://www.ithome.com/1/048/097.htm",
+    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "https://www.qbitai.com/2026/12/519626.html",
+    "https://www.ithome.com/1/048/078.htm"
   ],
   "news_titles": [
-    "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
-    "Rabbit R1 借 OS3 软件大改迎来“重生”",
-    "2026年，AI研究者“节奏性离职”成为现象",
-    "港股AI双雄年内市值过山车：智谱与MiniMax高点回撤逾八成 重定价看什么？",
-    "DooTask v1.13.0 发布：支持 MCP 调用应用能力，新增权限隔离的 AI 员工与文档对比审阅"
+    "前10个月全国上线微短剧近55万部，AI剧占比超94%",
+    "优必选工业人形机器人累计下线突破5000台",
+    "研究发现：用户反驳时AI聊天机器人会放弃安全的医疗建议",
+    "DeepSeek开放图片搜索API，报道称每千次调用5元",
+    "比亚迪天神之眼C搭载车辆超300万辆，消息称将迎OTA大升级"
   ],
   "news_image_evidence": [
     {
-      "story_url": "https://www.ithome.com/1/047/790.htm",
-      "image_source": "IT之家",
-      "image_match_status": "feed_image",
-      "image_sha256": "77e37369733e089f47117a00ca5a79a18795f2be2cac45c75e53ef30db4b7b4a",
-      "rendered_image_sha256": "77e37369733e089f47117a00ca5a79a18795f2be2cac45c75e53ef30db4b7b4a",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "image_source": "The Verge AI",
-      "image_match_status": "article_image",
-      "image_sha256": "9aa815de69a0f91b511490f34e692359b2240a0c59595920a1847e0df164979a",
-      "rendered_image_sha256": "9aa815de69a0f91b511490f34e692359b2240a0c59595920a1847e0df164979a",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "image_source": "TechCrunch AI",
-      "image_match_status": "article_image",
-      "image_sha256": "8928d3b3c9a42f620f4735ac42415f9f68eedbe7fbfc9e2697c38c044cc84a3e",
-      "rendered_image_sha256": "8928d3b3c9a42f620f4735ac42415f9f68eedbe7fbfc9e2697c38c044cc84a3e",
-      "rendered_visual_type": "verified_photo",
-      "label_required": false,
-      "label_applied": false,
-      "label": null
-    },
-    {
-      "story_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mYzRodmtqQUVFM2NaRXNreVRaYXRZOFpDYWZac1RVX0hvVkdOcmxWaGUyd0lCX2h2MUE3WFByLWlzNWI5RjI0eG1PVWdIZ09YTVdRTHNESXZHeUZaZFpaU1RKVV85UQ?oc=5",
-      "image_source": "Wikimedia Commons headline-matched image",
-      "image_match_status": "searched_image",
-      "image_sha256": "7bef740e918bde81a3e4705c9a7e263c33651ed09ae259f15d574b9957c93a5c",
-      "rendered_image_sha256": "7bef740e918bde81a3e4705c9a7e263c33651ed09ae259f15d574b9957c93a5c",
-      "rendered_visual_type": "verified_photo",
-      "label_required": true,
-      "label_applied": true,
-      "label": "主题配图 · 非新闻现场"
-    },
-    {
-      "story_url": "https://www.oschina.net/news/504505",
+      "story_url": "https://www.ithome.com/1/048/119.htm",
       "image_source": "Unsplash topic illustration",
       "image_match_status": "thematic_fallback",
-      "image_sha256": "bb4e4514997f4f26b0f58c66fee061ee15d91b2c995afaf155b0935f82271aa0",
+      "image_sha256": "eb3a02157b69b61c570de0f0cc02a0606ab28ced05e94d81918e7b36d3c007d8",
       "rendered_image_sha256": "979ef838e203b794a2f314bbf1b3f114a7efb9e9fd8dcb1e93c869cef78e191c",
       "rendered_visual_type": "info_card",
       "label_required": true,
       "label_applied": true,
       "label": "主题配图 · 非新闻现场"
+    },
+    {
+      "story_url": "https://www.ithome.com/1/048/097.htm",
+      "image_source": "IT之家",
+      "image_match_status": "feed_image",
+      "image_sha256": "cc06e121c52dc5701fe6624e85281ee338d1069b67dcca0d0cd1221efd3d3f2b",
+      "rendered_image_sha256": "cc06e121c52dc5701fe6624e85281ee338d1069b67dcca0d0cd1221efd3d3f2b",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "image_source": "TechCrunch AI",
+      "image_match_status": "article_image",
+      "image_sha256": "00bf5272cc5a3ef298834d697329f1f5c1f55275f882d0d5a96ca0d94443da15",
+      "rendered_image_sha256": "00bf5272cc5a3ef298834d697329f1f5c1f55275f882d0d5a96ca0d94443da15",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.qbitai.com/2026/12/519626.html",
+      "image_source": "Unsplash topic illustration",
+      "image_match_status": "thematic_fallback",
+      "image_sha256": "c7d3d4d0e2ceb103d62461601523cca6fa062063b26a64fb75113bb616e918e4",
+      "rendered_image_sha256": "979ef838e203b794a2f314bbf1b3f114a7efb9e9fd8dcb1e93c869cef78e191c",
+      "rendered_visual_type": "info_card",
+      "label_required": true,
+      "label_applied": true,
+      "label": "主题配图 · 非新闻现场"
+    },
+    {
+      "story_url": "https://www.ithome.com/1/048/078.htm",
+      "image_source": "IT之家",
+      "image_match_status": "feed_image",
+      "image_sha256": "48a8ad0403e3ab3889e62ac7ba02cec8e9d51fabb171509c65b1892ab149ee01",
+      "rendered_image_sha256": "48a8ad0403e3ab3889e62ac7ba02cec8e9d51fabb171509c65b1892ab149ee01",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
     }
   ],
-  "skill": "sickn33/agentic-awesome-skills",
+  "skill": "tt-a1i/archify",
   "design": "mountain-editorial",
   "format": "PNG",
   "canvas": [
@@ -132,7 +132,7 @@
       "y": 557,
       "width": 1100,
       "height": 92,
-      "actual_width": 1093.7,
+      "actual_width": 1078.1,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -143,7 +143,7 @@
       "y": 651,
       "width": 1090,
       "height": 22,
-      "actual_width": 867.5,
+      "actual_width": 862.9,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -154,7 +154,7 @@
       "y": 817,
       "width": 206,
       "height": 66,
-      "actual_width": 192.0,
+      "actual_width": 200.5,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -164,9 +164,9 @@
       "x": 48,
       "y": 889,
       "width": 206,
-      "height": 18,
-      "actual_width": 154.7,
-      "line_count": 1,
+      "height": 72,
+      "actual_width": 205.2,
+      "line_count": 4,
       "truncated": false,
       "overflow": false
     },
@@ -176,7 +176,7 @@
       "y": 968,
       "width": 206,
       "height": 51,
-      "actual_width": 195.0,
+      "actual_width": 194.2,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -187,7 +187,7 @@
       "y": 817,
       "width": 206,
       "height": 44,
-      "actual_width": 195.9,
+      "actual_width": 198.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -197,9 +197,9 @@
       "x": 271,
       "y": 889,
       "width": 206,
-      "height": 72,
-      "actual_width": 205.0,
-      "line_count": 4,
+      "height": 54,
+      "actual_width": 196.0,
+      "line_count": 3,
       "truncated": false,
       "overflow": false
     },
@@ -209,7 +209,7 @@
       "y": 968,
       "width": 206,
       "height": 51,
-      "actual_width": 202.2,
+      "actual_width": 195.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -219,9 +219,9 @@
       "x": 494,
       "y": 817,
       "width": 206,
-      "height": 44,
-      "actual_width": 200.5,
-      "line_count": 2,
+      "height": 66,
+      "actual_width": 198.0,
+      "line_count": 3,
       "truncated": false,
       "overflow": false
     },
@@ -230,9 +230,9 @@
       "x": 494,
       "y": 889,
       "width": 206,
-      "height": 18,
-      "actual_width": 64.9,
-      "line_count": 1,
+      "height": 72,
+      "actual_width": 201.2,
+      "line_count": 4,
       "truncated": false,
       "overflow": false
     },
@@ -242,7 +242,7 @@
       "y": 968,
       "width": 206,
       "height": 34,
-      "actual_width": 200.9,
+      "actual_width": 195.0,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -253,7 +253,7 @@
       "y": 817,
       "width": 206,
       "height": 66,
-      "actual_width": 191.0,
+      "actual_width": 198.6,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -264,7 +264,7 @@
       "y": 889,
       "width": 206,
       "height": 72,
-      "actual_width": 202.4,
+      "actual_width": 203.3,
       "line_count": 4,
       "truncated": false,
       "overflow": false
@@ -274,9 +274,9 @@
       "x": 717,
       "y": 968,
       "width": 206,
-      "height": 51,
-      "actual_width": 200.9,
-      "line_count": 3,
+      "height": 34,
+      "actual_width": 201.8,
+      "line_count": 2,
       "truncated": false,
       "overflow": false
     },
@@ -286,7 +286,7 @@
       "y": 817,
       "width": 206,
       "height": 66,
-      "actual_width": 200.3,
+      "actual_width": 191.8,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -308,7 +308,7 @@
       "y": 968,
       "width": 206,
       "height": 51,
-      "actual_width": 202.4,
+      "actual_width": 195.0,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -319,7 +319,7 @@
       "y": 1305,
       "width": 650,
       "height": 46,
-      "actual_width": 649.7,
+      "actual_width": 644.8,
       "line_count": 2,
       "truncated": false,
       "overflow": false
@@ -330,7 +330,7 @@
       "y": 1362,
       "width": 780,
       "height": 17,
-      "actual_width": 602.0,
+      "actual_width": 601.1,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -341,7 +341,7 @@
       "y": 1490,
       "width": 555,
       "height": 30,
-      "actual_width": 351.4,
+      "actual_width": 144.3,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -352,7 +352,7 @@
       "y": 1554,
       "width": 565,
       "height": 57,
-      "actual_width": 561.2,
+      "actual_width": 559.3,
       "line_count": 3,
       "truncated": false,
       "overflow": false
@@ -363,7 +363,7 @@
       "y": 1628,
       "width": 565,
       "height": 14,
-      "actual_width": 339.7,
+      "actual_width": 376.5,
       "line_count": 1,
       "truncated": false,
       "overflow": false
@@ -372,9 +372,9 @@
   "design_variant": "mountain-editorial",
   "iso_year": 2026,
   "iso_week": 52,
-  "iso_weekday": 6,
+  "iso_weekday": 7,
   "style_cycle_index": 51,
   "style_cycle": "ISO-WEEK-ALTERNATING-V1",
   "template_version": "2.4.0",
-  "generated_at": "2026-12-26T10:35:38.133646+08:00"
+  "generated_at": "2026-12-27T15:23:01.680348+08:00"
 }
