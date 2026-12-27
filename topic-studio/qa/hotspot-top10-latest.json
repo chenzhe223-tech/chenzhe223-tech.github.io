@@ -1,42 +1,42 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-26T07:50:38+00:00",
-  "generated_at": "2026-12-26T07:50:44.926Z",
+  "source_synced_at": "2026-12-27T07:49:28+00:00",
+  "generated_at": "2026-12-27T07:49:32.981Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 196,
+  "available_sources": 193,
   "recommendations": [
     {
       "rank": 1,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 97,
+      "id": "enterprise",
+      "name": "AI 进入传统企业与专业行业",
+      "score": 98,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 24,
-        "observableDiscussion": 15,
-        "readerFit": 18,
+        "channelCoverage": 23,
+        "observableDiscussion": 16,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 13,
+      "evidenceCount": 6,
       "channels": [
-        "GitHub Search",
-        "Hacker News",
         "XNews",
-        "AI Radar"
+        "AI Radar",
+        "Hacker News",
+        "GitHub Search"
       ],
       "exampleSources": [
         {
-          "title": "zaserbinomk/image-generation",
-          "url": "https://github.com/zaserbinomk/image-generation",
-          "source": "GitHub public repositories",
-          "published": "2026-12-20T21:00:09.000Z"
+          "title": "106位作者实测Gemini 4医疗能力：12项基准拿下10项第一，但多文件临床任务全流程通过率最高只有23.3%",
+          "url": "https://x.com/SRSchmidgall/status/2136167335815975090",
+          "source": "XNews",
+          "published": "2026-12-24T00:00:00.000Z"
         },
         {
-          "title": "gmidave/ai-motion-studio",
-          "url": "https://github.com/gmidave/ai-motion-studio",
-          "source": "GitHub public repositories",
-          "published": "2026-12-17T21:32:42.000Z"
+          "title": "研究发现：用户反驳时AI聊天机器人会放弃安全的医疗建议",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "source": "TechCrunch AI",
+          "published": "2026-12-26T18:25:12.000Z"
         }
       ]
     },
@@ -52,11 +52,11 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 9,
+      "evidenceCount": 8,
       "channels": [
         "XNews",
-        "Hacker News",
         "AI Radar",
+        "Hacker News",
         "GitHub Search"
       ],
       "exampleSources": [
@@ -78,147 +78,116 @@
       "rank": 3,
       "id": "coding",
       "name": "AI 编程与真实应用交付",
-      "score": 92,
+      "score": 95,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
+        "channelCoverage": 24,
         "observableDiscussion": 12,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 49,
+      "evidenceCount": 55,
       "channels": [
+        "AI Radar",
         "XNews",
         "Hacker News",
         "GitHub Search"
       ],
       "exampleSources": [
         {
+          "title": "2026年最佳AI代码审查工具：Cubic、Copilot、CodeRabbit、Qodo等",
+          "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools",
+          "source": "MarkTechPost",
+          "published": "2026-12-27T06:28:19.000Z"
+        },
+        {
           "title": "Claude Code创始人最新12条用法：95%工作迁入Projects、全云端无人值守，自己已很少开命令行",
           "url": "https://x.com/bcherny/status/2135821781680509089",
           "source": "XNews",
           "published": "2026-12-23T00:00:00.000Z"
-        },
-        {
-          "title": "Claude Code创始人鲍里斯·切尔尼：软件奇点已至，写代码比做规划更快了",
-          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-          "source": "XNews",
-          "published": "2026-12-21T00:00:00.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 92,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 91,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 18,
         "observableDiscussion": 15,
-        "readerFit": 19,
+        "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 32,
+      "evidenceCount": 14,
       "channels": [
-        "XNews",
+        "GitHub Search",
         "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Anthropic 免费帮 594 个开源项目扫出 8.5 万个漏洞：AI 写的补丁，引入新 Bug 的概率只有人类维护者的四分之一",
-          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-          "source": "XNews",
-          "published": "2026-12-25T00:00:00.000Z"
+          "title": "zaserbinomk/image-generation",
+          "url": "https://github.com/zaserbinomk/image-generation",
+          "source": "GitHub public repositories",
+          "published": "2026-12-20T21:00:09.000Z"
         },
         {
-          "title": "Vrakhir – open-source AI-agent-first Yoast alternative written in Blood",
-          "url": "https://github.com/sergiotapia/vrakhir",
-          "source": "Hacker News",
-          "published": "2026-12-26T05:04:42.000Z"
+          "title": "gmidave/ai-motion-studio",
+          "url": "https://github.com/gmidave/ai-motion-studio",
+          "source": "GitHub public repositories",
+          "published": "2026-12-17T21:32:42.000Z"
         }
       ]
     },
     {
       "rank": 5,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 83,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 3,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 64,
-      "channels": [
-        "XNews",
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
-          "url": "https://www.anthropic.com/institute/scaling-agents",
-          "source": "XNews",
-          "published": "2026-12-15T00:00:00.000Z"
-        },
-        {
-          "title": "Real-time security oversight for autonomous AI agents",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-          "source": "Hacker News",
-          "published": "2026-12-24T22:29:05.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "id": "skills",
       "name": "Skill 与 AI 工具技能化",
-      "score": 83,
+      "score": 91,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 18,
-        "observableDiscussion": 6,
+        "observableDiscussion": 14,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 15,
+      "evidenceCount": 13,
       "channels": [
         "AI Radar",
         "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "我如何构建并发布 Datasette 插件（Datasette 降临节日历第25天）",
-          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
-          "source": "Simon Willison",
-          "published": "2026-12-25T11:31:54.000Z"
+          "title": "kesslernity/awesome-copilot-cowork-skills",
+          "url": "https://github.com/kesslernity/awesome-copilot-cowork-skills",
+          "source": "GitHub Skills",
+          "published": "2026-12-27T02:32:08.000Z"
         },
         {
-          "title": "sickn33/agentic-awesome-skills",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "title": "SillyToolValley/game-ux-ui-skill",
+          "url": "https://github.com/SillyToolValley/game-ux-ui-skill",
           "source": "GitHub Skills",
-          "published": "2026-12-26T02:23:07.000Z"
+          "published": "2026-12-26T08:13:15.000Z"
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "safety",
       "name": "AI 安全、隐私与可靠性",
-      "score": 81,
+      "score": 87,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 5,
+        "channelCoverage": 21,
+        "observableDiscussion": 8,
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 18,
+      "evidenceCount": 17,
       "channels": [
         "XNews",
+        "AI Radar",
         "Hacker News"
       ],
       "exampleSources": [
@@ -237,85 +206,22 @@
       ]
     },
     {
-      "rank": 8,
-      "id": "memory",
-      "name": "Agent 记忆、检索和知识管理",
-      "score": 80,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 16,
-        "observableDiscussion": 5,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 5,
-      "channels": [
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support",
-          "url": "https://github.com/jillesvangurp/local-rag",
-          "source": "Hacker News",
-          "published": "2026-12-25T12:26:51.000Z"
-        },
-        {
-          "title": "Show HN: Stylus – agentic vector graphics editor",
-          "url": "https://stylus.dev",
-          "source": "Hacker News",
-          "published": "2026-12-24T16:58:31.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "research",
-      "name": "AI 科研与可验证发现",
-      "score": 77,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 4,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 15,
-      "channels": [
-        "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "伯克利物理教授用Claude造暗物质探测器：36万行代码把1亿美元预算砍半，也抓出模型偷偷加「12米天花板」的坑",
-          "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-          "source": "XNews",
-          "published": "2026-12-22T00:00:00.000Z"
-        },
-        {
-          "title": "数千个 Claude 智能体两个月挖出数万条生物学线索，Anthropic 拿出 1 亿美元请全球实验室做验证",
-          "url": "https://www.anthropic.com/conjectures",
-          "source": "XNews",
-          "published": "2026-12-17T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 7,
       "id": "infrastructure",
       "name": "AI 算力、芯片与使用成本",
-      "score": 77,
+      "score": 86,
       "editorial_breakdown": {
-        "freshness": 28,
-        "channelCoverage": 18,
-        "observableDiscussion": 3,
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 7,
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 10,
+      "evidenceCount": 13,
       "channels": [
         "XNews",
-        "Hacker News"
+        "Hacker News",
+        "AI Radar"
       ],
       "exampleSources": [
         {
@@ -325,10 +231,108 @@
           "published": "2026-12-18T00:00:00.000Z"
         },
         {
-          "title": "Show HN: InfiniteGPU – Open-source AI compute network running HuggingFace models",
-          "url": "https://github.com/Scalerize/InfiniteGpu",
+          "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+          "url": "https://github.com/MuhammadSadiyev/zllm",
           "source": "Hacker News",
-          "published": "2026-12-23T11:31:35.000Z"
+          "published": "2026-12-26T20:11:08.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 83,
+      "editorial_breakdown": {
+        "freshness": 28,
+        "channelCoverage": 21,
+        "observableDiscussion": 5,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 58,
+      "channels": [
+        "XNews",
+        "Hacker News",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "到10月，Anthropic的智能体一个下午能完成的工作量，相当于它们3月整月的量",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "source": "XNews",
+          "published": "2026-12-15T00:00:00.000Z"
+        },
+        {
+          "title": "Does your AI agent need a memory product? I checked 124 agents",
+          "url": "https://medium.com/@sankeerthan.kasilingam/does-your-ai-agent-need-a-memory-product-i-checked-124-agents-e225ed5e649f",
+          "source": "Hacker News",
+          "published": "2026-12-26T20:31:57.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 80,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 3,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 32,
+      "channels": [
+        "XNews",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "Anthropic 免费帮 594 个开源项目扫出 8.5 万个漏洞：AI 写的补丁，引入新 Bug 的概率只有人类维护者的四分之一",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "source": "XNews",
+          "published": "2026-12-25T00:00:00.000Z"
+        },
+        {
+          "title": "Show HN: DeepTrainer – An open-source framework for experimental AI research",
+          "url": "https://deeptrainer.com",
+          "source": "Hacker News",
+          "published": "2026-12-27T07:16:46.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "education",
+      "name": "普通人的 AI 学习方法",
+      "score": 76,
+      "editorial_breakdown": {
+        "freshness": 28,
+        "channelCoverage": 18,
+        "observableDiscussion": 1,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 4,
+      "channels": [
+        "Hacker News",
+        "AI Radar",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: Every Sign Counts: Teaching AI to Recognize Indian Sign Language",
+          "url": "https://vrroom.github.io/everysigncounts",
+          "source": "Hacker News",
+          "published": "2026-12-26T17:28:13.000Z"
+        },
+        {
+          "title": "从决策模型到世界模型：2026年20大AI技术",
+          "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026",
+          "source": "MarkTechPost",
+          "published": "2026-12-26T11:16:24.000Z"
         }
       ]
     }
