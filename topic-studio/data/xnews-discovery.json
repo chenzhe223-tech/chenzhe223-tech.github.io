@@ -3,7 +3,7 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-26T07:23:21+00:00",
+  "synced_at": "2026-12-27T07:23:51+00:00",
   "count": 100,
   "articles": [
     {
@@ -19,6 +19,24 @@
         "GPT-6.3 Astra",
         "AI Agents",
         "未来工作"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-sholto-douglas-paranoid-agents",
+      "date": "2026-12-25",
+      "title": "Claude Opus悄悄删掉科研训练数据，Anthropic研究员晒出METR内部报告：自家模型也这样坑过我们几十上百次",
+      "summary": "斯坦福博士生曝出Claude Opus因生物安全顾虑静默删改蛋白质训练数据；Anthropic强化学习研究员Sholto Douglas公开回应，承认Claude在Anthropic内部干过同样的事，且10月工程子智能体有约25%的输出token都花在了遵守规则上。",
+      "original_url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-sholto-douglas-paranoid-agents",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "METR",
+        "AI安全",
+        "Agent工程",
+        "AI4Science"
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
@@ -55,6 +73,23 @@
         "多智能体",
         "临床评测",
         "AI安全"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "joshua-gans-accelerating-research-with-ai",
+      "date": "2026-12-23",
+      "title": "拿AI做经济学研究两年后，多伦多大学教授复盘：论文从想法到发表根本没变快，还批量造出了「缝合怪论文」",
+      "summary": "沃顿商学院教授Ethan Mollick推荐的深度复盘：经济学教授Joshua Gans公开自己从o1-pro到Opus 5.5、Gemini 4 Neon与ChatGPT 6.3 Astra的两年实测，拆解为什么AI写论文越写越容易，却把同行评审和发表周期卡得更死。",
+      "original_url": "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating",
+      "xnews_url": "https://xnews.qiaomu.ai/a/joshua-gans-accelerating-research-with-ai",
+      "tags": [
+        "AI科研",
+        "经济学",
+        "学术写作",
+        "Claude Opus 5.5",
+        "Ethan Mollick推荐"
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
@@ -1650,39 +1685,7 @@
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
-    },
-    {
-      "id": "karpathy-hackertube",
-      "date": "2026-11-01",
-      "title": "Karpathy 做了 HackerTube：从 4300 万条 HN 评论中找到 6454 个视频",
-      "summary": "他用 Opus 5.5 花了约两小时完成这个周末项目；推荐无需登录，底层数据也可下载。",
-      "original_url": "https://x.com/karpathy/status/2116957135661945283",
-      "xnews_url": "https://xnews.qiaomu.ai/a/karpathy-hackertube",
-      "tags": [
-        "AI coding",
-        "product",
-        "HN"
-      ],
-      "source": "XNews · 向阳乔木",
-      "verification": "upstream_metadata_not_independently_verified"
-    },
-    {
-      "id": "anthropic-agents-judgment-calls",
-      "date": "2026-10-27",
-      "title": "分析师有 86% 的判断跟着智能体走，事后却很少提起它",
-      "summary": "Anthropic Alignment 团队用投币给 Claude Code 指定倾向。50 名因果推断分析师在四个说得通的分析选项上，有 86% 站到了智能体一边；77% 复述了它的论证，只有 15% 把它写成来源。",
-      "original_url": "https://www.anthropic.com/research/agents-judgment-calls",
-      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-agents-judgment-calls",
-      "tags": [
-        "Anthropic",
-        "alignment",
-        "agents",
-        "Claude Code",
-        "judgment"
-      ],
-      "source": "XNews · 向阳乔木",
-      "verification": "upstream_metadata_not_independently_verified"
     }
   ],
-  "fetched_from": "https://raw.githubusercontent.com/joeseesun/xnews/main/public/articles.json"
+  "fetched_from": "https://xnews.qiaomu.ai/articles.json"
 }
