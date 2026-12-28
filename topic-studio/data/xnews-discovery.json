@@ -3,9 +3,25 @@
   "source": "XNews (joeseesun/xnews)",
   "source_index": "https://xnews.qiaomu.ai/articles.json",
   "license_note": "MIT source code; editorial content is attributed and only short metadata excerpts are displayed",
-  "synced_at": "2026-12-27T07:23:51+00:00",
+  "synced_at": "2026-12-28T08:19:30+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "armin-ronacher-endings-and-beginnings",
+      "date": "2026-12-27",
+      "title": "三个月手搓Python、JS、路由器固件和自制系统后，Flask作者摊牌：我年初彻底看错了，代码已不再是给人看的",
+      "summary": "西蒙·威利森力推阿尔明·罗纳赫2026年终长文：人类正退出开发循环，智能体原生语言和150万行两月速成项目正在逼近，开源老兵不该集体离场。",
+      "original_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "xnews_url": "https://xnews.qiaomu.ai/a/armin-ronacher-endings-and-beginnings",
+      "tags": [
+        "智能体工程",
+        "开源社区",
+        "编程语言",
+        "软件工程"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
     {
       "id": "ethan-mollick-machines-built-in-sleep",
       "date": "2026-12-25",
@@ -191,6 +207,22 @@
         "Anthropic",
         "递归自我改进",
         "AI治理"
+      ],
+      "source": "XNews · 向阳乔木",
+      "verification": "upstream_metadata_not_independently_verified"
+    },
+    {
+      "id": "anthropic-how-ai-is-changing-ai-research",
+      "date": "2026-12-21",
+      "title": "研究员日耗2.3万美元、主代码库96.4%由AI撰写：Anthropic公开2026内部研发全量数据",
+      "summary": "Anthropic首度全面披露内部AI研发遥测：中位数研究员智能体开销暴涨百倍、代码行数增146倍，但审批权仅放开19%，风险缓解人力被迫拉涨191%。",
+      "original_url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "xnews_url": "https://xnews.qiaomu.ai/a/anthropic-how-ai-is-changing-ai-research",
+      "tags": [
+        "Anthropic",
+        "AI研发",
+        "AI安全",
+        "智能体"
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
@@ -1652,36 +1684,6 @@
         "indie",
         "cost",
         "Claude"
-      ],
-      "source": "XNews · 向阳乔木",
-      "verification": "upstream_metadata_not_independently_verified"
-    },
-    {
-      "id": "amasad-managed-cloud-agents",
-      "date": "2026-11-03",
-      "title": "Amjad：让受管云环境成为 AI Agent 的默认运行方式",
-      "summary": "Replit 建议把凭证、权限、网络和生产变更置于 Agent 控制之外，同时强调云托管本身不等于安全。",
-      "original_url": "https://x.com/amasad/status/2117504072416890937",
-      "xnews_url": "https://xnews.qiaomu.ai/a/amasad-managed-cloud-agents",
-      "tags": [
-        "security",
-        "enterprise",
-        "Replit"
-      ],
-      "source": "XNews · 向阳乔木",
-      "verification": "upstream_metadata_not_independently_verified"
-    },
-    {
-      "id": "levelsio-bf1942-web",
-      "date": "2026-11-02",
-      "title": "Levelsio 用 Claude Code 将《战地 1942》试玩版移植到浏览器",
-      "summary": "他介绍了从 x86 反汇编、翻译成 C，到编译为 WebAssembly 和接入多人服务器的过程。",
-      "original_url": "https://x.com/levelsio/status/2117374984192512391",
-      "xnews_url": "https://xnews.qiaomu.ai/a/levelsio-bf1942-web",
-      "tags": [
-        "Claude",
-        "game",
-        "WebAssembly"
       ],
       "source": "XNews · 向阳乔木",
       "verification": "upstream_metadata_not_independently_verified"
