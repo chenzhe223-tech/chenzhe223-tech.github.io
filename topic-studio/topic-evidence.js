@@ -6,12 +6,12 @@ window.InkEvidence=(()=>{
  const fields={claim:'原文事实或假设',value:'数值与单位（如有）',period:'时期或日期',region:'适用地区',scope:'统计对象与口径',url:'原始出处链接',limit:'限制或比较基期'};
  const sample={reader:'家里负责采购、核对账单的人',choice:'同等可用量下，哪种购买方式更划算？',proof:'同城同日同规格价签、实际用量、损耗与附加费',use:'可复算的单位成本对照表'};
  const price=/会员费|回本|比价|价差|更便宜|价格对比|大包装|会员到底值|划算/;
- const report=/成绩单|同比|环比|增长率|统计公报/;
+ const report=/成绩单|同比|环比|增长率|统计公报|年报|财报|季度报告/;
  const canonical=s=>{try{const u=new URL(s);if(!/^https?:$/.test(u.protocol)||u.username||u.password)return '';
  u.hash='';for(const k of [...u.searchParams.keys()])if(/^(utm_|spm$|from$)/i.test(k))u.searchParams.delete(k);
  u.searchParams.sort();return u.href.replace(/\/$/,'')}catch{return ''}};
  const rows=b=>Array.isArray(b?.facts)?b.facts.filter(f=>f&&typeof f==='object'):[];
- const active=t=>!!t?.brief||t?.column===series||report.test(t?.title)||price.test(t?.title);
+ const active=t=>!!t?.brief||t?.column===series||/时事|新闻|财经|科学研究|统计|发布会|海关|封关|实验结果/.test([t?.title,t?.column].join(' '))||report.test(t?.title)||price.test(t?.title);
  const label=t=>t.title+' '+(t.brief?.choice||'');
  function missing(t){
   if(!active(t))return [];
@@ -19,7 +19,10 @@ window.InkEvidence=(()=>{
   if(b.subject&&b.subject!==t.title)needs.push('标题已变更，请重新核对事实');
   const facts=rows(b).filter(f=>f.kind==='已核实');
   if(!facts.length)needs.push('至少一条有原始出处的已核实事实');
+  if(/来源冲突|数据冲突|说法不一/.test([b.open,...facts.map(f=>f.claim)].join(' ')))needs.push('先解决来源冲突，注明采用的统计口径');
   for(const f of facts){
+   if((f.claim||'').trim()===t.title||f.claim==='缺原文，先核查来源')needs.push(f.id+' 请填写原文事实，不能只用标题');
+   if(report.test(label(t))&&!/\d[\d.,]*\s*(?:[%％]|百分点|倍|[亿万千百元吨架人件户家项笔个辆艘]|美元|公里|平方米|公斤|次|箱|种|条|宗)/.test(f.value||''))needs.push(f.id+' 数值须带单位');
    const required=['claim','period','scope','limit'];
    if(report.test(label(t))||price.test(label(t)))required.push('value','region');
    for(const k of required)if(!f[k]||(k==='value'&&!/\d/.test(f[k])))needs.push(f.id+' '+fields[k]);
@@ -48,7 +51,8 @@ window.InkEvidence=(()=>{
  function apply(t,format,text,platform='',research=false){
   if(!active(t)||!['文章','视频','贴图'].includes(format))return text;
   const s=status(t),head=context(t);
-  const guard='先列事实和数据，再推论。每个数字标明事实编号和对应来源，假设须显式标注。禁止把发布量写成阅读量、把创作者写成读者、把样本写成全体。不得编造争论、实测或经历。';
+  const style=report.test(label(t))?'展示发布机构、时期和关键指标，先对比同口径数据，再说明影响与局限。':/航空|飞机|波音|空客/.test(t.title)?'实物辨识、型号对照、生活应用。':/建筑|住宅/.test(t.title)?'场地与年代、建筑细节、设计取舍、当代关联。':/研究|实验/.test(t.title)?'研究问题、样本、方法、结果与限制。':'先交代事件与出处，再说明实际影响和待核问题。';
+  const guard=style+(format==='贴图'?'封面主标题和发布标题各不超过20字符，独立核对。':'')+'先列事实和数据，再推论。每个数字标明事实编号和对应来源，假设须显式标注。禁止把发布量写成阅读量、把创作者写成读者、把样本写成全体。不得编造争论、实测或经历。';
   if(s!=='可制作'&&!research)return ['【'+s+' · '+format+' · '+platform+'】',JSON.stringify(t.title),head,
    '原始线索（未核验）：'+JSON.stringify([t.sourceUrl,t.summary,t.angle]),guard,
    '只输出查证清单，逐项列出需要查什么、原始来源和验证方法。不得生成成稿、海报或分镜。',...missing(t),

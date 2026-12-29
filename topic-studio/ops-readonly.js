@@ -24,18 +24,18 @@ function parse(d,now=Date.now()){
  const works=new Map;
  for(const r of d.rows){
  if(!r.id||!['累计','7天','30天'].includes(r.period)||!Array.isArray(r.v)||r.v.length!==13||!valid(r.date)||typeof r.title!=='string')throw Error('作品口径异常');
- const w=works.get(r.id)||{id:r.id,title:r.title,type:r.type,topic:classify(r),date:r.date,url:r.url};
+ const w=works.get(r.id)||{id:r.id,title:r.title,type:r.type,topic:classify(r),series:r.series||"未归档",date:r.date,url:r.url};
  if(w[r.period]||w.date!==r.date||w.type!==r.type)throw Error('作品编号或周期冲突');
  w[r.period]=r.v;works.set(r.id,w)
  }
  const items=[...works.values()].map(w=>{
  const a=w['累计'],s=w['7天'],m=w['30天'];
- return {...w,read:a?.[0],likes:a?.[7],shares:a?.[5],comments:a?.[8],ad:s?.[1],uv:m?.[0],add:m?.[3],save:m?.[6],share30:m?.[5],comment30:m?.[8],rpm:ratio(s?.[1],m?.[0]),per:ratio(m?.[3],m?.[0]),rate:ratio(m?.[6],m?.[0],100)}
+ return {...w,read:a?.[0],likes:a?.[7],shares:a?.[5],comments:a?.[8],ad:s?.[1],uv:m?.[0],add:m?.[3],save:m?.[6],share30:m?.[5],comment30:m?.[8],rpm:ratio(s?.[1],s?.[0]),per:ratio(m?.[3],m?.[0]),rate:ratio(m?.[6],m?.[0],100)}
  });
  const current=valid(live.date)&&live.date<=today&&num(live.total)?live.total:null;
  const goal=today<='2027-04-30'?501:1500,deadline=goal===501?'2027-04-30':'2027-12-30',left=num(current)?Math.max(0,goal-current):null;
  const remaining=(Date.parse(deadline)-Date.parse(today))/86400000;
- return {at,stale:now-at>48*3600000,generated:stamp(d.generated_at),today,first,last,current,live,goal,deadline,left,pace:ratio(left,remaining,1),fan,fans,traffic:traffic.at(-1),ad:ads.at(-1),income,reads,paired:paired.length,rpm:ratio(income,reads),net:sum(net.map(x=>x.net)),netDays:net.length,month:sum(month.map(x=>x.income)),monthDays:month.length,overview:d.meta?.income_summary,items,rows:d.rows.length,plans:d.plans}
+ return {at,stale:now-at>48*3600000,generated:stamp(d.generated_at),today,first,last,current,live,goal,deadline,left,pace:ratio(left,remaining,1),fan,fans,traffic:traffic.at(-1),ad:ads.at(-1),income,reads,paired:paired.length,rpm:ratio(income,reads),net:sum(net.map(x=>x.net)),netDays:net.length,month:sum(month.map(x=>x.income)),monthDays:month.length,overview:d.meta?.income_summary,items,skipped:d.meta?.skipped,rows:d.rows.length,plans:d.plans}
 }
 const css=document.createElement('style');css.textContent=`
 #opsPanel,.opsStrip{font-size:13px;line-height:1.6;overflow-wrap:anywhere;min-width:0}
@@ -90,17 +90,23 @@ function aggregate(items){
 function table(d){
  const det=el(panel,'details');det.open=filters.open;det.ontoggle=()=>filters.open=det.open;
  el(det,'summary','作品复盘　'+d.items.length+' 篇 / '+d.rows+' 条周期记录');
+ const last=d.items.map(w=>w.date).sort().at(-1);
+ el(det,'p','作品最新发布日 '+(last||'—')+' · 快照 '+d.generated+' · 采集跳过 '+Object.entries(d.skipped||{}).map(([k,v])=>k+' '+v).join('、'));
  const controls=el(det,'div',null,'opsLine'),q=el(controls,'input');q.type='search';q.placeholder='按标题搜索';q.value=filters.q;
  function choose(key,values){let s=el(controls,'select');for(const v of values)s.add(new Option(v,v));s.value=values.includes(filters[key])?filters[key]:values[0];s.onchange=()=>{filters[key]=s.value;draw()};return s}
- const f=choose('type',['全部形式','公众号贴图','公众号文章']),g=choose('topic',['全部领域',...new Set(d.items.map(w=>w.topic))]),sort=choose('sort',['最新发表','累计阅读','累计分享','千读涨粉','收藏率','7天广告','作品 RPM']);
+ const f=choose('type',['全部形式','公众号贴图','公众号文章']),g=choose('topic',['全部领域',...new Set(d.items.map(w=>w.topic))]),series=choose('series',['全部栏目',...new Set(d.items.map(w=>w.series))]),sort=choose('sort',['最新发表','累计阅读','累计分享','千读涨粉','收藏率','7天广告','作品 RPM']);
  const note=el(det,'p'),scroll=el(det,'div',null,'opsScroll');
- el(det,'small','— 表示无数据。累计来自发表卡片，30 天指发布后 30 天内的详情，未必已满 30 天。作品 RPM = 同一编号的 7 天广告收入 × 1000 ÷ 30 天阅读。领域为空时按标题推断。');
+ el(det,'small','— 表示无数据。累计来自发表卡片，30 天指发布后 30 天内的详情，未必已满 30 天。作品 RPM = 同一编号的 7 天广告收入 × 1000 ÷ 同期7天阅读，缺少同期阅读不计算。领域为空时按标题推断。');
  q.oninput=()=>{filters.q=q.value;draw()};
  function draw(){
- const rows=d.items.filter(w=>(!f.selectedIndex||w.type===f.value)&&(!g.selectedIndex||w.topic===g.value)&&w.title.toLowerCase().includes(q.value.trim().toLowerCase()));
+ const rows=d.items.filter(w=>(!series.selectedIndex||w.series===series.value)&&(!f.selectedIndex||w.type===f.value)&&(!g.selectedIndex||w.topic===g.value)&&w.title.toLowerCase().includes(q.value.trim().toLowerCase()));
  const key=['','read','shares','per','rate','ad','rpm'][sort.selectedIndex];
  rows.sort((a,b)=>key?(b[key]??-1)-(a[key]??-1):b.date.localeCompare(a.date));
- note.textContent=rows.length+' 篇 · '+aggregate(rows);
+ const rates=[['分享','share30'],['收藏','save'],['关注','add']].map(([name,k])=>{
+ const valid=rows.filter(w=>num(w[k])&&num(w.uv)&&w.uv>0);
+ const v=ratio(sum(valid.map(w=>w[k])),sum(valid.map(w=>w.uv)),100);
+ return name+' '+(num(v)?v.toFixed(2)+'%':'—')+' ('+valid.length+'篇)'});
+ note.textContent=rows.length+' 篇 · 7天广告 '+rows.filter(w=>num(w.ad)).length+' 篇有记录 · 30天 '+rates.join(' · ')+' · '+aggregate(rows);
  scroll.replaceChildren();let t=el(scroll,'table'),h=el(el(t,'thead'),'tr');
  for(const v of ['作品 / 发表日','累计阅读','累计分享','累计赞','累计留言','7天广告','30天阅读','30天分享','30天留言','30天收藏','30天新增','千读涨粉','收藏率','作品 RPM'])el(h,'th',v);
  const body=el(t,'tbody');
