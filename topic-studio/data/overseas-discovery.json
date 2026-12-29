@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-28T08:19:30+00:00",
+  "checked_at": "2026-12-29T08:26:39+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-4ce32e5154aa2fd7a9",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post ",
+      "date": "2026-12-28",
+      "original_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "source": "GitHub AI 官方博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-58cf9baac8631fedf2",
       "title": "Publishing Git repos with a static site generator",
@@ -1175,19 +1188,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-ecd6b38b3c564e5b83",
-      "title": "Creative coding from algoraves to quantum computing",
-      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first o",
-      "date": "2026-12-09",
-      "original_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "source": "GitHub AI 官方博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-28093f77227eb7cb76",
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
       "summary": "",
@@ -1207,6 +1207,19 @@
       "date": "2026-12-09",
       "original_url": "https://huggingface.co/blog/recall-eval",
       "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-ecd6b38b3c564e5b83",
+      "title": "Creative coding from algoraves to quantum computing",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first o",
+      "date": "2026-12-09",
+      "original_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub AI 官方博客",
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
@@ -1288,19 +1301,6 @@
       "source_kind": "independent_original",
       "tags": [
         "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-43db9794c5546acd7b",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary": "",
-      "date": "2026-12-09",
-      "original_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     }
