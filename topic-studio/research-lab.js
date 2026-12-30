@@ -84,6 +84,32 @@ function attach(){
  $("rlAddSource").onclick=run(()=>{if(!p||dirty)throw Error("先保存课题");persist(sourceMerge(p,[{title:$("rlSourceTitle").value,url:$("rlSourceUrl").value,note:"作者提供的候选来源"}]));renderPlatform();$("rlSourceTitle").value="";$("rlSourceUrl").value="";setStatus("来源已登记，待核实")});
  $("rlCopy").onclick=run(async()=>{const v=saveSettings(),target=platform(platformSelect.value);await navigator.clipboard.writeText(researchPrompt(v,platformSelect.value));setStatus("已复制 "+target.label+" 研究指令；支持直接导入结果")});
  function importCurrent(){const base=inputProject(),raw=$("rlImport").value,q=parsePlan(raw,base);q.revision=p?.plan?(p.revision||1)+1:1;persist(q,!!p?.plan);populate(q);return q}
+ window.InkResearchFile?.(importBox,"文章研究",(file,raw,name)=>{
+   const root=Array.isArray(file)?{chapters:file}:file;
+   if(root.pages || root.schema==="inkora.visual-research/v1")throw Error("这是视觉研究文件，请切换到视觉生图轨导入。");
+   const obj={...root,...(root.plan||root.research||{})};
+   const chapters=pick(obj,"chapters","articles","parts","篇章","文章","文章规划","系列文章") ||
+     ((obj.outline||obj["大纲"])?[obj]:[]);
+   if(!Array.isArray(chapters)||!chapters.length||chapters.some(c=>
+     typeof c==="string"?!c.trim():!c||typeof c!=="object"||!txt(pick(c,"title","name","标题","文章标题","大纲","outline")).trim()))
+     throw Error("缺少有效篇章。请使用含 chapters 数组的研究结果，或带标题与大纲的单篇文件。");
+   const title=str(pick(obj,"seriesTitle","title","系列标题","课题名称","idea"),500);
+   const draft=input();
+   const idea=title||draft.idea.trim()||str(typeof chapters[0]==="string"?chapters[0]:pick(chapters[0],"title","标题","name","文章标题"),500)||name.replace(/(\.research)?\.json$/i,"");
+   const same=p && (idea===p.idea || idea===p.plan?.seriesTitle);
+   const fresh=!!p&&!same;
+   const base=create({...(fresh?{}:draft),idea,mode:chapters.length===1?"single":"series",count:chapters.length,
+     audience:obj.audience||(!fresh&&draft.audience)||"",scope:items(obj.scope).join("\n")||(!fresh&&draft.scope)||"",
+     targetWords:obj.targetWords||(!fresh&&draft.targetWords)||2500});
+   const q=parsePlan(raw,same?{...p,...base,id:p.id,idea:p.idea,sources:p.sources}:base);
+   if(q.count!==chapters.length)throw Error("解析篇数不符，请检查篇章结构。");
+   if(same && p.rawResearch===raw && !dirty)return "当前课题已导入此文件，未重复保存。";
+   if((dirty||same&&p.plan)&&!confirm("导入《"+idea+"》共 "+q.count+" 篇？"+(same&&p.plan?"已保存的版本会归档。":"")+(dirty?"未保存输入会被替换。":"")))return;
+   q.revision=same&&p.plan?(p.revision||1)+1:1;
+   persist(q,!!(same&&p.plan));populate(q);
+   const msg="已导入 "+q.count+" 篇 · "+q.sources.length+" 条来源 · V"+q.revision+" · "+(q.importWarnings.length?"有待核对项":"请核对内容与来源");
+   setStatus(msg);return msg;
+ });
  $("rlImportPlan").onclick=run(()=>{const q=importCurrent();setStatus("已保存研究 V"+q.revision+" · "+q.count+" 篇；"+(q.importWarnings.length?"有待核对项，可继续编辑":"请核对内容与来源"))});
  $("rlReview").onchange=run(()=>{const checked=$("rlReview").checked;if(!p?.plan)return;if(dirty&&$("rlImport").value.trim())importCurrent();persist({...p,reviewed:checked});setStatus(checked?"已确认架构；稿件仍为待创作":"已取消架构确认")});
  $("rlApply").onclick=run(()=>{if(dirty&&$("rlImport").value.trim())importCurrent();if(!p?.plan)throw Error("请粘贴研究结果");const q={...p,reviewed:true};const next=buildTopics(q,topics,()=>uid()),previous=topics.slice(),ids=new Set(next.map(t=>t.id)),old=previous.filter(t=>t.researchPlan?.projectId===q.id&&!ids.has(t.id)&&!protectedTopic(t));try{topics=[...next,...previous.filter(t=>!ids.has(t.id)).map(t=>old.includes(t)?{...t,researchSuperseded:true}:t)];saveTopics();persist(q)}catch(e){topics=previous;try{saveTopics()}catch{}throw e}setStatus("已更新选题池 "+next.length+" 篇；保留历史及已批准稿件，不自动发表");changeSection("library");if(next.length===1)showPrompt(next[0],true)});
