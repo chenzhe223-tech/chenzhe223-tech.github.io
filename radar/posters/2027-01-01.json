@@ -1,0 +1,309 @@
+{
+  "report_date": "2027-01-01",
+  "poster": "radar/posters/2027-01-01.png",
+  "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
+  "news_count": 5,
+  "news_urls": [
+    "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+    "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+    "https://www.ithome.com/1/050/668.htm",
+    "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "https://www.ithome.com/1/050/652.htm"
+  ],
+  "news_titles": [
+    "CMU 潜在空间编程将 MiniMax-H3 在 Physics-IQ 上提升至 64.9%",
+    "谷歌云开源 SpannerCG：面向编程智能体的代码图",
+    "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s",
+    "2026 年最大的电力博弈",
+    "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能"
+  ],
+  "news_image_evidence": [
+    {
+      "story_url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+      "image_source": "MarkTechPost",
+      "image_match_status": "feed_image",
+      "image_sha256": "909a0ea7602673a56122c11e221c69991e3b387c870fc362ae7dae06df5cf936",
+      "rendered_image_sha256": "909a0ea7602673a56122c11e221c69991e3b387c870fc362ae7dae06df5cf936",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+      "image_source": "MarkTechPost",
+      "image_match_status": "article_image",
+      "image_sha256": "5d90d6eac9d3d8af72227c0372d8cbdb15e1586007bfe1a5e2a5951a09d6f2f6",
+      "rendered_image_sha256": "5d90d6eac9d3d8af72227c0372d8cbdb15e1586007bfe1a5e2a5951a09d6f2f6",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.ithome.com/1/050/668.htm",
+      "image_source": "IT之家",
+      "image_match_status": "feed_image",
+      "image_sha256": "d1b40789adda746a9ebbd94e4c120fa590183d98b25939960065401c37d14f00",
+      "rendered_image_sha256": "d1b40789adda746a9ebbd94e4c120fa590183d98b25939960065401c37d14f00",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "3eb5b1471bed2cad0e35e3a96d4e14b3451015d6552ee593d41211df19b4503f",
+      "rendered_image_sha256": "3eb5b1471bed2cad0e35e3a96d4e14b3451015d6552ee593d41211df19b4503f",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.ithome.com/1/050/652.htm",
+      "image_source": "IT之家",
+      "image_match_status": "feed_image",
+      "image_sha256": "931971da6f1d1aeb63389c82d23069ac6276d1d744686dbb952032f302e7f9ec",
+      "rendered_image_sha256": "931971da6f1d1aeb63389c82d23069ac6276d1d744686dbb952032f302e7f9ec",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    }
+  ],
+  "skill": "mvanhorn/last30days-skill",
+  "design": "geometric-navy",
+  "format": "PNG",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "layout_regions": {
+    "masthead": [
+      58,
+      42,
+      1152,
+      110
+    ],
+    "geometric-hero": [
+      0,
+      0,
+      1200,
+      425
+    ],
+    "editorial-observation": [
+      48,
+      450,
+      1152,
+      575
+    ],
+    "three-column-news-grid": [
+      50,
+      608,
+      1150,
+      1122
+    ],
+    "two-news-summary-row": [
+      50,
+      1136,
+      1150,
+      1280
+    ],
+    "skill-recommendation": [
+      48,
+      1324,
+      868,
+      1538
+    ],
+    "right-qr-panel": [
+      900,
+      1290,
+      1164,
+      1664
+    ],
+    "brand-footer": [
+      0,
+      1700,
+      1200,
+      1800
+    ]
+  },
+  "text_bounds": [
+    {
+      "block": "paragraph",
+      "x": 64,
+      "y": 329,
+      "width": 1070,
+      "height": 50,
+      "actual_width": 1060.3,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 250,
+      "y": 469,
+      "width": 850,
+      "height": 56,
+      "actual_width": 840.0,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 66,
+      "y": 823,
+      "width": 318,
+      "height": 50,
+      "actual_width": 317.9,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 66,
+      "y": 881,
+      "width": 318,
+      "height": 105,
+      "actual_width": 315.7,
+      "line_count": 5,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
+      "y": 823,
+      "width": 318,
+      "height": 50,
+      "actual_width": 300.3,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
+      "y": 881,
+      "width": 318,
+      "height": 84,
+      "actual_width": 313.1,
+      "line_count": 4,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 816,
+      "y": 823,
+      "width": 318,
+      "height": 75,
+      "actual_width": 317.3,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 816,
+      "y": 906,
+      "width": 318,
+      "height": 144,
+      "actual_width": 316.6,
+      "line_count": 8,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 195,
+      "y": 1176,
+      "width": 372,
+      "height": 21,
+      "actual_width": 188.4,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 195,
+      "y": 1201,
+      "width": 372,
+      "height": 51,
+      "actual_width": 370.4,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 758,
+      "y": 1176,
+      "width": 372,
+      "height": 42,
+      "actual_width": 365.3,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 758,
+      "y": 1222,
+      "width": 372,
+      "height": 48,
+      "actual_width": 364.0,
+      "line_count": 3,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1380,
+      "width": 550,
+      "height": 27,
+      "actual_width": 283.4,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1434,
+      "width": 565,
+      "height": 30,
+      "actual_width": 560.3,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1500,
+      "width": 550,
+      "height": 14,
+      "actual_width": 366.9,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    }
+  ],
+  "design_variant": "geometric-navy",
+  "iso_year": 2026,
+  "iso_week": 53,
+  "iso_weekday": 5,
+  "style_cycle_index": 52,
+  "style_cycle": "ISO-WEEK-ALTERNATING-V1",
+  "template_version": "2.4.0",
+  "generated_at": "2027-01-01T02:57:17.068022+08:00"
+}
