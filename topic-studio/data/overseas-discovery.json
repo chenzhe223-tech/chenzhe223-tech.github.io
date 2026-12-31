@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2026-12-30T08:01:15+00:00",
+  "checked_at": "2026-12-31T08:00:29+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-739fd312b28ed016a7",
+      "title": "Quoting Helen Toner",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known ",
+      "date": "2026-12-30",
+      "original_url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-59c1b16195d77b684e",
       "title": "Jarvis",
@@ -27,6 +40,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-15d0de84236a8e3f39",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The G",
+      "date": "2026-12-30",
+      "original_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source": "GitHub AI 官方博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -473,19 +499,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-e80cb4a54bf6eb104d",
-      "title": "Quoting Hang Xu",
-      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead o",
-      "date": "2026-12-18",
-      "original_url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-335585030f1da7f4fa",
       "title": "Adding custom CodeQL queries to Code Scanning",
       "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
@@ -508,6 +521,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-e80cb4a54bf6eb104d",
+      "title": "Quoting Hang Xu",
+      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead o",
+      "date": "2026-12-18",
+      "original_url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1084,19 +1110,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-21e50d90d7ee5b056a",
-      "title": "Update on the May 2026 GitHub security incident",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub ",
-      "date": "2026-12-10",
-      "original_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub AI 官方博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-83f53d7fcbd43b0dff",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "summary": "",
@@ -1142,6 +1155,19 @@
       "date": "2026-12-10",
       "original_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
       "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-21e50d90d7ee5b056a",
+      "title": "Update on the May 2026 GitHub security incident",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub ",
+      "date": "2026-12-10",
+      "original_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub AI 官方博客",
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
@@ -1277,32 +1303,6 @@
         "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-8c408ba7c6bff1671f",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. ",
-      "date": "2026-12-09",
-      "original_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "source": "GitHub AI 官方博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-bdc4caaf08bc9b9b9f",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ",
-      "date": "2026-12-09",
-      "original_url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
     }
   ],
   "sources": [
@@ -1319,7 +1319,7 @@
     {
       "source": "Hugging Face 博客",
       "status": "ok",
-      "count": 29
+      "count": 26
     }
   ],
   "note": "Original public metadata only; NOT XNews translated articles."
