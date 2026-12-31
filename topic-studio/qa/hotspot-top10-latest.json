@@ -1,47 +1,13 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-30T08:42:13+00:00",
-  "generated_at": "2026-12-30T08:42:18.309Z",
+  "source_synced_at": "2026-12-31T08:39:09+00:00",
+  "generated_at": "2026-12-31T08:39:13.367Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 195,
+  "available_sources": 190,
   "recommendations": [
     {
       "rank": 1,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 98,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 24,
-        "observableDiscussion": 15,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 9,
-      "channels": [
-        "XNews",
-        "GitHub Search",
-        "Hacker News",
-        "AI Radar"
-      ],
-      "exampleSources": [
-        {
-          "title": "写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」",
-          "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
-          "source": "XNews",
-          "published": "2026-12-23T00:00:00.000Z"
-        },
-        {
-          "title": "三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真",
-          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture",
-          "source": "XNews",
-          "published": "2026-12-20T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "id": "content",
       "name": "AI 创作、内容和视觉表达",
       "score": 94,
@@ -52,29 +18,29 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 8,
+      "evidenceCount": 12,
       "channels": [
         "GitHub Search",
-        "Hacker News",
-        "XNews"
+        "AI Radar",
+        "Hacker News"
       ],
       "exampleSources": [
+        {
+          "title": "Callout-Studio/meet-callout-studio-video",
+          "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
+          "source": "GitHub public repositories",
+          "published": "2026-12-29T23:59:13.000Z"
+        },
         {
           "title": "gmidave/ai-motion-studio",
           "url": "https://github.com/gmidave/ai-motion-studio",
           "source": "GitHub public repositories",
           "published": "2026-12-17T21:32:42.000Z"
-        },
-        {
-          "title": "Production Guardrails from Shipping AI Video Adapters to Open-Source Editors",
-          "url": "https://wyun100.github.io/ai-video-mcp-cookbook/posts/6-production-guardrails-from-shipping-ai-video-adapters-to-open-source-editors",
-          "source": "Hacker News",
-          "published": "2026-12-30T07:03:46.000Z"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "id": "skills",
       "name": "Skill 与 AI 工具技能化",
       "score": 93,
@@ -85,7 +51,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 23,
+      "evidenceCount": 21,
       "channels": [
         "AI Radar",
         "GitHub Search",
@@ -93,10 +59,10 @@
       ],
       "exampleSources": [
         {
-          "title": "virgiliojr94/book-to-skill",
-          "url": "https://github.com/virgiliojr94/book-to-skill",
+          "title": "greensock/gsap-skills",
+          "url": "https://github.com/greensock/gsap-skills",
           "source": "GitHub Skills",
-          "published": "2026-12-30T01:25:19.000Z"
+          "published": "2026-12-30T18:08:40.000Z"
         },
         {
           "title": "khang99kl/claude-skills-zh",
@@ -107,121 +73,22 @@
       ]
     },
     {
-      "rank": 4,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 88,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 8,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 67,
-      "channels": [
-        "AI Radar",
-        "Hacker News",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "GFlow v1.6.0 发布：Go 生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台",
-          "url": "https://www.oschina.net/news/504643",
-          "source": "开源中国",
-          "published": "2026-12-30T02:40:05.000Z"
-        },
-        {
-          "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
-          "url": "https://pulseagent.io/leaderboard",
-          "source": "Hacker News",
-          "published": "2026-12-30T02:49:59.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 88,
-      "editorial_breakdown": {
-        "freshness": 26,
-        "channelCoverage": 21,
-        "observableDiscussion": 13,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 26,
-      "channels": [
-        "AI Radar",
-        "XNews",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "mukul975/Anthropic-Cybersecurity-Skills",
-          "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-          "source": "GitHub Skills",
-          "published": "2026-12-30T02:35:10.000Z"
-        },
-        {
-          "title": "Anthropic 免费帮 594 个开源项目扫出 8.5 万个漏洞：AI 写的补丁，引入新 Bug 的概率只有人类维护者的四分之一",
-          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-          "source": "XNews",
-          "published": "2026-12-25T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "id": "models",
-      "name": "大模型新能力与评测真相",
-      "score": 85,
-      "editorial_breakdown": {
-        "freshness": 26,
-        "channelCoverage": 21,
-        "observableDiscussion": 13,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 62,
-      "channels": [
-        "AI Radar",
-        "XNews",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "source": "The Verge AI",
-          "published": "2026-12-29T11:11:29.000Z"
-        },
-        {
-          "title": "睡一觉醒来，Opus 5.6 帮沃顿教授造出黄铜齿轮大模型、8.7 万行纯代码电影和 5327 项职业测评",
-          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-          "source": "XNews",
-          "published": "2026-12-25T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 3,
       "id": "coding",
       "name": "AI 编程与真实应用交付",
-      "score": 84,
+      "score": 92,
       "editorial_breakdown": {
-        "freshness": 30,
+        "freshness": 28,
         "channelCoverage": 21,
-        "observableDiscussion": 4,
+        "observableDiscussion": 14,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 56,
+      "evidenceCount": 45,
       "channels": [
         "Hacker News",
         "XNews",
-        "AI Radar"
+        "GitHub Search"
       ],
       "exampleSources": [
         {
@@ -239,40 +106,138 @@
       ]
     },
     {
-      "rank": 8,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 84,
+      "rank": 4,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 91,
       "editorial_breakdown": {
-        "freshness": 30,
+        "freshness": 26,
         "channelCoverage": 21,
-        "observableDiscussion": 4,
+        "observableDiscussion": 15,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 34,
+      "evidenceCount": 7,
       "channels": [
-        "Hacker News",
         "XNews",
-        "AI Radar"
+        "GitHub Search",
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: An open-source CodeRabbit alternative with self-hosting and BYOK",
-          "url": "https://github.com/kodustech/kodus-ai",
-          "source": "Hacker News",
-          "published": "2026-12-29T12:17:22.000Z"
+          "title": "写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」",
+          "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+          "source": "XNews",
+          "published": "2026-12-23T00:00:00.000Z"
         },
+        {
+          "title": "三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真",
+          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture",
+          "source": "XNews",
+          "published": "2026-12-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "research",
+      "name": "AI 科研与可验证发现",
+      "score": 89,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 16,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 13,
+      "channels": [
+        "XNews",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "拿AI做经济学研究两年后，多伦多大学教授复盘：论文从想法到发表根本没变快，还批量造出了「缝合怪论文」",
+          "url": "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating",
+          "source": "XNews",
+          "published": "2026-12-23T00:00:00.000Z"
+        },
+        {
+          "title": "伯克利物理教授用Claude造暗物质探测器：36万行代码把1亿美元预算砍半，也抓出模型偷偷加「12米天花板」的坑",
+          "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+          "source": "XNews",
+          "published": "2026-12-22T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 88,
+      "editorial_breakdown": {
+        "freshness": 26,
+        "channelCoverage": 21,
+        "observableDiscussion": 13,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 22,
+      "channels": [
+        "XNews",
+        "Hacker News",
+        "GitHub Search"
+      ],
+      "exampleSources": [
         {
           "title": "Anthropic 免费帮 594 个开源项目扫出 8.5 万个漏洞：AI 写的补丁，引入新 Bug 的概率只有人类维护者的四分之一",
           "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "source": "XNews",
+          "published": "2026-12-25T00:00:00.000Z"
+        },
+        {
+          "title": "Reakpoint – a prompt injection arena, try to jailbreak an LLM",
+          "url": "https://trybreakpoint.vercel.app",
+          "source": "Hacker News",
+          "published": "2026-12-30T21:14:55.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "models",
+      "name": "大模型新能力与评测真相",
+      "score": 85,
+      "editorial_breakdown": {
+        "freshness": 26,
+        "channelCoverage": 21,
+        "observableDiscussion": 13,
+        "readerFit": 15,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 54,
+      "channels": [
+        "AI Radar",
+        "XNews",
+        "GitHub Search"
+      ],
+      "exampleSources": [
+        {
+          "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+          "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC",
+          "source": "InfoQ 中文",
+          "published": "2026-12-30T20:30:14.000Z"
+        },
+        {
+          "title": "睡一觉醒来，Opus 5.6 帮沃顿教授造出黄铜齿轮大模型、8.7 万行纯代码电影和 5327 项职业测评",
+          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
           "source": "XNews",
           "published": "2026-12-25T00:00:00.000Z"
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "infrastructure",
       "name": "AI 算力、芯片与使用成本",
       "score": 82,
@@ -283,56 +248,88 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 17,
+      "evidenceCount": 14,
       "channels": [
+        "AI Radar",
         "XNews",
-        "Hacker News",
-        "AI Radar"
+        "Hacker News"
       ],
       "exampleSources": [
+        {
+          "title": "英伟达资助了大量 AI 公司，如今可能让它们陷入困境",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "source": "The Verge AI",
+          "published": "2026-12-30T13:00:00.000Z"
+        },
         {
           "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
           "url": "https://openai.com/index/faster-inference-with-etched",
           "source": "XNews",
           "published": "2026-12-18T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 81,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 4,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 63,
+      "channels": [
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "编码智能体、自动化与 Git 底层：2026 年热门博客文章",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+          "source": "GitHub Blog",
+          "published": "2026-12-30T16:00:00.000Z"
         },
         {
-          "title": "Pretrained forecasters meet my laptop GPU: a perspective with limited compute",
-          "url": "https://moerlemans.github.io/2026/12/28/pretrained-forecasters.html",
+          "title": "An EDSL for AI Systems to Build Agentic Clusters Using Declarative Workflows",
+          "url": "https://github.com/ghetea-patrick/murf",
           "source": "Hacker News",
-          "published": "2026-12-29T18:34:41.000Z"
+          "published": "2026-12-31T07:57:14.000Z"
         }
       ]
     },
     {
       "rank": 10,
-      "id": "enterprise",
-      "name": "AI 进入传统企业与专业行业",
-      "score": 72,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 81,
       "editorial_breakdown": {
-        "freshness": 16,
-        "channelCoverage": 12,
-        "observableDiscussion": 17,
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 4,
         "readerFit": 19,
-        "sourceTrace": 8
+        "sourceTrace": 10
       },
-      "evidenceCount": 2,
+      "evidenceCount": 29,
       "channels": [
-        "XNews",
-        "GitHub Search"
+        "Hacker News",
+        "XNews"
       ],
       "exampleSources": [
         {
-          "title": "106位作者实测Gemini 4医疗能力：12项基准拿下10项第一，但多文件临床任务全流程通过率最高只有23.3%",
-          "url": "https://x.com/SRSchmidgall/status/2136167335815975090",
-          "source": "XNews",
-          "published": "2026-12-24T00:00:00.000Z"
+          "title": "Show HN: Self-Hosted Replacement for the Lemon Squeezy License API",
+          "url": "https://github.com/TedyHub/license-service-core",
+          "source": "Hacker News",
+          "published": "2026-12-30T18:01:46.000Z"
         },
         {
-          "title": "xuliang2024/lowb",
-          "url": "https://github.com/xuliang2024/lowb",
-          "source": "GitHub public repositories",
-          "published": "2026-12-16T14:46:24.000Z"
+          "title": "Show HN: An open-source CodeRabbit alternative with self-hosting and BYOK",
+          "url": "https://github.com/kodustech/kodus-ai",
+          "source": "Hacker News",
+          "published": "2026-12-29T12:17:22.000Z"
         }
       ]
     }
