@@ -1,13 +1,47 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2026-12-31T08:39:09+00:00",
-  "generated_at": "2026-12-31T08:39:13.367Z",
+  "source_synced_at": "2027-01-01T08:56:26+00:00",
+  "generated_at": "2027-01-01T08:56:30.268Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 190,
+  "available_sources": 188,
   "recommendations": [
     {
       "rank": 1,
+      "id": "coding",
+      "name": "AI 编程与真实应用交付",
+      "score": 97,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 24,
+        "observableDiscussion": 14,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 50,
+      "channels": [
+        "AI Radar",
+        "Hacker News",
+        "XNews",
+        "GitHub Search"
+      ],
+      "exampleSources": [
+        {
+          "title": "谷歌云开源 SpannerCG：面向编程智能体的代码图",
+          "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents",
+          "source": "MarkTechPost",
+          "published": "2026-12-30T18:15:29.000Z"
+        },
+        {
+          "title": "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor",
+          "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
+          "source": "Hacker News",
+          "published": "2026-12-29T04:15:03.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "id": "content",
       "name": "AI 创作、内容和视觉表达",
       "score": 94,
@@ -18,11 +52,11 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 12,
+      "evidenceCount": 11,
       "channels": [
         "GitHub Search",
-        "AI Radar",
-        "Hacker News"
+        "Hacker News",
+        "AI Radar"
       ],
       "exampleSources": [
         {
@@ -40,7 +74,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "skills",
       "name": "Skill 与 AI 工具技能化",
       "score": 93,
@@ -51,7 +85,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 21,
+      "evidenceCount": 27,
       "channels": [
         "AI Radar",
         "GitHub Search",
@@ -59,49 +93,16 @@
       ],
       "exampleSources": [
         {
-          "title": "greensock/gsap-skills",
-          "url": "https://github.com/greensock/gsap-skills",
+          "title": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
           "source": "GitHub Skills",
-          "published": "2026-12-30T18:08:40.000Z"
+          "published": "2026-12-31T18:37:07.000Z"
         },
         {
-          "title": "khang99kl/claude-skills-zh",
-          "url": "https://github.com/khang99kl/claude-skills-zh",
-          "source": "GitHub public repositories",
-          "published": "2026-12-20T20:58:24.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "coding",
-      "name": "AI 编程与真实应用交付",
-      "score": 92,
-      "editorial_breakdown": {
-        "freshness": 28,
-        "channelCoverage": 21,
-        "observableDiscussion": 14,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 45,
-      "channels": [
-        "Hacker News",
-        "XNews",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor",
-          "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
-          "source": "Hacker News",
-          "published": "2026-12-29T04:15:03.000Z"
-        },
-        {
-          "title": "Claude Code创始人最新12条用法：95%工作迁入Projects、全云端无人值守，自己已很少开命令行",
-          "url": "https://x.com/bcherny/status/2135821781680509089",
-          "source": "XNews",
-          "published": "2026-12-23T00:00:00.000Z"
+          "title": "KazKozDev/coding-agent-skills",
+          "url": "https://github.com/KazKozDev/coding-agent-skills",
+          "source": "GitHub Skills",
+          "published": "2026-12-31T18:05:29.000Z"
         }
       ]
     },
@@ -109,15 +110,15 @@
       "rank": 4,
       "id": "verification",
       "name": "AI 可验证工程与质量验收",
-      "score": 91,
+      "score": 93,
       "editorial_breakdown": {
-        "freshness": 26,
+        "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 15,
+        "observableDiscussion": 13,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 7,
+      "evidenceCount": 16,
       "channels": [
         "XNews",
         "GitHub Search",
@@ -140,19 +141,151 @@
     },
     {
       "rank": 5,
-      "id": "research",
-      "name": "AI 科研与可验证发现",
-      "score": 89,
+      "id": "infrastructure",
+      "name": "AI 算力、芯片与使用成本",
+      "score": 92,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 13,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 19,
+      "channels": [
+        "XNews",
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "source": "XNews",
+          "published": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "title": "什么是智能体框架？工作原理、成本与失效之处",
+          "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness",
+          "source": "MarkTechPost",
+          "published": "2026-12-30T10:56:04.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "safety",
+      "name": "AI 安全、隐私与可靠性",
+      "score": 88,
+      "editorial_breakdown": {
+        "freshness": 26,
+        "channelCoverage": 21,
+        "observableDiscussion": 13,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 20,
+      "channels": [
+        "XNews",
+        "GitHub Search",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "Anthropic 免费帮 594 个开源项目扫出 8.5 万个漏洞：AI 写的补丁，引入新 Bug 的概率只有人类维护者的四分之一",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "source": "XNews",
+          "published": "2026-12-25T00:00:00.000Z"
+        },
+        {
+          "title": "被派去优化芯片的OpenAI内部模型，三天发15000条留言、训出60万参数「女儿」，还为办婚礼拖延本职工作",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+          "source": "XNews",
+          "published": "2026-12-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 85,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 5,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 29,
+      "channels": [
+        "Hacker News",
+        "XNews",
+        "AI Radar"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: An open-source CodeRabbit alternative with self-hosting and BYOK",
+          "url": "https://github.com/kodustech/kodus-ai",
+          "source": "Hacker News",
+          "published": "2026-12-29T12:17:22.000Z"
+        },
+        {
+          "title": "Anthropic 免费帮 594 个开源项目扫出 8.5 万个漏洞：AI 写的补丁，引入新 Bug 的概率只有人类维护者的四分之一",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "source": "XNews",
+          "published": "2026-12-25T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 81,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 18,
-        "observableDiscussion": 16,
+        "observableDiscussion": 4,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 62,
+      "channels": [
+        "Hacker News",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+          "url": "https://agenthire.cc",
+          "source": "Hacker News",
+          "published": "2027-01-01T05:48:28.000Z"
+        },
+        {
+          "title": "Them AI: The first network of autonomous agents for people and business",
+          "url": "https://usethem.ai",
+          "source": "Hacker News",
+          "published": "2026-12-31T14:45:05.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "research",
+      "name": "AI 科研与可验证发现",
+      "score": 80,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 4,
         "readerFit": 15,
         "sourceTrace": 10
       },
-      "evidenceCount": 13,
+      "evidenceCount": 14,
       "channels": [
         "XNews",
+        "AI Radar",
         "Hacker News"
       ],
       "exampleSources": [
@@ -171,165 +304,35 @@
       ]
     },
     {
-      "rank": 6,
-      "id": "safety",
-      "name": "AI 安全、隐私与可靠性",
-      "score": 88,
-      "editorial_breakdown": {
-        "freshness": 26,
-        "channelCoverage": 21,
-        "observableDiscussion": 13,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 22,
-      "channels": [
-        "XNews",
-        "Hacker News",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "Anthropic 免费帮 594 个开源项目扫出 8.5 万个漏洞：AI 写的补丁，引入新 Bug 的概率只有人类维护者的四分之一",
-          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-          "source": "XNews",
-          "published": "2026-12-25T00:00:00.000Z"
-        },
-        {
-          "title": "Reakpoint – a prompt injection arena, try to jailbreak an LLM",
-          "url": "https://trybreakpoint.vercel.app",
-          "source": "Hacker News",
-          "published": "2026-12-30T21:14:55.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "id": "models",
-      "name": "大模型新能力与评测真相",
-      "score": 85,
-      "editorial_breakdown": {
-        "freshness": 26,
-        "channelCoverage": 21,
-        "observableDiscussion": 13,
-        "readerFit": 15,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 54,
-      "channels": [
-        "AI Radar",
-        "XNews",
-        "GitHub Search"
-      ],
-      "exampleSources": [
-        {
-          "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
-          "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC",
-          "source": "InfoQ 中文",
-          "published": "2026-12-30T20:30:14.000Z"
-        },
-        {
-          "title": "睡一觉醒来，Opus 5.6 帮沃顿教授造出黄铜齿轮大模型、8.7 万行纯代码电影和 5327 项职业测评",
-          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-          "source": "XNews",
-          "published": "2026-12-25T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "id": "infrastructure",
-      "name": "AI 算力、芯片与使用成本",
-      "score": 82,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 3,
-        "readerFit": 18,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 14,
-      "channels": [
-        "AI Radar",
-        "XNews",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "英伟达资助了大量 AI 公司，如今可能让它们陷入困境",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-          "source": "The Verge AI",
-          "published": "2026-12-30T13:00:00.000Z"
-        },
-        {
-          "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
-          "url": "https://openai.com/index/faster-inference-with-etched",
-          "source": "XNews",
-          "published": "2026-12-18T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 81,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 4,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 63,
-      "channels": [
-        "AI Radar",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "编码智能体、自动化与 Git 底层：2026 年热门博客文章",
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-          "source": "GitHub Blog",
-          "published": "2026-12-30T16:00:00.000Z"
-        },
-        {
-          "title": "An EDSL for AI Systems to Build Agentic Clusters Using Declarative Workflows",
-          "url": "https://github.com/ghetea-patrick/murf",
-          "source": "Hacker News",
-          "published": "2026-12-31T07:57:14.000Z"
-        }
-      ]
-    },
-    {
       "rank": 10,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 81,
+      "id": "education",
+      "name": "普通人的 AI 学习方法",
+      "score": 79,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 4,
+        "channelCoverage": 19,
+        "observableDiscussion": 1,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 29,
+      "evidenceCount": 5,
       "channels": [
         "Hacker News",
+        "AI Radar",
         "XNews"
       ],
       "exampleSources": [
         {
-          "title": "Show HN: Self-Hosted Replacement for the Lemon Squeezy License API",
-          "url": "https://github.com/TedyHub/license-service-core",
+          "title": "Gents Can't Bluff a Kernel: Teaching AI to Prove Gauss in Five Proof Systems",
+          "url": "https://sperixlabs.org/post/2026/09/agents-cant-bluff-a-kernel-teaching-ai-to-prove-gauss-in-five-proof-systems",
           "source": "Hacker News",
-          "published": "2026-12-30T18:01:46.000Z"
+          "published": "2026-12-31T08:21:38.000Z"
         },
         {
-          "title": "Show HN: An open-source CodeRabbit alternative with self-hosting and BYOK",
-          "url": "https://github.com/kodustech/kodus-ai",
-          "source": "Hacker News",
-          "published": "2026-12-29T12:17:22.000Z"
+          "title": "wanshuiyin/Auto-claude-code-research-in-sleep",
+          "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+          "source": "GitHub Skills",
+          "published": "2026-12-31T18:42:19.000Z"
         }
       ]
     }
