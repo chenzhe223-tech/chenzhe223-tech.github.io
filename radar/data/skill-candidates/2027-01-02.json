@@ -1,0 +1,3771 @@
+{
+  "snapshot_date": "2027-01-02",
+  "checked_at": "2027-01-01T20:02:01.677047+00:00",
+  "source": "GitHub repository search API",
+  "metrics_policy": "Stars are direct observed cumulative counts; deltas are calculated only against dated prior snapshots of the same canonical repository.",
+  "candidate_count": 209,
+  "candidates": [
+    {
+      "canonical_id": "github.com/shubhamsaboo/awesome-llm-apps",
+      "name": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "stars_total": 150247,
+      "repository_updated_at": "2027-01-01T19:55:41Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507394+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677065+00:00"
+    },
+    {
+      "canonical_id": "github.com/leonxlnx/taste-skill",
+      "name": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "stars_total": 136229,
+      "repository_updated_at": "2027-01-01T19:53:35Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507412+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677073+00:00"
+    },
+    {
+      "canonical_id": "github.com/addyosmani/agent-skills",
+      "name": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "stars_total": 127836,
+      "repository_updated_at": "2027-01-01T19:58:44Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507415+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677079+00:00"
+    },
+    {
+      "canonical_id": "github.com/mvanhorn/last30days-skill",
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars_total": 89321,
+      "repository_updated_at": "2027-01-01T19:52:58Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507416+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677084+00:00"
+    },
+    {
+      "canonical_id": "github.com/blader/humanizer",
+      "name": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "stars_total": 86514,
+      "repository_updated_at": "2027-01-01T20:00:24Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507417+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677089+00:00"
+    },
+    {
+      "canonical_id": "github.com/coreyhaines31/marketingskills",
+      "name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "stars_total": 70559,
+      "repository_updated_at": "2027-01-01T19:44:58Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507419+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677094+00:00"
+    },
+    {
+      "canonical_id": "github.com/k-dense-ai/scientific-agent-skills",
+      "name": "K-Dense-AI/scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "stars_total": 62370,
+      "repository_updated_at": "2027-01-01T19:36:21Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507420+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677099+00:00"
+    },
+    {
+      "canonical_id": "github.com/sickn33/agentic-awesome-skills",
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars_total": 56245,
+      "repository_updated_at": "2027-01-01T19:51:46Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507421+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677103+00:00"
+    },
+    {
+      "canonical_id": "github.com/cherryhq/cherry-studio",
+      "name": "CherryHQ/cherry-studio",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "stars_total": 55056,
+      "repository_updated_at": "2027-01-01T18:19:31Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507423+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677108+00:00"
+    },
+    {
+      "canonical_id": "github.com/librechat-ai/librechat",
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "stars_total": 48818,
+      "repository_updated_at": "2027-01-01T19:34:21Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507424+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677113+00:00"
+    },
+    {
+      "canonical_id": "github.com/zhayujie/cowagent",
+      "name": "zhayujie/CowAgent",
+      "url": "https://github.com/zhayujie/CowAgent",
+      "stars_total": 48669,
+      "repository_updated_at": "2027-01-01T19:44:59Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507426+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677118+00:00"
+    },
+    {
+      "canonical_id": "github.com/donchitos/claude-code-game-studios",
+      "name": "Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "stars_total": 45422,
+      "repository_updated_at": "2027-01-01T20:00:10Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507428+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677122+00:00"
+    },
+    {
+      "canonical_id": "github.com/volcengine/openviking",
+      "name": "volcengine/OpenViking",
+      "url": "https://github.com/volcengine/OpenViking",
+      "stars_total": 44364,
+      "repository_updated_at": "2027-01-01T19:36:33Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507429+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677127+00:00"
+    },
+    {
+      "canonical_id": "github.com/virgiliojr94/book-to-skill",
+      "name": "virgiliojr94/book-to-skill",
+      "url": "https://github.com/virgiliojr94/book-to-skill",
+      "stars_total": 41471,
+      "repository_updated_at": "2027-01-01T19:12:13Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507431+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677132+00:00"
+    },
+    {
+      "canonical_id": "github.com/langfuse/langfuse",
+      "name": "langfuse/langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "stars_total": 39283,
+      "repository_updated_at": "2027-01-01T19:36:49Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507433+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677137+00:00"
+    },
+    {
+      "canonical_id": "github.com/mukul975/anthropic-cybersecurity-skills",
+      "name": "mukul975/Anthropic-Cybersecurity-Skills",
+      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+      "stars_total": 38463,
+      "repository_updated_at": "2027-01-01T18:48:44Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507434+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677142+00:00"
+    },
+    {
+      "canonical_id": "github.com/op7418/guizang-ppt-skill",
+      "name": "op7418/guizang-ppt-skill",
+      "url": "https://github.com/op7418/guizang-ppt-skill",
+      "stars_total": 31938,
+      "repository_updated_at": "2027-01-01T19:51:29Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507436+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677146+00:00"
+    },
+    {
+      "canonical_id": "github.com/tencentcloud/tencentdb-agent-memory",
+      "name": "TencentCloud/TencentDB-Agent-Memory",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "stars_total": 31782,
+      "repository_updated_at": "2027-01-01T19:51:53Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507437+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677151+00:00"
+    },
+    {
+      "canonical_id": "github.com/qwenlm/qwen-code",
+      "name": "QwenLM/qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "stars_total": 31759,
+      "repository_updated_at": "2027-01-01T19:52:05Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507439+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677155+00:00"
+    },
+    {
+      "canonical_id": "github.com/nvidia/skillspector",
+      "name": "NVIDIA/SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "stars_total": 31484,
+      "repository_updated_at": "2027-01-01T19:52:20Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507440+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677160+00:00"
+    },
+    {
+      "canonical_id": "github.com/othmanadi/planning-with-files",
+      "name": "OthmanAdi/planning-with-files",
+      "url": "https://github.com/OthmanAdi/planning-with-files",
+      "stars_total": 28918,
+      "repository_updated_at": "2027-01-01T19:55:19Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507442+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677165+00:00"
+    },
+    {
+      "canonical_id": "github.com/kkkkhazix/khazix-skills",
+      "name": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "stars_total": 25028,
+      "repository_updated_at": "2027-01-01T16:25:54Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507443+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677169+00:00"
+    },
+    {
+      "canonical_id": "github.com/liyupi/ai-guide",
+      "name": "liyupi/ai-guide",
+      "url": "https://github.com/liyupi/ai-guide",
+      "stars_total": 23366,
+      "repository_updated_at": "2027-01-01T19:57:34Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507445+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677173+00:00"
+    },
+    {
+      "canonical_id": "github.com/kortix-ai/companyos",
+      "name": "kortix-ai/CompanyOS",
+      "url": "https://github.com/kortix-ai/CompanyOS",
+      "stars_total": 21000,
+      "repository_updated_at": "2027-01-01T14:02:52Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507447+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677178+00:00"
+    },
+    {
+      "canonical_id": "github.com/greensock/gsap-skills",
+      "name": "greensock/gsap-skills",
+      "url": "https://github.com/greensock/gsap-skills",
+      "stars_total": 20890,
+      "repository_updated_at": "2027-01-01T19:57:22Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507448+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677183+00:00"
+    },
+    {
+      "canonical_id": "github.com/teng-lin/notebooklm-py",
+      "name": "teng-lin/notebooklm-py",
+      "url": "https://github.com/teng-lin/notebooklm-py",
+      "stars_total": 20707,
+      "repository_updated_at": "2027-01-01T13:40:55Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507450+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677187+00:00"
+    },
+    {
+      "canonical_id": "github.com/tanweai/pua",
+      "name": "tanweai/pua",
+      "url": "https://github.com/tanweai/pua",
+      "stars_total": 20026,
+      "repository_updated_at": "2027-01-01T15:56:46Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507451+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677192+00:00"
+    },
+    {
+      "canonical_id": "github.com/larksuite/cli",
+      "name": "larksuite/cli",
+      "url": "https://github.com/larksuite/cli",
+      "stars_total": 18556,
+      "repository_updated_at": "2027-01-01T16:03:36Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507452+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677197+00:00"
+    },
+    {
+      "canonical_id": "github.com/0x0funky/agent-sprite-forge",
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars_total": 16616,
+      "repository_updated_at": "2027-01-01T20:00:34Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507454+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677201+00:00"
+    },
+    {
+      "canonical_id": "github.com/genspark-ai/genoffice",
+      "name": "genspark-ai/genoffice",
+      "url": "https://github.com/genspark-ai/genoffice",
+      "stars_total": 16442,
+      "repository_updated_at": "2027-01-01T20:00:31Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507455+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677206+00:00"
+    },
+    {
+      "canonical_id": "github.com/affaan-m/ecc",
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "stars_total": 333061,
+      "repository_updated_at": "2027-01-01T20:00:17Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507457+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677211+00:00"
+    },
+    {
+      "canonical_id": "github.com/multica-ai/andrej-karpathy-skills",
+      "name": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "stars_total": 244470,
+      "repository_updated_at": "2027-01-01T19:48:29Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507459+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677215+00:00"
+    },
+    {
+      "canonical_id": "github.com/graphify-labs/graphify",
+      "name": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "stars_total": 167980,
+      "repository_updated_at": "2027-01-01T20:00:30Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507460+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677220+00:00"
+    },
+    {
+      "canonical_id": "github.com/tt-a1i/archify",
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "stars_total": 116728,
+      "repository_updated_at": "2027-01-01T20:00:52Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507462+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677225+00:00"
+    },
+    {
+      "canonical_id": "github.com/composiohq/awesome-claude-skills",
+      "name": "ComposioHQ/awesome-claude-skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "stars_total": 82627,
+      "repository_updated_at": "2027-01-01T19:50:11Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507464+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677229+00:00"
+    },
+    {
+      "canonical_id": "github.com/nutlope/hallmark",
+      "name": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "stars_total": 74187,
+      "repository_updated_at": "2027-01-01T19:58:56Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507465+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677234+00:00"
+    },
+    {
+      "canonical_id": "github.com/imbad0202/academic-research-skills",
+      "name": "Imbad0202/academic-research-skills",
+      "url": "https://github.com/Imbad0202/academic-research-skills",
+      "stars_total": 62358,
+      "repository_updated_at": "2027-01-01T18:55:52Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507467+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677238+00:00"
+    },
+    {
+      "canonical_id": "github.com/hesreallyhim/awesome-claude-code",
+      "name": "hesreallyhim/awesome-claude-code",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code",
+      "stars_total": 61218,
+      "repository_updated_at": "2027-01-01T19:24:45Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507469+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677243+00:00"
+    },
+    {
+      "canonical_id": "github.com/zhaoxuya520/reverse-skill",
+      "name": "zhaoxuya520/reverse-skill",
+      "url": "https://github.com/zhaoxuya520/reverse-skill",
+      "stars_total": 47116,
+      "repository_updated_at": "2027-01-01T19:33:13Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507471+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677248+00:00"
+    },
+    {
+      "canonical_id": "github.com/wshobson/agents",
+      "name": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents",
+      "stars_total": 44337,
+      "repository_updated_at": "2027-01-01T18:43:06Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507472+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677253+00:00"
+    },
+    {
+      "canonical_id": "github.com/elementalsouls/claude-bughunter",
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars_total": 41460,
+      "repository_updated_at": "2027-01-01T20:00:28Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507474+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677257+00:00"
+    },
+    {
+      "canonical_id": "github.com/voltagent/claude-code-skills",
+      "name": "VoltAgent/claude-code-skills",
+      "url": "https://github.com/VoltAgent/claude-code-skills",
+      "stars_total": 38767,
+      "repository_updated_at": "2027-01-01T17:07:19Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507475+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677262+00:00"
+    },
+    {
+      "canonical_id": "github.com/agricidaniel/claude-seo",
+      "name": "AgriciDaniel/claude-seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "stars_total": 37471,
+      "repository_updated_at": "2027-01-01T20:01:20Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507477+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677266+00:00"
+    },
+    {
+      "canonical_id": "github.com/heydamir/unslop",
+      "name": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "stars_total": 36291,
+      "repository_updated_at": "2027-01-01T19:54:58Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507478+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677279+00:00"
+    },
+    {
+      "canonical_id": "github.com/davila7/claude-code-templates",
+      "name": "davila7/claude-code-templates",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "stars_total": 35385,
+      "repository_updated_at": "2027-01-01T17:36:08Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507480+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677283+00:00"
+    },
+    {
+      "canonical_id": "github.com/alchaincyf/huashu-design",
+      "name": "alchaincyf/huashu-design",
+      "url": "https://github.com/alchaincyf/huashu-design",
+      "stars_total": 33134,
+      "repository_updated_at": "2027-01-01T19:02:36Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507481+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677288+00:00"
+    },
+    {
+      "canonical_id": "github.com/alirezarezvani/claude-skills",
+      "name": "alirezarezvani/claude-skills",
+      "url": "https://github.com/alirezarezvani/claude-skills",
+      "stars_total": 31840,
+      "repository_updated_at": "2027-01-01T19:59:39Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507483+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677292+00:00"
+    },
+    {
+      "canonical_id": "github.com/vincentwei1021/video-shotcraft",
+      "name": "Vincentwei1021/video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "stars_total": 30265,
+      "repository_updated_at": "2027-01-01T19:42:40Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507484+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677297+00:00"
+    },
+    {
+      "canonical_id": "github.com/op7418/humanizer-zh",
+      "name": "op7418/Humanizer-zh",
+      "url": "https://github.com/op7418/Humanizer-zh",
+      "stars_total": 26057,
+      "repository_updated_at": "2027-01-01T17:07:14Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507485+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677302+00:00"
+    },
+    {
+      "canonical_id": "github.com/wanshuiyin/auto-claude-code-research-in-sleep",
+      "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "stars_total": 21610,
+      "repository_updated_at": "2027-01-01T16:39:59Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507487+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677306+00:00"
+    },
+    {
+      "canonical_id": "github.com/mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_total": 364549,
+      "repository_updated_at": "2027-01-01T20:01:06Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507488+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677311+00:00"
+    },
+    {
+      "canonical_id": "github.com/obra/superpowers",
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars_total": 346919,
+      "repository_updated_at": "2027-01-01T19:59:58Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507490+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677316+00:00"
+    },
+    {
+      "canonical_id": "github.com/anthropics/skills",
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars_total": 214257,
+      "repository_updated_at": "2027-01-01T20:00:14Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507492+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677320+00:00"
+    },
+    {
+      "canonical_id": "github.com/juliusbrussee/caveman",
+      "name": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "stars_total": 129867,
+      "repository_updated_at": "2027-01-01T19:57:06Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507494+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677325+00:00"
+    },
+    {
+      "canonical_id": "github.com/cloudflare/security-audit-skill",
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "stars_total": 91654,
+      "repository_updated_at": "2027-01-01T19:39:04Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507495+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677330+00:00"
+    },
+    {
+      "canonical_id": "github.com/ayghri/i-have-adhd",
+      "name": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "stars_total": 68402,
+      "repository_updated_at": "2027-01-01T19:49:43Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507497+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677334+00:00"
+    },
+    {
+      "canonical_id": "github.com/vercel-labs/skills",
+      "name": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "stars_total": 46066,
+      "repository_updated_at": "2027-01-01T20:00:07Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507498+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677339+00:00"
+    },
+    {
+      "canonical_id": "github.com/github/awesome-copilot",
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "stars_total": 42613,
+      "repository_updated_at": "2027-01-01T17:09:26Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507500+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677343+00:00"
+    },
+    {
+      "canonical_id": "github.com/kesslernity/awesome-microsoft-copilot-prompts",
+      "name": "kesslernity/awesome-microsoft-copilot-prompts",
+      "url": "https://github.com/kesslernity/awesome-microsoft-copilot-prompts",
+      "stars_total": 620,
+      "repository_updated_at": "2026-12-31T05:46:25Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507502+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677348+00:00"
+    },
+    {
+      "canonical_id": "github.com/code-and-sorts/awesome-copilot-agents",
+      "name": "Code-and-Sorts/awesome-copilot-agents",
+      "url": "https://github.com/Code-and-Sorts/awesome-copilot-agents",
+      "stars_total": 608,
+      "repository_updated_at": "2026-12-29T00:39:40Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507503+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677353+00:00"
+    },
+    {
+      "canonical_id": "github.com/kesslernity/awesome-copilot-studio-agents",
+      "name": "kesslernity/awesome-copilot-studio-agents",
+      "url": "https://github.com/kesslernity/awesome-copilot-studio-agents",
+      "stars_total": 573,
+      "repository_updated_at": "2026-12-31T15:11:03Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507505+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677357+00:00"
+    },
+    {
+      "canonical_id": "github.com/dfinke/awesome-copilot-chatmodes",
+      "name": "dfinke/awesome-copilot-chatmodes",
+      "url": "https://github.com/dfinke/awesome-copilot-chatmodes",
+      "stars_total": 317,
+      "repository_updated_at": "2027-01-01T14:45:14Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507506+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677362+00:00"
+    },
+    {
+      "canonical_id": "github.com/vishavjeet6/awesome-copilot-instructions",
+      "name": "Vishavjeet6/awesome-copilot-instructions",
+      "url": "https://github.com/Vishavjeet6/awesome-copilot-instructions",
+      "stars_total": 281,
+      "repository_updated_at": "2026-11-14T15:45:49Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507507+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677366+00:00"
+    },
+    {
+      "canonical_id": "github.com/ifokeev/awesome-copilots",
+      "name": "ifokeev/awesome-copilots",
+      "url": "https://github.com/ifokeev/awesome-copilots",
+      "stars_total": 211,
+      "repository_updated_at": "2026-10-28T12:33:34Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507509+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677371+00:00"
+    },
+    {
+      "canonical_id": "github.com/goekelab/awesome-genomic-skills",
+      "name": "GoekeLab/awesome-genomic-skills",
+      "url": "https://github.com/GoekeLab/awesome-genomic-skills",
+      "stars_total": 149,
+      "repository_updated_at": "2026-12-31T01:19:05Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507510+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677375+00:00"
+    },
+    {
+      "canonical_id": "github.com/jaktestowac/awesome-copilot-for-testers",
+      "name": "jaktestowac/awesome-copilot-for-testers",
+      "url": "https://github.com/jaktestowac/awesome-copilot-for-testers",
+      "stars_total": 126,
+      "repository_updated_at": "2026-12-31T11:29:01Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507512+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677380+00:00"
+    },
+    {
+      "canonical_id": "github.com/kesslernity/awesome-copilot-chat-agents",
+      "name": "kesslernity/awesome-copilot-chat-agents",
+      "url": "https://github.com/kesslernity/awesome-copilot-chat-agents",
+      "stars_total": 125,
+      "repository_updated_at": "2027-01-01T14:45:09Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507513+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677385+00:00"
+    },
+    {
+      "canonical_id": "github.com/gulajavaministudio/awesome-copilot-id",
+      "name": "GulajavaMinistudio/awesome-copilot-id",
+      "url": "https://github.com/GulajavaMinistudio/awesome-copilot-id",
+      "stars_total": 99,
+      "repository_updated_at": "2026-12-31T04:56:54Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507514+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677390+00:00"
+    },
+    {
+      "canonical_id": "github.com/benben-miao/awesome-ai",
+      "name": "benben-miao/Awesome-AI",
+      "url": "https://github.com/benben-miao/Awesome-AI",
+      "stars_total": 66,
+      "repository_updated_at": "2026-12-09T16:39:27Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507516+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677394+00:00"
+    },
+    {
+      "canonical_id": "github.com/kesslernity/awesome-copilot-cowork-skills",
+      "name": "kesslernity/awesome-copilot-cowork-skills",
+      "url": "https://github.com/kesslernity/awesome-copilot-cowork-skills",
+      "stars_total": 62,
+      "repository_updated_at": "2026-12-31T12:03:03Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507518+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677399+00:00"
+    },
+    {
+      "canonical_id": "github.com/slashml/awesome-coding-copilot",
+      "name": "slashml/awesome-coding-copilot",
+      "url": "https://github.com/slashml/awesome-coding-copilot",
+      "stars_total": 60,
+      "repository_updated_at": "2026-10-20T02:38:37Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507519+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677403+00:00"
+    },
+    {
+      "canonical_id": "github.com/kodustech/awesome-ai-code-review",
+      "name": "kodustech/awesome-ai-code-review",
+      "url": "https://github.com/kodustech/awesome-ai-code-review",
+      "stars_total": 55,
+      "repository_updated_at": "2026-12-17T14:28:53Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507521+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677408+00:00"
+    },
+    {
+      "canonical_id": "github.com/program247365/awesome-github-copilot",
+      "name": "program247365/awesome-github-copilot",
+      "url": "https://github.com/program247365/awesome-github-copilot",
+      "stars_total": 43,
+      "repository_updated_at": "2026-12-22T03:03:27Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507522+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677413+00:00"
+    },
+    {
+      "canonical_id": "github.com/codemillmatt/awesome-copilot-example",
+      "name": "codemillmatt/awesome-copilot-example",
+      "url": "https://github.com/codemillmatt/awesome-copilot-example",
+      "stars_total": 41,
+      "repository_updated_at": "2026-07-16T13:05:21Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507524+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677417+00:00"
+    },
+    {
+      "canonical_id": "github.com/kesslernity/awesome-copilot-agent-skills",
+      "name": "kesslernity/awesome-copilot-agent-skills",
+      "url": "https://github.com/kesslernity/awesome-copilot-agent-skills",
+      "stars_total": 35,
+      "repository_updated_at": "2026-12-29T23:01:14Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507525+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677423+00:00"
+    },
+    {
+      "canonical_id": "github.com/timheuer/vscode-awesome-copilot",
+      "name": "timheuer/vscode-awesome-copilot",
+      "url": "https://github.com/timheuer/vscode-awesome-copilot",
+      "stars_total": 31,
+      "repository_updated_at": "2026-12-12T05:21:23Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507527+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677427+00:00"
+    },
+    {
+      "canonical_id": "github.com/kesslernity/awesome-copilot-cowork-bots",
+      "name": "kesslernity/awesome-copilot-cowork-bots",
+      "url": "https://github.com/kesslernity/awesome-copilot-cowork-bots",
+      "stars_total": 26,
+      "repository_updated_at": "2026-12-08T03:50:34Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507528+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677432+00:00"
+    },
+    {
+      "canonical_id": "github.com/alexclowe/awesome-copilot-cowork-plugins",
+      "name": "alexclowe/awesome-copilot-cowork-plugins",
+      "url": "https://github.com/alexclowe/awesome-copilot-cowork-plugins",
+      "stars_total": 24,
+      "repository_updated_at": "2026-12-04T22:34:40Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507530+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677439+00:00"
+    },
+    {
+      "canonical_id": "github.com/kesslernity/awesome-copilot-office-skills",
+      "name": "kesslernity/awesome-copilot-office-skills",
+      "url": "https://github.com/kesslernity/awesome-copilot-office-skills",
+      "stars_total": 17,
+      "repository_updated_at": "2026-12-11T11:30:14Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507531+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677443+00:00"
+    },
+    {
+      "canonical_id": "github.com/mcleodchris/awesome-copilot",
+      "name": "mcleodchris/awesome-copilot",
+      "url": "https://github.com/mcleodchris/awesome-copilot",
+      "stars_total": 11,
+      "repository_updated_at": "2025-10-06T09:44:08Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507532+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677448+00:00"
+    },
+    {
+      "canonical_id": "github.com/kimtth/awesome-azure-openai-copilot",
+      "name": "kimtth/awesome-azure-openai-copilot",
+      "url": "https://github.com/kimtth/awesome-azure-openai-copilot",
+      "stars_total": 10,
+      "repository_updated_at": "2026-11-05T01:22:37Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507534+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677453+00:00"
+    },
+    {
+      "canonical_id": "github.com/timheuer/ghcp-instructions",
+      "name": "timheuer/ghcp-instructions",
+      "url": "https://github.com/timheuer/ghcp-instructions",
+      "stars_total": 9,
+      "repository_updated_at": "2026-03-02T20:36:16Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507535+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677457+00:00"
+    },
+    {
+      "canonical_id": "github.com/beardofedu/awesome-copilot-governance",
+      "name": "beardofedu/awesome-copilot-governance",
+      "url": "https://github.com/beardofedu/awesome-copilot-governance",
+      "stars_total": 8,
+      "repository_updated_at": "2026-12-04T02:40:57Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507536+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677462+00:00"
+    },
+    {
+      "canonical_id": "github.com/najielkotob/awesome-copilot",
+      "name": "NajiElKotob/Awesome-Copilot",
+      "url": "https://github.com/NajiElKotob/Awesome-Copilot",
+      "stars_total": 7,
+      "repository_updated_at": "2025-11-18T15:59:28Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507538+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677467+00:00"
+    },
+    {
+      "canonical_id": "github.com/fkucukkara/awesome-copilot-csharp",
+      "name": "fkucukkara/awesome-copilot-csharp",
+      "url": "https://github.com/fkucukkara/awesome-copilot-csharp",
+      "stars_total": 7,
+      "repository_updated_at": "2026-09-16T07:29:26Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507539+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677471+00:00"
+    },
+    {
+      "canonical_id": "github.com/dann1y/awesome-copilot",
+      "name": "Dann1y/awesome-copilot",
+      "url": "https://github.com/Dann1y/awesome-copilot",
+      "stars_total": 6,
+      "repository_updated_at": "2024-01-20T15:24:18Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507541+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677475+00:00"
+    },
+    {
+      "canonical_id": "github.com/22devpatel007-coder/qa-testing-agent",
+      "name": "22devpatel007-coder/qa-testing-agent",
+      "url": "https://github.com/22devpatel007-coder/qa-testing-agent",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T20:00:57Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507543+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677480+00:00"
+    },
+    {
+      "canonical_id": "github.com/youngjunning/joyally-motion",
+      "name": "youngjunning/joyally-motion",
+      "url": "https://github.com/youngjunning/joyally-motion",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T20:01:09Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507545+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677485+00:00"
+    },
+    {
+      "canonical_id": "github.com/felipsgami/rigorous-research",
+      "name": "Felipsgami/Rigorous-Research",
+      "url": "https://github.com/Felipsgami/Rigorous-Research",
+      "stars_total": 1,
+      "repository_updated_at": "2026-12-12T14:19:58Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507546+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677489+00:00"
+    },
+    {
+      "canonical_id": "github.com/multivvac/meluxina-skill",
+      "name": "multivvac/meluxina-skill",
+      "url": "https://github.com/multivvac/meluxina-skill",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T19:26:56Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507547+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677494+00:00"
+    },
+    {
+      "canonical_id": "github.com/arbachak/skills",
+      "name": "arbachak/skills",
+      "url": "https://github.com/arbachak/skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-31T12:35:07Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507549+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677498+00:00"
+    },
+    {
+      "canonical_id": "github.com/deepsearchapp/open-lookup",
+      "name": "deepsearchapp/open-lookup",
+      "url": "https://github.com/deepsearchapp/open-lookup",
+      "stars_total": 1,
+      "repository_updated_at": "2026-12-28T07:31:51Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507550+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677503+00:00"
+    },
+    {
+      "canonical_id": "github.com/jedirhymetrix/the-skill-gap",
+      "name": "JediRhymeTrix/the-skill-gap",
+      "url": "https://github.com/JediRhymeTrix/the-skill-gap",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T20:01:12Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507551+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677507+00:00"
+    },
+    {
+      "canonical_id": "github.com/hamletadiact/ui-pattern-vocabulary",
+      "name": "HamletAdiact/ui-pattern-vocabulary",
+      "url": "https://github.com/HamletAdiact/ui-pattern-vocabulary",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T19:59:26Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507553+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677512+00:00"
+    },
+    {
+      "canonical_id": "github.com/umairismail233/ui-ux-slop-check",
+      "name": "umairismail233/ui-ux-slop-check",
+      "url": "https://github.com/umairismail233/ui-ux-slop-check",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-31T10:11:14Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507554+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677517+00:00"
+    },
+    {
+      "canonical_id": "github.com/thisisbernat/garage",
+      "name": "thisisbernat/garage",
+      "url": "https://github.com/thisisbernat/garage",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-08T23:03:01Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507555+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677521+00:00"
+    },
+    {
+      "canonical_id": "github.com/aemwhozz/lume-video",
+      "name": "aemwhozz/lume-video",
+      "url": "https://github.com/aemwhozz/lume-video",
+      "stars_total": 3,
+      "repository_updated_at": "2026-12-30T16:49:40Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507557+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677526+00:00"
+    },
+    {
+      "canonical_id": "github.com/fengwk/chrome-hub",
+      "name": "fengwk/chrome-hub",
+      "url": "https://github.com/fengwk/chrome-hub",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-28T02:11:54Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507558+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677530+00:00"
+    },
+    {
+      "canonical_id": "github.com/mdudeja/agentic-skills",
+      "name": "mdudeja/agentic-skills",
+      "url": "https://github.com/mdudeja/agentic-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-28T23:28:57Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507559+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677534+00:00"
+    },
+    {
+      "canonical_id": "github.com/carl0gonzalez/ai-skills-development",
+      "name": "Carl0gonzalez/AI-Skills-Development",
+      "url": "https://github.com/Carl0gonzalez/AI-Skills-Development",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-29T19:06:08Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507561+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677539+00:00"
+    },
+    {
+      "canonical_id": "github.com/ilivinskyi/mobile-tester",
+      "name": "ilivinskyi/mobile-tester",
+      "url": "https://github.com/ilivinskyi/mobile-tester",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T17:20:46Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507562+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677543+00:00"
+    },
+    {
+      "canonical_id": "github.com/zorki-labs/zorki",
+      "name": "zorki-labs/zorki",
+      "url": "https://github.com/zorki-labs/zorki",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-31T16:14:51Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507563+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677548+00:00"
+    },
+    {
+      "canonical_id": "github.com/kierak1/stoneshard-modding-skills",
+      "name": "Kierak1/stoneshard-modding-skills",
+      "url": "https://github.com/Kierak1/stoneshard-modding-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T05:25:44Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507565+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677552+00:00"
+    },
+    {
+      "canonical_id": "github.com/starl3xx/ethical-genealogy-agent-kit",
+      "name": "starl3xx/ethical-genealogy-agent-kit",
+      "url": "https://github.com/starl3xx/ethical-genealogy-agent-kit",
+      "stars_total": 98,
+      "repository_updated_at": "2027-01-01T18:45:09Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507567+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677557+00:00"
+    },
+    {
+      "canonical_id": "github.com/abubakkar-khan/abu-agent-skills",
+      "name": "Abubakkar-Khan/abu-agent-skills",
+      "url": "https://github.com/Abubakkar-Khan/abu-agent-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-27T14:45:05Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507568+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677562+00:00"
+    },
+    {
+      "canonical_id": "github.com/tjg16/aiphotorestorationassistant",
+      "name": "tjg16/AIPhotoRestorationAssistant",
+      "url": "https://github.com/tjg16/AIPhotoRestorationAssistant",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T15:20:26Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507569+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677566+00:00"
+    },
+    {
+      "canonical_id": "github.com/nifeos/agent_workflow",
+      "name": "nifeos/agent_workflow",
+      "url": "https://github.com/nifeos/agent_workflow",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-29T08:57:24Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507571+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677571+00:00"
+    },
+    {
+      "canonical_id": "github.com/jabatillokeylog-cyber/remaster-threejs",
+      "name": "jabatillokeylog-cyber/remaster-threejs",
+      "url": "https://github.com/jabatillokeylog-cyber/remaster-threejs",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T19:50:51Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507572+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677575+00:00"
+    },
+    {
+      "canonical_id": "github.com/imogeometry/long-trace-research-orchestration",
+      "name": "ImoGeometry/long-trace-research-orchestration",
+      "url": "https://github.com/ImoGeometry/long-trace-research-orchestration",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T19:31:32Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507573+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677580+00:00"
+    },
+    {
+      "canonical_id": "github.com/tonydzi/o1a-diy-skill",
+      "name": "tonydzi/o1a-diy-skill",
+      "url": "https://github.com/tonydzi/o1a-diy-skill",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T19:50:42Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507575+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677584+00:00"
+    },
+    {
+      "canonical_id": "github.com/stump-wtf/lattice",
+      "name": "stump-wtf/lattice",
+      "url": "https://github.com/stump-wtf/lattice",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-26T22:33:16Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507576+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677589+00:00"
+    },
+    {
+      "canonical_id": "github.com/datasnek/stock-research-skill",
+      "name": "DataSnek/stock-research-skill",
+      "url": "https://github.com/DataSnek/stock-research-skill",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T19:24:00Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507578+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677593+00:00"
+    },
+    {
+      "canonical_id": "github.com/galleyread/draft-qa-gate",
+      "name": "galleyread/draft-qa-gate",
+      "url": "https://github.com/galleyread/draft-qa-gate",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T19:53:02Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507579+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677598+00:00"
+    },
+    {
+      "canonical_id": "github.com/bradfer/basket-agent",
+      "name": "bradfer/basket-agent",
+      "url": "https://github.com/bradfer/basket-agent",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-31T02:35:32Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507581+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677603+00:00"
+    },
+    {
+      "canonical_id": "github.com/nexusfox88/iso-topology-skills",
+      "name": "NexusFox88/iso-topology-skills",
+      "url": "https://github.com/NexusFox88/iso-topology-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-29T08:38:12Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507582+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677607+00:00"
+    },
+    {
+      "canonical_id": "github.com/leolin990405/lceda-eda-bench",
+      "name": "LeoLin990405/lceda-eda-bench",
+      "url": "https://github.com/LeoLin990405/lceda-eda-bench",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T17:59:33Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507584+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677612+00:00"
+    },
+    {
+      "canonical_id": "github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024",
+      "name": "danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024",
+      "url": "https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-12T17:45:11Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507586+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677616+00:00"
+    },
+    {
+      "canonical_id": "github.com/eiliyaabedini/mdf-search-skills",
+      "name": "eiliyaabedini/mdf-search-skills",
+      "url": "https://github.com/eiliyaabedini/mdf-search-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T19:46:50Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507587+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677621+00:00"
+    },
+    {
+      "canonical_id": "github.com/askcoder15/auto-skill",
+      "name": "ASKCODER15/auto-skill",
+      "url": "https://github.com/ASKCODER15/auto-skill",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T19:42:11Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507589+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677625+00:00"
+    },
+    {
+      "canonical_id": "github.com/yaooqinn/skillchecker",
+      "name": "yaooqinn/skillchecker",
+      "url": "https://github.com/yaooqinn/skillchecker",
+      "stars_total": 2,
+      "repository_updated_at": "2026-12-24T07:20:57Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507590+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677630+00:00"
+    },
+    {
+      "canonical_id": "github.com/parclfinance/parcl-v4-examples",
+      "name": "ParclFinance/parcl-v4-examples",
+      "url": "https://github.com/ParclFinance/parcl-v4-examples",
+      "stars_total": 1,
+      "repository_updated_at": "2026-12-31T02:04:45Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507592+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677635+00:00"
+    },
+    {
+      "canonical_id": "github.com/anandgutte/awesome-agent-skills",
+      "name": "AnandGutte/awesome-agent-skills",
+      "url": "https://github.com/AnandGutte/awesome-agent-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-04T22:27:10Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507593+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677639+00:00"
+    },
+    {
+      "canonical_id": "github.com/ezurinho/skills",
+      "name": "ezurinho/skills",
+      "url": "https://github.com/ezurinho/skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-29T14:27:44Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507595+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677644+00:00"
+    },
+    {
+      "canonical_id": "github.com/markusdexter/masterdexter",
+      "name": "Markusdexter/Masterdexter",
+      "url": "https://github.com/Markusdexter/Masterdexter",
+      "stars_total": 2,
+      "repository_updated_at": "2026-12-28T12:30:58Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507596+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677649+00:00"
+    },
+    {
+      "canonical_id": "github.com/importecuadorsa-maker/xiaolin-agent-tools",
+      "name": "importecuadorsa-maker/xiaolin-agent-tools",
+      "url": "https://github.com/importecuadorsa-maker/xiaolin-agent-tools",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-26T11:26:42Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507597+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677653+00:00"
+    },
+    {
+      "canonical_id": "github.com/dm-sin/hermes-legal-skills-showcase",
+      "name": "Dm-Sin/hermes-legal-skills-showcase",
+      "url": "https://github.com/Dm-Sin/hermes-legal-skills-showcase",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T19:03:22Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507599+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677657+00:00"
+    },
+    {
+      "canonical_id": "github.com/ellyre/apollo_s-paper-trail",
+      "name": "elLYRE/apollo_s-paper-trail",
+      "url": "https://github.com/elLYRE/apollo_s-paper-trail",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T18:58:44Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507601+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677662+00:00"
+    },
+    {
+      "canonical_id": "github.com/fomichovgg-netizen/af-skill-pack-check",
+      "name": "fomichovgg-netizen/af-skill-pack-check",
+      "url": "https://github.com/fomichovgg-netizen/af-skill-pack-check",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-30T16:26:27Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507602+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677667+00:00"
+    },
+    {
+      "canonical_id": "github.com/seancoder500/ios-native-agent-skills-free",
+      "name": "SeanCoder500/ios-native-agent-skills-free",
+      "url": "https://github.com/SeanCoder500/ios-native-agent-skills-free",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T18:58:45Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507604+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677671+00:00"
+    },
+    {
+      "canonical_id": "github.com/brandz0/agent-skills",
+      "name": "BRANDZ0/agent-skills",
+      "url": "https://github.com/BRANDZ0/agent-skills",
+      "stars_total": 1,
+      "repository_updated_at": "2026-12-23T05:44:20Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507605+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677676+00:00"
+    },
+    {
+      "canonical_id": "github.com/alexandrmotologa/ruleforge",
+      "name": "alexandrmotologa/ruleforge",
+      "url": "https://github.com/alexandrmotologa/ruleforge",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T18:42:06Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507606+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677680+00:00"
+    },
+    {
+      "canonical_id": "github.com/atiaabk/repo-ready",
+      "name": "AtiaAbk/repo-ready",
+      "url": "https://github.com/AtiaAbk/repo-ready",
+      "stars_total": 9,
+      "repository_updated_at": "2027-01-01T19:00:28Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507608+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677684+00:00"
+    },
+    {
+      "canonical_id": "github.com/rhosupport-ux/openrho-skills",
+      "name": "rhosupport-ux/openrho-skills",
+      "url": "https://github.com/rhosupport-ux/openrho-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T05:01:38Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507609+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677689+00:00"
+    },
+    {
+      "canonical_id": "github.com/sidsri14/ai-million-scan",
+      "name": "sidsri14/ai-million-scan",
+      "url": "https://github.com/sidsri14/ai-million-scan",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-28T14:01:01Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507610+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677693+00:00"
+    },
+    {
+      "canonical_id": "github.com/squaremetry/squaremetry-skills",
+      "name": "Squaremetry/squaremetry-skills",
+      "url": "https://github.com/Squaremetry/squaremetry-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-17T23:35:37Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507611+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677698+00:00"
+    },
+    {
+      "canonical_id": "github.com/oskerine/agentlint",
+      "name": "oskerine/agentlint",
+      "url": "https://github.com/oskerine/agentlint",
+      "stars_total": 1,
+      "repository_updated_at": "2027-01-01T18:27:00Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507613+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677702+00:00"
+    },
+    {
+      "canonical_id": "github.com/veniameen/gotipe-react-markdown-example",
+      "name": "veniameen/gotipe-react-markdown-example",
+      "url": "https://github.com/veniameen/gotipe-react-markdown-example",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-28T16:51:55Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507614+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677707+00:00"
+    },
+    {
+      "canonical_id": "github.com/chiptoe-svg/oss-vetting",
+      "name": "chiptoe-svg/oss-vetting",
+      "url": "https://github.com/chiptoe-svg/oss-vetting",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T18:22:03Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507615+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677711+00:00"
+    },
+    {
+      "canonical_id": "github.com/hafizr283/agent-skills",
+      "name": "hafizr283/agent-skills",
+      "url": "https://github.com/hafizr283/agent-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T19:00:25Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507617+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677716+00:00"
+    },
+    {
+      "canonical_id": "github.com/wooodhead/marketscope-skill",
+      "name": "WooodHead/marketscope-skill",
+      "url": "https://github.com/WooodHead/marketscope-skill",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-29T11:32:06Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507618+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677720+00:00"
+    },
+    {
+      "canonical_id": "github.com/remtion/payout-skip-index",
+      "name": "remtion/payout-skip-index",
+      "url": "https://github.com/remtion/payout-skip-index",
+      "stars_total": 2,
+      "repository_updated_at": "2026-12-31T14:22:40Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507619+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677725+00:00"
+    },
+    {
+      "canonical_id": "github.com/gabrielbranquinho/projetos-muse",
+      "name": "GabrielBranquinho/projetos-muse",
+      "url": "https://github.com/GabrielBranquinho/projetos-muse",
+      "stars_total": 2,
+      "repository_updated_at": "2026-12-24T20:14:23Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507621+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677729+00:00"
+    },
+    {
+      "canonical_id": "github.com/chiptoe-svg/spaghetti-guard",
+      "name": "chiptoe-svg/spaghetti-guard",
+      "url": "https://github.com/chiptoe-svg/spaghetti-guard",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T17:34:16Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507622+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677734+00:00"
+    },
+    {
+      "canonical_id": "github.com/dhanushreddygangula-oss/skill.md",
+      "name": "dhanushreddygangula-oss/skill.md",
+      "url": "https://github.com/dhanushreddygangula-oss/skill.md",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T18:10:15Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507624+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677739+00:00"
+    },
+    {
+      "canonical_id": "github.com/izios515/context-lint",
+      "name": "Izios515/context-lint",
+      "url": "https://github.com/Izios515/context-lint",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T18:06:08Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507625+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677743+00:00"
+    },
+    {
+      "canonical_id": "github.com/dsonyy/dotfiles",
+      "name": "dsonyy/dotfiles",
+      "url": "https://github.com/dsonyy/dotfiles",
+      "stars_total": 0,
+      "repository_updated_at": "2026-11-12T14:56:32Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507626+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677748+00:00"
+    },
+    {
+      "canonical_id": "github.com/nemo/nimstack",
+      "name": "nemo/nimstack",
+      "url": "https://github.com/nemo/nimstack",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-20T21:19:19Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507628+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677752+00:00"
+    },
+    {
+      "canonical_id": "github.com/dimon94/kitmesh",
+      "name": "Dimon94/kitmesh",
+      "url": "https://github.com/Dimon94/kitmesh",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-30T11:26:09Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507630+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677757+00:00"
+    },
+    {
+      "canonical_id": "github.com/psyk01337/agentic-development-starter",
+      "name": "psyk01337/Agentic-Development-Starter",
+      "url": "https://github.com/psyk01337/Agentic-Development-Starter",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-31T06:43:02Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507631+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677762+00:00"
+    },
+    {
+      "canonical_id": "github.com/scikit-plots/skills",
+      "name": "scikit-plots/skills",
+      "url": "https://github.com/scikit-plots/skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-11-08T22:22:38Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507632+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677767+00:00"
+    },
+    {
+      "canonical_id": "github.com/waymakerone/waymakeros",
+      "name": "waymakerone/waymakeros",
+      "url": "https://github.com/waymakerone/waymakeros",
+      "stars_total": 0,
+      "repository_updated_at": "2026-11-06T02:42:08Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507634+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677771+00:00"
+    },
+    {
+      "canonical_id": "github.com/robe-land/robe-engineer",
+      "name": "robe-land/robe-engineer",
+      "url": "https://github.com/robe-land/robe-engineer",
+      "stars_total": 0,
+      "repository_updated_at": "2026-11-25T15:44:29Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507635+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677775+00:00"
+    },
+    {
+      "canonical_id": "github.com/neuronsarealsocool/designer-site-studio-agentic-ai-skill",
+      "name": "neuronsarealsocool/designer-site-studio-agentic-ai-skill",
+      "url": "https://github.com/neuronsarealsocool/designer-site-studio-agentic-ai-skill",
+      "stars_total": 0,
+      "repository_updated_at": "2026-11-20T05:29:03Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507637+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677780+00:00"
+    },
+    {
+      "canonical_id": "github.com/phil65/contexter-skills",
+      "name": "phil65/contexter-skills",
+      "url": "https://github.com/phil65/contexter-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-29T03:56:03Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507638+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677785+00:00"
+    },
+    {
+      "canonical_id": "github.com/laplacianai/openarity",
+      "name": "LaplacianAI/openarity",
+      "url": "https://github.com/LaplacianAI/openarity",
+      "stars_total": 3,
+      "repository_updated_at": "2027-01-01T11:41:42Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507640+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677789+00:00"
+    },
+    {
+      "canonical_id": "github.com/borghei/claude-skills",
+      "name": "borghei/Claude-Skills",
+      "url": "https://github.com/borghei/Claude-Skills",
+      "stars_total": 1459,
+      "repository_updated_at": "2027-01-01T17:57:25Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507642+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677794+00:00"
+    },
+    {
+      "canonical_id": "github.com/touchine-ojo/ojo-design-skills",
+      "name": "touchine-ojo/OJO-Design-Skills",
+      "url": "https://github.com/touchine-ojo/OJO-Design-Skills",
+      "stars_total": 238,
+      "repository_updated_at": "2026-12-31T12:46:54Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507643+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677798+00:00"
+    },
+    {
+      "canonical_id": "github.com/ludi-herry/b-end-design-system-skill",
+      "name": "Ludi-Herry/b-end-design-system-skill",
+      "url": "https://github.com/Ludi-Herry/b-end-design-system-skill",
+      "stars_total": 157,
+      "repository_updated_at": "2027-01-01T15:21:54Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507645+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677803+00:00"
+    },
+    {
+      "canonical_id": "github.com/moddingflow/better-design",
+      "name": "Moddingflow/better-design",
+      "url": "https://github.com/Moddingflow/better-design",
+      "stars_total": 139,
+      "repository_updated_at": "2026-12-30T20:54:58Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507646+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677807+00:00"
+    },
+    {
+      "canonical_id": "github.com/naderelewa/product-to-prod",
+      "name": "naderelewa/Product-to-Prod",
+      "url": "https://github.com/naderelewa/Product-to-Prod",
+      "stars_total": 49,
+      "repository_updated_at": "2026-12-09T22:54:08Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507648+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677812+00:00"
+    },
+    {
+      "canonical_id": "github.com/devanshudesai/agent-skills",
+      "name": "devanshuDesai/agent-skills",
+      "url": "https://github.com/devanshuDesai/agent-skills",
+      "stars_total": 18,
+      "repository_updated_at": "2026-12-18T20:18:53Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507649+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677817+00:00"
+    },
+    {
+      "canonical_id": "github.com/sillytoolvalley/game-ux-ui-skill",
+      "name": "SillyToolValley/game-ux-ui-skill",
+      "url": "https://github.com/SillyToolValley/game-ux-ui-skill",
+      "stars_total": 18,
+      "repository_updated_at": "2027-01-01T02:07:50Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507650+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677821+00:00"
+    },
+    {
+      "canonical_id": "github.com/arvindand/agent-skills",
+      "name": "arvindand/agent-skills",
+      "url": "https://github.com/arvindand/agent-skills",
+      "stars_total": 17,
+      "repository_updated_at": "2026-11-28T11:49:39Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507651+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677826+00:00"
+    },
+    {
+      "canonical_id": "github.com/prangishviliabe/agent-skills",
+      "name": "prangishviliAbe/agent-skills",
+      "url": "https://github.com/prangishviliAbe/agent-skills",
+      "stars_total": 13,
+      "repository_updated_at": "2026-12-22T13:11:02Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507653+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677830+00:00"
+    },
+    {
+      "canonical_id": "github.com/ccwbb78/design-skills",
+      "name": "ccwbb78/design-skills",
+      "url": "https://github.com/ccwbb78/design-skills",
+      "stars_total": 13,
+      "repository_updated_at": "2027-01-01T08:26:21Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507654+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677835+00:00"
+    },
+    {
+      "canonical_id": "github.com/wensity/skills",
+      "name": "wensity/skills",
+      "url": "https://github.com/wensity/skills",
+      "stars_total": 12,
+      "repository_updated_at": "2026-12-24T13:56:27Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507655+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677839+00:00"
+    },
+    {
+      "canonical_id": "github.com/mae616/design-skills",
+      "name": "mae616/design-skills",
+      "url": "https://github.com/mae616/design-skills",
+      "stars_total": 11,
+      "repository_updated_at": "2026-10-10T05:11:53Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507657+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677844+00:00"
+    },
+    {
+      "canonical_id": "github.com/opacedigitalagency/skills",
+      "name": "OpaceDigitalAgency/skills",
+      "url": "https://github.com/OpaceDigitalAgency/skills",
+      "stars_total": 11,
+      "repository_updated_at": "2026-12-30T18:00:49Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507658+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677849+00:00"
+    },
+    {
+      "canonical_id": "github.com/payoss/uiux-high-taste-skill",
+      "name": "Payoss/UIUX-high-taste-skill",
+      "url": "https://github.com/Payoss/UIUX-high-taste-skill",
+      "stars_total": 11,
+      "repository_updated_at": "2026-11-28T11:49:57Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507660+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677854+00:00"
+    },
+    {
+      "canonical_id": "github.com/codewithasnari/nongeneric",
+      "name": "codewithasnari/nongeneric",
+      "url": "https://github.com/codewithasnari/nongeneric",
+      "stars_total": 11,
+      "repository_updated_at": "2026-12-04T08:55:54Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507661+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677858+00:00"
+    },
+    {
+      "canonical_id": "github.com/anthophicous/norilaws",
+      "name": "AnThophicous/NoriLaws",
+      "url": "https://github.com/AnThophicous/NoriLaws",
+      "stars_total": 10,
+      "repository_updated_at": "2026-12-31T10:12:37Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507662+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677863+00:00"
+    },
+    {
+      "canonical_id": "github.com/opacedigitalagency/ai-ui-ux-motion-engine",
+      "name": "OpaceDigitalAgency/ai-ui-ux-motion-engine",
+      "url": "https://github.com/OpaceDigitalAgency/ai-ui-ux-motion-engine",
+      "stars_total": 9,
+      "repository_updated_at": "2026-12-28T19:04:13Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507665+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677868+00:00"
+    },
+    {
+      "canonical_id": "github.com/huzaifaa-dev-vibe/ultimate-ui-ux-pro-max-2.o",
+      "name": "huzaifaa-dev-vibe/Ultimate-Ui-Ux-pro-max-2.O",
+      "url": "https://github.com/huzaifaa-dev-vibe/Ultimate-Ui-Ux-pro-max-2.O",
+      "stars_total": 9,
+      "repository_updated_at": "2027-01-01T17:30:12Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507667+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677872+00:00"
+    },
+    {
+      "canonical_id": "github.com/cumabozkurt/god-of-design",
+      "name": "cumabozkurt/god-of-design",
+      "url": "https://github.com/cumabozkurt/god-of-design",
+      "stars_total": 9,
+      "repository_updated_at": "2026-12-24T19:20:55Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507668+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677877+00:00"
+    },
+    {
+      "canonical_id": "github.com/wwewtech/anti-slop-design",
+      "name": "wwewtech/anti-slop-design",
+      "url": "https://github.com/wwewtech/anti-slop-design",
+      "stars_total": 9,
+      "repository_updated_at": "2026-12-28T03:04:47Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507669+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677882+00:00"
+    },
+    {
+      "canonical_id": "github.com/sagar120312/agami",
+      "name": "Sagar120312/agami",
+      "url": "https://github.com/Sagar120312/agami",
+      "stars_total": 9,
+      "repository_updated_at": "2026-12-16T08:25:11Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507670+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677887+00:00"
+    },
+    {
+      "canonical_id": "github.com/light0305/light-ui-ux",
+      "name": "Light0305/Light-UI-UX",
+      "url": "https://github.com/Light0305/Light-UI-UX",
+      "stars_total": 8,
+      "repository_updated_at": "2026-12-13T23:52:07Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507672+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677891+00:00"
+    },
+    {
+      "canonical_id": "github.com/umutc6230/ui-design-skills-pack",
+      "name": "umutc6230/ui-design-skills-pack",
+      "url": "https://github.com/umutc6230/ui-design-skills-pack",
+      "stars_total": 8,
+      "repository_updated_at": "2026-12-08T13:49:48Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507673+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677896+00:00"
+    },
+    {
+      "canonical_id": "github.com/ca-who-codes/ultimate.uiux.design.skills",
+      "name": "ca-who-codes/ultimate.UIUX.design.skills",
+      "url": "https://github.com/ca-who-codes/ultimate.UIUX.design.skills",
+      "stars_total": 6,
+      "repository_updated_at": "2026-12-08T01:57:38Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507674+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677901+00:00"
+    },
+    {
+      "canonical_id": "github.com/ritvikchunamari/rcs-frontend-skill",
+      "name": "RitvikChunamari/rcs-frontend-skill",
+      "url": "https://github.com/RitvikChunamari/rcs-frontend-skill",
+      "stars_total": 6,
+      "repository_updated_at": "2027-01-01T09:55:41Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507675+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677905+00:00"
+    },
+    {
+      "canonical_id": "github.com/taylorwinfield/ux-ui-skills",
+      "name": "taylorwinfield/ux-ui-skills",
+      "url": "https://github.com/taylorwinfield/ux-ui-skills",
+      "stars_total": 4,
+      "repository_updated_at": "2026-12-13T07:59:24Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507677+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677910+00:00"
+    },
+    {
+      "canonical_id": "github.com/realtask/max-design",
+      "name": "RealTask/MAX-DESIGN",
+      "url": "https://github.com/RealTask/MAX-DESIGN",
+      "stars_total": 4,
+      "repository_updated_at": "2026-11-10T21:40:15Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507678+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677915+00:00"
+    },
+    {
+      "canonical_id": "github.com/julian-dev0/design-sense",
+      "name": "julian-dev0/design-sense",
+      "url": "https://github.com/julian-dev0/design-sense",
+      "stars_total": 4,
+      "repository_updated_at": "2026-12-23T20:03:06Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507680+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677919+00:00"
+    },
+    {
+      "canonical_id": "github.com/21vsh/singularity-ui-skill",
+      "name": "21vsh/singularity-ui-skill",
+      "url": "https://github.com/21vsh/singularity-ui-skill",
+      "stars_total": 4,
+      "repository_updated_at": "2027-01-01T00:45:33Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507681+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677923+00:00"
+    },
+    {
+      "canonical_id": "github.com/ezra-y/awesome-claude-ui-armory",
+      "name": "ezra-y/awesome-claude-ui-armory",
+      "url": "https://github.com/ezra-y/awesome-claude-ui-armory",
+      "stars_total": 3,
+      "repository_updated_at": "2026-12-25T19:18:54Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507682+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677928+00:00"
+    },
+    {
+      "canonical_id": "github.com/sanyamshukla09/ai-data-analyst-agent",
+      "name": "sanyamshukla09/ai-data-analyst-agent",
+      "url": "https://github.com/sanyamshukla09/ai-data-analyst-agent",
+      "stars_total": 2,
+      "repository_updated_at": "2026-09-17T09:02:46Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507684+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677933+00:00"
+    },
+    {
+      "canonical_id": "github.com/lucifereuben/platform-intelligence-agent",
+      "name": "LUCIFEREUBEN/platform-intelligence-agent",
+      "url": "https://github.com/LUCIFEREUBEN/platform-intelligence-agent",
+      "stars_total": 1,
+      "repository_updated_at": "2026-06-24T12:40:58Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507685+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677937+00:00"
+    },
+    {
+      "canonical_id": "github.com/lindaro169/multi-site-seo-dashboard",
+      "name": "lindaro169/multi-site-seo-dashboard",
+      "url": "https://github.com/lindaro169/multi-site-seo-dashboard",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-27T15:48:55Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507687+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677942+00:00"
+    },
+    {
+      "canonical_id": "github.com/ianho7/ai-friendly-web-design-skill",
+      "name": "ianho7/ai-friendly-web-design-skill",
+      "url": "https://github.com/ianho7/ai-friendly-web-design-skill",
+      "stars_total": 77,
+      "repository_updated_at": "2026-11-16T18:14:20Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507688+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677951+00:00"
+    },
+    {
+      "canonical_id": "github.com/mistyrain520/k6auto-public",
+      "name": "Mistyrain520/k6auto-public",
+      "url": "https://github.com/Mistyrain520/k6auto-public",
+      "stars_total": 27,
+      "repository_updated_at": "2026-12-30T00:15:49Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507859+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677956+00:00"
+    },
+    {
+      "canonical_id": "github.com/juanmarchetto/agent-skills",
+      "name": "JuanMarchetto/agent-skills",
+      "url": "https://github.com/JuanMarchetto/agent-skills",
+      "stars_total": 5,
+      "repository_updated_at": "2026-03-26T01:32:57Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507861+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677960+00:00"
+    },
+    {
+      "canonical_id": "github.com/mexin/qa-agent-skill",
+      "name": "mexin/qa-agent-skill",
+      "url": "https://github.com/mexin/qa-agent-skill",
+      "stars_total": 2,
+      "repository_updated_at": "2026-09-03T04:40:50Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507863+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677965+00:00"
+    },
+    {
+      "canonical_id": "github.com/gaoxinxin98-t/whirl-captcha-solver",
+      "name": "gaoxinxin98-t/whirl-captcha-solver",
+      "url": "https://github.com/gaoxinxin98-t/whirl-captcha-solver",
+      "stars_total": 2,
+      "repository_updated_at": "2026-12-16T02:26:51Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507864+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677970+00:00"
+    },
+    {
+      "canonical_id": "github.com/magallon/testing-toolkit",
+      "name": "magallon/testing-toolkit",
+      "url": "https://github.com/magallon/testing-toolkit",
+      "stars_total": 1,
+      "repository_updated_at": "2026-03-15T15:30:19Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507866+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677974+00:00"
+    },
+    {
+      "canonical_id": "github.com/justhandledlabs/agent-skills",
+      "name": "justhandledlabs/agent-skills",
+      "url": "https://github.com/justhandledlabs/agent-skills",
+      "stars_total": 1,
+      "repository_updated_at": "2026-08-19T17:14:40Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507867+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677978+00:00"
+    },
+    {
+      "canonical_id": "github.com/delight0628/ai-browser-mastery",
+      "name": "Delight0628/ai-browser-mastery",
+      "url": "https://github.com/Delight0628/ai-browser-mastery",
+      "stars_total": 0,
+      "repository_updated_at": "2026-08-02T15:19:40Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507868+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677983+00:00"
+    },
+    {
+      "canonical_id": "github.com/yuniorglez/agent-skills",
+      "name": "YuniorGlez/agent-skills",
+      "url": "https://github.com/YuniorGlez/agent-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-10-31T14:04:56Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507870+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677987+00:00"
+    },
+    {
+      "canonical_id": "github.com/hidebray/softwaretesting_hw04_23120256",
+      "name": "Hidebray/SoftwareTesting_HW04_23120256",
+      "url": "https://github.com/Hidebray/SoftwareTesting_HW04_23120256",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-14T05:40:59Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507871+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677991+00:00"
+    },
+    {
+      "canonical_id": "github.com/mateimiron/ai-playwright-automation",
+      "name": "MateiMiron/ai-playwright-automation",
+      "url": "https://github.com/MateiMiron/ai-playwright-automation",
+      "stars_total": 0,
+      "repository_updated_at": "2026-02-15T11:20:22Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507873+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.677996+00:00"
+    },
+    {
+      "canonical_id": "github.com/diaomaonoble/practical-agent-skills",
+      "name": "diaomaonoble/practical-agent-skills",
+      "url": "https://github.com/diaomaonoble/practical-agent-skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-12-22T14:51:30Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507874+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.678000+00:00"
+    },
+    {
+      "canonical_id": "github.com/kalepail/skills",
+      "name": "kalepail/skills",
+      "url": "https://github.com/kalepail/skills",
+      "stars_total": 0,
+      "repository_updated_at": "2026-11-21T00:12:57Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507876+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.678005+00:00"
+    },
+    {
+      "canonical_id": "github.com/jfeimster/partnerlab",
+      "name": "JFeimster/partnerlab",
+      "url": "https://github.com/JFeimster/partnerlab",
+      "stars_total": 0,
+      "repository_updated_at": "2027-01-01T05:43:35Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507877+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.678009+00:00"
+    },
+    {
+      "canonical_id": "github.com/cesar-plyed/ai-assistant",
+      "name": "Cesar-Plyed/ai-assistant",
+      "url": "https://github.com/Cesar-Plyed/ai-assistant",
+      "stars_total": 0,
+      "repository_updated_at": "2026-10-26T00:14:03Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507878+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.678014+00:00"
+    },
+    {
+      "canonical_id": "github.com/stevenleon30/playwright-agents-droplinx",
+      "name": "stevenleon30/playwright-agents-droplinx",
+      "url": "https://github.com/stevenleon30/playwright-agents-droplinx",
+      "stars_total": 0,
+      "repository_updated_at": "2026-04-07T06:07:22Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507880+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.678020+00:00"
+    },
+    {
+      "canonical_id": "github.com/astudio-team/astudio-dev-browser",
+      "name": "AStudio-Team/astudio-dev-browser",
+      "url": "https://github.com/AStudio-Team/astudio-dev-browser",
+      "stars_total": 0,
+      "repository_updated_at": "2026-03-26T23:11:37Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507881+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.678024+00:00"
+    },
+    {
+      "canonical_id": "github.com/aditya-13115/opencode",
+      "name": "aditya-13115/openCODE",
+      "url": "https://github.com/aditya-13115/openCODE",
+      "stars_total": 0,
+      "repository_updated_at": "2026-11-28T19:39:10Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507882+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.678029+00:00"
+    },
+    {
+      "canonical_id": "github.com/bolaoshi-cn/cnki-scholar-search",
+      "name": "bolaoshi-cn/cnki-scholar-search",
+      "url": "https://github.com/bolaoshi-cn/cnki-scholar-search",
+      "stars_total": 0,
+      "repository_updated_at": "2026-08-25T03:09:46Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507883+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.678033+00:00"
+    },
+    {
+      "canonical_id": "github.com/pablodiegoo/data-pro-skill",
+      "name": "pablodiegoo/Data-Pro-Skill",
+      "url": "https://github.com/pablodiegoo/Data-Pro-Skill",
+      "stars_total": 9,
+      "repository_updated_at": "2026-12-07T04:39:00Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507885+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.678038+00:00"
+    },
+    {
+      "canonical_id": "github.com/qinghonglin/data2story-skill",
+      "name": "QinghongLin/data2story-skill",
+      "url": "https://github.com/QinghongLin/data2story-skill",
+      "stars_total": 166,
+      "repository_updated_at": "2026-07-05T13:40:54Z",
+      "created_at": null,
+      "pushed_at": null,
+      "community_signals": {
+        "source": "Hacker News Algolia",
+        "count_7d": 0,
+        "evidence_urls": [],
+        "checked_at": "2027-01-02T04:01:43.507886+08:00",
+        "status": "no_exact_match"
+      },
+      "source": "GitHub repository search API",
+      "observed_at": "2027-01-01T20:02:01.678042+00:00"
+    }
+  ]
+}

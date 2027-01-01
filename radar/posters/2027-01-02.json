@@ -1,0 +1,309 @@
+{
+  "report_date": "2027-01-02",
+  "poster": "radar/posters/2027-01-02.png",
+  "qr_url": "https://chenzhe223-tech.github.io/radar/daily/",
+  "news_count": 5,
+  "news_urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "https://www.ithome.com/1/050/822.htm",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CMTZ2MTdZRXdvdFJYTEM3WDV6U0ZXTUxYbFVRaGt1b1ZRZGFzVmhfazRGeExrY3NqRDY2dkVOWFZWc3BaZERPMG9nbjRuZEZFNlNN?oc=5",
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+  ],
+  "news_titles": [
+    "Anthropic承认“无意中”向第三方发送聊天与位置数据",
+    "认识2027年的新科技法律",
+    "中国联通“元景算力”接入腾讯WorkBuddy：词元包10元/月起",
+    "DeepSeek开源生产级昇腾推理代码",
+    "Grok 5与River-1-Base"
+  ],
+  "news_image_evidence": [
+    {
+      "story_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "3ef3f7c53e451251af7a3a5a0d7df6c4d6a2c36ba2e0ebbea8efe37ad0e23bc5",
+      "rendered_image_sha256": "3ef3f7c53e451251af7a3a5a0d7df6c4d6a2c36ba2e0ebbea8efe37ad0e23bc5",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "image_source": "The Verge AI",
+      "image_match_status": "article_image",
+      "image_sha256": "d165a7b6bd910f7504448ca8cf6b63658400eec83b414d40993ef9cc7155a073",
+      "rendered_image_sha256": "d165a7b6bd910f7504448ca8cf6b63658400eec83b414d40993ef9cc7155a073",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://www.ithome.com/1/050/822.htm",
+      "image_source": "IT之家",
+      "image_match_status": "feed_image",
+      "image_sha256": "de91cef1f0dcf955e6a102446d5efacd7741c1687132a92e9961e1f8d300aa88",
+      "rendered_image_sha256": "de91cef1f0dcf955e6a102446d5efacd7741c1687132a92e9961e1f8d300aa88",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    },
+    {
+      "story_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CMTZ2MTdZRXdvdFJYTEM3WDV6U0ZXTUxYbFVRaGt1b1ZRZGFzVmhfazRGeExrY3NqRDY2dkVOWFZWc3BaZERPMG9nbjRuZEZFNlNN?oc=5",
+      "image_source": "Unsplash topic illustration",
+      "image_match_status": "thematic_fallback",
+      "image_sha256": "0991ce5fc9ed8d40947e4b4b6c9f32c1bc2619da79c2956ccce56c805d166a1c",
+      "rendered_image_sha256": "db596b88cf62f920befdc969c253acb969dbbd46ada8339099f855ca58f311c2",
+      "rendered_visual_type": "info_card",
+      "label_required": true,
+      "label_applied": true,
+      "label": "主题配图 · 非新闻现场"
+    },
+    {
+      "story_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "image_source": "Simon Willison",
+      "image_match_status": "feed_image",
+      "image_sha256": "eb7724982577ac8812c4cff77689d62dfdc66ffddc67478162f8f1dd5d796d2d",
+      "rendered_image_sha256": "eb7724982577ac8812c4cff77689d62dfdc66ffddc67478162f8f1dd5d796d2d",
+      "rendered_visual_type": "verified_photo",
+      "label_required": false,
+      "label_applied": false,
+      "label": null
+    }
+  ],
+  "skill": "affaan-m/ECC",
+  "design": "geometric-navy",
+  "format": "PNG",
+  "canvas": [
+    1200,
+    1800
+  ],
+  "layout_regions": {
+    "masthead": [
+      58,
+      42,
+      1152,
+      110
+    ],
+    "geometric-hero": [
+      0,
+      0,
+      1200,
+      425
+    ],
+    "editorial-observation": [
+      48,
+      450,
+      1152,
+      575
+    ],
+    "three-column-news-grid": [
+      50,
+      608,
+      1150,
+      1122
+    ],
+    "two-news-summary-row": [
+      50,
+      1136,
+      1150,
+      1280
+    ],
+    "skill-recommendation": [
+      48,
+      1324,
+      868,
+      1538
+    ],
+    "right-qr-panel": [
+      900,
+      1290,
+      1164,
+      1664
+    ],
+    "brand-footer": [
+      0,
+      1700,
+      1200,
+      1800
+    ]
+  },
+  "text_bounds": [
+    {
+      "block": "paragraph",
+      "x": 64,
+      "y": 329,
+      "width": 1070,
+      "height": 25,
+      "actual_width": 946.0,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 250,
+      "y": 469,
+      "width": 850,
+      "height": 56,
+      "actual_width": 838.7,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 66,
+      "y": 823,
+      "width": 318,
+      "height": 50,
+      "actual_width": 302.6,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 66,
+      "y": 881,
+      "width": 318,
+      "height": 105,
+      "actual_width": 316.5,
+      "line_count": 5,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
+      "y": 823,
+      "width": 318,
+      "height": 25,
+      "actual_width": 235.2,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 441,
+      "y": 856,
+      "width": 318,
+      "height": 105,
+      "actual_width": 304.0,
+      "line_count": 5,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 816,
+      "y": 823,
+      "width": 318,
+      "height": 50,
+      "actual_width": 312.6,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 816,
+      "y": 881,
+      "width": 318,
+      "height": 168,
+      "actual_width": 312.9,
+      "line_count": 8,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 195,
+      "y": 1176,
+      "width": 372,
+      "height": 21,
+      "actual_width": 277.7,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 195,
+      "y": 1201,
+      "width": 372,
+      "height": 34,
+      "actual_width": 370.0,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 758,
+      "y": 1176,
+      "width": 372,
+      "height": 21,
+      "actual_width": 172.3,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 758,
+      "y": 1201,
+      "width": 372,
+      "height": 17,
+      "actual_width": 45.5,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1380,
+      "width": 550,
+      "height": 27,
+      "actual_width": 147.9,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1434,
+      "width": 565,
+      "height": 30,
+      "actual_width": 560.3,
+      "line_count": 2,
+      "truncated": false,
+      "overflow": false
+    },
+    {
+      "block": "paragraph",
+      "x": 82,
+      "y": 1500,
+      "width": 550,
+      "height": 14,
+      "actual_width": 293.3,
+      "line_count": 1,
+      "truncated": false,
+      "overflow": false
+    }
+  ],
+  "design_variant": "geometric-navy",
+  "iso_year": 2026,
+  "iso_week": 53,
+  "iso_weekday": 6,
+  "style_cycle_index": 52,
+  "style_cycle": "ISO-WEEK-ALTERNATING-V1",
+  "template_version": "2.4.0",
+  "generated_at": "2027-01-02T04:06:04.004258+08:00"
+}
