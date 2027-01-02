@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "source": "independent_public_overseas_original_sources",
-  "checked_at": "2027-01-01T08:32:35+00:00",
+  "checked_at": "2027-01-02T07:50:49+00:00",
   "count": 100,
   "articles": [
+    {
+      "id": "ext-48c651256a39aa0233",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has b",
+      "date": "2027-01-01",
+      "original_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
     {
       "id": "ext-9ee1f151064623e1fd",
       "title": "Quoting Ben Collins",
@@ -40,6 +53,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外技术观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-bd9980bea6647d2dc4",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "date": "2026-12-31",
+      "original_url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face 博客",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外AI观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -89,19 +115,6 @@
       "date": "2026-12-30",
       "original_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
       "source": "GitHub AI 官方博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-bd9980bea6647d2dc4",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "summary": "",
-      "date": "2026-12-30",
-      "original_url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face 博客",
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
@@ -499,19 +512,6 @@
       "verification": "original_source_metadata_not_independently_verified"
     },
     {
-      "id": "ext-d4285496f8e413a4c5",
-      "title": "datasette-import-from-url 0.1a1",
-      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
-      "date": "2026-12-18",
-      "original_url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "source": "Simon Willison 技术观点",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外技术观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
       "id": "ext-335585030f1da7f4fa",
       "title": "Adding custom CodeQL queries to Code Scanning",
       "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
@@ -534,6 +534,19 @@
       "source_kind": "independent_original",
       "tags": [
         "海外AI观点"
+      ],
+      "verification": "original_source_metadata_not_independently_verified"
+    },
+    {
+      "id": "ext-d4285496f8e413a4c5",
+      "title": "datasette-import-from-url 0.1a1",
+      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "date": "2026-12-18",
+      "original_url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "source": "Simon Willison 技术观点",
+      "source_kind": "independent_original",
+      "tags": [
+        "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
     },
@@ -1290,19 +1303,6 @@
         "海外技术观点"
       ],
       "verification": "original_source_metadata_not_independently_verified"
-    },
-    {
-      "id": "ext-33270ab39ee3c0db26",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "summary": "",
-      "date": "2026-12-10",
-      "original_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face 博客",
-      "source_kind": "independent_original",
-      "tags": [
-        "海外AI观点"
-      ],
-      "verification": "original_source_metadata_not_independently_verified"
     }
   ],
   "sources": [
@@ -1319,7 +1319,7 @@
     {
       "source": "Hugging Face 博客",
       "status": "ok",
-      "count": 26
+      "count": 25
     }
   ],
   "note": "Original public metadata only; NOT XNews translated articles."
