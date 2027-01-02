@@ -1,10 +1,10 @@
 {
   "status": "pass",
   "method": "Deterministic Node.js ranker over committed public AI Radar/XNews/HN/GitHub metadata",
-  "source_synced_at": "2027-01-01T08:56:26+00:00",
-  "generated_at": "2027-01-01T08:56:30.268Z",
+  "source_synced_at": "2027-01-02T08:33:53+00:00",
+  "generated_at": "2027-01-02T08:33:57.312Z",
   "scope": "Editorial heuristic only; source headlines/metrics not independently verified article-by-article",
-  "available_sources": 188,
+  "available_sources": 192,
   "recommendations": [
     {
       "rank": 1,
@@ -18,7 +18,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 50,
+      "evidenceCount": 57,
       "channels": [
         "AI Radar",
         "Hacker News",
@@ -27,10 +27,10 @@
       ],
       "exampleSources": [
         {
-          "title": "谷歌云开源 SpannerCG：面向编程智能体的代码图",
-          "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents",
-          "source": "MarkTechPost",
-          "published": "2026-12-30T18:15:29.000Z"
+          "title": "Qwen Coder Mac本地部署实操：AI代码生成现状与避坑指南",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FVkQwMEM1WkFJU0hjQV9SNjlYRXgzdkEya2RvRXdOenJ4LVpBTUtReklWdlFfTmpxSlpnLW1VNUthOVN4WUtxeW00Q09GeTVsam1DYVBXWktMZjZjU21N?oc=5",
+          "source": "Google News China AI",
+          "published": "2027-01-01T16:02:08.000Z"
         },
         {
           "title": "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor",
@@ -42,34 +42,35 @@
     },
     {
       "rank": 2,
-      "id": "content",
-      "name": "AI 创作、内容和视觉表达",
-      "score": 94,
+      "id": "verification",
+      "name": "AI 可验证工程与质量验收",
+      "score": 96,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 15,
-        "readerFit": 18,
+        "channelCoverage": 24,
+        "observableDiscussion": 13,
+        "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 11,
+      "evidenceCount": 13,
       "channels": [
+        "AI Radar",
+        "XNews",
         "GitHub Search",
-        "Hacker News",
-        "AI Radar"
+        "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "Callout-Studio/meet-callout-studio-video",
-          "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
-          "source": "GitHub public repositories",
-          "published": "2026-12-29T23:59:13.000Z"
+          "title": "jaktestowac/awesome-copilot-for-testers",
+          "url": "https://github.com/jaktestowac/awesome-copilot-for-testers",
+          "source": "GitHub Skills",
+          "published": "2026-12-31T11:29:01.000Z"
         },
         {
-          "title": "gmidave/ai-motion-studio",
-          "url": "https://github.com/gmidave/ai-motion-studio",
-          "source": "GitHub public repositories",
-          "published": "2026-12-17T21:32:42.000Z"
+          "title": "写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」",
+          "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+          "source": "XNews",
+          "published": "2026-12-23T00:00:00.000Z"
         }
       ]
     },
@@ -85,7 +86,7 @@
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 27,
+      "evidenceCount": 26,
       "channels": [
         "AI Radar",
         "GitHub Search",
@@ -93,54 +94,21 @@
       ],
       "exampleSources": [
         {
-          "title": "sickn33/agentic-awesome-skills",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "title": "NVIDIA/SkillSpector",
+          "url": "https://github.com/NVIDIA/SkillSpector",
           "source": "GitHub Skills",
-          "published": "2026-12-31T18:37:07.000Z"
+          "published": "2027-01-01T19:52:20.000Z"
         },
         {
-          "title": "KazKozDev/coding-agent-skills",
-          "url": "https://github.com/KazKozDev/coding-agent-skills",
-          "source": "GitHub Skills",
-          "published": "2026-12-31T18:05:29.000Z"
+          "title": "khang99kl/claude-skills-zh",
+          "url": "https://github.com/khang99kl/claude-skills-zh",
+          "source": "GitHub public repositories",
+          "published": "2026-12-20T20:58:24.000Z"
         }
       ]
     },
     {
       "rank": 4,
-      "id": "verification",
-      "name": "AI 可验证工程与质量验收",
-      "score": 93,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 21,
-        "observableDiscussion": 13,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 16,
-      "channels": [
-        "XNews",
-        "GitHub Search",
-        "Hacker News"
-      ],
-      "exampleSources": [
-        {
-          "title": "写完7700万行Lean代码后，爱丁堡数学教授和Anthropic算了笔账：AI证明早已够硬，真正容易翻车的是「定义」",
-          "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
-          "source": "XNews",
-          "published": "2026-12-23T00:00:00.000Z"
-        },
-        {
-          "title": "三个月解出三道千禧年难题，OpenAI攻克BSD猜想，MIT数学家次日凌晨完成Lean验真",
-          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture",
-          "source": "XNews",
-          "published": "2026-12-20T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "id": "infrastructure",
       "name": "AI 算力、芯片与使用成本",
       "score": 92,
@@ -151,24 +119,57 @@
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 19,
+      "evidenceCount": 13,
       "channels": [
-        "XNews",
         "AI Radar",
+        "Hacker News",
+        "XNews"
+      ],
+      "exampleSources": [
+        {
+          "title": "联想全新Legion Go Bean掌机实物图曝光，基于高通SG6150P芯片",
+          "url": "https://www.ithome.com/1/050/818.htm",
+          "source": "IT之家",
+          "published": "2027-01-01T12:58:50.000Z"
+        },
+        {
+          "title": "NVIDIA/SkillSpector",
+          "url": "https://github.com/NVIDIA/SkillSpector",
+          "source": "GitHub Skills",
+          "published": "2027-01-01T19:52:20.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "content",
+      "name": "AI 创作、内容和视觉表达",
+      "score": 92,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 21,
+        "observableDiscussion": 13,
+        "readerFit": 18,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 12,
+      "channels": [
+        "AI Radar",
+        "GitHub Search",
         "Hacker News"
       ],
       "exampleSources": [
         {
-          "title": "训练集里根本没有这块芯片，OpenAI模型28小时把Kimi-K3算子优化到理论上限的97%",
-          "url": "https://openai.com/index/faster-inference-with-etched",
-          "source": "XNews",
-          "published": "2026-12-18T00:00:00.000Z"
+          "title": "alchaincyf/huashu-design",
+          "url": "https://github.com/alchaincyf/huashu-design",
+          "source": "GitHub Skills",
+          "published": "2027-01-01T19:02:36.000Z"
         },
         {
-          "title": "什么是智能体框架？工作原理、成本与失效之处",
-          "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness",
-          "source": "MarkTechPost",
-          "published": "2026-12-30T10:56:04.000Z"
+          "title": "Callout-Studio/meet-callout-studio-video",
+          "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
+          "source": "GitHub public repositories",
+          "published": "2026-12-29T23:59:13.000Z"
         }
       ]
     },
@@ -176,19 +177,19 @@
       "rank": 6,
       "id": "safety",
       "name": "AI 安全、隐私与可靠性",
-      "score": 88,
+      "score": 84,
       "editorial_breakdown": {
-        "freshness": 26,
+        "freshness": 22,
         "channelCoverage": 21,
         "observableDiscussion": 13,
         "readerFit": 18,
         "sourceTrace": 10
       },
-      "evidenceCount": 20,
+      "evidenceCount": 19,
       "channels": [
         "XNews",
-        "GitHub Search",
-        "Hacker News"
+        "AI Radar",
+        "GitHub Search"
       ],
       "exampleSources": [
         {
@@ -207,21 +208,52 @@
     },
     {
       "rank": 7,
-      "id": "open-source",
-      "name": "开源 AI 项目深度实测",
-      "score": 85,
+      "id": "agent-workflows",
+      "name": "智能体进入真实工作流",
+      "score": 82,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 21,
+        "channelCoverage": 18,
         "observableDiscussion": 5,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 29,
+      "evidenceCount": 67,
+      "channels": [
+        "AI Radar",
+        "Hacker News"
+      ],
+      "exampleSources": [
+        {
+          "title": "Agentic Resource Discovery 1.0与Banyan：将智能体连接至全球开放数据",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "source": "Hugging Face",
+          "published": "2026-12-31T00:00:00.000Z"
+        },
+        {
+          "title": "Rig: Harness: Rust library for writing AI agents, and a coding agent on top",
+          "url": "https://github.com/0xPlaygrounds/rig",
+          "source": "Hacker News",
+          "published": "2027-01-01T22:39:57.000Z"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "open-source",
+      "name": "开源 AI 项目深度实测",
+      "score": 82,
+      "editorial_breakdown": {
+        "freshness": 30,
+        "channelCoverage": 18,
+        "observableDiscussion": 5,
+        "readerFit": 19,
+        "sourceTrace": 10
+      },
+      "evidenceCount": 25,
       "channels": [
         "Hacker News",
-        "XNews",
-        "AI Radar"
+        "XNews"
       ],
       "exampleSources": [
         {
@@ -239,50 +271,18 @@
       ]
     },
     {
-      "rank": 8,
-      "id": "agent-workflows",
-      "name": "智能体进入真实工作流",
-      "score": 81,
-      "editorial_breakdown": {
-        "freshness": 30,
-        "channelCoverage": 18,
-        "observableDiscussion": 4,
-        "readerFit": 19,
-        "sourceTrace": 10
-      },
-      "evidenceCount": 62,
-      "channels": [
-        "Hacker News",
-        "XNews"
-      ],
-      "exampleSources": [
-        {
-          "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
-          "url": "https://agenthire.cc",
-          "source": "Hacker News",
-          "published": "2027-01-01T05:48:28.000Z"
-        },
-        {
-          "title": "Them AI: The first network of autonomous agents for people and business",
-          "url": "https://usethem.ai",
-          "source": "Hacker News",
-          "published": "2026-12-31T14:45:05.000Z"
-        }
-      ]
-    },
-    {
       "rank": 9,
       "id": "research",
       "name": "AI 科研与可验证发现",
-      "score": 80,
+      "score": 79,
       "editorial_breakdown": {
         "freshness": 30,
         "channelCoverage": 21,
-        "observableDiscussion": 4,
+        "observableDiscussion": 3,
         "readerFit": 15,
         "sourceTrace": 10
       },
-      "evidenceCount": 14,
+      "evidenceCount": 15,
       "channels": [
         "XNews",
         "AI Radar",
@@ -305,34 +305,33 @@
     },
     {
       "rank": 10,
-      "id": "education",
-      "name": "普通人的 AI 学习方法",
-      "score": 79,
+      "id": "memory",
+      "name": "Agent 记忆、检索和知识管理",
+      "score": 76,
       "editorial_breakdown": {
         "freshness": 30,
-        "channelCoverage": 19,
-        "observableDiscussion": 1,
+        "channelCoverage": 14,
+        "observableDiscussion": 3,
         "readerFit": 19,
         "sourceTrace": 10
       },
-      "evidenceCount": 5,
+      "evidenceCount": 3,
       "channels": [
         "Hacker News",
-        "AI Radar",
-        "XNews"
+        "AI Radar"
       ],
       "exampleSources": [
         {
-          "title": "Gents Can't Bluff a Kernel: Teaching AI to Prove Gauss in Five Proof Systems",
-          "url": "https://sperixlabs.org/post/2026/09/agents-cant-bluff-a-kernel-teaching-ai-to-prove-gauss-in-five-proof-systems",
+          "title": "Show HN: SkillForum – A shared, self-hosted memory for AI agents",
+          "url": "https://github.com/molarmuaz/SkillForum",
           "source": "Hacker News",
-          "published": "2026-12-31T08:21:38.000Z"
+          "published": "2027-01-01T19:05:00.000Z"
         },
         {
-          "title": "wanshuiyin/Auto-claude-code-research-in-sleep",
-          "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+          "title": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
           "source": "GitHub Skills",
-          "published": "2026-12-31T18:42:19.000Z"
+          "published": "2027-01-01T20:02:00.000Z"
         }
       ]
     }
